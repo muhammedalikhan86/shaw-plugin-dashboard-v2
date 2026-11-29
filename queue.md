@@ -3,29 +3,31 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-27 18:45
+Updated: 2026-11-30 08:15
 
 ## Hub
 
-1. Next UAT deploy (UAT 7), hub releases it (Muhammed's go 27-11). Waits on: one more full run (running) (ps2's B-382/B-345, shell B-217/B-218, advisor F-177 questionnaire scenarios, advisor F-171/F-176, compliance F-008 and reds are merged). A stuck item is left out rather than holding the release. Already in: search finds pages in all three plugins (all merged: OFA-F-243, ADVISOR-DASHBOARD-F-175, COMPLIANCE-DASHBOARD-F-056), the expanded table floor (SHELL-B-216, merged), ps2's account renumber (OFA-F-242), and whatever else merges by then. Release when the last search item merges.
-2. Week of 2026-11-30, scheduled (Muhammed 27-11): Muhammed's DART retest (OFA-F-209 part 2) and the February-peak load test (OFA-F-062). Monday 2026-11-30: Muhammed sends Luke the product-correction re-ask (OFA-F-141).
-3. Next designer round, once the current sync lands: carry W47 (Field library) and the 1280 x 720 floor on the seven boards; rows owed: the board's Q13 margin note (a declined notice is not a close, Luke 27-11) to drop; OFA-B-345 (next reference date on the record); O53 board fix (Move to cull list offers "Deceased estate, no OFA" only when DART marks the estate, OFA-F-211 A3).
-4. Each test-site release: the business changelog (page and PDF) in v2 `changelogs/` with a row in `uat-notes.json`.
-5. Code freeze 2026-12-11. Work order: UAT bugs from the OFA Team, then what helps testers, then other functional items, then look and feel. No idle worker.
+1. UAT 7 (last test-site release; the test-site phase closes with it, 2026-11-30): the final full test run is running on main; release when green (Muhammed's go, 30-11). Parts changed since the last release: shell, Portfolio Services, Adviser Dashboard, Compliance. A stuck item is left out rather than holding the release. Before the release, Muhammed pushes main (a release needs main to match origin/main).
+2. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit running (which features, which switches exist, do they stop every path); then items raised per component.
+3. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
+4. This week: Muhammed's DART retest (OFA-F-209 part 2), the February-peak load test (OFA-F-062). Monday 2026-11-30: Muhammed re-asks Luke about the product correction (OFA-F-141).
+5. Dates: code freeze 2026-12-11; production deployed, tested (load test included) and live before the office closure, 2026-12-17 to 2027-01-05. Work order: Luke's bugs, then go-live switches and production, then other functional items, then look and feel. No idle worker.
 6. Go-live gate (before prod): only the OFA database reads DataWarehouse and PowerBI (REL-022, code done).
-7. With a stack up: load the wording starters (`docs/stash/OFA Workflow/references/Wording/Starters/`) into Muhammed's local database.
-8. At the next switch to Muhammed's account: he uploads the two returned shell boards (NotificationPanel.dc.html, Main.dc.html) into his design project.
-9. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
-10. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue. Annature testing is closed (REL-029 Done, 27-11).
+7. Next designer round, once the current sync lands: carry W47 (Field library) and the 1280 x 720 floor on the seven boards; rows owed: the board's Q13 margin note (a declined notice is not a close, Luke 27-11) to drop; OFA-B-345 (next reference date on the record); O53 board fix (Move to cull list offers "Deceased estate, no OFA" only when DART marks the estate, OFA-F-211 A3).
+8. Each test-site release: the business changelog (page and PDF) in v2 `changelogs/` with a row in `uat-notes.json`.
+9. With a stack up: load the wording starters (`docs/stash/OFA Workflow/references/Wording/Starters/`) into Muhammed's local database.
+10. At the next switch to Muhammed's account: he uploads the two returned shell boards (NotificationPanel.dc.html, Main.dc.html) into his design project.
+11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
+12. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: idle, stand by for the final full run)
+## Shell (pointer: open, stand by for the UAT 7 full run)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: idle, stand by for the final full run)
+## Portfolio Services (pointer: open, stand by for the UAT 7 full run)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -41,14 +43,14 @@ Updated: 2026-11-27 18:45
 | | X | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Waits on its design row |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
-## Advisor (pointer: idle, stand by for the final full run)
+## Advisor (pointer: open, stand by for the UAT 7 full run)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 3 | ADVISOR-DASHBOARD-B-162 | Book and Portfolio read the seeded figures for test people; then the 8 book scenarios are rewritten once to seeded data and the 6 blocked ones switched on | Bug | 3 | After UAT 7; waits on PS seeding |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
-## Compliance (pointer: idle, stand by for the final full run)
+## Compliance (pointer: open, stand by for the UAT 7 full run)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|

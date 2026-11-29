@@ -15,36 +15,36 @@
    "note": "start = first day of the story-points record (hub chart, from 2026-10-28), not a documented kickoff; the shell, Landing Page and the pre-OFA Advisor Dashboard were built and released earlier as functional mocks (2026-10-12). Build includes OFA-F-028 Go-live and OFA-F-029 coverage gate (PS Phase 5), and OFA-F-030 in eSignatureWebAPI (outside this repo)."
   },
   {
-   "name": "Deploy test site (test data)",
+   "name": "Test site built, deployed and checked",
    "status": "Done",
    "start": "2026-11-23",
-   "end": "2026-11-24",
+   "end": "2026-11-30",
    "isForecast": false,
-   "note": null
+   "note": "Closed 2026-11-30 with the seventh test site release"
   },
   {
    "name": "Acceptance testing (Luke)",
    "status": "In progress",
    "start": "2026-11-25",
-   "end": "2026-12-07",
+   "end": "2026-12-04",
    "isForecast": false,
-   "note": "Starts 2026-11-25; the end date is still the plan. The remaining build work and any bugs found in testing are worked alongside acceptance testing."
+   "note": "A fixed window with no points; feedback after 2026-12-04 waits until after the office closure"
   },
   {
-   "name": "Go-live (set-up until sign-off, then switch on)",
-   "status": "In progress",
-   "start": "2026-11-25",
-   "end": "2026-12-03",
-   "isForecast": false,
-   "note": null
-  },
-  {
-   "name": "Live checks (read only)",
+   "name": "Production: deploy, test (load test included), go live",
    "status": "Planned",
-   "start": "2026-12-04",
+   "start": "2026-12-01",
    "end": "2026-12-11",
    "isForecast": true,
-   "note": null
+   "note": "Ends at the code freeze on 2026-12-11"
+  },
+  {
+   "name": "Live checks",
+   "status": "Planned",
+   "start": "2026-12-11",
+   "end": "2026-12-16",
+   "isForecast": true,
+   "note": "The office is closed from 2026-12-17 to 2027-01-05"
   }
  ],
  "components": [
@@ -418,6 +418,22 @@
    "name": "User Acceptance Testing starts",
    "date": "2026-11-23",
    "kind": "actual"
+  },
+  {
+   "name": "Acceptance testing closes",
+   "date": "2026-12-04",
+   "kind": "planned"
+  },
+  {
+   "name": "Code freeze",
+   "date": "2026-12-11",
+   "kind": "planned"
+  },
+  {
+   "name": "Office closed",
+   "date": "2026-12-17",
+   "kind": "planned",
+   "note": "until 5 Jan 2027"
   }
  ],
  "sources": [
@@ -3142,175 +3158,203 @@
   "itemsRemaining": 1
  },
  "buildCompletedOn": "2026-11-23",
- "deploymentBacklogNote": "The hub refreshes deploymentBacklog and waitingOnOthers from docs/leftovers.md (The stack, Waiting on others) in the hub checkout. The status page draws them as the User Acceptance Testing work table. buildCompletedOn pins the Build finish date the patcher would otherwise reset.",
+ "deploymentBacklogNote": "The hub refreshes deploymentBacklog and waitingOnOthers from docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others) in the hub checkout. Each row's phase is one of Test site, Prod site, Housekeeping. The status page draws them as the User Acceptance Testing work table, grouped under those three dividers. A row with no size is not counted here (unsized, or counted in a component's figures). buildCompletedOn pins the Build finish date the patcher would otherwise reset.",
  "deploymentBacklog": [
   {
    "item": "Decision record for the test site",
    "size": 2,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Database scripts for the test site",
    "size": 5,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Test site settings for the four services, with a safety check at start-up",
    "size": 5,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Portfolio Services: testers see the whole test data set",
    "size": 1,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Compliance: testers see the whole test data set",
    "size": 1,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Adviser Dashboard: testers see every test adviser",
    "size": 1,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Every email on the test site goes to one inbox",
    "size": 3,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Test site build of the six screens",
    "size": 3,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Deployment script for the test site",
    "size": 3,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Test site instructions for the person deploying",
    "size": 1,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Create the databases, load the test data, put the test site up",
    "size": 2,
-   "phase": "Deploy test site (test data)",
+   "phase": "Test site",
    "owner": "Muhammed",
    "status": "Done"
   },
   {
+   "item": "Test site: every e-signing email goes to the test inbox, ready for the e-signing test",
+   "size": 2,
+   "phase": "Test site",
+   "owner": "Development team",
+   "status": "Done"
+  },
+  {
+   "item": "Live site reads the warehouse only through the Portfolio Services database",
+   "size": null,
+   "owner": "Muhammed",
+   "status": "Open",
+   "phase": "Prod site"
+  },
+  {
    "item": "The live database ShawPortal-OngoingFeeArrangements, named in code and created on the live server",
    "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Live web server set-up for Portfolio Services and Compliance (app pools, applications, folders)",
    "size": 1,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Done"
-  },
-  {
-   "item": "Final tidy-up and checks before go-live",
-   "size": 3,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
-   "owner": "Development team",
-   "status": "Open"
-  },
-  {
-   "item": "Live settings filled in",
-   "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
-   "owner": "Muhammed",
-   "status": "Open"
   },
   {
    "item": "Put the e-signing service live",
    "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Done"
   },
   {
+   "item": "Live settings filled in",
+   "size": 2,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
    "item": "Notice printing set up on the server (Chrome and the letterhead)",
    "size": 1,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
   },
   {
    "item": "Live site: the three OFA screens show only to the Development Team until go-live",
    "size": 3,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Live site: every Portfolio Services email goes to the test inbox, emails held and timed jobs off until go-live",
    "size": 3,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "item": "Test site: every e-signing email goes to the test inbox, ready for the e-signing test",
-   "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Development team",
    "status": "Done"
   },
   {
    "item": "Live release, labelled and recorded",
    "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
   },
   {
    "item": "Load the register from the master spreadsheet",
    "size": 2,
-   "phase": "Go-live (set-up until sign-off, then switch on)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
   },
   {
    "item": "Live checks: the read-only checklist",
    "size": 3,
-   "phase": "Live checks (read only)",
+   "phase": "Prod site",
    "owner": "Development team",
    "status": "Open"
   },
   {
    "item": "Go-live switch-on, in order: emails to real people, timed jobs, e-signing, DART filing, then the OFA screens shown to the business",
    "size": 1,
-   "phase": "Live checks (read only)",
+   "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
+  },
+  {
+   "item": "Handover: training for advisers and the IT helpdesk, user guides, sign-off and rollout plan",
+   "size": null,
+   "owner": "Muhammed, with Luke",
+   "status": "Open",
+   "phase": "Prod site"
+  },
+  {
+   "item": "Final tidy-up and checks before go-live",
+   "size": 3,
+   "phase": "Housekeeping",
+   "owner": "Development team",
+   "status": "Open"
+  },
+  {
+   "item": "Bring the product proposal and the current state of play in line with Karl's decisions, with their Word copies",
+   "size": 2,
+   "owner": "Development team",
+   "status": "Open",
+   "phase": "Housekeeping"
+  },
+  {
+   "item": "Load test at the February peak (counted in Portfolio Services' figures)",
+   "size": null,
+   "owner": "Development team",
+   "status": "Open",
+   "phase": "Housekeeping"
   }
  ],
  "waitingOnOthers": 17

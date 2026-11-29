@@ -107,6 +107,12 @@ details.sec>summary::before{width:8px;height:8px;color:var(--accent)}
 .tl-labels{position:sticky;left:0;z-index:1;background:var(--card);border-right:1px solid var(--line)}
 h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 .stat.card .value{font-size:28px;line-height:36px}
+/* User Acceptance Testing work: one divider row per group (Test site, Prod site, Housekeeping). */
+#backlog tr.grp th{color:var(--ink);font-size:15px;padding:18px 12px 8px;border-bottom:1px solid var(--line);white-space:normal}
+#backlog tr.grp:first-child th{padding-top:10px}
+#backlog .grp-meta{display:block;color:var(--muted);font-weight:400;font-size:13px;line-height:18px;margin-top:2px}
+#backlog tr.grp-total td{border-top:1px solid var(--line)}
+#backlog tbody tr:has(+ tr.grp) td{border-bottom:0}
 </style>
 </head>
 <body>
@@ -234,10 +240,23 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       stat("Points remaining",n(rr),"of "+n(rt)+" in total")+
       stat("Points in total",n(rt),"across "+(ri+bl.filter(function(r){return /^done/i.test(r.status);}).length)+" items")+
       stat("Items left",ri,ri===1?"item still to do":"items still to do");
-    var bt='<thead><tr><th>Work</th><th class="num">Size</th><th>Phase</th><th>Who</th><th>Status</th></tr></thead><tbody>',bs=0;
-    bl.forEach(function(r){bs+=r.size||0;bt+="<tr><td>"+esc(r.item)+'</td><td class="num">'+n(r.size||0)+"</td><td>"+esc(r.phase)+"</td><td>"+esc(r.owner)+"</td><td>"+esc(r.status)+"</td></tr>";});
-    if(!bl.length)bt+='<tr><td colspan="5" class="muted">No User Acceptance Testing work listed yet.</td></tr>';
-    else bt+='<tr><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(bs)+'</b></td><td colspan="3"></td></tr>';
+    // Grouped under three dividers, in this order. A row with no size is not counted (unsized, or counted in a component).
+    var GROUPS=["Test site","Prod site","Housekeeping"],bs=0;
+    var tsPhase=S.phases.filter(function(p){return /test site/i.test(p.name)&&/^done/i.test(p.status||"");})[0];
+    function sz(r){return r.size==null?'<span class="muted">—</span>':n(r.size);}
+    var bt='<thead><tr><th>Work</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
+    GROUPS.concat(bl.map(function(r){return r.phase;}).filter(function(g,i,a){return GROUPS.indexOf(g)<0&&a.indexOf(g)===i;})).forEach(function(g){
+      var rs=bl.filter(function(r){return r.phase===g;});
+      var dn=rs.filter(function(r){return /^done/i.test(r.status);}),op=rs.length-dn.length;
+      var dp=dn.reduce(function(a,r){return a+(r.size||0);},0),opp=rs.reduce(function(a,r){return a+(r.size||0);},0)-dp;
+      var meta=dn.length+" done ("+n(dp)+" points), "+op+" open ("+n(opp)+" points)";
+      if(g==="Test site"&&tsPhase&&tsPhase.end)meta="Closed "+f(tsPhase.end)+" · "+meta;
+      bt+='<tr class="grp"><th colspan="4">'+esc(g)+'<span class="grp-meta">'+esc(meta)+'</span></th></tr>';
+      if(!rs.length)bt+='<tr><td colspan="4" class="muted">Nothing listed.</td></tr>';
+      rs.forEach(function(r){bs+=r.size||0;bt+="<tr><td>"+esc(r.item)+'</td><td class="num">'+sz(r)+"</td><td>"+esc(r.owner)+"</td><td>"+esc(r.status)+"</td></tr>";});
+    });
+    if(!bl.length)bt+='<tr><td colspan="4" class="muted">No User Acceptance Testing work listed yet.</td></tr>';
+    else bt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(bs)+'</b></td><td colspan="2"></td></tr>';
     $("backlog").innerHTML=bt+"</tbody>";
     $("backlogNote").textContent="Acceptance testing is Luke's own testing, so it carries no sized work here."+
       (S.waitingOnOthers?" A further "+S.waitingOnOthers+" things are waiting on people outside the team (IT, the database team, Luke and the business); they are not sized.":"");
@@ -254,7 +273,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     later.forEach(function(p){if(p.start)rows.push({name:p.name+" starts",date:p.start,kind:p.isForecast?"planned":"actual"});if(p.end)rows.push({name:p.name+" ends",date:p.end,kind:"planned"});});
     rows.sort(function(a,b){return d(a.date)-d(b.date);});
     var t='<thead><tr><th>Date</th><th>Event</th><th>Kind</th></tr></thead><tbody>';
-    rows.forEach(function(m){t+="<tr><td style=\"white-space:nowrap\">"+fmt(d(m.date),true)+"</td><td>"+esc(m.name)+"</td><td>"+(m.kind==="actual"?"Actual":m.kind==="planned"?"Planned":"Forecast")+"</td></tr>";});
+    rows.forEach(function(m){t+="<tr><td style=\"white-space:nowrap\">"+fmt(d(m.date),true)+"</td><td>"+esc(m.name)+(m.note?' <span class="muted">('+esc(m.note)+')</span>':"")+"</td><td>"+(m.kind==="actual"?"Actual":m.kind==="planned"?"Planned":"Forecast")+"</td></tr>";});
     later.filter(function(p){return !p.start;}).forEach(function(p){t+='<tr><td>Not planned yet</td><td>'+esc(p.name)+'</td><td class="muted">No date yet</td></tr>';});
     t+='</tbody>';
     $("dates").innerHTML=t;
