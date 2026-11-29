@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 09:22
+Updated: 2026-11-30 09:51
 
 ## Hub
 
@@ -19,12 +19,10 @@ Updated: 2026-11-30 09:22
 10. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 11. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: SHELL-F-201)
+## Shell (pointer: group B, SHELL-F-203)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | A | SHELL-F-201 | Switch and history tables in the shell database, admin and read routes | Functional | 5 | Building |
-| | A | SHELL-F-202 | Shared reader for plugin APIs (typed, 30 s cache, fail safe) | Functional | 3 | After F-201 |
 | | B | SHELL-F-203 | Plugin screens get their own switch values | Functional | 2 | After F-201 |
 | | B | SHELL-F-205 | Shell on/off settings become switches (plugin lock, Act As, Adviser version-2 pages) | Functional | 3 | After F-201 |
 | | B | SHELL-F-206 | Act As hover list: the test accounts this environment holds (switch shell.actas.testaccounts) | Functional | 3 | After F-205 |
@@ -38,7 +36,7 @@ Updated: 2026-11-30 09:22
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 3 | OFA-F-257 | Declare the warehouse and PowerBI tables the Adviser figures read in the test data shape | Functional | 5 | Group 88; built while group 87 waits on the shell switch code |
-| | 3 | OFA-F-245 | Seed Portfolio figures for the advisor test seats X91–X99 (holdings, Net New Money, revenue, SMA rows), like F-102/F-103 | Functional | 3 | Group 88; after F-257; advisor B-162 reads them |
+| | 3 | OFA-F-245 | Seed Portfolio figures for all 12 test codes X91–X9C, plus AccountDepartment (holdings, Net New Money, revenue, SMA rows), like F-102/F-103 | Functional | 5 | Group 88; after F-257; advisor B-162 reads them |
 | | 2 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | Group 87; after the shell switch contract is on main |
 | | 2 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 8 | Group 87; after F-249; always registered, switch per call |
 | | 2 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 5 | Group 87; after F-249 |
@@ -59,12 +57,12 @@ Updated: 2026-11-30 09:22
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 2 | ADVISOR-DASHBOARD-F-178 | Act As reads the shell switch | Functional | 3 | After the shell switch contract and reader are on main |
-| | 3 | ADVISOR-DASHBOARD-B-162 | Book and Portfolio read the seeded figures for test people; then the 8 book scenarios are rewritten once to seeded data and the 6 blocked ones switched on | Bug | 3 | After UAT 7; waits on PS seeding |
+| | 2 | ADVISOR-DASHBOARD-F-178 | Act As reads the shell switch | Functional | 3 | Go: SHELL-F-202 on main |
+| | 3 | ADVISOR-DASHBOARD-B-162 | UAT reads turned on (EstateReads:Mode Procedures); Book and Portfolio show the seeded figures for test people; book scenarios rewritten to seeded data | Bug | 3 | Urgent: runs as soon as PS group 88 is on main |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
 ## Compliance (pointer: stand by; F-057 after the shell switch reader)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | COMPLIANCE-DASHBOARD-F-057 | Act As reads the shell switch | Functional | 3 | After SHELL-F-200, F-201, F-202 are on main |
+| | 1 | COMPLIANCE-DASHBOARD-F-057 | Act As reads the shell switch | Functional | 3 | Go: SHELL-F-202 on main |
