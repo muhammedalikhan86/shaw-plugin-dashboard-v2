@@ -54,9 +54,9 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 650.0,
+   "pointsDone": 652.0,
    "pointsRemaining": 16.0,
-   "pointsTotal": 666.0,
+   "pointsTotal": 668.0,
    "itemsRemaining": 7,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -152,7 +152,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 184.42,
+  "pointsPerWorkingDayWholePeriod": 184.57,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -307,8 +307,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2426.0,
-    "pointsDoneThatDay": 18.0
+    "pointsDone": 2428.0,
+    "pointsDoneThatDay": 20.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -321,7 +321,7 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 37.11
+    "rateWhole": 37.26
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
@@ -358,7 +358,7 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (User Acceptance Testing). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in User Acceptance Testing, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 184.42,
+   "rateWhole": 184.57,
    "pointsRemaining": 87.0,
    "itemsRemaining": 31
   }
@@ -459,7 +459,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T09:52:02+11:00",
+ "updatedAt": "2026-11-30T10:06:31+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3166,6 +3166,12 @@
    "change": "shell group A merged (SHELL-F-201, F-202)",
    "pointsDone": 8.0,
    "pointsRaised": 4.0
+  },
+  {
+   "at": "2026-11-30T10:06:31+11:00",
+   "change": "shell SHELL-F-208 on main (multi-owner switch reader)",
+   "pointsDone": 2.0,
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
