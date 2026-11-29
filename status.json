@@ -459,7 +459,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T10:42:18+11:00",
+ "updatedAt": "2026-11-30T10:54:57+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3192,6 +3192,11 @@
   {
    "at": "2026-11-30T10:42:18+11:00",
    "change": "PS group 88 merged (OFA-F-257, OFA-F-245)",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T10:54:57+11:00",
+   "change": "Raised ps2 group 11 (OFA-B-386, OFA-B-388, OFA-F-244) and ADVISOR-DASHBOARD-B-163",
    "pointsDone": 0.0
   }
  ],

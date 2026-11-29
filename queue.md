@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 10:41
+Updated: 2026-11-30 10:48
 
 ## Hub
 
@@ -41,11 +41,13 @@ Updated: 2026-11-30 10:41
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
 
-## Portfolio Services 2 (pointer: switch work, OFA-F-249)
+## Portfolio Services 2 (pointer: group 11, OFA-B-386)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | after the shell switch contract is on main |
+| >> | 11 | OFA-B-386 | Review the answer: Accept stays disabled when "No OFA obligations" is unticked | Bug | 2 | urgent, from Muhammed 2026-11-30 |
+| >> | 11 | OFA-B-388 | Review the answer: review table alignment against the board | Bug | 3 | urgent, same group |
+| | 1 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | after the shell switch contract is on main |
 | | 1 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 8 | after F-249; always registered, switch per call |
 | | 1 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 5 | after F-249 |
 | | 1 | OFA-F-255 | The 15 email on/off settings become shell switches | Functional | 3 | after F-249 |
