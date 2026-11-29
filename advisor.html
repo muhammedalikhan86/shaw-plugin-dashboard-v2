@@ -37,7 +37,7 @@
       <mat-nav-list style="flex:1;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;padding-top:8px">
         <sc-for list="{{ sideItems }}" as="it" hint-placeholder-count="7">
           <a mat-list-item class="{{ it.cls }}" aria-current="{{ it.cur }}" href="{{ it.href }}" onClick="{{ it.onClick }}" title="{{ it.title }}" style="height:40px;margin-top:{{ it.mt }};margin-bottom:4px;min-height:0;overflow:visible;padding-left:{{ it.pad }};transition:padding-left 270ms cubic-bezier(.4,0,.2,1)">
-            <span style="width:{{ glyphCol }};display:flex;align-items:center;justify-content:center;flex:none;transition:width 270ms cubic-bezier(.4,0,.2,1)"><span matBadge="{{ it.badge }}" class="{{ it.bcls }}"><mat-icon style="font-size:24px">{{ it.icon }}</mat-icon></span></span>
+            <span style="width:{{ glyphCol }};display:flex;align-items:center;justify-content:center;flex:none;transition:width 270ms cubic-bezier(.4,0,.2,1)"><span matBadge="{{ it.badge }}" class="{{ it.bcls }}"><mat-icon style="font-size:24px;font-variation-settings:{{ it.fvs }}">{{ it.icon }}</mat-icon></span></span>
             <span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:{{ labelOpacity }};transition:opacity 160ms ease {{ labelDelay }}">{{ it.label }}</span><sc-if value="{{ it.cnt }}" hint-placeholder-val="{{ false }}"><span class="cnt" style="margin:0 4px 0 4px;background:var(--mat-sys-error);color:var(--mat-sys-on-error);opacity:{{ labelOpacity }}" data-p68="maroon, as on the folded icon; P69: 4px each side so the longest counted label fits">{{ it.cnt }}</span></sc-if><sc-if value="{{ it.chev }}" hint-placeholder-val="{{ false }}"><mat-icon aria-hidden="true" onClick="{{ it.chevGo }}" style="cursor:pointer;margin-right:12px;opacity:{{ labelOpacity }};color:var(--mat-sys-on-surface-variant)">{{ it.chev }}</mat-icon></sc-if>
           </a>
         </sc-for>
@@ -689,7 +689,7 @@ class Component extends DCLogic {
     const grpOpen = s.ofaGrp !== false, onK = (s.rec && s.recFrom !== "book" ? (s.recFrom || s.tab) : s.rec ? null : s.tab);
     const items = [
       { label: "Home", icon: "home", top: true, href: "LandingPagePlugin.dc.html", onClick: () => { window.location.href = "LandingPagePlugin.dc.html"; } },
-      { label: "Adviser dashboard", icon: "extension", cls: "d1", mt: "12px" },
+      { label: "Adviser dashboard", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20', cls: "d1", mt: "12px" }, /* Adviser Dashboard glyph: real_estate_agent at weight 250, asked for by Lachlan 30-11-2026 */
       /* B79: Portfolio and Book of business are version 2 pages, shown only with Demo settings › Version 2 pages on */
       s.v2 && { label: "Portfolio", icon: "dashboard", title: "Portfolio", cls: s.tab === "portfolio" && !s.rec && s.pView !== "bookAll" ? "on" : "", onClick: () => this.setState({ tab: "portfolio", rec: null, dashKey: (s.dashKey || 0) + 1 }) },
       s.v2 && { label: "Book of business", icon: "menu_book", title: "Book of business", cls: (s.tab === "portfolio" && !s.rec && s.pView === "bookAll") || (s.rec && s.recFrom === "book") ? "on" : "", onClick: () => this.setState({ tab: "portfolio", rec: null, bookAll: (s.bookAll || 0) + 1 }) },

@@ -642,7 +642,7 @@ const smCell = (k) => { const a = A(k); if (a.brX || !a.br || a.br === "—") re
     { const LDN = { outbox: "outbox", due: "Overview", sig: "Renewal tracker", intake: "Initial OFAs", xrep: "Exceptions report", settings: "settings", cycle: "monthly cycle" }; if (st === "Could not be loaded" && LDN[s.view]) { hRun = null; hdrActs = []; blocks.splice(0, blocks.length, block("Card", 24, { bareState: true, noTools: true, noMenu: true, title: VIEWS[s.view], parts: [part("Empty", { icon: "cloud_off", title: s.view === "outbox" ? "The outbox could not be loaded" /* the app's words */ : "The " + LDN[s.view] + " could not be loaded.", text: "Try again in a moment." })] })); } }
     const items = [
       { label: "Home", icon: "home", top: true, onClick: () => this.setState({ snack: "Home opens the shell's landing page. It is not part of this mock." }) },
-      { label: "OFA Dashboard", icon: "extension", cls: "d1", mt: "12px" },
+      { label: "OFA Dashboard", icon: "fact_check", cls: "d1", mt: "12px" }, /* OFA Dashboard glyph: fact_check, asked for by Lachlan 30-11-2026; never extension */
       { label: "Overview", icon: "dashboard", v: "due" },
       { label: "The monthly cycle", icon: "event_repeat", v: "cycle" },
       { label: "Renewal tracker", icon: "draw", v: "sig" },

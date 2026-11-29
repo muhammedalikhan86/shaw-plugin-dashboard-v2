@@ -1150,7 +1150,7 @@ class Component extends DCLogic {
     const s = this.state, na = this.props.noAccess === true, open = s.pinned || s.hover;
     const g = GROUPS.filter(x => x.id === s.nav)[0] || GROUPS[0];
     const set = (patch) => () => this.setState(patch);
-    const sideItems = [{ label: "Plugin0", icon: "extension", cls: "d1", mt: "0px", pad: open ? "8px" : "0px", onClick: set({ nav: "buttons" }) }]
+    const sideItems = [{ label: "Plugin0", icon: "menu_book" /* Plugin0 glyph, asked for by Lachlan 30-11-2026; never extension */, cls: "d1", mt: "0px", pad: open ? "8px" : "0px", onClick: set({ nav: "buttons" }) }]
       .concat(GROUPS.map(x => ({ label: x.label, icon: x.icon, cls: s.nav === x.id ? "on" : "", mt: "4px", pad: open ? "20px" : "0px", onClick: set({ nav: x.id, menu: false }) })));
     const q = s.query.trim().toLowerCase();
     const n = q.includes("three") ? 3 : q.includes("two") ? 2 : q.includes("one") ? 1 : 0;
