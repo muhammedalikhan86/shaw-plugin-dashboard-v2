@@ -25,19 +25,19 @@
     },
     {
       "name": "UAT 5 deployment",
-      "from": "2026-11-27T15:27",
+      "from": "2026-11-27T15:17",
       "html": "changelogs/2026-11-27-test-site-update-3.html",
       "pdf": "changelogs/2026-11-27-test-site-update-3.pdf"
     },
     {
       "name": "UAT 6 deployment",
-      "from": "2026-11-27T16:47",
+      "from": "2026-11-27T16:33",
       "html": "changelogs/2026-11-27-test-site-update-4.html",
       "pdf": "changelogs/2026-11-27-test-site-update-4.pdf"
     },
     {
       "name": "UAT 7 deployment",
-      "from": "2026-11-30T09:12",
+      "from": "2026-11-30T09:03",
       "html": "changelogs/2026-11-30-test-site-update-5.html",
       "pdf": "changelogs/2026-11-30-test-site-update-5.pdf"
     }
