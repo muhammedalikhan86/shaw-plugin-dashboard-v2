@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 10:33
+Updated: 2026-11-30 10:41
 
 ## Hub
 
@@ -31,13 +31,12 @@ Updated: 2026-11-30 10:33
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: group 88)
+## Portfolio Services (pointer: group 1, OFA-F-259)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 3 | OFA-F-257 | Declare the warehouse and PowerBI tables the Adviser figures read in the test data shape | Functional | 5 | Group 88; built while group 87 waits on the shell switch code |
-| | 3 | OFA-F-245 | Seed Portfolio figures for all 12 test codes X91–X9C, plus AccountDepartment (holdings, Net New Money, revenue, SMA rows), like F-102/F-103 | Functional | 5 | Group 88; after F-257; advisor B-162 reads them |
-| | 4 | OFA-F-259 | Seed International Net New Money for the test codes (NetX360 links), guarded so OFA reads are unchanged | Functional | 3 | Next run after group 88 |
+| | 1 | OFA-F-259 | Seed International Net New Money for the test codes (NetX360 links), guarded so OFA reads are unchanged | Functional | 3 | Next group, with F-261 |
+| | 1 | OFA-F-261 | Rows tests for GetClosedAccountFunds, GetAccountDocuments, GetAdviceDocumentDates and GetSAccount | Functional | 2 | Next group, with F-259 |
 | | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Week of 2026-11-30, Muhammed's DART retest |
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
