@@ -34,6 +34,12 @@
       "from": "2026-11-27T16:47",
       "html": "changelogs/2026-11-27-test-site-update-4.html",
       "pdf": "changelogs/2026-11-27-test-site-update-4.pdf"
+    },
+    {
+      "name": "UAT 7 deployment",
+      "from": "2026-11-30T09:12",
+      "html": "changelogs/2026-11-30-test-site-update-5.html",
+      "pdf": "changelogs/2026-11-30-test-site-update-5.pdf"
     }
   ],
   "prodStatus": [
