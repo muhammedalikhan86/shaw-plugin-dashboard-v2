@@ -73,9 +73,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1144.0,
-   "pointsRemaining": 40.0,
-   "pointsTotal": 1184.0,
+   "pointsDone": 1147.0,
+   "pointsRemaining": 45.0,
+   "pointsTotal": 1192.0,
    "itemsRemaining": 11,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -92,10 +92,10 @@
    "counted": [
     "advisor-dashboard"
    ],
-   "pointsDone": 644.0,
-   "pointsRemaining": 15.0,
+   "pointsDone": 647.0,
+   "pointsRemaining": 12.0,
    "pointsTotal": 659.0,
-   "itemsRemaining": 5,
+   "itemsRemaining": 4,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 38.0,
@@ -117,10 +117,10 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 48.0,
+    "pointsDone": 51.0,
     "pointsRemaining": 0.0,
-    "pointsTotal": 48.0,
-    "itemsDone": 26,
+    "pointsTotal": 51.0,
+    "itemsDone": 27,
     "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-23"
@@ -152,7 +152,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 184.57,
+  "pointsPerWorkingDayWholePeriod": 185.03,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -307,8 +307,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2428.0,
-    "pointsDoneThatDay": 20.0
+    "pointsDone": 2434.0,
+    "pointsDoneThatDay": 26.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -328,14 +328,14 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 76.33
+    "rateWhole": 76.56
    },
    "Advisor": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 46.25
+    "rateWhole": 46.48
    },
    "Compliance": {
     "optimistic": "2026-12-01",
@@ -358,9 +358,9 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (User Acceptance Testing). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in User Acceptance Testing, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 184.57,
-   "pointsRemaining": 87.0,
-   "itemsRemaining": 31
+   "rateWhole": 185.03,
+   "pointsRemaining": 89.0,
+   "itemsRemaining": 30
   }
  },
  "milestones": [
@@ -459,7 +459,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T10:06:31+11:00",
+ "updatedAt": "2026-11-30T10:33:52+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3172,13 +3172,29 @@
    "change": "shell SHELL-F-208 on main (multi-owner switch reader)",
    "pointsDone": 2.0,
    "pointsRaised": 2.0
+  },
+  {
+   "at": "2026-11-30T10:33:49+11:00",
+   "change": "ps2 OFA-B-384 merged (Settings alignment)",
+   "pointsDone": 6.0,
+   "pointsRaised": 8.0
+  },
+  {
+   "at": "2026-11-30T10:33:50+11:00",
+   "change": "compliance F-057 merged (Act As reads the shell switch)",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T10:33:52+11:00",
+   "change": "advisor F-178 merged (Act As reads the shell switch)",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 297.0,
+  "pointsDone": 300.0,
   "pointsRemaining": 11.0,
-  "pointsTotal": 308.0,
-  "itemsDone": 149,
+  "pointsTotal": 311.0,
+  "itemsDone": 150,
   "itemsRemaining": 3
  },
  "buildCompletedOn": "2026-11-23",

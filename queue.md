@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 09:51
+Updated: 2026-11-30 10:33
 
 ## Hub
 
@@ -19,7 +19,7 @@ Updated: 2026-11-30 09:51
 10. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 11. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: group B, SHELL-F-203)
+## Shell (pointer: group B, SHELL-F-205)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -37,32 +37,31 @@ Updated: 2026-11-30 09:51
 |---|---|---|---|---|---|---|
 | | 3 | OFA-F-257 | Declare the warehouse and PowerBI tables the Adviser figures read in the test data shape | Functional | 5 | Group 88; built while group 87 waits on the shell switch code |
 | | 3 | OFA-F-245 | Seed Portfolio figures for all 12 test codes X91–X9C, plus AccountDepartment (holdings, Net New Money, revenue, SMA rows), like F-102/F-103 | Functional | 5 | Group 88; after F-257; advisor B-162 reads them |
-| | 2 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | Group 87; after the shell switch contract is on main |
-| | 2 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 8 | Group 87; after F-249; always registered, switch per call |
-| | 2 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 5 | Group 87; after F-249 |
-| | 2 | OFA-F-255 | The 15 email on/off settings become shell switches | Functional | 3 | Group 87; after F-249 |
+| | 4 | OFA-F-259 | Seed International Net New Money for the test codes (NetX360 links), guarded so OFA reads are unchanged | Functional | 3 | Next run after group 88 |
 | | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Week of 2026-11-30, Muhammed's DART retest |
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
 
-## Portfolio Services 2 (pointer: Settings page alignment)
+## Portfolio Services 2 (pointer: switch work, OFA-F-249)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-384 | Settings page alignment: the add-a-note area, and no scrollbar in the CAT2 section (Muhammed 30-11) | Bug | ?? | Raise, size and fix; compare against the Settings board |
+| >> | 1 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | after the shell switch contract is on main |
+| | 1 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 8 | after F-249; always registered, switch per call |
+| | 1 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 5 | after F-249 |
+| | 1 | OFA-F-255 | The 15 email on/off settings become shell switches | Functional | 3 | after F-249 |
 | | X | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Waits on its design row |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
-## Advisor (pointer: stand by; F-178 after the shell switch reader)
+## Advisor (pointer: B-162)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 2 | ADVISOR-DASHBOARD-F-178 | Act As reads the shell switch | Functional | 3 | Go: SHELL-F-202 on main |
 | | 3 | ADVISOR-DASHBOARD-B-162 | UAT reads turned on (EstateReads:Mode Procedures); Book and Portfolio show the seeded figures for test people; book scenarios rewritten to seeded data | Bug | 3 | Urgent: runs as soon as PS group 88 is on main |
+| | 4 | ADVISOR-DASHBOARD-B-163 | Flaky AttachmentOptionsValidatorTests case | Bug | ?? | After B-162 |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
-## Compliance (pointer: stand by; F-057 after the shell switch reader)
+## Compliance (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | COMPLIANCE-DASHBOARD-F-057 | Act As reads the shell switch | Functional | 3 | Go: SHELL-F-202 on main |
