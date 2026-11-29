@@ -92,10 +92,10 @@
    "counted": [
     "advisor-dashboard"
    ],
-   "pointsDone": 643.0,
-   "pointsRemaining": 12.0,
-   "pointsTotal": 655.0,
-   "itemsRemaining": 4,
+   "pointsDone": 644.0,
+   "pointsRemaining": 15.0,
+   "pointsTotal": 659.0,
+   "itemsRemaining": 5,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 38.0,
@@ -152,7 +152,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 183.72,
+  "pointsPerWorkingDayWholePeriod": 183.8,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -307,8 +307,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2417.0,
-    "pointsDoneThatDay": 9.0
+    "pointsDone": 2418.0,
+    "pointsDoneThatDay": 10.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -335,7 +335,7 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 46.17
+    "rateWhole": 46.25
    },
    "Compliance": {
     "optimistic": "2026-12-01",
@@ -358,9 +358,9 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (User Acceptance Testing). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in User Acceptance Testing, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 183.72,
-   "pointsRemaining": 88.0,
-   "itemsRemaining": 30
+   "rateWhole": 183.8,
+   "pointsRemaining": 91.0,
+   "itemsRemaining": 31
   }
  },
  "milestones": [
@@ -459,7 +459,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T09:21:45+11:00",
+ "updatedAt": "2026-11-30T09:46:06+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3154,6 +3154,12 @@
    "change": "Portfolio Services group 86 merged: signing status tracked on the live site, production safety tests, a month-end test fix",
    "pointsDone": 9.0,
    "pointsRaised": 43.0
+  },
+  {
+   "at": "2026-11-30T09:46:06+11:00",
+   "change": "advisor F-179 merged (UAT national seat testers)",
+   "pointsDone": 1.0,
+   "pointsRaised": 4.0
   }
  ],
  "foundDuringBuild": {

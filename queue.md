@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 09:20
+Updated: 2026-11-30 09:22
 
 ## Hub
 
@@ -23,11 +23,13 @@ Updated: 2026-11-30 09:20
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-201 | Switch and history tables in the shell database, admin and read routes | Functional | 5 | Building |
-| | 1 | SHELL-F-202 | Shared reader for plugin APIs (typed, 30 s cache, fail safe) | Functional | 3 | After F-201 |
-| | 1 | SHELL-F-203 | Plugin screens get their own switch values | Functional | 2 | After F-201 |
-| | 1 | SHELL-F-205 | Shell on/off settings become switches (plugin lock, Act As, Adviser version-2 pages) | Functional | 3 | After F-201 |
-| | 1 | SHELL-F-204 | Developer-only admin page (tree, typed editors, history) | Functional | 5 | Board first (rows K1–K5 to the designer); last |
+| >> | A | SHELL-F-201 | Switch and history tables in the shell database, admin and read routes | Functional | 5 | Building |
+| | A | SHELL-F-202 | Shared reader for plugin APIs (typed, 30 s cache, fail safe) | Functional | 3 | After F-201 |
+| | B | SHELL-F-203 | Plugin screens get their own switch values | Functional | 2 | After F-201 |
+| | B | SHELL-F-205 | Shell on/off settings become switches (plugin lock, Act As, Adviser version-2 pages) | Functional | 3 | After F-201 |
+| | B | SHELL-F-206 | Act As hover list: the test accounts this environment holds (switch shell.actas.testaccounts) | Functional | 3 | After F-205 |
+| | C | SHELL-F-204 | Developer-only admin page (tree, typed editors, history) | Functional | 5 | Board in (K1–K4 Done); K5 folds in when it lands |
+| | C | SHELL-F-207 | New sidebar glyphs from the designer round, with an optional icon weight | Functional | 1 | With F-204 |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
@@ -38,8 +40,8 @@ Updated: 2026-11-30 09:20
 | | 3 | OFA-F-257 | Declare the warehouse and PowerBI tables the Adviser figures read in the test data shape | Functional | 5 | Group 88; built while group 87 waits on the shell switch code |
 | | 3 | OFA-F-245 | Seed Portfolio figures for the advisor test seats X91–X99 (holdings, Net New Money, revenue, SMA rows), like F-102/F-103 | Functional | 3 | Group 88; after F-257; advisor B-162 reads them |
 | | 2 | OFA-F-249 | Register PS switches with the shell and read them at run time; Act As reads the shell switch | Functional | 5 | Group 87; after the shell switch contract is on main |
-| | 2 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 5 | Group 87; after F-249 |
-| | 2 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 3 | Group 87; after F-249 |
+| | 2 | OFA-F-251 | Every outbound path checks its switch (e-signing, DART, letterhead, Word converter, reminder, mail redirect); Initial OFA Send respects the mail hold | Functional | 8 | Group 87; after F-249; always registered, switch per call |
+| | 2 | OFA-F-253 | One switch per timed job instead of one for all | Functional | 5 | Group 87; after F-249 |
 | | 2 | OFA-F-255 | The 15 email on/off settings become shell switches | Functional | 3 | Group 87; after F-249 |
 | | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Week of 2026-11-30, Muhammed's DART retest |
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
@@ -49,7 +51,7 @@ Updated: 2026-11-30 09:20
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | new (bug) | Settings page alignment: the add-a-note area, and no scrollbar in the CAT2 section (Muhammed 30-11) | Bug | ?? | Raise, size and fix; compare against the Settings board |
+| >> | 1 | OFA-B-384 | Settings page alignment: the add-a-note area, and no scrollbar in the CAT2 section (Muhammed 30-11) | Bug | ?? | Raise, size and fix; compare against the Settings board |
 | | X | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Waits on its design row |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
