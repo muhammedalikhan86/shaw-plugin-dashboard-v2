@@ -54,10 +54,10 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 639.0,
-   "pointsRemaining": 2.0,
-   "pointsTotal": 641.0,
-   "itemsRemaining": 2,
+   "pointsDone": 642.0,
+   "pointsRemaining": 20.0,
+   "pointsTotal": 662.0,
+   "itemsRemaining": 7,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 173.0,
@@ -73,17 +73,17 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1138.0,
-   "pointsRemaining": 24.0,
-   "pointsTotal": 1162.0,
-   "itemsRemaining": 7,
+   "pointsDone": 1144.0,
+   "pointsRemaining": 40.0,
+   "pointsTotal": 1184.0,
+   "itemsRemaining": 11,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 34.0,
-    "pointsRemaining": 0.0,
-    "pointsTotal": 34.0,
-    "itemsDone": 13,
-    "itemsRemaining": 0
+    "pointsDone": 38.0,
+    "pointsRemaining": 8.0,
+    "pointsTotal": 46.0,
+    "itemsDone": 16,
+    "itemsRemaining": 2
    },
    "buildDoneOn": "2026-11-26"
   },
@@ -152,7 +152,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 183.03,
+  "pointsPerWorkingDayWholePeriod": 183.72,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -307,8 +307,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2408.0,
-    "pointsDoneThatDay": 0.0
+    "pointsDone": 2417.0,
+    "pointsDoneThatDay": 9.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -321,14 +321,14 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 36.26
+    "rateWhole": 36.49
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
-    "pessimistic": "2026-12-01",
+    "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 75.87
+    "rateWhole": 76.33
    },
    "Advisor": {
     "optimistic": "2026-12-01",
@@ -355,12 +355,12 @@
   "overall": {
    "optimistic": "2026-12-01",
    "likely": "2026-12-01",
-   "pessimistic": "2026-12-01",
+   "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (User Acceptance Testing). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in User Acceptance Testing, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 183.03,
-   "pointsRemaining": 54.0,
-   "itemsRemaining": 21
+   "rateWhole": 183.72,
+   "pointsRemaining": 88.0,
+   "itemsRemaining": 30
   }
  },
  "milestones": [
@@ -459,7 +459,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T07:58:18+11:00",
+ "updatedAt": "2026-11-30T09:21:45+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3148,14 +3148,20 @@
    "at": "2026-11-30T07:58:18+11:00",
    "change": "Monday recount from the PMBooks; User Acceptance Testing count corrected (recount from the PMBooks)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T09:21:45+11:00",
+   "change": "Portfolio Services group 86 merged: signing status tracked on the live site, production safety tests, a month-end test fix",
+   "pointsDone": 9.0,
+   "pointsRaised": 43.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 293.0,
-  "pointsRemaining": 3.0,
-  "pointsTotal": 296.0,
-  "itemsDone": 146,
-  "itemsRemaining": 1
+  "pointsDone": 297.0,
+  "pointsRemaining": 11.0,
+  "pointsTotal": 308.0,
+  "itemsDone": 149,
+  "itemsRemaining": 3
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "The hub refreshes deploymentBacklog and waitingOnOthers from docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others) in the hub checkout. Each row's phase is one of Test site, Prod site, Housekeeping. The status page draws them as the User Acceptance Testing work table, grouped under those three dividers. A row with no size is not counted here (unsized, or counted in a component's figures). buildCompletedOn pins the Build finish date the patcher would otherwise reset.",
