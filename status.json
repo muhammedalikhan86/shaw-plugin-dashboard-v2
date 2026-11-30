@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 452.0,
-   "pointsRemaining": 60.0,
-   "pointsTotal": 512.0,
-   "itemsRemaining": 21,
+   "pointsRemaining": 62.0,
+   "pointsTotal": 514.0,
+   "itemsRemaining": 22,
    "itemsRemainingUnsized": [
     "REL-022",
     "REL-024",
@@ -334,35 +334,35 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 99.88
+    "rateWhole": 106.65
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
-    "rateWhole": 253.24
+    "rateWhole": 273.24
    },
    "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 107.33
+    "rateWhole": 114.25
    },
    "Compliance": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 20.38,
-    "rateWhole": 31.57
+    "rateWhole": 32.65
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-03",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -279.58
+    "rateWhole": -314.35
    }
   },
   "overall": {
@@ -372,8 +372,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 190.87,
-   "pointsRemaining": 60.0,
-   "itemsRemaining": 21
+   "pointsRemaining": 62.0,
+   "itemsRemaining": 22
   }
  },
  "milestones": [
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T16:11:31+11:00",
+ "updatedAt": "2026-11-30T16:20:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3286,6 +3286,11 @@
    "at": "2026-11-30T16:11:31+11:00",
    "change": "UAT 8 released; designer round back",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T16:20:23+11:00",
+   "change": "UAT 8 released; designer round merged; PLUGIN0-B-008 done; SHELL-B-222 building for UAT 9",
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
@@ -3301,10 +3306,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 2,
+   "size": 4,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 2 items"
+   "status": "Open, 3 items"
   },
   {
    "id": "Portfolio Services",
