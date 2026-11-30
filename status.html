@@ -53,6 +53,16 @@ details li:last-child{margin-bottom:0}
 .stat .rate{margin-top:12px}
 .stat .rate .rv{color:var(--ink,inherit);font-size:22px;line-height:28px;margin:2px 0}
 .caveat{border-left:3px solid var(--accent);padding:10px 14px;background:var(--card);border-radius:0 8px 8px 0;font-size:14px;line-height:20px;margin:16px 0 0}
+.lt h3{margin:0 0 8px;font-size:17px;font-weight:500}
+.lt p{margin:0 0 12px;font-size:14px;line-height:20px;color:var(--muted)}
+.lt .bar{display:grid;grid-template-columns:130px 1fr 56px;gap:8px;align-items:center;font-size:13px;line-height:20px;margin:0 0 6px}
+.lt .track{background:var(--track);border-radius:4px;height:10px;overflow:hidden}
+.lt .fill{background:var(--done);height:100%;min-width:2px;display:block}
+.lt .bar b{font-weight:400;text-align:right;font-variant-numeric:tabular-nums}
+.lt .where{margin-top:12px;font-size:13px;color:var(--muted)}
+@media (max-width:560px){.lt .bar{grid-template-columns:100px 1fr 48px}}
+#loadTestCards{grid-template-columns:minmax(0,1fr)}
+@media (min-width:821px){#loadTestCards{grid-template-columns:minmax(0,640px)}}
 table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
 th{text-align:left;font-weight:500;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle;font-variant-numeric:tabular-nums}
@@ -139,6 +149,12 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 <div class="card tablewrap" style="margin-top:16px"><table id="backlog"></table></div>
 <p class="sub" id="backlogNote" style="margin:10px 0 0"></p>
 
+<section id="loadTests" hidden>
+<h2>Load test</h2>
+<p class="sub" id="loadTestsSub"></p>
+<div class="row3" id="loadTestCards"></div>
+</section>
+
 <h2>Update log</h2>
 <p class="sub">Every change to these figures, newest first, with the time it was recorded (Sydney time).</p>
 <div class="card tablewrap logwrap" id="updatesWrap"><table id="updates"></table></div>
@@ -172,6 +188,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
   }
   function isMock(m){return m.kind==="actual"&&/functional mock/i.test(m.name);}
   function isoToShort(str){return String(str).replace(/\b(\d{4}-\d{2}-\d{2})\b/g,function(m){return short(d(m));});}
+  function n1(x){return x.toLocaleString("en-AU",{minimumFractionDigits:1,maximumFractionDigits:1});}
   function n(x){return Math.round(x).toLocaleString("en-AU");}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
   function $(id){return document.getElementById(id);}
@@ -277,6 +294,21 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     later.filter(function(p){return !p.start;}).forEach(function(p){t+='<tr><td>Not planned yet</td><td>'+esc(p.name)+'</td><td class="muted">No date yet</td></tr>';});
     t+='</tbody>';
     $("dates").innerHTML=t;
+
+    // ---- Load tests (data in status.json "loadTests")
+    var lts=S.loadTests||[];
+    if(lts.length){
+      $("loadTests").hidden=false;
+      $("loadTestsSub").textContent="How the tool copes at its busiest. Each bar is the time one step took, against the limit set for it.";
+      $("loadTestCards").innerHTML=lts.map(function(t){
+        var lim=t.limitSeconds||600;
+        return '<div class="card lt"><h3>'+esc(t.title)+'</h3><span class="chip"><i style="background:var(--ok)"></i>'+esc(t.result)+' '+t.date.split('-').reverse().join('-')+'</span>'+
+          '<p>'+esc(t.what)+'</p>'+
+          t.phases.map(function(p){var w=Math.max(0,Math.min(100,p.seconds/lim*100));
+            return '<div class="bar"><span>'+esc(p.name)+'</span><span class="track" role="img" aria-label="'+esc(p.name)+' '+p.seconds+' of '+lim+' seconds"><i class="fill" style="width:'+w+'%"></i></span><b>'+n1(p.seconds)+' s</b></div>';}).join("")+
+          '<p style="margin-top:8px">Limit for each step: '+lim+' s. '+esc(t.totals)+'</p><div class="where">'+esc(t.where)+'</div></div>';
+      }).join("");
+    }
 
     // ---- Update log
     var lg=(S.log||[]).slice().sort(function(a,b){return a.at<b.at?1:-1;});

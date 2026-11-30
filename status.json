@@ -3487,5 +3487,39 @@
   "W-12",
   "W-17",
   "W-19"
+ ],
+ "loadTests": [
+  {
+   "title": "February peak load test (OFA tool)",
+   "what": "Simulates the OFA Team's busiest month, February, at twice its usual size: 3,400 accounts taken through release, reminders, issue and send.",
+   "ref": "OFA-F-062",
+   "result": "Passed",
+   "date": "2026-11-30",
+   "limitSeconds": 600,
+   "phases": [
+    {
+     "name": "Build and publish",
+     "seconds": 0.2
+    },
+    {
+     "name": "Release",
+     "seconds": 2.4
+    },
+    {
+     "name": "Reminders",
+     "seconds": 0.7
+    },
+    {
+     "name": "Issue",
+     "seconds": 8.9
+    },
+    {
+     "name": "Send",
+     "seconds": 8.0
+    }
+   ],
+   "totals": "Longest step 8.9 s against the 600 s limit. Whole run 89 s; peak memory 305 MB. No bugs found.",
+   "where": "Run on a developer machine, not the test site"
+  }
  ]
 }
