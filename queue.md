@@ -8,7 +8,7 @@ Updated: 2026-11-30 15:03
 ## Hub
 
 1. Token budget until 2026-12-01 02:00 (weekly reset): scoped tests only, no parity or disparity checks, one full run at the end. Compliance closed.
-2. UAT8 today: PS2 groups 1-2, shell B-219/B-220/B-221 merged; PS group 2 merging now; waits on advisor group 1 (B-171, B-172, B-173). Then Muhammed's go for the one full run (stop the demo-site http-server on 8765, PID 10704, first; Muhammed OK 30-11; PM-127), then the UAT release with the business changelog.
+2. UAT8 today: PS2 groups 1-2, shell B-219/B-220/B-221 merged; PS group 2 merged (61e8d267f); waits on advisor group 1 (B-171, B-172, B-173). Then Muhammed's go for the one full run (stop the demo-site http-server on 8765, PID 10704, first; Muhammed OK 30-11; PM-127), then the UAT release with the business changelog.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
 5. This week: Muhammed's DART retest (OFA-F-209 part 2), the February-peak load test (OFA-F-062). Monday 2026-11-30: Muhammed re-asks Luke about the product correction (OFA-F-141).
