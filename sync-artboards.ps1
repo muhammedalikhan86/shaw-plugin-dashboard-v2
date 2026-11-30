@@ -14,7 +14,10 @@
     - support.js lets a page's setting come from the address, e.g. advisor.html?seat=SM%20%C2%B7%20all%20advisors,
       and exposes window.__demoRefresh, which re-reads the address without reloading, so a page
       keeps the view it is on when demo-nav.js changes a setting.
-  Artboards a page imports ($imports) are copied under their own names, with the same rewrites.
+  Artboards a page imports (<dc-import name="X">, found by reading the pages) are copied under their
+  own names, with the same rewrites; one no page imports any more is removed from this folder.
+  Works with the designer's 13-page layout and with the 9-page one (rows K8, K9, B127, Q26): the four
+  pages in $pages are kept in both.
   index.html, mock-index.html and demo-nav.js are maintained by hand and are not touched.
 
   Run it, check the pages locally, then commit and push. Vercel deploys on push.
@@ -86,7 +89,31 @@ foreach ($name in $pages.Keys) {
 
 # Artboards a page pulls in with <dc-import name="X">. support.js fetches ./X.dc.html, so these keep
 # their own file names; they get the same _ds and page-link rewrites, but no demo-nav.js or title.
-$imports = @('ofa\Advisor-Portfolio.dc.html')
+# The list is read from the pages themselves (and from what those imports import), not kept by hand:
+# the designer's restructure (rows K8, K9, B127, Q26) folds Advisor-Portfolio into
+# ofa-advisor-dashboard, so the import goes away with it, and a new one is picked up the same way.
+# An import that names a file the main checkout does not have stops the run.
+$imports = [System.Collections.Generic.List[string]]::new()
+$queue = [System.Collections.Generic.Queue[string]]::new()
+foreach ($rel in $pages.Values) { $queue.Enqueue($rel) }
+while ($queue.Count -gt 0) {
+  $rel = $queue.Dequeue()
+  $dir = Split-Path $rel -Parent
+  $text = [IO.File]::ReadAllText((Join-Path $Source $rel), $utf8)
+  foreach ($m in [regex]::Matches($text, '<dc-import\s+name="([^"]+)"')) {
+    $dep = Join-Path $dir ($m.Groups[1].Value + '.dc.html')
+    if ($imports.Contains($dep)) { continue }
+    if (-not (Test-Path (Join-Path $Source $dep))) { throw "$rel imports '$($m.Groups[1].Value)', but $dep is not in $Source. Sync the artboards first." }
+    $imports.Add($dep)
+    $queue.Enqueue($dep)
+  }
+}
+# A page the demo copied as an import before, and no page imports now, is removed.
+$keep = @($imports | ForEach-Object { Split-Path $_ -Leaf })
+Get-ChildItem $Out -Filter '*.dc.html' -File | Where-Object { $keep -notcontains $_.Name } | ForEach-Object {
+  Remove-Item $_.FullName
+  Write-Host ("{0,-24} removed (no page imports it now)" -f $_.Name)
+}
 foreach ($rel in $imports) {
   $leaf = Split-Path $rel -Leaf
   $p = [IO.File]::ReadAllText((Join-Path $Source $rel), $utf8)
