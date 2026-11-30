@@ -145,11 +145,10 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 465.0,
-   "pointsRemaining": 50.0,
-   "pointsTotal": 515.0,
+   "pointsRemaining": 47.0,
+   "pointsTotal": 512.0,
    "itemsRemaining": 16,
    "itemsRemainingUnsized": [
-    "REL-022",
     "REL-024",
     "ADVISOR-DASHBOARD-F-180"
    ],
@@ -339,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 245.61
+    "rateWhole": 252.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 676.11
+    "rateWhole": 696.26
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 257.53
+    "rateWhole": 265.07
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 54.25
+    "rateWhole": 55.33
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1019.19
+    "rateWhole": -1054.96
    }
   },
   "overall": {
@@ -377,7 +376,7 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 192.72,
-   "pointsRemaining": 50.0,
+   "pointsRemaining": 47.0,
    "itemsRemaining": 16
   }
  },
@@ -456,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T10:08:32+11:00",
+ "updatedAt": "2026-12-01T10:16:19+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3402,6 +3401,11 @@
    "at": "2026-12-01T10:08:32+11:00",
    "change": "Production phase in progress (from the hub plan)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T10:16:19+11:00",
+   "change": "Status pass: queue synced, go-live checks",
+   "pointsRaised": -3.0
   }
  ],
  "foundDuringBuild": {
@@ -3441,9 +3445,9 @@
   {
    "id": "REL-022",
    "item": "Live site reads the warehouse only through the Portfolio Services database",
-   "size": null,
+   "size": 0,
    "phase": "Prod site",
-   "owner": "Muhammed",
+   "owner": "Development team",
    "status": "Open"
   },
   {
@@ -3457,7 +3461,7 @@
   {
    "id": "REL-015",
    "item": "Notice printing set up on the server (Chrome and the letterhead)",
-   "size": 1,
+   "size": 0,
    "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
@@ -3506,14 +3510,6 @@
    "id": "REL-012",
    "item": "Final tidy-up and checks before go-live",
    "size": 3,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Open"
-  },
-  {
-   "id": "REL-023",
-   "item": "Bring the product proposal and the current state of play in line with Karl's decisions, with their Word copies",
-   "size": 2,
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Open"

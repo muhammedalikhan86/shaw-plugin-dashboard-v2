@@ -3,11 +3,11 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 09:41
+Updated: 2026-12-01 10:09
 
 ## Hub
 
-1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard; ps2 builds the UAT load-test group (OFA-F-276, F-278, F-274); shell stands by; advisor stands by. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard (F-273, F-275, F-279 passed; F-277 in review); ps2 builds the UAT load-test group (OFA-F-276, F-278, F-274); shell builds REL-023; advisor stands by. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -30,13 +30,14 @@ Updated: 2026-12-01 09:41
 |---|---|---|---|---|---|---|
 | >> | 1 | REL-023 | Proposal and state of play in line with Karl (shell builds it) | Functional | 2 | Shell, now |
 | | 2 | REL-013 | Live settings filled in | Functional | 2 | Before the live release |
-| | 2 | REL-015 | Chrome and the letterhead on the server | Functional | 1 | Chrome there; letterhead to place |
-| | 2 | REL-022 | Go-live gate: warehouse and PowerBI read only through OFA procedures | Functional | ?? | Code done; checked at release |
+| | 2 | REL-015 | Check: one test-site notice shows the letterhead (settings and letterhead already in place) | Functional | 0 | Muhammed's check |
+| | 3 | REL-022 | Check the database pathway: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | A check at the live release |
 | | 3 | REL-016 | Live release, labelled and recorded | Functional | 2 | Muhammed deploys (DEP-3) |
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
-| | 4 | REL-012 | End sweep on main before go-live | Cosmetic | 3 | Parity sweeps done for shell, adviser, compliance; PS left |
+| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | advisor (Adviser, Compliance) now; shell after REL-023; ps after the F-271 merge |
+| | X | REL-025 | Adviser spelling in the product proposal and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
 ## Shell (pointer: REL-023)
