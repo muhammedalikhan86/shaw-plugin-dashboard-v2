@@ -1,0 +1,6 @@
+#!/bin/sh
+# Status site guard (scripts/check-status.py). Installed into .git/hooks by scripts/publish-status.py, or by hand:
+#   cp scripts/pre-commit .git/hooks/pre-commit
+# Runs only when the commit touches a status page or one of its data files; artboard syncs and the rest pass through.
+git diff --cached --name-only | grep -qE '^(status\.json|queue\.md|queue-data\.js|uat-data\.js|uat-notes\.json|uat-status\.json|status\.html|index\.html|queue\.html)$' || exit 0
+exec python -I scripts/check-status.py

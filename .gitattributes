@@ -1,0 +1,8 @@
+# Status site data files are kept byte for byte, with no line-ending conversion:
+# scripts/check-status.py compares queue.md with the hub's .claude/queue.md byte for byte.
+status.json -text
+queue.md -text
+queue-data.js -text
+uat-data.js -text
+uat-notes.json -text
+uat-status.json -text
