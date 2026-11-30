@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 14:27
+Updated: 2026-11-30 14:33
 
 ## Hub
 
@@ -20,12 +20,10 @@ Updated: 2026-11-30 14:27
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: B-219 + B-220)
+## Shell (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | B | SHELL-B-219 | make test-affected base in worker checkouts | Functional | 2 | Building now |
-| >> | B | SHELL-B-220 | Avatar and name side by side | Functional | 1 | Building now |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
@@ -38,7 +36,7 @@ Updated: 2026-11-30 14:27
 | >> | 2 | OFA-F-269 | Initial OFA send copies the advisers and DAs too (Muhammed 30-11) | Functional | 3 | After F-265 |
 | >> | 2 | OFA-B-393 | Monthly cycle tabs fill the row (Muhammed 30-11) | Functional | 1 | In group 2 |
 | | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Week of 2026-11-30, Muhammed's DART retest |
-| | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
+| | X | OFA-F-062 | February-peak load test | Functional | 3 | Written (PS2 group 30); runs once in the end-sweep load window |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
 
 ## Portfolio Services 2 (pointer: group 2, OFA-B-345)
@@ -46,7 +44,6 @@ Updated: 2026-11-30 14:27
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Design row O58 Done 27-11; build now |
-| >> | 2 | OFA-F-062 | February-peak load test: build the harness now; run it once in the end sweep | Functional | 3 | With B-345 |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
 ## Advisor (pointer: stand by)
