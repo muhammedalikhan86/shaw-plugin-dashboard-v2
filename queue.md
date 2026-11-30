@@ -3,12 +3,12 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 14:52
+Updated: 2026-11-30 14:54
 
 ## Hub
 
 1. Token budget until 2026-12-01 02:00 (weekly reset): scoped tests only, no parity or disparity checks, one full run at the end. Compliance closed.
-2. UAT8: after PS2 group 1, PS group 2 and shell B-219/B-220 merge; full-run go from Muhammed first.
+2. UAT8: after PS2 group 1, PS group 2 and shell B-219/B-220 merge; full-run go from Muhammed first. Before the full run: stop the demo-site http-server on 8765 (PID 10704; Muhammed OK 30-11) so 8765 serves docs/design/artboards (PM-127).
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
 5. This week: Muhammed's DART retest (OFA-F-209 part 2), the February-peak load test (OFA-F-062). Monday 2026-11-30: Muhammed re-asks Luke about the product correction (OFA-F-141).
@@ -20,11 +20,10 @@ Updated: 2026-11-30 14:52
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: group 1, chip-sheet reader)
+## Shell (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new) | Chip-look tests read the chip files, not the chip sheet page (designer deletes it, Q26); two doc lines | Functional | 1 | Building now |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 

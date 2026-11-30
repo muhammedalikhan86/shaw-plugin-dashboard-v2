@@ -72,10 +72,10 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 175.0,
+    "pointsDone": 176.0,
     "pointsRemaining": 3.0,
-    "pointsTotal": 178.0,
-    "itemsDone": 88,
+    "pointsTotal": 179.0,
+    "itemsDone": 89,
     "itemsRemaining": 1
    },
    "buildDoneOn": "2026-11-24"
@@ -334,35 +334,35 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 59.26
+    "rateWhole": 66.03
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
-    "rateWhole": 134.09
+    "rateWhole": 153.24
    },
    "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 67.33
+    "rateWhole": 73.87
    },
    "Compliance": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 20.38,
-    "rateWhole": 25.09
+    "rateWhole": 26.17
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-03",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -74.59
+    "rateWhole": -108.13
    }
   },
   "overall": {
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T14:52:57+11:00",
+ "updatedAt": "2026-11-30T14:55:06+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3254,13 +3254,18 @@
    "at": "2026-11-30T14:52:57+11:00",
    "change": "Portfolio Services: OFA-B-345 merged (next reference date on the record)",
    "pointsDone": 2.0
+  },
+  {
+   "at": "2026-11-30T14:55:06+11:00",
+   "change": "status: SHELL-B-221 on main",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 321.0,
+  "pointsDone": 322.0,
   "pointsRemaining": 3.0,
-  "pointsTotal": 324.0,
-  "itemsDone": 157,
+  "pointsTotal": 325.0,
+  "itemsDone": 158,
   "itemsRemaining": 1
  },
  "buildCompletedOn": "2026-11-23",
