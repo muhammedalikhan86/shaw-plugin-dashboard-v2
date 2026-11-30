@@ -61,7 +61,8 @@
         <mat-slide-toggle role="switch" aria-checked="{{ pinAc }}" aria-label="Keep open" tabindex="0" onKeyDown="{{ pinKey }}" checked="{{ pinned }}" onClick="{{ togglePin }}" style="cursor:pointer;flex:none"><span class="track"><span class="thumb"><mat-icon>check</mat-icon></span></span></mat-slide-toggle>
       </div>
       <mat-divider style="margin:0"></mat-divider>
-      <div style="padding:12px 18px;display:flex;align-items:center;gap:12px;overflow:hidden;flex:none">
+      <!-- K5: the account row is a button that opens the account menu (mat-menu), as on Shell-FeatureSwitches -->
+      <div role="button" tabindex="0" aria-haspopup="menu" aria-expanded="{{ acctAe }}" aria-label="Account menu" onClick="{{ toggleAcct }}" style="padding:12px 18px;display:flex;align-items:center;gap:12px;overflow:hidden;flex:none;cursor:pointer">
         <span style="width:36px;height:36px;border-radius:9999px;background:var(--mat-sys-inverse-surface);color:var(--mat-sys-inverse-on-surface);display:flex;align-items:center;justify-content:center;font:var(--mat-sys-label-medium);flex:none">{{ userInitials }}</span>
         <span style="display:flex;flex-direction:column;min-width:0;white-space:nowrap;opacity:{{ labelOpacity }}">
           <span style="font:var(--mat-sys-title-small)">{{ userName }}</span>
@@ -69,6 +70,15 @@
         </span>
       </div>
     </div>
+    <sc-if value="{{ acctOn }}" hint-placeholder-val="{{ false }}">
+      <div class="cdk-backdrop" onClick="{{ closeAcct }}"></div>
+      <mat-menu class="am" role="menu" aria-label="Account menu" style="position:absolute;left:{{ acctLeft }};bottom:8px;z-index:41;min-width:224px">
+        <button mat-menu-item role="menuitem" onClick="{{ goPrefs }}"><mat-icon>manage_accounts</mat-icon>Profile &amp; Preferences</button>
+        <sc-if value="{{ isDev }}" hint-placeholder-val="{{ true }}">
+          <button mat-menu-item role="menuitem" onClick="{{ goSwitches }}"><mat-icon>toggle_on</mat-icon>Feature switches</button>
+        </sc-if>
+      </mat-menu>
+    </sc-if>
     <div class="content">
       <div class="page" data-floor="{{ floorOn }}">
         <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ loadName }}"><span></span></mat-progress-bar></sc-if>
@@ -309,7 +319,7 @@
 
 <sc-if value="{{ demo.open }}" hint-placeholder-val="{{ false }}"><div onClick="{{ demo.close }}" style="position:fixed;inset:0;z-index:399"></div><div class="cdk-overlay-pane" style="position:fixed;top:{{ demo.top }};right:{{ demo.right }};z-index:400"><mat-card appearance="outlined" role="dialog" aria-label="Demo settings" style="box-sizing:border-box;width:380px;max-height:min(460px, calc(100vh - 96px));overflow:auto;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--mat-sys-level2);background:var(--mat-sys-surface)"><span style="font:var(--mat-sys-title-medium)">Demo settings</span><span style="font:var(--mat-sys-body-small);color:var(--mat-sys-on-surface-variant)">For the demo only. In the product, the data comes from the live systems.</span><sc-for list="{{ demo.sels2 }}" as="q" hint-placeholder-count="0"><div style="display:flex;flex-direction:column;gap:6px"><span id="dm-{{ q.label }}" style="font:500 10px/14px Roboto,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mat-sys-on-surface-variant)">{{ q.label }}</span><mat-radio-group role="radiogroup" aria-label="{{ q.label }}" style="display:flex;flex-direction:column;gap:2px"><sc-for list="{{ q.opts }}" as="o" hint-placeholder-count="3"><mat-radio-button role="radio" aria-checked="{{ o.sel }}" aria-label="{{ o.label }}" tabindex="0" onKeyDown="{{ o.key }}" checked="{{ o.on }}" onClick="{{ o.pick }}"><span class="dot" aria-hidden="true"></span><span>{{ o.label }}</span></mat-radio-button></sc-for></mat-radio-group></div></sc-for></mat-card></div></sc-if>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1680,&quot;height&quot;:1020}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1680,&quot;height&quot;:1020},&quot;accountMenuOpen&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Account menu&quot;},&quot;developer&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Account menu&quot;}}">
 const TOOLHID = { ov: { "Adviser code": true, "QAC expiry date": true, "Initial OFA commencement date": true, "Termination date": true } };
 const TDC = { S18951: "25-09-2026", S9970033: "24-09-2026" };
 
