@@ -3500,7 +3500,7 @@
  ],
  "loadTests": [
   {
-   "title": "February peak load test (OFA tool)",
+   "title": "Preliminary Application Load testing (Dev machine only)",
    "what": "Simulates the OFA Team's busiest month, February, at twice its usual size: 3,400 accounts taken through release, reminders, issue and send.",
    "ref": "OFA-F-062",
    "result": "Passed",
@@ -3528,8 +3528,63 @@
      "seconds": 8.0
     }
    ],
-   "totals": "Longest step 8.9 s. Peak memory 305 MB. No bugs found.",
+   "totals": "Longest step 8.9 s. Peak memory 305 MB. No bugs found. Annature, email and the real database were not part of this test.",
    "where": "Run on a developer machine, not the test site"
+  },
+  {
+   "title": "UAT environment load test (OFA tool)",
+   "what": "The same busiest month, run on the real test site, with 20 advisers and the OFA Team using the tool at the same time.",
+   "ref": "OFA-F-062",
+   "result": "Planned",
+   "date": "2026-12-01",
+   "sections": [
+    {
+     "heading": "Where it runs",
+     "items": [
+      "App server: sic2iws1, the real server that hosts the test site.",
+      "Database server: idb_ag, the real SQL Server that also holds the warehouse, ShawCentral and the production databases.",
+      "Test data: a new load-test area in the MISC database on that same server, standing in for the warehouse.",
+      "The 20 advisers and the OFA Team are simulated from a developer PC over the office network."
+     ]
+    },
+    {
+     "heading": "Real and fake",
+     "items": [
+      "Real: the app server, the database server, the document maker, and the emails, which all go to the test site's testers' mailbox.",
+      "Fake: Annature (nothing is sent for signing). DART filing is switched off."
+     ]
+    },
+    {
+     "heading": "Data",
+     "items": [
+      "3,400 accounts (twice February) across 170 advisers, with joint accounts and companies mixed in as they are in the real books."
+     ]
+    },
+    {
+     "heading": "The run",
+     "numbered": true,
+     "items": [
+      "The OFA Team starts the monthly run.",
+      "20 advisers answer at the same time.",
+      "The OFA Team reviews the answers and adds answers themselves.",
+      "Some accounts go to quarantine, and their advisers answer them.",
+      "The OFA Team brings those accounts back into the month.",
+      "Notices are issued in bulk.",
+      "Advisers answer in bulk."
+     ]
+    },
+    {
+     "heading": "It holds if",
+     "items": [
+      "95 in 100 screens open in under 2 s, and none take over 5 s.",
+      "Each bulk step finishes in under 30 s.",
+      "No errors.",
+      "The app and database servers stay under 70% busy.",
+      "The production sites stay as fast as usual during the run."
+     ]
+    }
+   ],
+   "where": "Run after hours on the test site"
   }
  ]
 }
