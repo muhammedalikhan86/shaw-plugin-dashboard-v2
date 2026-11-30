@@ -7,7 +7,7 @@ Updated: 2026-12-01 09:41
 
 ## Hub
 
-1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard; ps2 builds the UAT load-test group (OFA-F-276, F-278, F-274); shell stands by; advisor builds ADVISOR-DASHBOARD-B-176. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard; ps2 builds the UAT load-test group (OFA-F-276, F-278, F-274); shell stands by; advisor stands by. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -23,6 +23,21 @@ Updated: 2026-12-01 09:41
 13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Agility creates it; Muhammed mailed them 01-12) and how to tell OFACON from OFAREN (Lachlan built the endpoint; Muhammed asks him); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
 15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
+
+## Go-live (Maintenance and Fixes, hub-owned)
+
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 1 | REL-023 | Proposal and state of play in line with Karl (shell builds it) | Functional | 2 | Shell, now |
+| | 2 | REL-013 | Live settings filled in | Functional | 2 | Before the live release |
+| | 2 | REL-015 | Chrome and the letterhead on the server | Functional | 1 | Chrome there; letterhead to place |
+| | 2 | REL-022 | Go-live gate: warehouse and PowerBI read only through OFA procedures | Functional | ?? | Code done; checked at release |
+| | 3 | REL-016 | Live release, labelled and recorded | Functional | 2 | Muhammed deploys (DEP-3) |
+| | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
+| | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
+| | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
+| | 4 | REL-012 | End sweep on main before go-live | Cosmetic | 3 | Parity sweeps done for shell, adviser, compliance; PS left |
+| | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
 ## Shell (pointer: REL-023)
 
@@ -48,15 +63,14 @@ Updated: 2026-12-01 09:41
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-276 | Stub signing on UAT for the load test (UAT only, refused elsewhere), mail limit, stand-in notice emails, send-rate reread | Functional | 5 | |
-| >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (Muhammed runs them) | Functional | 5 | |
+| >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (hub runs the cleanup after the run) | Functional | 5 | |
 | | 1 | OFA-F-274 | UAT load test: NBomber harness, 20 advisers + OFA Team, the full monthly flow | Functional | 8 | After F-276, F-278; the run waits on Muhammed's answers |
 
-## Advisor (pointer: ADVISOR-DASHBOARD-B-176)
+## Advisor (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-B-176 | Tile titles in sentence case, as on the board | Cosmetic | 1 | |
-| | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
+| | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
 
 ## Compliance (pointer: stand by)
 
