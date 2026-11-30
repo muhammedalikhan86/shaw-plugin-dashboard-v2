@@ -160,6 +160,8 @@ h3.sub{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 8px}
   var NAMES={};PARTS.forEach(function(p){NAMES[p[0]]=p[1];});
   function el(tag,text,cls){var e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;}
   function when(s){return new Date(s).toLocaleString("en-AU",{dateStyle:"medium",timeStyle:"short"});}
+  // The run stamp (publish-status.py), shown the same way on every page.
+  function stamp(iso){return new Date(iso).toLocaleString("en-AU",{timeZone:"Australia/Sydney",day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}
   function cell(tr,content,cls){var td=el("td",null,cls);if(typeof content==="string")td.textContent=content;else if(content)td.appendChild(content);tr.appendChild(td);return td;}
 
   var d=window.UAT_DATA||{deploys:[],notes:null};
@@ -233,7 +235,7 @@ h3.sub{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 8px}
     cell(tr,when(x.at),"nw");cell(tr,NAMES[x.part]||x.part);cell(tr,el("code",x.commit),"nw");cell(tr,null);
     lg.appendChild(tr);
   });
-  if(d.generated)document.getElementById("generated").textContent="Updated "+when(d.generated)+".";
+  if(d.generated)document.getElementById("generated").textContent="Updated "+stamp(d.generated)+".";
 
   // ---- Prod (the live site). Optional "prod" key: {deploys:[{part, at, version}], status:{checked, parts}}; uat-notes.json may
   // carry "prodReleases" (same shape as "releases"). With nothing there yet, every part reads Not checked and Not released.
@@ -280,7 +282,7 @@ h3.sub{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 8px}
     cell(tr,when(x.at),"nw");cell(tr,NAMES[x.part]||x.part);cell(tr,x.version?el("code",x.version):el("span","—","muted"),"nw");cell(tr,null);
     plg.appendChild(tr);
   });
-  if(d.generated)document.getElementById("prodgenerated").textContent="Updated "+when(d.generated)+".";
+  if(d.generated)document.getElementById("prodgenerated").textContent="Updated "+stamp(d.generated)+".";
   // uat-notes.json "prodManual": [{item, date:"YYYY-MM-DD" or ""}], newest first; a blank date stays blank.
   var pm=document.getElementById("prodmanual"),PM=(notes.prodManual||[]).slice().sort(function(a,b){return (a.date||"")<(b.date||"")?1:-1;});
   if(!PM.length){var tm=el("tr");var tdm=cell(tm,"Nothing set up by hand yet.","muted");tdm.colSpan=2;pm.appendChild(tm);}

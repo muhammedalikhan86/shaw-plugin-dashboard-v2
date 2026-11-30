@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="assets/ds/roboto.css">
 <style>
 /* Content comes from queue.md, a copy of the Hub's .claude/queue.md, refreshed by the Hub session. This page only draws it.
-   Opened from the folder (file://) the fetch is blocked, so it falls back to queue-data.js, which update-queue-data.ps1 regenerates. */
+   Opened from the folder (file://) the fetch is blocked, so it falls back to queue-data.js, which scripts/publish-status.py regenerates. */
 :root{--bg:#F4F4F4;--card:#FFFFFF;--ink:#1A1A1A;--muted:#5C5C5C;--line:#E0E0E0;--accent:#E8501E;--now:#FFF3EC;--moved:#FDEBE3}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121212;--card:#1E1E1E;--ink:#F2F2F2;--muted:#B0B0B0;--line:#333333;--accent:#FF6A33;--now:#2E1E16;--moved:#33221A}}
 :root[data-theme="dark"]{--bg:#121212;--card:#1E1E1E;--ink:#F2F2F2;--muted:#B0B0B0;--line:#333333;--accent:#FF6A33;--now:#2E1E16;--moved:#33221A}
@@ -192,8 +192,11 @@ function shapeSections(){
   const hub=[...out.querySelectorAll('h2')].find(h=>/^hub\b/i.test(h.textContent.trim())),first=out.querySelector('h2');
   if(hub&&hub!==first)sectionOf(hub).forEach(e=>out.insertBefore(e,first));
 }
+// The run stamp (publish-status.py, queue-data.js), shown the same way on every page; it replaces the queue's own "Updated:" line.
+function stamp(iso){return new Date(iso).toLocaleString("en-AU",{timeZone:"Australia/Sydney",day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}
 function render(md){
   out.innerHTML=marked.parse(md);
+  if(window.QUEUE_PUBLISHED){const up=[...out.querySelectorAll('p')].find(p=>/^Updated:/.test(p.textContent.trim()));const t='Updated '+stamp(window.QUEUE_PUBLISHED)+'.';if(up)up.textContent=t;else{const p=document.createElement('p');p.textContent=t;out.prepend(p)}}
   shapeSections();
   buildMap();
   out.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.parentNode.insertBefore(w,t);w.appendChild(t);

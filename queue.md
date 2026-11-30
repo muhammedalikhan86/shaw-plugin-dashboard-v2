@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 10:48
+Updated: 2026-11-30 11:00
 
 ## Hub
 
@@ -27,7 +27,7 @@ Updated: 2026-11-30 10:48
 | | B | SHELL-F-205 | Shell on/off settings become switches (plugin lock, Act As, Adviser version-2 pages) | Functional | 3 | After F-201 |
 | | B | SHELL-F-206 | Act As hover list: the test accounts this environment holds (switch shell.actas.testaccounts) | Functional | 3 | After F-205 |
 | | C | SHELL-F-204 | Developer-only admin page (tree, typed editors, history) | Functional | 5 | Board in (K1–K4 Done); K5 folds in when it lands |
-| | C | SHELL-F-207 | New sidebar glyphs from the designer round, with an optional icon weight | Functional | 1 | With F-204 |
+| | B | SHELL-F-207 | New sidebar glyphs from the designer round (OFA plugin rows show the generic glyph today), with an optional icon weight | Functional | 1 | Pulled into group B by Muhammed 2026-11-30 |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
