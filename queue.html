@@ -101,6 +101,9 @@ tbody tr[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:
 const out=document.getElementById('out');
 let MD=null;
 const col=(t,name)=>[...t.querySelectorAll('thead th')].findIndex(th=>th.textContent.trim()===name);
+// Tables are read by header name, so any column set works. A table with a header and no rows has no tbody; bodyRows() copes with that.
+const nowCol=t=>{const i=col(t,'#');return i<0?0:i};
+const bodyRows=t=>t.tBodies[0]?[...t.tBodies[0].rows]:[];
 // Worker map: read each worker section (an h2 followed by a table with Grp, ID and Item columns), group its rows by Grp in table order,
 // and draw one pill per group. ">>" rows make their group the current one; the "Done <date>:" line under a table becomes a done pill.
 function cellText(c){return c?c.textContent.trim():''}
@@ -109,15 +112,15 @@ function buildMap(){
   out.querySelectorAll('h2').forEach(h=>{
     let t=h.nextElementSibling;while(t&&t.tagName!=='TABLE'&&t.tagName!=='H2')t=t.nextElementSibling;
     if(!t||t.tagName!=='TABLE')return;
-    const iG=col(t,'Grp'),iId=col(t,'ID'),iItem=col(t,'Item'),iSize=col(t,'Size'),iSt=col(t,'Status');
+    const iG=col(t,'Grp'),iId=col(t,'ID'),iItem=col(t,'Item'),iSize=col(t,'Size'),iSt=col(t,'Status'),iNow=nowCol(t);
     if(iG<0||iId<0||iItem<0)return;
     const m=h.textContent.match(/^(.*?)\s*\((?:pointer:\s*)?(.*)\)\s*$/),name=m?m[1]:h.textContent.trim(),pointer=m?m[2]:'';
     const groups=[],byKey=new Map();
-    [...t.tBodies[0].rows].forEach(tr=>{
+    bodyRows(t).forEach(tr=>{
       let g=cellText(tr.cells[iG])||'X';
       if(!byKey.has(g)){const o={key:g,rows:[],now:false};byKey.set(g,o);groups.push(o)}
       const o=byKey.get(g);
-      if(cellText(tr.cells[0])==='>>')o.now=true;
+      if(cellText(tr.cells[iNow])==='>>')o.now=true;
       o.rows.push({id:cellText(tr.cells[iId]),item:cellText(tr.cells[iItem]),size:iSize<0?'':cellText(tr.cells[iSize]),st:iSt<0?'':cellText(tr.cells[iSt])});
     });
     // Waiting rows that wait on the designer become their own "After the design sync" group, just before the other waiting rows.
@@ -198,9 +201,10 @@ function render(md){
   out.innerHTML=marked.parse(md);
   if(window.QUEUE_PUBLISHED){const up=[...out.querySelectorAll('p')].find(p=>/^Updated:/.test(p.textContent.trim()));const t='Updated '+stamp(window.QUEUE_PUBLISHED)+'.';if(up)up.textContent=t;else{const p=document.createElement('p');p.textContent=t;out.prepend(p)}}
   shapeSections();
-  buildMap();
+  // The map is extra: if it fails, the tables below still draw.
+  try{buildMap()}catch(e){console.error('Worker map:',e)}
   out.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.parentNode.insertBefore(w,t);w.appendChild(t);
-    t.querySelectorAll('tbody tr').forEach(tr=>{if(tr.cells[0]&&tr.cells[0].textContent.trim()==='>>')tr.classList.add('now')})});
+    const iNow=nowCol(t);t.querySelectorAll('tbody tr').forEach(tr=>{if(tr.cells[iNow]&&tr.cells[iNow].textContent.trim()==='>>')tr.classList.add('now')})});
   // Each worker row gets an anchor from its ID; an ID in "Depends on" or "Status" that names a row here becomes an in-page link to it.
   const rows=new Map();
   out.querySelectorAll('table').forEach(t=>{const i=col(t,'ID');if(i<0)return;
