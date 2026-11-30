@@ -108,6 +108,8 @@ def pmbook_module(scripts_dir):
 
 def counted_components(hub, pm):
     """[(statusName, [pmbook paths incl. archives], counts)] for every counted component, at main."""
+    global _PM, _HUB
+    _PM, _HUB = pm, hub
     cfg, rev, comps = pm.components(hub)
     out = []
     for c, books in comps:
@@ -235,9 +237,43 @@ def _num(x):
     return int(x) if float(x).is_integer() else x
 
 
+RAISED = re.compile(r'\bRaised\b[^|]{0,40}?(\d{4}-\d{2}-\d{2})')
+_PM = _HUB = None  # the pmbook_points module and hub checkout, set by counted_components
+
+
+def late_done(hub, files, since):
+    """(points, [ids]) of the done, sized, non-engineering rows in files whose "Raised YYYY-MM-DD" is on or after
+    since: work raised after the build, which counts in Maintenance and Fixes. Mirrors pmbook_points.count."""
+    pm, rev, pts, ids, seen = _PM, MAIN, 0.0, [], set()
+    for f in files:
+        text = pm.git_show(hub, rev, f) or ''
+        for section, header, cells in pm.rows(text):
+            row = dict(zip(header, cells))
+            rid = pm.clean(row.get('id', ''))
+            if not re.search(r'[A-Za-z0-9]', rid) or (rid, f) in seen:
+                continue
+            seen.add((rid, f))
+            if 'status' in header:
+                st = pm.clean(row.get('status', '')).lower()
+            elif section.lower().startswith('spike log'):
+                rec = pm.clean(row.get('recommendation', '')).lower()
+                st = 'open' if rec in ('', '-', '—') or rec.startswith('in progress') else 'done'
+            else:
+                continue
+            size = pm.size_of(row.get('size', ''))
+            if pm.EXCLUDED.match(st) or not pm.DONE.match(st) or size is None \
+                    or any(pm.ENGINEERING in c.lower() for c in cells):
+                continue
+            m = RAISED.search(' | '.join(cells))
+            if m and m.group(1) >= since:
+                pts += size; ids.append(rid)
+    return pts, ids
+
+
 def fold(counted, plan):
-    """({statusName: expected page figures}, [work-table rows]). Every component in plan.buildDoneOn keeps its done
-    points; its open points, items and unsized items count in plan.maintenance.bucket, beside that component's
+    """({statusName: expected page figures}, [work-table rows]). Every component in plan.buildDoneOn keeps the done
+    points of its build rows (raised before plan.buildCompletedOn); the done points of rows raised on or after it,
+    and all its open points, items and unsized items, count in plan.maintenance.bucket, beside that component's
     own (docs/leftovers.md) rows, and each gets one work-table row under plan.maintenance.group."""
     mt = plan['maintenance']
     by = {name: r for name, _, r in counted}
@@ -245,14 +281,16 @@ def fold(counted, plan):
         raise SourceError(f'{mt["bucket"]!r} ({PLAN_SRC} maintenance.bucket) is not a counted component in .claude/hub.json')
     exp, rows = {}, []
     b = by[mt['bucket']]
-    tot = {'open': b['open'], 'items': b['items'], 'uns': [u.split(' ')[0] for u in b['unsizedOpen']]}
-    for name, _, r in counted:
+    tot = {'done': b['done'], 'open': b['open'], 'items': b['items'], 'uns': [u.split(' ')[0] for u in b['unsizedOpen']]}
+    for name, files, r in counted:
         if name == mt['bucket']:
             continue
         uns = [u.split(' ')[0] for u in r['unsizedOpen']]
         if name in plan['buildDoneOn']:
-            exp[name] = {'pointsDone': r['done'], 'pointsRemaining': 0.0, 'pointsTotal': r['done'], 'itemsRemaining': 0,
-                         'itemsRemainingUnsized': []}
+            late, _ = late_done(_HUB, files, plan['buildCompletedOn'])
+            tot['done'] += late
+            exp[name] = {'pointsDone': r['done'] - late, 'pointsRemaining': 0.0, 'pointsTotal': r['done'] - late,
+                         'itemsRemaining': 0, 'itemsRemainingUnsized': []}
             tot['open'] += r['open']; tot['items'] += r['items']; tot['uns'] += uns
             if r['open'] or r['items'] or uns:
                 n = r['items'] + len(uns)
@@ -263,7 +301,7 @@ def fold(counted, plan):
         else:
             exp[name] = {'pointsDone': r['done'], 'pointsRemaining': r['open'], 'pointsTotal': r['done'] + r['open'],
                          'itemsRemaining': r['items'], 'itemsRemainingUnsized': uns}
-    exp[mt['bucket']] = {'pointsDone': b['done'], 'pointsRemaining': tot['open'], 'pointsTotal': b['done'] + tot['open'],
+    exp[mt['bucket']] = {'pointsDone': tot['done'], 'pointsRemaining': tot['open'], 'pointsTotal': tot['done'] + tot['open'],
                          'itemsRemaining': tot['items'], 'itemsRemainingUnsized': tot['uns']}
     return exp, rows
 

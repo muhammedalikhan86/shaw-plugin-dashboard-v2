@@ -66,9 +66,9 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 673.0,
+   "pointsDone": 585.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 673.0,
+   "pointsTotal": 585.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -85,9 +85,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1152.0,
+   "pointsDone": 926.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1152.0,
+   "pointsTotal": 926.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -104,9 +104,9 @@
    "counted": [
     "advisor-dashboard"
    ],
-   "pointsDone": 663.0,
+   "pointsDone": 578.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 663.0,
+   "pointsTotal": 578.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -123,9 +123,9 @@
    "counted": [
     "compliance-dashboard"
    ],
-   "pointsDone": 302.0,
+   "pointsDone": 288.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 302.0,
+   "pointsTotal": 288.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -144,9 +144,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 6.0,
+   "pointsDone": 419.0,
    "pointsRemaining": 86.0,
-   "pointsTotal": 92.0,
+   "pointsTotal": 505.0,
    "itemsRemaining": 27,
    "itemsRemainingUnsized": [
     "REL-022",
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T13:50:51+11:00",
+ "updatedAt": "2026-11-30T14:06:51+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3232,6 +3232,11 @@
    "change": "SHELL-F-211 merged: the profile button opens a menu",
    "pointsDone": 2.0,
    "pointsRaised": 2.0
+  },
+  {
+   "at": "2026-11-30T14:06:51+11:00",
+   "change": "Maintenance and Fixes now counts every item raised after the build, done or open",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
