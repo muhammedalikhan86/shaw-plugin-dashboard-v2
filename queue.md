@@ -3,11 +3,11 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 12:40
+Updated: 2026-12-01 09:41
 
 ## Hub
 
-1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard; ps2 builds OFA-F-032 cut down to folder and database, and drops the Advisor and Compliance SharePoint stores; shell stands by; advisor is parked. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: ps builds the OFA-F-271 group (OFA-F-273, F-275, F-277, F-279) with a DART test-account guard; ps2 builds the UAT load-test group (OFA-F-276, F-278, F-274); shell stands by; advisor builds ADVISOR-DASHBOARD-F-177. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -24,10 +24,11 @@ Updated: 2026-12-01 12:40
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
 15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: stand by)
+## Shell (pointer: REL-023)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | REL-023 | Product proposal and current state of play in line with Karl's decisions, with Word copies | Functional | 2 | Muhammed 01-12 |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
@@ -46,15 +47,15 @@ Updated: 2026-12-01 12:40
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-276 | Stub signing on UAT for the load test (UAT only, refused elsewhere) | Functional | 2 | |
+| >> | 1 | OFA-F-276 | Stub signing on UAT for the load test (UAT only, refused elsewhere), mail limit, stand-in notice emails, send-rate reread | Functional | 5 | |
 | >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (Muhammed runs them) | Functional | 5 | |
 | | 1 | OFA-F-274 | UAT load test: NBomber harness, 20 advisers + OFA Team, the full monthly flow | Functional | 8 | After F-276, F-278; the run waits on Muhammed's answers |
 
-## Advisor (pointer: re-pointing board comments)
+## Advisor (pointer: ADVISOR-DASHBOARD-F-177)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-B (new) | Status chips catch up with the 30-11 chip sheet (missing Follow-up, Signing, Questionnaire, Initial OFA, Closure chips; app-only extras checked against the sheet) | Functional | 2 | |
+| >> | 1 | ADVISOR-DASHBOARD-F-177 | Version-2 business scenarios (Portfolio, Book of business) pass on the built app | Functional | 3 | |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
 ## Compliance (pointer: stand by)

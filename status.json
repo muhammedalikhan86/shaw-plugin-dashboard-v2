@@ -144,9 +144,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 459.0,
+   "pointsDone": 461.0,
    "pointsRemaining": 60.0,
-   "pointsTotal": 519.0,
+   "pointsTotal": 521.0,
    "itemsRemaining": 19,
    "itemsRemainingUnsized": [
     "REL-022",
@@ -165,7 +165,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 191.87,
+  "pointsPerWorkingDayWholePeriod": 192.02,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -325,8 +325,8 @@
    },
    {
     "date": "2026-12-01",
-    "pointsDone": 2523.0,
-    "pointsDoneThatDay": 4.0
+    "pointsDone": 2525.0,
+    "pointsDoneThatDay": 6.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -339,35 +339,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 217.61
+    "rateWhole": 224.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 595.51
+    "rateWhole": 615.66
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 227.37
+    "rateWhole": 234.6
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 49.93
+    "rateWhole": 51.01
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -876.96
+    "rateWhole": -912.27
    }
   },
   "overall": {
@@ -376,7 +376,7 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 191.87,
+   "rateWhole": 192.02,
    "pointsRemaining": 60.0,
    "itemsRemaining": 19
   }
@@ -456,7 +456,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T09:41:17+11:00",
+ "updatedAt": "2026-12-01T09:58:44+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3379,6 +3379,12 @@
    "at": "2026-12-01T09:41:17+11:00",
    "change": "Status pass: queue synced (ps on the OFA-F-271 group, ps2 on the UAT load-test group, advisor on the status-chip catch-up, shell standing by); PMBook points recounted",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T09:58:44+11:00",
+   "change": "load-test cards: dev-run steps, card width",
+   "pointsDone": 2.0,
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
@@ -3545,6 +3551,52 @@
     }
    ],
    "totals": "Longest step 8.9 s. Peak memory 305 MB. No bugs found. Annature, email and the real database were not part of this test.",
+   "sections": [
+    {
+     "heading": "Where it ran",
+     "items": [
+      "One developer machine, on 30-11-2026, with nothing else running on it.",
+      "The database was a small test database on that same machine, not the real SQL Server.",
+      "The test drove the tool's engine directly; the web site itself was not running."
+     ]
+    },
+    {
+     "heading": "Real and fake",
+     "items": [
+      "Real: the tool's own steps for building, releasing, reminding, issuing and sending, and its own database design.",
+      "Fake: Annature (a stand-in accepted every notice; nothing was sent for signing).",
+      "Fake: email (nothing left the machine; reminders were counted, not sent).",
+      "Fake: the real database, the warehouse, advisers' and clients' addresses, and the document maker (each notice was a placeholder file)."
+     ]
+    },
+    {
+     "heading": "Data",
+     "items": [
+      "3,400 made-up accounts, twice February's peak of about 1,700. Every other month carries 170 to 330.",
+      "170 advisers, about 20 accounts each, as February's book spreads them."
+     ]
+    },
+    {
+     "heading": "The run",
+     "numbered": true,
+     "items": [
+      "The month is built and published with all 3,400 accounts.",
+      "The month is released: every account gets its answer deadline.",
+      "On the first due morning, each adviser gets one reminder covering every account due that day.",
+      "Every account is answered and accepted.",
+      "Notices are issued, one per account.",
+      "Every notice is sent for signing."
+     ]
+    },
+    {
+     "heading": "It held if",
+     "items": [
+      "Each step finishes in under 30 s.",
+      "Every account is accounted for: 3,400 in the month, 3,400 deadlines, 3,400 notices issued and 3,400 sent, none left waiting.",
+      "Every account due on the first morning is in a reminder."
+     ]
+    }
+   ],
    "where": "Run on a developer machine, not the test site"
   },
   {
