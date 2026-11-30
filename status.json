@@ -66,9 +66,9 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 652.0,
+   "pointsDone": 671.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 652.0,
+   "pointsTotal": 671.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -85,17 +85,17 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1147.0,
+   "pointsDone": 1152.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1147.0,
+   "pointsTotal": 1152.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 48.0,
-    "pointsRemaining": 5.0,
-    "pointsTotal": 53.0,
-    "itemsDone": 18,
-    "itemsRemaining": 2
+    "pointsDone": 57.0,
+    "pointsRemaining": 0.0,
+    "pointsTotal": 57.0,
+    "itemsDone": 22,
+    "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-26"
   },
@@ -104,9 +104,9 @@
    "counted": [
     "advisor-dashboard"
    ],
-   "pointsDone": 647.0,
+   "pointsDone": 663.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 647.0,
+   "pointsTotal": 663.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -145,13 +145,13 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 6.0,
-   "pointsRemaining": 89.0,
-   "pointsTotal": 95.0,
-   "itemsRemaining": 30,
+   "pointsRemaining": 86.0,
+   "pointsTotal": 92.0,
+   "itemsRemaining": 27,
    "itemsRemainingUnsized": [
     "REL-022",
     "REL-024",
-    "ADVISOR-DASHBOARD-B-163"
+    "ADVISOR-DASHBOARD-F-180"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -165,7 +165,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 185.03,
+  "pointsPerWorkingDayWholePeriod": 188.11,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -320,8 +320,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2434.0,
-    "pointsDoneThatDay": 26.0
+    "pointsDone": 2474.0,
+    "pointsDoneThatDay": 66.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -334,21 +334,21 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 37.26
+    "rateWhole": 38.72
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
-    "rateWhole": 76.56
+    "rateWhole": 76.94
    },
    "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 46.48
+    "rateWhole": 47.71
    },
    "Compliance": {
     "optimistic": "2026-12-01",
@@ -360,7 +360,7 @@
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": "2026-12-04",
-    "pessimistic": "2026-12-07",
+    "pessimistic": "2026-12-04",
     "rateLast10": 21.5,
     "rateWhole": 24.4
    }
@@ -368,12 +368,12 @@
   "overall": {
    "optimistic": "2026-12-04",
    "likely": "2026-12-04",
-   "pessimistic": "2026-12-07",
+   "pessimistic": "2026-12-04",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 185.03,
-   "pointsRemaining": 89.0,
-   "itemsRemaining": 30
+   "rateWhole": 188.11,
+   "pointsRemaining": 86.0,
+   "itemsRemaining": 27
   }
  },
  "milestones": [
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T11:22:26+11:00",
+ "updatedAt": "2026-11-30T13:09:57+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3210,14 +3210,20 @@
    "at": "2026-11-30T11:22:26+11:00",
    "change": "The status page says Adviser (SHELL-F-072)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T13:09:57+11:00",
+   "change": "Shell switches and admin page, Luke's 30-11 feedback for the Adviser Dashboard, Portfolio Services test data and review fixes merged",
+   "pointsDone": 40.0,
+   "pointsRaised": 37.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 310.0,
-  "pointsRemaining": 8.0,
-  "pointsTotal": 318.0,
-  "itemsDone": 152,
-  "itemsRemaining": 3
+  "pointsDone": 319.0,
+  "pointsRemaining": 3.0,
+  "pointsTotal": 322.0,
+  "itemsDone": 156,
+  "itemsRemaining": 1
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
@@ -3225,26 +3231,26 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 16,
+   "size": 2,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 7 items"
+   "status": "Open, 2 items"
   },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 45,
+   "size": 58,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 11 items"
+   "status": "Open, 14 items"
   },
   {
    "id": "Adviser",
    "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 12,
+   "size": 10,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 5 items (1 not sized yet)"
+   "status": "Open, 4 items (1 not sized yet)"
   },
   {
    "id": "REL-022",
