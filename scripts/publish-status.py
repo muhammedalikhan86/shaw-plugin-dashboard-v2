@@ -62,6 +62,7 @@ def build(args, stamp, tmp):
         cmd.append('--rebase')
     r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
     sys.stdout.write(r.stdout)
+    sys.stdout.flush()
     if r.returncode != 0:
         raise sc.SourceError(f'status_patch.py failed: {(r.stderr or r.stdout).strip()}')
     d = json.load(open(work, encoding='utf-8'))
