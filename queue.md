@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 20:08
+Updated: 2026-11-30 20:45
 
 ## Hub
 
@@ -31,22 +31,21 @@ Updated: 2026-11-30 20:08
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: parked. Waiting: the DART re-run on Muhammed's yes; OFA-F-062 on the hub's go when the machine is quiet)
+## Portfolio Services (pointer: parked; DART re-run waits on Muhammed's yes)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-209 part 2 | DART live filing check, re-run | Functional | - | Waits on Muhammed's yes (first run 30-11 got a relay 500) |
-| | 1 | OFA-F-062 | February-peak load test | Functional | 3 | Approved single-item run; hub sends "go F-062" when the machine is quiet |
 | | X | OFA-F-271 | Fetch and file on open: Complii's OFA PDFs filed into DART | Functional | 8 | After go-live; type assumption is the account opening date rule; depends on OFA-F-138 and OFA-S-001 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 
-## Portfolio Services 2 (pointer: parked, stack off. Compliance shot 01 re-take (8e1a98ca8) not merged: blocked until Muhammed OKs replacing his Word-saved compliance.docx in the hub tree)
+## Portfolio Services 2 (pointer: parked; Compliance shot 01 re-take 8e1a98ca8 waits on Muhammed's OK to replace his Word-saved compliance.docx)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
-## Advisor (pointer: manual screenshots, Adviser part; own plugin only in the sidebar)
+## Advisor (pointer: parked, Adviser manual merged (76972aa5a, adviser.docx 68b4468c0))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
