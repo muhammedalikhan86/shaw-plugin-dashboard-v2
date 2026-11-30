@@ -339,35 +339,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 189.69
+    "rateWhole": 196.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 514.68
+    "rateWhole": 534.83
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 199.05
+    "rateWhole": 206.13
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 45.61
+    "rateWhole": 46.69
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -735.88
+    "rateWhole": -771.11
    }
   },
   "overall": {
@@ -456,7 +456,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T08:39:41+11:00",
+ "updatedAt": "2026-12-01T08:40:46+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3358,6 +3358,11 @@
    "at": "2026-12-01T08:39:41+11:00",
    "change": "Status pass: ps building the OFA-F-271 group, ps2 on OFA-F-032; DART live check passed 01-12 08:30, read-back pending",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T08:40:46+11:00",
+   "change": "leftovers: load test and DART retest done",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -3480,7 +3485,7 @@
    "size": null,
    "phase": "Housekeeping",
    "owner": "Development team",
-   "status": "Open"
+   "status": "Done"
   }
  ],
  "waitingOnOthers": 7,
