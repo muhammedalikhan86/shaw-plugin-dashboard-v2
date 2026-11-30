@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 18:38
+Updated: 2026-11-30 20:08
 
 ## Hub
 
@@ -20,7 +20,7 @@ Updated: 2026-11-30 18:38
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Complii PDFs into DART (Muhammed 30-11): OFA-F-271, rewritten as fetch and file on open (size 8, merged ba64662ce), after go-live; the PDFs no longer go to SharePoint (Neeraj, told 30-11), so they come from Complii; it files each PDF as OFAREN or OFACON under its S-Account and links it to its period at filing (S-001 question 8). To raise in the PS PMBook when PS is free.
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
-13. DART live upload-and-retrieve check (OFA-F-209 part 2): approved by Muhammed; ps runs one check (S110438, OFACON).
+13. DART live upload-and-retrieve check (OFA-F-209 part 2): run once 2026-11-30 19:40, relay 500, nothing filed (recorded; OFA-B-397 Add body fix merged). The re-run waits on Muhammed's yes.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
 15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
@@ -31,16 +31,16 @@ Updated: 2026-11-30 18:38
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: re-take manual shot 01, sidebar showing only its own plugin, and build the portfolio-services Word copy once ps2's stack is up; then one live DART check (S110438, OFACON); then F-062 on the hub's go when the machine is quiet)
+## Portfolio Services (pointer: parked. Waiting: the DART re-run on Muhammed's yes; OFA-F-062 on the hub's go when the machine is quiet)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Approved by Muhammed: one live check (S110438, OFACON), after the manual shot and Word copy |
-| | 1 | OFA-F-062 | February-peak load test | Functional | 3 | Approved single-item run; hub sends "go F-062" when the machine is quiet, after the DART check |
+| | X | OFA-F-209 part 2 | DART live filing check, re-run | Functional | - | Waits on Muhammed's yes (first run 30-11 got a relay 500) |
+| | 1 | OFA-F-062 | February-peak load test | Functional | 3 | Approved single-item run; hub sends "go F-062" when the machine is quiet |
 | | X | OFA-F-271 | Fetch and file on open: Complii's OFA PDFs filed into DART | Functional | 8 | After go-live; type assumption is the account opening date rule; depends on OFA-F-138 and OFA-S-001 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 
-## Portfolio Services 2 (pointer: re-taking the Compliance manual shots that show the sidebar, then rebuilding compliance.docx)
+## Portfolio Services 2 (pointer: parked, stack off. Compliance shot 01 re-take (8e1a98ca8) not merged: blocked until Muhammed OKs replacing his Word-saved compliance.docx in the hub tree)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
