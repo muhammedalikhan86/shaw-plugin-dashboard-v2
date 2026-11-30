@@ -334,35 +334,35 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 134.33
+    "rateWhole": 141.25
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
-    "rateWhole": 353.32
+    "rateWhole": 373.4
    },
    "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 142.41
+    "rateWhole": 149.49
    },
    "Compliance": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 20.38,
-    "rateWhole": 36.97
+    "rateWhole": 38.05
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -454.2
+    "rateWhole": -489.35
    }
   },
   "overall": {
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T18:38:56+11:00",
+ "updatedAt": "2026-11-30T19:42:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3312,6 +3312,11 @@
    "change": "Queue refreshed: OFA-F-271 now fetch and file on open (8); worker pointers updated",
    "pointsDone": 1.0,
    "pointsRaised": 9.0
+  },
+  {
+   "at": "2026-11-30T19:42:23+11:00",
+   "change": "status pass: OFA Team manual merged, DART live check recorded",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
