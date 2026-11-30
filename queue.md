@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 14:33
+Updated: 2026-11-30 14:52
 
 ## Hub
 
@@ -20,10 +20,11 @@ Updated: 2026-11-30 14:33
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
-## Shell (pointer: stand by)
+## Shell (pointer: group 1, chip-sheet reader)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new) | Chip-look tests read the chip files, not the chip sheet page (designer deletes it, Q26); two doc lines | Functional | 1 | Building now |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
@@ -39,17 +40,17 @@ Updated: 2026-11-30 14:33
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Written (PS2 group 30); runs once in the end-sweep load window |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
 
-## Portfolio Services 2 (pointer: group 2, OFA-B-345)
+## Portfolio Services 2 (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Design row O58 Done 27-11; build now |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
 ## Advisor (pointer: stand by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | (after sync) | Re-point board comments after the 30-11 designer round: Advisor-Portfolio/OFA-Advisor to ofa-advisor-dashboard (book-table, arrange-panel, dashboard-controls, panel-catalogue); check status-chip-groups.ts `G` still matches the chip sheet section of ofa-portfolio-services (Q26) | Functional | 1 | After the round is synced |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
 ## Compliance (pointer: stand by)
