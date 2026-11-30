@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 13:28
+Updated: 2026-11-30 13:31
 
 ## Hub
 
@@ -24,7 +24,7 @@ Updated: 2026-11-30 13:28
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | D | (to raise) | Profile button opens a menu: Profile & Preferences, Feature switches (developers only) (Muhammed 30-11) | Functional | 2 | First on the new account |
+| >> | D | SHELL-F-211 | Profile button opens a menu: Profile & Preferences, Feature switches (developers only) (Muhammed 30-11) | Functional | 2 | Building now |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
@@ -33,7 +33,7 @@ Updated: 2026-11-30 13:28
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-267 | Renewal Tracker drops Action required (Luke 30-11) | Functional | 2 | Building now |
-| >> | 2 | OFA-F-265 | Annature CC to advisers and DAs (Luke 30-11) | Functional | 3 | After F-267; switch parts wait for PS2 group 1 on main |
+| >> | 2 | OFA-F-265 | Annature CC to advisers and DAs (Luke 30-11) | Functional | 5 | After F-267; built whole, no wait on PS2 |
 | | X | OFA-F-209 part 2 | Live DART filing check | Functional | - | Week of 2026-11-30, Muhammed's DART retest |
 | | X | OFA-F-062 | February-peak load test | Functional | 3 | Week of 2026-11-30 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke (his 27-11 reply answered the date, not the product; re-ask) |
