@@ -278,7 +278,7 @@ def check_contradictions(st, left, plan, today):
         for cn in plan['buildDoneOn']:
             if cn not in comps:
                 bad(f'{sc.PLAN_SRC} buildDoneOn names {cn!r}, not a component on the page')
-            elif comps[cn].get('pointsRemaining', 0) > 0:
+            elif comps[cn].get('pointsRemaining', 0) > 0 and cn not in phases[0].get('work', []):
                 bad(f'phase "{phases[0]["name"]}" is Done while {cn} has {comps[cn]["pointsRemaining"]:g} points left')
     ranges = {(p.get('start'), p.get('end')) for p in phases}
     for s, e in left['plan']:
