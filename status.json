@@ -339,35 +339,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 203.61
+    "rateWhole": 210.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 555.21
+    "rateWhole": 575.36
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 213.21
+    "rateWhole": 220.29
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 47.77
+    "rateWhole": 48.85
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -806.34
+    "rateWhole": -841.65
    }
   },
   "overall": {
@@ -456,7 +456,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T09:09:42+11:00",
+ "updatedAt": "2026-12-01T09:10:27+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3369,6 +3369,11 @@
    "change": "UAT load test card: 1,000-email cap, IT monitoring, Act As; PMBook points after F-032 and the F-271/load-test groups",
    "pointsDone": 4.0,
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-01T09:10:27+11:00",
+   "change": "status pass: DART read-back done, spike OFA-S-009",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {

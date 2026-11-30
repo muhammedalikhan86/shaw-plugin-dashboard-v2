@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 10:10
+Updated: 2026-12-01 10:40
 
 ## Hub
 
@@ -20,7 +20,7 @@ Updated: 2026-12-01 10:10
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Complii PDFs into DART (Muhammed 30-11): OFA-F-271, rewritten as fetch and file on open (size 8, merged ba64662ce), after go-live; the PDFs no longer go to SharePoint (Neeraj, told 30-11), so they come from Complii; it files each PDF as OFAREN or OFACON under its S-Account and links it to its period at filing (S-001 question 8). To raise in the PS PMBook when PS is free.
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
-13. DART live upload-and-retrieve check (OFA-F-209 part 2): re-run 01-12 08:30 WORKED (200; S110438, OFACON, reference OFA-RN-20261130213016; OFA-B-397 was the cause). Left: warehouse read-back after the next DART load (dbo.Documents, AccountNo S110438, that reference); a DART admin deletes the test doc ("TEST OFA Tool: Signed OFA renewal notice", notes "Delete Me").
+13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Middle Office) and how to tell OFACON from OFAREN (Neeraj); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
 15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
@@ -38,6 +38,7 @@ Updated: 2026-12-01 10:10
 | >> | 1 | OFA-F-273 | Complii reader and client (stub until Complii:BaseUrl is set) | Functional | 3 | Switch portfolio-services.complii.documents, off |
 | >> | 1 | OFA-F-275 | Initial or renewal type rule, 335 days as a setting | Functional | 1 | Until Muhammed's account check |
 | >> | 1 | OFA-F-277 | "In Complii" mark on the record's Documents, with Open | Functional | 3 | API now; screen after design rows O64, O65 |
+| >> | - | OFA-S-009 | Spike: DART download route in our data connector (read-only) | Spike | - | No TFS check-in, no live call without Muhammed's yes |
 | >> | 1 | OFA-F-279 | Fetch and file on open, never twice; DART test-account guard outside Production (S110438 only) | Functional | 5 | Opening from DART waits on Neeraj's download route |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 
