@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 10:40
+Updated: 2026-12-01 12:40
 
 ## Hub
 
@@ -20,7 +20,7 @@ Updated: 2026-12-01 10:40
 11. End sweep, last: after the designer's work is synced, built and hand-tested; every parity check.
 12. Complii PDFs into DART (Muhammed 30-11): OFA-F-271, rewritten as fetch and file on open (size 8, merged ba64662ce), after go-live; the PDFs no longer go to SharePoint (Neeraj, told 30-11), so they come from Complii; it files each PDF as OFAREN or OFACON under its S-Account and links it to its period at filing (S-001 question 8). To raise in the PS PMBook when PS is free.
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
-13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Middle Office) and how to tell OFACON from OFAREN (Neeraj); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
+13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Agility creates it; Muhammed mailed them 01-12) and how to tell OFACON from OFAREN (Lachlan built the endpoint; Muhammed asks him); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
 15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
 
@@ -38,9 +38,9 @@ Updated: 2026-12-01 10:40
 | >> | 1 | OFA-F-273 | Complii reader and client (stub until Complii:BaseUrl is set) | Functional | 3 | Switch portfolio-services.complii.documents, off |
 | >> | 1 | OFA-F-275 | Initial or renewal type rule, 335 days as a setting | Functional | 1 | Until Muhammed's account check |
 | >> | 1 | OFA-F-277 | "In Complii" mark on the record's Documents, with Open | Functional | 3 | API now; screen after design rows O64, O65 |
-| >> | - | OFA-S-009 | Spike: DART download route in our data connector (read-only) | Spike | - | No TFS check-in, no live call without Muhammed's yes |
 | >> | 1 | OFA-F-279 | Fetch and file on open, never twice; DART test-account guard outside Production (S110438 only) | Functional | 5 | Opening from DART waits on Neeraj's download route |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
+| | 2 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | After the F-271 group; route waits on Agility's read method and Windows auth on the relay; Neeraj OK; Muhammed checks in |
 
 ## Portfolio Services 2 (pointer: UAT load-test group)
 
@@ -50,11 +50,11 @@ Updated: 2026-12-01 10:40
 | >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (Muhammed runs them) | Functional | 5 | |
 | | 1 | OFA-F-274 | UAT load test: NBomber harness, 20 advisers + OFA Team, the full monthly flow | Functional | 8 | After F-276, F-278; the run waits on Muhammed's answers |
 
-## Advisor (pointer: parked, Adviser manual merged (76972aa5a, adviser.docx 68b4468c0))
+## Advisor (pointer: re-pointing board comments)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | (after sync) | Re-point board comments after the 30-11 designer round: Advisor-Portfolio/OFA-Advisor to ofa-advisor-dashboard (book-table, arrange-panel, dashboard-controls, panel-catalogue); check status-chip-groups.ts `G` still matches the chip sheet section of ofa-portfolio-services (Q26) | Functional | 1 | After the round is synced |
+| >> | 1 | ADVISOR-DASHBOARD-B (new) | Status chips catch up with the 30-11 chip sheet (missing Follow-up, Signing, Questionnaire, Initial OFA, Closure chips; app-only extras checked against the sheet) | Functional | 2 | |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
 ## Compliance (pointer: stand by)
