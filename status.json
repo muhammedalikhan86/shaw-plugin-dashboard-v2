@@ -66,9 +66,9 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 671.0,
+   "pointsDone": 673.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 671.0,
+   "pointsTotal": 673.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -165,7 +165,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 188.11,
+  "pointsPerWorkingDayWholePeriod": 188.26,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -320,8 +320,8 @@
    },
    {
     "date": "2026-11-30",
-    "pointsDone": 2474.0,
-    "pointsDoneThatDay": 66.0
+    "pointsDone": 2476.0,
+    "pointsDoneThatDay": 68.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -334,7 +334,7 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 38.72
+    "rateWhole": 38.87
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
@@ -371,7 +371,7 @@
    "pessimistic": "2026-12-04",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 188.11,
+   "rateWhole": 188.26,
    "pointsRemaining": 86.0,
    "itemsRemaining": 27
   }
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T13:32:30+11:00",
+ "updatedAt": "2026-11-30T13:50:51+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3226,6 +3226,12 @@
    "at": "2026-11-30T13:32:30+11:00",
    "change": "queue: shell profile menu raised (SHELL-F-211), Annature copies ruled and resized (OFA-F-265)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T13:50:51+11:00",
+   "change": "SHELL-F-211 merged: the profile button opens a menu",
+   "pointsDone": 2.0,
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
