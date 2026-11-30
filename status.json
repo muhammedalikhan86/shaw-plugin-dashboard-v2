@@ -12,6 +12,12 @@
    "start": "2026-10-28",
    "end": "2026-11-23",
    "isForecast": false,
+   "work": [
+    "Shell & Landing Page",
+    "Portfolio Services",
+    "Advisor",
+    "Compliance"
+   ],
    "note": "start = first day of the story-points record (hub chart, from 2026-10-28), not a documented kickoff; the shell, Landing Page and the pre-OFA Advisor Dashboard were built and released earlier as functional mocks (2026-10-12). Build includes OFA-F-028 Go-live and OFA-F-029 coverage gate (PS Phase 5), and OFA-F-030 in eSignatureWebAPI (outside this repo)."
   },
   {
@@ -61,9 +67,9 @@
     "landing-page"
    ],
    "pointsDone": 652.0,
-   "pointsRemaining": 16.0,
-   "pointsTotal": 668.0,
-   "itemsRemaining": 7,
+   "pointsRemaining": 0.0,
+   "pointsTotal": 652.0,
+   "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 173.0,
@@ -80,9 +86,9 @@
     "portfolio-services"
    ],
    "pointsDone": 1147.0,
-   "pointsRemaining": 45.0,
-   "pointsTotal": 1192.0,
-   "itemsRemaining": 11,
+   "pointsRemaining": 0.0,
+   "pointsTotal": 1147.0,
+   "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 48.0,
@@ -99,12 +105,10 @@
     "advisor-dashboard"
    ],
    "pointsDone": 647.0,
-   "pointsRemaining": 12.0,
-   "pointsTotal": 659.0,
-   "itemsRemaining": 4,
-   "itemsRemainingUnsized": [
-    "ADVISOR-DASHBOARD-B-163"
-   ],
+   "pointsRemaining": 0.0,
+   "pointsTotal": 647.0,
+   "itemsRemaining": 0,
+   "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 38.0,
     "pointsRemaining": 0.0,
@@ -134,19 +138,20 @@
    "buildDoneOn": "2026-11-23"
   },
   {
-   "name": "User Acceptance Testing",
+   "name": "Maintenance and Fixes",
    "counted": [
     "leftovers"
    ],
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 6.0,
-   "pointsRemaining": 16.0,
-   "pointsTotal": 22.0,
-   "itemsRemaining": 8,
+   "pointsRemaining": 89.0,
+   "pointsTotal": 95.0,
+   "itemsRemaining": 30,
    "itemsRemainingUnsized": [
     "REL-022",
-    "REL-024"
+    "REL-024",
+    "ADVISOR-DASHBOARD-B-163"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -334,7 +339,7 @@
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
-    "pessimistic": "2026-12-02",
+    "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
     "rateWhole": 76.56
    },
@@ -352,19 +357,19 @@
     "rateLast10": 20.38,
     "rateWhole": 21.85
    },
-   "User Acceptance Testing": {
-    "optimistic": "2026-12-01",
-    "likely": "2026-12-01",
-    "pessimistic": "2026-12-01",
+   "Maintenance and Fixes": {
+    "optimistic": "2026-12-04",
+    "likely": "2026-12-04",
+    "pessimistic": "2026-12-07",
     "rateLast10": 21.5,
     "rateWhole": 24.4
    }
   },
   "overall": {
-   "optimistic": "2026-12-01",
-   "likely": "2026-12-01",
-   "pessimistic": "2026-12-02",
-   "basis": "critical path: the latest date of the work still open (User Acceptance Testing). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in User Acceptance Testing, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
+   "optimistic": "2026-12-04",
+   "likely": "2026-12-04",
+   "pessimistic": "2026-12-07",
+   "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 185.03,
    "pointsRemaining": 89.0,
@@ -403,7 +408,7 @@
    "kind": "actual"
   },
   {
-   "name": "User Acceptance Testing starts",
+   "name": "Maintenance and Fixes starts",
    "date": "2026-11-23",
    "kind": "actual"
   },
@@ -446,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T11:12:21+11:00",
+ "updatedAt": "2026-11-30T11:20:56+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3195,6 +3200,11 @@
    "at": "2026-11-30T11:12:21+11:00",
    "change": "Queue refreshed (advisor group 3)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T11:20:56+11:00",
+   "change": "Maintenance and Fixes replaces User Acceptance Testing; the build components' open points count there",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -3205,8 +3215,32 @@
   "itemsRemaining": 3
  },
  "buildCompletedOn": "2026-11-23",
- "deploymentBacklogNote": "The hub refreshes deploymentBacklog and waitingOnOthers from docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others) in the hub checkout. Each row's phase is one of Test site, Prod site, Housekeeping. The status page draws them as the User Acceptance Testing work table, grouped under those three dividers. A row with no size is not counted here (unsized, or counted in a component's figures). buildCompletedOn pins the Build finish date the patcher would otherwise reset.",
+ "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
  "deploymentBacklog": [
+  {
+   "id": "Shell & Landing Page",
+   "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
+   "size": 16,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 7 items"
+  },
+  {
+   "id": "Portfolio Services",
+   "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
+   "size": 45,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 11 items"
+  },
+  {
+   "id": "Advisor",
+   "item": "Advisor: bug fixes, discoveries and changes raised after the build",
+   "size": 12,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 5 items (1 not sized yet)"
+  },
   {
    "id": "REL-022",
    "item": "Live site reads the warehouse only through the Portfolio Services database",
