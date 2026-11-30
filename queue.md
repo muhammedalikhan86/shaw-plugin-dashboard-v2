@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 09:30
+Updated: 2026-12-01 10:10
 
 ## Hub
 
@@ -41,11 +41,13 @@ Updated: 2026-12-01 09:30
 | >> | 1 | OFA-F-279 | Fetch and file on open, never twice; DART test-account guard outside Production (S110438 only) | Functional | 5 | Opening from DART waits on Neeraj's download route |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 
-## Portfolio Services 2 (pointer: OFA-F-032 cut down)
+## Portfolio Services 2 (pointer: UAT load-test group)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-032 | Attachment mover, cut down to folder and database (no SharePoint); drops the Advisor and Compliance SharePoint stores | Functional | - | Store stays AppData; no production move |
+| >> | 1 | OFA-F-276 | Stub signing on UAT for the load test (UAT only, refused elsewhere) | Functional | 2 | |
+| >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (Muhammed runs them) | Functional | 5 | |
+| | 1 | OFA-F-274 | UAT load test: NBomber harness, 20 advisers + OFA Team, the full monthly flow | Functional | 8 | After F-276, F-278; the run waits on Muhammed's answers |
 
 ## Advisor (pointer: parked, Adviser manual merged (76972aa5a, adviser.docx 68b4468c0))
 

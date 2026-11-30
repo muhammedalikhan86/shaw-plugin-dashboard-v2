@@ -85,9 +85,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 929.0,
+   "pointsDone": 932.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 929.0,
+   "pointsTotal": 932.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -144,10 +144,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 458.0,
-   "pointsRemaining": 63.0,
-   "pointsTotal": 521.0,
-   "itemsRemaining": 20,
+   "pointsDone": 459.0,
+   "pointsRemaining": 60.0,
+   "pointsTotal": 519.0,
+   "itemsRemaining": 19,
    "itemsRemainingUnsized": [
     "REL-022",
     "REL-024",
@@ -165,7 +165,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 191.56,
+  "pointsPerWorkingDayWholePeriod": 191.87,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -325,8 +325,8 @@
    },
    {
     "date": "2026-12-01",
-    "pointsDone": 2519.0,
-    "pointsDoneThatDay": 0.0
+    "pointsDone": 2523.0,
+    "pointsDoneThatDay": 4.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -339,35 +339,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 196.61
+    "rateWhole": 203.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 534.83
+    "rateWhole": 555.21
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 206.13
+    "rateWhole": 213.21
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 46.69
+    "rateWhole": 47.77
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -771.11
+    "rateWhole": -806.34
    }
   },
   "overall": {
@@ -376,9 +376,9 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 191.56,
-   "pointsRemaining": 63.0,
-   "itemsRemaining": 20
+   "rateWhole": 191.87,
+   "pointsRemaining": 60.0,
+   "itemsRemaining": 19
   }
  },
  "milestones": [
@@ -456,7 +456,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T08:40:46+11:00",
+ "updatedAt": "2026-12-01T09:09:42+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3363,6 +3363,12 @@
    "at": "2026-12-01T08:40:46+11:00",
    "change": "leftovers: load test and DART retest done",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T09:09:42+11:00",
+   "change": "UAT load test card: 1,000-email cap, IT monitoring, Act As; PMBook points after F-032 and the F-271/load-test groups",
+   "pointsDone": 4.0,
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
@@ -3386,10 +3392,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 35,
+   "size": 32,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 7 items"
+   "status": "Open, 6 items"
   },
   {
    "id": "Adviser",
@@ -3544,13 +3550,16 @@
       "App server: sic2iws1, the real server that hosts the test site.",
       "Database server: idb_ag, the real SQL Server that also holds the warehouse, ShawCentral and the production databases.",
       "Test data: a new load-test area in the MISC database on that same server, standing in for the warehouse.",
-      "The 20 advisers and the OFA Team are simulated from a developer PC over the office network."
+      "The 20 advisers and the OFA Team are simulated from a developer PC over the office network.",
+      "IT watches both servers during the run. The test site is reset afterwards.",
+      "20 advisers sign in through Act As from one tester account."
      ]
     },
     {
      "heading": "Real and fake",
      "items": [
-      "Real: the app server, the database server, the document maker, and the emails, which all go to the test site's testers' mailbox.",
+      "Real: the app server, the database server, and the document maker.",
+      "Emails are real for the first 1,000 notices, all going to the testers' mailbox. Mimecast's limit is about 3,000, so the rest are held back and counted.",
       "Fake: Annature (nothing is sent for signing). DART filing is switched off."
      ]
     },
