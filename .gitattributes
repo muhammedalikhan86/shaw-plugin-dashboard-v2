@@ -6,3 +6,5 @@ queue-data.js -text
 uat-data.js -text
 uat-notes.json -text
 uat-status.json -text
+# The hook is a shell script: LF only.
+scripts/pre-commit text eol=lf

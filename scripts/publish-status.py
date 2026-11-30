@@ -130,7 +130,9 @@ def guard(hub, patcher_dir, data_dir=None):
 
 def install_hook():
     dest = os.path.join(sc.SITE, '.git', 'hooks', 'pre-commit')
-    new = open(HOOK_SRC, 'rb').read()
+    new = open(HOOK_SRC, 'rb').read().replace(b'
+', b'
+')  # a CRLF checkout would break the shebang
     if not os.path.isfile(dest) or open(dest, 'rb').read() != new:
         with open(dest, 'wb') as f:
             f.write(new)
