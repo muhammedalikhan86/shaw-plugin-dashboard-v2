@@ -18,6 +18,7 @@ python -I scripts/publish-status.py "<what changed, in plain words>"
 | Points, velocity, forecast | component PMBooks on `main`, via the hub skill's `status_patch.py` (`--rebase` passes on) |
 | Phases, milestones, build dates, work-table wording | `docs/hub/status-plan.json` |
 | Work table and waiting count | `docs/leftovers.md` (*The stack*, *Waiting on others*) |
+| Maintenance and Fixes | leftovers.md's rows plus every open point on the build components (`status-plan.json` `buildDoneOn`): everything raised after the build, one work-table row per component |
 | Queue page | `.claude/queue.md`, copied byte for byte |
 | Deploy log | `deploy/uat/*` and `deploy/prod/*` tags, plus `uat-notes.json` and `uat-status.json` here |
 

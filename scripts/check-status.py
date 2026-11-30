@@ -14,7 +14,7 @@ It fails on:
      build dates or the work table not matching docs/hub/status-plan.json and docs/leftovers.md;
   3. contradictions: a forecast or planned milestone dated in the past, an actual one in the future, a forecast
      milestone whose component still has points left on a past date, duplicate or conflicting milestone names;
-     a phase Done with open work or a future end, In progress outside its dates, Planned after its start;
+     a phase Done with open points under it (Build: every component in buildDoneOn) or a future end, In progress outside its dates, Planned after its start;
   4. a work-table or waiting row not in docs/leftovers.md, or a leftovers row missing from the page.
 --data-dir checks data files in another folder (publish-status.py checks its rebuild there before writing).
 """
@@ -132,21 +132,23 @@ def check_sources(hub, S, counted):
             bad(f'{p} was edited after the stamp {S} and is not committed; commit it and publish again')
 
 
-def check_counts(st, counted):
+def check_counts(st, counted, plan):
+    """Page figures against the PMBooks on main, with the build components' open points folded into
+    Maintenance and Fixes (status_common.fold)."""
     page = {c['name']: c for c in st.get('components', [])}
-    for name, _, r in counted:
+    try:
+        exp, _ = sc.fold(counted, plan)
+    except sc.SourceError as e:
+        bad(str(e))
+        return
+    for name, want in exp.items():
         c = page.get(name)
         if c is None:
             bad(f'status.json has no component {name!r}')
             continue
-        want = {'pointsDone': r['done'], 'pointsRemaining': r['open'], 'pointsTotal': r['done'] + r['open'],
-                'itemsRemaining': r['items']}
         for k, v in want.items():
             if c.get(k) != v:
-                bad(f'{name} {k} is {c.get(k)} on the page, {v:g} in the PMBooks on main')
-        uns = [u.split(' ')[0] for u in r['unsizedOpen']]
-        if c.get('itemsRemainingUnsized', []) != uns:
-            bad(f'{name} unsized open items are {c.get("itemsRemainingUnsized")} on the page, {uns} in the PMBooks')
+                bad(f'{name} {k} is {c.get(k)} on the page, {v} from the PMBooks on main')
 
 
 def check_plan(st, plan):
@@ -164,9 +166,9 @@ def check_plan(st, plan):
             bad(f'{c["name"]} buildDoneOn is {c.get("buildDoneOn")}, {sc.PLAN_SRC} says {plan["buildDoneOn"].get(c["name"])}')
 
 
-def check_backlog(st, left, plan):
+def check_backlog(st, left, plan, counted):
     try:
-        want = sc.backlog_rows(left, plan)
+        want = sc.fold(counted, plan)[1] + sc.backlog_rows(left, plan)
     except sc.SourceError as e:
         bad(str(e))
         return
@@ -175,7 +177,7 @@ def check_backlog(st, left, plan):
     wk = {r['id']: r for r in want}
     for r in have:
         if r.get('id') not in wk:
-            bad(f'work-table row {r.get("id") or "(no id)"} "{r.get("item", "")[:50]}" is not in docs/leftovers.md')
+            bad(f'work-table row {r.get("id") or "(no id)"} "{r.get("item", "")[:50]}" is not in docs/leftovers.md or the build components\' open points')
     for i, r in wk.items():
         if i not in hk:
             bad(f'docs/leftovers.md row {i} is missing from the work table')
@@ -263,6 +265,21 @@ def check_contradictions(st, left, plan, today):
                 bad(f'phase "{name}" is In progress but ended {e}')
         elif status.startswith('planned') and s and s < today:
             bad(f'phase "{name}" is still Planned but started {s}')
+    # Per-component build finish dates: later than buildCompletedOn is fine (items done after that day); before the
+    # Build phase started, or in the future, is not.
+    bstart = phases[0].get('start') if phases else None
+    for cn, c in comps.items():
+        bd = c.get('buildDoneOn')
+        if bd and bstart and bd < bstart:
+            bad(f'{cn} build finished {bd}, before the Build phase started {bstart}')
+        if bd and bd > today:
+            bad(f'{cn} build finish {bd} is in the future')
+    if phases and (phases[0].get('status') or '').lower().startswith('done'):
+        for cn in plan['buildDoneOn']:
+            if cn not in comps:
+                bad(f'{sc.PLAN_SRC} buildDoneOn names {cn!r}, not a component on the page')
+            elif comps[cn].get('pointsRemaining', 0) > 0:
+                bad(f'phase "{phases[0]["name"]}" is Done while {cn} has {comps[cn]["pointsRemaining"]:g} points left')
     ranges = {(p.get('start'), p.get('end')) for p in phases}
     for s, e in left['plan']:
         if (s, e) not in ranges:
@@ -294,9 +311,9 @@ def main():
             bad(f'a source does not parse: {e}')
         else:
             check_sources(hub, S, counted)
-            check_counts(st, counted)
+            check_counts(st, counted, plan)
             check_plan(st, plan)
-            check_backlog(st, left, plan)
+            check_backlog(st, left, plan, counted)
             check_contradictions(st, left, plan, S[:10])
     if P:
         for p in P:

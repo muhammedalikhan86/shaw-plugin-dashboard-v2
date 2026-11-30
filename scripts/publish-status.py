@@ -11,7 +11,10 @@ show it. What comes from where:
   counts, velocity, forecast   the hub skill's status_patch.py, counted from the PMBooks on main (--rebase passes on)
   phases, milestones,          docs/hub/status-plan.json on main (the one hand-kept source of dates)
   buildCompletedOn, buildDoneOn
-  deploymentBacklog            docs/leftovers.md on main ("The stack"), public wording from status-plan.json
+  deploymentBacklog            docs/leftovers.md on main ("The stack"), public wording from status-plan.json, plus one
+                               row per build component holding its open points (status-plan.json maintenance)
+  Maintenance and Fixes        the bucket's own rows (leftovers.md) plus every open point on the components in
+                               status-plan.json buildDoneOn (everything raised after the build); they show 0 left
   waitingOnOthers              docs/leftovers.md on main ("Waiting on others"): the count, and the refs
   queue.md, queue-data.js      the hub's .claude/queue.md, byte for byte
   uat-data.js                  the hub's deploy tags, uat-notes.json, uat-status.json
@@ -72,6 +75,15 @@ def build(args, stamp, tmp):
     d['log'][-1]['at'] = stamp
     d['buildCompletedOn'] = plan['buildCompletedOn']
     d['phases'] = plan['phases']
+    # Maintenance and Fixes: the build components' open points (everything raised after the build) count there.
+    expected, fix_rows = sc.fold(counted, plan)
+    for c in d['components']:
+        c.update(expected.get(c['name'], {}))
+        if c['name'] in plan['buildDoneOn']:
+            c['buildDoneOn'] = plan['buildDoneOn'][c['name']]
+        else:
+            c.pop('buildDoneOn', None)
+    sc.reforecast(d)
     per = d['forecast']['perComponent']
     ms = []
     for m in plan['milestones']:
@@ -82,15 +94,7 @@ def build(args, stamp, tmp):
             m['date'] = per[m['forecastOf']]['likely']
         ms.append(m)
     d['milestones'] = ms
-    unsized = {name: [u.split(' ')[0] for u in r_['unsizedOpen']] for name, _, r_ in counted}
-    for c in d['components']:
-        if c['name'] in plan['buildDoneOn']:
-            c['buildDoneOn'] = plan['buildDoneOn'][c['name']]
-        else:
-            c.pop('buildDoneOn', None)
-        if c['name'] in unsized:
-            c['itemsRemainingUnsized'] = unsized[c['name']]
-    d['deploymentBacklog'] = backlog
+    d['deploymentBacklog'] = fix_rows + backlog
     d['waitingOnOthers'] = len(left['waiting'])
     d['waitingOnOthersRefs'] = left['waiting']
     src = {'number': 'phases, milestones and the work table wording', 'file': sc.PLAN_SRC}

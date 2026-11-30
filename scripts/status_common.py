@@ -229,6 +229,79 @@ def backlog_rows(left, plan):
     return out
 
 
+# ---- Maintenance and Fixes: the build components' open points move into the bucket --------------------------------
+
+def _num(x):
+    return int(x) if float(x).is_integer() else x
+
+
+def fold(counted, plan):
+    """({statusName: expected page figures}, [work-table rows]). Every component in plan.buildDoneOn keeps its done
+    points; its open points, items and unsized items count in plan.maintenance.bucket, beside that component's
+    own (docs/leftovers.md) rows, and each gets one work-table row under plan.maintenance.group."""
+    mt = plan['maintenance']
+    by = {name: r for name, _, r in counted}
+    if mt['bucket'] not in by:
+        raise SourceError(f'{mt["bucket"]!r} ({PLAN_SRC} maintenance.bucket) is not a counted component in .claude/hub.json')
+    exp, rows = {}, []
+    b = by[mt['bucket']]
+    tot = {'open': b['open'], 'items': b['items'], 'uns': [u.split(' ')[0] for u in b['unsizedOpen']]}
+    for name, _, r in counted:
+        if name == mt['bucket']:
+            continue
+        uns = [u.split(' ')[0] for u in r['unsizedOpen']]
+        if name in plan['buildDoneOn']:
+            exp[name] = {'pointsDone': r['done'], 'pointsRemaining': 0.0, 'pointsTotal': r['done'], 'itemsRemaining': 0,
+                         'itemsRemainingUnsized': []}
+            tot['open'] += r['open']; tot['items'] += r['items']; tot['uns'] += uns
+            if r['open'] or r['items'] or uns:
+                n = r['items'] + len(uns)
+                rows.append({'id': name, 'item': mt['item'].format(component=name), 'size': _num(r['open']),
+                             'phase': mt['group'], 'owner': mt['owner'],
+                             'status': f'Open, {n} item{"s" if n != 1 else ""}'
+                                       + (f' ({len(uns)} not sized yet)' if uns else '')})
+        else:
+            exp[name] = {'pointsDone': r['done'], 'pointsRemaining': r['open'], 'pointsTotal': r['done'] + r['open'],
+                         'itemsRemaining': r['items'], 'itemsRemainingUnsized': uns}
+    exp[mt['bucket']] = {'pointsDone': b['done'], 'pointsRemaining': tot['open'], 'pointsTotal': b['done'] + tot['open'],
+                         'itemsRemaining': tot['items'], 'itemsRemainingUnsized': tot['uns']}
+    return exp, rows
+
+
+def _add_wd(start, n):
+    x = start
+    while x.weekday() >= 5:
+        x += dt.timedelta(1)
+    k = 1
+    while k < n:
+        x += dt.timedelta(1)
+        if x.weekday() < 5:
+            k += 1
+    return x
+
+
+def reforecast(d):
+    """The patcher's forecast (status_patch.py), again, on the folded figures."""
+    import math
+    f, comps = d['forecast'], {c['name']: c for c in d['components']}
+    nxt = dt.date.fromisoformat(d['asOf']) + dt.timedelta(1)
+
+    def when(rem, rate):
+        return _add_wd(nxt, max(1, math.ceil(rem / rate))).isoformat() if rate > 0 else None
+    for name, pc in f['perComponent'].items():
+        if name not in comps:
+            continue
+        rem = comps[name]['pointsRemaining']
+        a, b = max(pc['rateLast10'], pc['rateWhole']), min(pc['rateLast10'], pc['rateWhole'])
+        pc['optimistic'], pc['likely'], pc['pessimistic'] = when(rem, a), when(rem, (a + b) / 2), when(rem, b)
+    o = f['overall']
+    o['pointsRemaining'] = sum(c['pointsRemaining'] for c in d['components'])
+    o['itemsRemaining'] = sum(c['itemsRemaining'] for c in d['components'])
+    for k in ('optimistic', 'likely', 'pessimistic'):
+        known = [pc[k] for pc in f['perComponent'].values() if pc[k]]
+        o[k] = max(known) if known else None
+
+
 # ---- docs/hub/status-plan.json -----------------------------------------------------------------------------------
 
 def parse_plan(text):
@@ -236,7 +309,7 @@ def parse_plan(text):
         p = json.loads(text)
     except ValueError as e:
         raise SourceError(f'{PLAN_SRC} is not valid JSON: {e}')
-    for k in ('buildCompletedOn', 'buildDoneOn', 'phases', 'milestones', 'backlog'):
+    for k in ('buildCompletedOn', 'buildDoneOn', 'maintenance', 'phases', 'milestones', 'backlog'):
         if k not in p:
             raise SourceError(f'{PLAN_SRC} has no {k}')
     for ph in p['phases']:
