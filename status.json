@@ -334,35 +334,35 @@
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 35.55,
-    "rateWhole": 93.11
+    "rateWhole": 99.88
    },
    "Portfolio Services": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 38.95,
-    "rateWhole": 233.24
+    "rateWhole": 253.24
    },
    "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 18.12,
-    "rateWhole": 100.41
+    "rateWhole": 107.33
    },
    "Compliance": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
     "rateLast10": 20.38,
-    "rateWhole": 30.49
+    "rateWhole": 31.57
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-03",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -244.81
+    "rateWhole": -279.58
    }
   },
   "overall": {
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T15:16:02+11:00",
+ "updatedAt": "2026-11-30T16:11:31+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3281,6 +3281,11 @@
    "change": "status: advisor group 1 merged",
    "pointsDone": 5.0,
    "pointsRaised": 7.0
+  },
+  {
+   "at": "2026-11-30T16:11:31+11:00",
+   "change": "UAT 8 released; designer round back",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
