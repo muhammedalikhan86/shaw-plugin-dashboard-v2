@@ -15,10 +15,10 @@
    "work": [
     "Shell & Landing Page",
     "Portfolio Services",
-    "Advisor",
+    "Adviser",
     "Compliance"
    ],
-   "note": "start = first day of the story-points record (hub chart, from 2026-10-28), not a documented kickoff; the shell, Landing Page and the pre-OFA Advisor Dashboard were built and released earlier as functional mocks (2026-10-12). Build includes OFA-F-028 Go-live and OFA-F-029 coverage gate (PS Phase 5), and OFA-F-030 in eSignatureWebAPI (outside this repo)."
+   "note": "start = first day of the story-points record (hub chart, from 2026-10-28), not a documented kickoff; the shell, Landing Page and the pre-OFA Adviser Dashboard were built and released earlier as functional mocks (2026-10-12). Build includes OFA-F-028 Go-live and OFA-F-029 coverage gate (PS Phase 5), and OFA-F-030 in eSignatureWebAPI (outside this repo)."
   },
   {
    "name": "Test site built, deployed and checked",
@@ -100,7 +100,7 @@
    "buildDoneOn": "2026-11-26"
   },
   {
-   "name": "Advisor",
+   "name": "Adviser",
    "counted": [
     "advisor-dashboard"
    ],
@@ -343,7 +343,7 @@
     "rateLast10": 38.95,
     "rateWhole": 76.56
    },
-   "Advisor": {
+   "Adviser": {
     "optimistic": "2026-12-01",
     "likely": "2026-12-01",
     "pessimistic": "2026-12-01",
@@ -388,7 +388,7 @@
    "kind": "actual"
   },
   {
-   "name": "Functional mocks, update 4 deployed (Advisor Dashboard 0.14.0)",
+   "name": "Functional mocks, update 4 deployed (Adviser Dashboard 0.14.0)",
    "date": "2026-10-27",
    "kind": "actual"
   },
@@ -451,7 +451,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-11-30T11:20:56+11:00",
+ "updatedAt": "2026-11-30T11:22:26+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -595,12 +595,12 @@
   },
   {
    "at": "2026-11-15T01:08:09+11:00",
-   "change": "Advisor ADVISOR-DASHBOARD-F-104 Done (2 points): questionnaire prefills Q1 and Q2, names who submitted",
+   "change": "Adviser ADVISOR-DASHBOARD-F-104 Done (2 points): questionnaire prefills Q1 and Q2, names who submitted",
    "pointsDone": 2.0
   },
   {
    "at": "2026-11-15T01:12:34+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-054 (2 points): adopt the shell's shared styles",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-054 (2 points): adopt the shell's shared styles",
    "pointsRaised": 2.0
   },
   {
@@ -705,7 +705,7 @@
   },
   {
    "at": "2026-11-15T05:57:40+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-055 (2 points): small board gaps found in B-054's check",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-055 (2 points): small board gaps found in B-054's check",
    "pointsRaised": 2.0
   },
   {
@@ -745,12 +745,12 @@
   },
   {
    "at": "2026-11-15T06:27:17+11:00",
-   "change": "Advisor ADVISOR-DASHBOARD-B-054 Done (2 points): adopts the shell's shared styles",
+   "change": "Adviser ADVISOR-DASHBOARD-B-054 Done (2 points): adopts the shell's shared styles",
    "pointsDone": 2.0
   },
   {
    "at": "2026-11-15T06:29:03+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-056 (5 points): Initial OFAs Save, signers on the Signed tip, Signed and Declined rows open their signatories",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-056 (5 points): Initial OFAs Save, signers on the Signed tip, Signed and Declined rows open their signatories",
    "pointsRaised": 5.0
   },
   {
@@ -775,7 +775,7 @@
   },
   {
    "at": "2026-11-15T07:37:04+11:00",
-   "change": "Advisor finished B-053 (Disclaimer tip on the advice-date headings, 2 points), which also delivered F-099 (1 point)",
+   "change": "Adviser finished B-053 (Disclaimer tip on the advice-date headings, 2 points), which also delivered F-099 (1 point)",
    "pointsDone": 3.0
   },
   {
@@ -795,7 +795,7 @@
   },
   {
    "at": "2026-11-15T07:59:04+11:00",
-   "change": "Advisor raised B-057 (1 point): Initial OFAs' first column width matches the design",
+   "change": "Adviser raised B-057 (1 point): Initial OFAs' first column width matches the design",
    "pointsRaised": 1.0
   },
   {
@@ -805,7 +805,7 @@
   },
   {
    "at": "2026-11-15T08:31:15+11:00",
-   "change": "Advisor raised B-058 (2 points): the questionnaire's other dialogs match the design",
+   "change": "Adviser raised B-058 (2 points): the questionnaire's other dialogs match the design",
    "pointsRaised": 2.0
   },
   {
@@ -825,7 +825,7 @@
   },
   {
    "at": "2026-11-15T09:22:16+11:00",
-   "change": "Advisor finished B-055 (remaining design gaps and the shared page-size control, 3 points)",
+   "change": "Adviser finished B-055 (remaining design gaps and the shared page-size control, 3 points)",
    "pointsDone": 3.0
   },
   {
@@ -865,7 +865,7 @@
   },
   {
    "at": "2026-11-15T11:17:45+11:00",
-   "change": "Advisor raised B-059 (1 point): the S-Account search icon's size and spacing",
+   "change": "Adviser raised B-059 (1 point): the S-Account search icon's size and spacing",
    "pointsRaised": 1.0
   },
   {
@@ -885,7 +885,7 @@
   },
   {
    "at": "2026-11-15T12:00:59+11:00",
-   "change": "Advisor finished B-056 (Initial OFAs: save a form part done, signers on the Signed tip, signatories listed, 5 points)",
+   "change": "Adviser finished B-056 (Initial OFAs: save a form part done, signers on the Signed tip, signatories listed, 5 points)",
    "pointsDone": 5.0
   },
   {
@@ -920,7 +920,7 @@
   },
   {
    "at": "2026-11-15T13:18:38+11:00",
-   "change": "Advisor finished B-057 (Initial OFAs' first column matches the design, 1 point)",
+   "change": "Adviser finished B-057 (Initial OFAs' first column matches the design, 1 point)",
    "pointsDone": 1.0
   },
   {
@@ -960,7 +960,7 @@
   },
   {
    "at": "2026-11-15T15:48:38+11:00",
-   "change": "Advisor finished B-058 (the OFA questionnaire dialogs match the design, 2 points); raised B-060 and B-061 (1 point each)",
+   "change": "Adviser finished B-058 (the OFA questionnaire dialogs match the design, 2 points); raised B-060 and B-061 (1 point each)",
    "pointsDone": 2.0
   },
   {
@@ -1005,7 +1005,7 @@
   },
   {
    "at": "2026-11-15T17:05:55+11:00",
-   "change": "Advisor finished B-059 (the S-Account search icon matches the design, 1 point)",
+   "change": "Adviser finished B-059 (the S-Account search icon matches the design, 1 point)",
    "pointsDone": 1.0
   },
   {
@@ -1030,7 +1030,7 @@
   },
   {
    "at": "2026-11-15T18:16:40+11:00",
-   "change": "Advisor finished ADVISOR-DASHBOARD-B-060 (the OFA Notification Form dialog as the board, 1 point)",
+   "change": "Adviser finished ADVISOR-DASHBOARD-B-060 (the OFA Notification Form dialog as the board, 1 point)",
    "pointsDone": 1.0
   },
   {
@@ -1070,7 +1070,7 @@
   },
   {
    "at": "2026-11-15T19:14:18+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-062 (the questionnaire's Selection column, Submit all and column chooser as the board, 5 points)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-062 (the questionnaire's Selection column, Submit all and column chooser as the board, 5 points)",
    "pointsRaised": 5
   },
   {
@@ -1110,7 +1110,7 @@
   },
   {
    "at": "2026-11-15T19:55:35+11:00",
-   "change": "Advisor finished ADVISOR-DASHBOARD-B-061 (a typed Next Reference Date is kept, 1 point)",
+   "change": "Adviser finished ADVISOR-DASHBOARD-B-061 (a typed Next Reference Date is kept, 1 point)",
    "pointsDone": 1.0
   },
   {
@@ -1125,7 +1125,7 @@
   },
   {
    "at": "2026-11-15T20:25:31+11:00",
-   "change": "Shell raised SHELL-F-131 (the built app's layout check measures the Advisor and Compliance plugins too, 5 points)",
+   "change": "Shell raised SHELL-F-131 (the built app's layout check measures the Adviser and Compliance plugins too, 5 points)",
    "pointsRaised": 5
   },
   {
@@ -1155,7 +1155,7 @@
   },
   {
    "at": "2026-11-15T21:33:54+11:00",
-   "change": "Advisor finished ADVISOR-DASHBOARD-B-062 (the questionnaire table as the board: Selection heading, Submit all and Submit n, hidden columns, 5 points)",
+   "change": "Adviser finished ADVISOR-DASHBOARD-B-062 (the questionnaire table as the board: Selection heading, Submit all and Submit n, hidden columns, 5 points)",
    "pointsDone": 5.0
   },
   {
@@ -1175,7 +1175,7 @@
   },
   {
    "at": "2026-11-15T22:13:34+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-063 (an empty or failed OFA table card draws only its message, 2 points)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-063 (an empty or failed OFA table card draws only its message, 2 points)",
    "pointsRaised": 2.0
   },
   {
@@ -1185,7 +1185,7 @@
   },
   {
    "at": "2026-11-15T22:51:50+11:00",
-   "change": "Advisor finished ADVISOR-DASHBOARD-F-110 (toolkit tables take noRows; the Book places the applied-filter chips, 3 points)",
+   "change": "Adviser finished ADVISOR-DASHBOARD-F-110 (toolkit tables take noRows; the Book places the applied-filter chips, 3 points)",
    "pointsDone": 3.0
   },
   {
@@ -1225,7 +1225,7 @@
   },
   {
    "at": "2026-11-15T23:38:44+11:00",
-   "change": "Shell finished SHELL-B-084 (Advisor and Compliance test writes put the shared register back, 3 points)",
+   "change": "Shell finished SHELL-B-084 (Adviser and Compliance test writes put the shared register back, 3 points)",
    "pointsDone": 3.0
   },
   {
@@ -1235,7 +1235,7 @@
   },
   {
    "at": "2026-11-16T10:42:23+11:00",
-   "change": "Advisor finished ADVISOR-DASHBOARD-B-063 (an empty OFA table draws only its message, 2 points); raised B-064, B-065 (board gaps, 1 each) and B-066 to B-070 from the 16-11 manual test (6 points)",
+   "change": "Adviser finished ADVISOR-DASHBOARD-B-063 (an empty OFA table draws only its message, 2 points); raised B-064, B-065 (board gaps, 1 each) and B-066 to B-070 from the 16-11 manual test (6 points)",
    "pointsDone": 2.0,
    "pointsRaised": 8.0
   },
@@ -1290,7 +1290,7 @@
   },
   {
    "at": "2026-11-16T13:30:30+11:00",
-   "change": "Advisor: ADVISOR-DASHBOARD-B-066..B-069 done as one group; B-071, B-072, B-073 raised",
+   "change": "Adviser: ADVISOR-DASHBOARD-B-066..B-069 done as one group; B-071, B-072, B-073 raised",
    "pointsDone": 4.0,
    "pointsRaised": 3.0
   },
@@ -1307,7 +1307,7 @@
   },
   {
    "at": "2026-11-16T14:08:40+11:00",
-   "change": "Advisor: ADVISOR-DASHBOARD-B-071, B-072, B-073 done as one group; B-074 raised",
+   "change": "Adviser: ADVISOR-DASHBOARD-B-071, B-072, B-073 done as one group; B-074 raised",
    "pointsDone": 3.0,
    "pointsRaised": 1.0
   },
@@ -1323,7 +1323,7 @@
   },
   {
    "at": "2026-11-16T16:07:37+11:00",
-   "change": "Advisor: ADVISOR-DASHBOARD-F-059 split; F-112 (3) raised for the parts that need no arrangement, F-059 cut from 5 to 2",
+   "change": "Adviser: ADVISOR-DASHBOARD-F-059 split; F-112 (3) raised for the parts that need no arrangement, F-059 cut from 5 to 2",
    "pointsDone": 0.0
   },
   {
@@ -1348,23 +1348,23 @@
   },
   {
    "at": "2026-11-16T17:37:11+11:00",
-   "change": "Advisor: 8 bugs done (B-074, B-042, B-047, B-065, B-043, B-044, B-046, B-064); raised B-075, B-076",
+   "change": "Adviser: 8 bugs done (B-074, B-042, B-047, B-065, B-043, B-044, B-046, B-064); raised B-075, B-076",
    "pointsDone": 8.0,
    "pointsRaised": 2.0
   },
   {
    "at": "2026-11-16T17:37:14+11:00",
-   "change": "Advisor raised B-077 to B-081 (parity gaps on Initial OFAs and Arrangements)",
+   "change": "Adviser raised B-077 to B-081 (parity gaps on Initial OFAs and Arrangements)",
    "pointsRaised": 5.0
   },
   {
    "at": "2026-11-16T17:41:06+11:00",
-   "change": "Advisor withdrew B-081 (a design annotation, not product content)",
+   "change": "Adviser withdrew B-081 (a design annotation, not product content)",
    "pointsRaised": -1.0
   },
   {
    "at": "2026-11-16T17:52:09+11:00",
-   "change": "Advisor split F-112 (S-Account page): F-112 API reads 3 to 2, new F-113 page (3)",
+   "change": "Adviser split F-112 (S-Account page): F-112 API reads 3 to 2, new F-113 page (3)",
    "pointsRaised": 2.0
   },
   {
@@ -1374,7 +1374,7 @@
   },
   {
    "at": "2026-11-16T18:12:15+11:00",
-   "change": "Advisor raised B-082, B-083, B-084 (SHELL-F-135 follow-ups and board column sets)",
+   "change": "Adviser raised B-082, B-083, B-084 (SHELL-F-135 follow-ups and board column sets)",
    "pointsRaised": 3.0
   },
   {
@@ -1384,7 +1384,7 @@
   },
   {
    "at": "2026-11-16T20:52:24+11:00",
-   "change": "Advisor raised B-085 (Next Reference Date cell to the board)",
+   "change": "Adviser raised B-085 (Next Reference Date cell to the board)",
    "pointsRaised": 1.0
   },
   {
@@ -1394,7 +1394,7 @@
   },
   {
    "at": "2026-11-16T21:01:12+11:00",
-   "change": "Advisor raised B-086 (Declined row S-Account colour)",
+   "change": "Adviser raised B-086 (Declined row S-Account colour)",
    "pointsRaised": 1.0
   },
   {
@@ -1415,7 +1415,7 @@
   },
   {
    "at": "2026-11-16T22:31:42+11:00",
-   "change": "Advisor raised B-087 (card titles), B-088, B-089, B-090 (parity gaps); B-085 withdrawn",
+   "change": "Adviser raised B-087 (card titles), B-088, B-089, B-090 (parity gaps); B-085 withdrawn",
    "pointsRaised": 4.0
   },
   {
@@ -1430,7 +1430,7 @@
   },
   {
    "at": "2026-11-16T22:45:29+11:00",
-   "change": "Advisor raised F-114 (snackbars and loading bars to the shell standard)",
+   "change": "Adviser raised F-114 (snackbars and loading bars to the shell standard)",
    "pointsRaised": 2.0
   },
   {
@@ -1450,7 +1450,7 @@
   },
   {
    "at": "2026-11-16T23:23:16+11:00",
-   "change": "Advisor raised B-091 (questionnaire column menu follows the board)",
+   "change": "Adviser raised B-091 (questionnaire column menu follows the board)",
    "pointsRaised": 2.0
   },
   {
@@ -1465,7 +1465,7 @@
   },
   {
    "at": "2026-11-16T23:48:49+11:00",
-   "change": "Advisor raised B-092 (one ASF column with both figures, as the board)",
+   "change": "Adviser raised B-092 (one ASF column with both figures, as the board)",
    "pointsRaised": 2.0
   },
   {
@@ -1475,7 +1475,7 @@
   },
   {
    "at": "2026-11-17T01:29:26+11:00",
-   "change": "Advisor raised: B-093 (OFA tables sit low against the board)",
+   "change": "Adviser raised: B-093 (OFA tables sit low against the board)",
    "pointsRaised": 1.0
   },
   {
@@ -1485,7 +1485,7 @@
   },
   {
    "at": "2026-11-17T02:00:40+11:00",
-   "change": "Advisor resized: B-092 2 to 3 (adds the S-Account forecast ASF column)",
+   "change": "Adviser resized: B-092 2 to 3 (adds the S-Account forecast ASF column)",
    "pointsRaised": 1.0
   },
   {
@@ -1502,7 +1502,7 @@
   },
   {
    "at": "2026-11-17T02:23:13+11:00",
-   "change": "Advisor raised: B-094 (sidebar re-click closes the S-Account page)",
+   "change": "Adviser raised: B-094 (sidebar re-click closes the S-Account page)",
    "pointsRaised": 1.0
   },
   {
@@ -1512,7 +1512,7 @@
   },
   {
    "at": "2026-11-17T02:32:30+11:00",
-   "change": "Advisor raised: B-095 (staged empty and failed scenarios onto the shell's new steps)",
+   "change": "Adviser raised: B-095 (staged empty and failed scenarios onto the shell's new steps)",
    "pointsRaised": 1.0
   },
   {
@@ -1522,7 +1522,7 @@
   },
   {
    "at": "2026-11-17T02:51:24+11:00",
-   "change": "Advisor raised: F-115 (S-Account page shows the Initial OFA status)",
+   "change": "Adviser raised: F-115 (S-Account page shows the Initial OFA status)",
    "pointsRaised": 3.0
   },
   {
@@ -1603,7 +1603,7 @@
   },
   {
    "at": "2026-11-17T04:48:14+11:00",
-   "change": "Advisor done: group of 18 (F-112 S-Account API, F-113 S-Account page, B-090, B-091 and 14 one-point fixes; 23 points)",
+   "change": "Adviser done: group of 18 (F-112 S-Account API, F-113 S-Account page, B-090, B-091 and 14 one-point fixes; 23 points)",
    "pointsDone": 23.0
   },
   {
@@ -1668,7 +1668,7 @@
   },
   {
    "at": "2026-11-17T07:11:28+11:00",
-   "change": "Advisor raised B-096, F-116",
+   "change": "Adviser raised B-096, F-116",
    "pointsRaised": 2.0
   },
   {
@@ -1774,12 +1774,12 @@
   },
   {
    "at": "2026-11-17T11:40:55+11:00",
-   "change": "Advisor wave 2 done (F-114, F-115, B-092 to B-095)",
+   "change": "Adviser wave 2 done (F-114, F-115, B-092 to B-095)",
    "pointsDone": 11.0
   },
   {
    "at": "2026-11-17T11:40:55+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-097 (missing status chip) and B-098 (tip steals column-menu click)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-097 (missing status chip) and B-098 (tip steals column-menu click)",
    "pointsRaised": 2.0
   },
   {
@@ -1804,12 +1804,12 @@
   },
   {
    "at": "2026-11-17T12:27:39+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-099 (ASF filter fields lack the info icon)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-099 (ASF filter fields lack the info icon)",
    "pointsRaised": 1.0
   },
   {
    "at": "2026-11-17T12:33:38+11:00",
-   "change": "Advisor F-117 raised (F-050 part 7 split out)",
+   "change": "Adviser F-117 raised (F-050 part 7 split out)",
    "pointsRaised": 2.0
   },
   {
@@ -1819,7 +1819,7 @@
   },
   {
    "at": "2026-11-17T12:35:06+11:00",
-   "change": "Portfolio Services raised OFA-F-130 and OFA-F-131 (advisor surface follow-up and endings reads)",
+   "change": "Portfolio Services raised OFA-F-130 and OFA-F-131 (adviser surface follow-up and endings reads)",
    "pointsRaised": 5.0
   },
   {
@@ -1839,12 +1839,12 @@
   },
   {
    "at": "2026-11-17T13:42:02+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-100 (questionnaire read 25-30s+)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-100 (questionnaire read 25-30s+)",
    "pointsRaised": 2.0
   },
   {
    "at": "2026-11-17T13:48:34+11:00",
-   "change": "Advisor raised ADVISOR-DASHBOARD-B-101 (S-Account page Refused and Not found states, H11)",
+   "change": "Adviser raised ADVISOR-DASHBOARD-B-101 (S-Account page Refused and Not found states, H11)",
    "pointsRaised": 2.0
   },
   {
@@ -1890,18 +1890,18 @@
   },
   {
    "at": "2026-11-18T07:16:50+11:00",
-   "change": "Advisor F-119 group done (11 items)",
+   "change": "Adviser F-119 group done (11 items)",
    "pointsDone": 127.0,
    "pointsRaised": 128.0
   },
   {
    "at": "2026-11-18T07:17:06+11:00",
-   "change": "Advisor F-119 group done (11 items); recount after advisor's PMBook table fix (recount from the PMBooks)",
+   "change": "Adviser F-119 group done (11 items); recount after adviser's PMBook table fix (recount from the PMBooks)",
    "pointsDone": 0.0
   },
   {
    "at": "2026-11-18T07:17:23+11:00",
-   "change": "Velocity corrected: today's done is 24 points; the rest of advisor's jump is rows the counter could not read before (recount from the PMBooks)",
+   "change": "Velocity corrected: today's done is 24 points; the rest of adviser's jump is rows the counter could not read before (recount from the PMBooks)",
    "pointsDone": 0.0
   },
   {
@@ -1948,7 +1948,7 @@
   },
   {
    "at": "2026-11-18T15:49:00+11:00",
-   "change": "18-11 work before the 16:30 account switch: shell done (F-144 part 1, F-145, F-084, F-151, F-107, F-114, F-116, B-085, B-119, B-122, B-130, F-160), Portfolio Services done (OFA-B-152, OFA-B-149, OFA-F-084), Advisor done (B-107, F-125 to F-130, F-123, F-082), Compliance done (F-028, F-030 to F-036, F-040, B-079)",
+   "change": "18-11 work before the 16:30 account switch: shell done (F-144 part 1, F-145, F-084, F-151, F-107, F-114, F-116, B-085, B-119, B-122, B-130, F-160), Portfolio Services done (OFA-B-152, OFA-B-149, OFA-F-084), Adviser done (B-107, F-125 to F-130, F-123, F-082), Compliance done (F-028, F-030 to F-036, F-040, B-079)",
    "pointsDone": 42.0,
    "pointsRaised": 28.0
   },
@@ -1959,7 +1959,7 @@
   },
   {
    "at": "2026-11-18T17:04:28+11:00",
-   "change": "Advisor F-131, B-108, B-109 merged (3 points)",
+   "change": "Adviser F-131, B-108, B-109 merged (3 points)",
    "pointsDone": 2.0,
    "pointsRaised": 2.0
   },
@@ -2009,7 +2009,7 @@
   },
   {
    "at": "2026-11-19T02:23:29+11:00",
-   "change": "19-11: advisor F-124 and group 3 merged (F-074, F-076, F-077, F-116)",
+   "change": "19-11: adviser F-124 and group 3 merged (F-074, F-076, F-077, F-116)",
    "pointsDone": 13.0
   },
   {
@@ -2025,7 +2025,7 @@
   },
   {
    "at": "2026-11-19T03:16:39+11:00",
-   "change": "19-11: advisor group 4 merged (F-071, F-093, F-100, F-133, F-056, F-075, F-080 p1)",
+   "change": "19-11: adviser group 4 merged (F-071, F-093, F-100, F-133, F-056, F-075, F-080 p1)",
    "pointsDone": 21.0,
    "pointsRaised": 12.0
   },
@@ -2047,7 +2047,7 @@
   },
   {
    "at": "2026-11-19T06:45:00+11:00",
-   "change": "19-11: advisor group 5 merged (F-138, F-134, F-136, F-137)",
+   "change": "19-11: adviser group 5 merged (F-138, F-134, F-136, F-137)",
    "pointsDone": 8.0
   },
   {
@@ -2057,7 +2057,7 @@
   },
   {
    "at": "2026-11-19T07:18:34+11:00",
-   "change": "19-11: advisor group 6 merged (F-103, B-051, F-091, B-104)",
+   "change": "19-11: adviser group 6 merged (F-103, B-051, F-091, B-104)",
    "pointsDone": 3.0
   },
   {
@@ -2095,7 +2095,7 @@
   },
   {
    "at": "2026-11-20T09:59:47+11:00",
-   "change": "Advisor group 8 merged (F-147)",
+   "change": "Adviser group 8 merged (F-147)",
    "pointsDone": 4.0,
    "pointsRaised": 1.0
   },
@@ -2112,12 +2112,12 @@
   },
   {
    "at": "2026-11-20T10:17:48+11:00",
-   "change": "Where we stand: PS group 6, PS2 group 12 building; shell and advisor parked",
+   "change": "Where we stand: PS group 6, PS2 group 12 building; shell and adviser parked",
    "pointsDone": 0.0
   },
   {
    "at": "2026-11-20T10:40:20+11:00",
-   "change": "Advisor group 9 merged (F-148 part 1, B-111)",
+   "change": "Adviser group 9 merged (F-148 part 1, B-111)",
    "pointsDone": 1.0,
    "pointsRaised": 2.0
   },
@@ -2134,7 +2134,7 @@
   },
   {
    "at": "2026-11-20T11:08:55+11:00",
-   "change": "Advisor group 10 merged (F-148)",
+   "change": "Adviser group 10 merged (F-148)",
    "pointsDone": 2.0
   },
   {
@@ -2144,7 +2144,7 @@
   },
   {
    "at": "2026-11-20T11:25:15+11:00",
-   "change": "Advisor and Compliance unparked; shell running owed stack checks; DART test filing 502, fix in PS group 7",
+   "change": "Adviser and Compliance unparked; shell running owed stack checks; DART test filing 502, fix in PS group 7",
    "pointsDone": 0.0
   },
   {
@@ -2223,7 +2223,7 @@
   },
   {
    "at": "2026-11-20T14:42:35+11:00",
-   "change": "Advisor group 11 merged",
+   "change": "Adviser group 11 merged",
    "pointsDone": 7.0,
    "pointsRaised": 6.0
   },
@@ -2239,7 +2239,7 @@
   },
   {
    "at": "2026-11-20T14:54:09+11:00",
-   "change": "Parity routed: PS OFA-B-195..B-204 (17), Advisor B-116..B-122 (10)",
+   "change": "Parity routed: PS OFA-B-195..B-204 (17), Adviser B-116..B-122 (10)",
    "pointsRaised": 27.0
   },
   {
@@ -2254,7 +2254,7 @@
   },
   {
    "at": "2026-11-20T15:18:51+11:00",
-   "change": "PS2 group 16 merged: OFA-F-173, F-174 done (+10); OFA-B-205 raised (+3). Recount from main: parity items PS B-195..B-204 and Advisor B-116..B-122 count once their branches merge",
+   "change": "PS2 group 16 merged: OFA-F-173, F-174 done (+10); OFA-B-205 raised (+3). Recount from main: parity items PS B-195..B-204 and Adviser B-116..B-122 count once their branches merge",
    "pointsDone": 10.0,
    "pointsRaised": -27.0
   },
@@ -2272,7 +2272,7 @@
   },
   {
    "at": "2026-11-20T19:00:05+11:00",
-   "change": "Advisor: closure confirmation and client follow-up emails finished (F-146, F-142 part 2)",
+   "change": "Adviser: closure confirmation and client follow-up emails finished (F-146, F-142 part 2)",
    "pointsDone": 6.0,
    "pointsRaised": 10.0
   },
@@ -2290,7 +2290,7 @@
   },
   {
    "at": "2026-11-20T20:00:26+11:00",
-   "change": "Shell group 7 (badge default, table width cap, shared test step) and Advisor group 13 (Closures filter, export and columns, as-at line, product filter)",
+   "change": "Shell group 7 (badge default, table width cap, shared test step) and Adviser group 13 (Closures filter, export and columns, as-at line, product filter)",
    "pointsDone": 10.0,
    "pointsRaised": 10.0
   },
@@ -2302,7 +2302,7 @@
   },
   {
    "at": "2026-11-20T20:35:24+11:00",
-   "change": "Advisor group 14: shared status track on the Questionnaire and Renewal tracker, state test scenarios, two wording and form fixes",
+   "change": "Adviser group 14: shared status track on the Questionnaire and Renewal tracker, state test scenarios, two wording and form fixes",
    "pointsDone": 7.0,
    "pointsRaised": 2.0
   },
@@ -2336,7 +2336,7 @@
   },
   {
    "at": "2026-11-21T00:09:01+11:00",
-   "change": "Advisor group 15 merged",
+   "change": "Adviser group 15 merged",
    "pointsDone": 5.0,
    "pointsRaised": 2.0
   },
@@ -2365,7 +2365,7 @@
   },
   {
    "at": "2026-11-21T01:58:47+11:00",
-   "change": "Advisor group 16 merged",
+   "change": "Adviser group 16 merged",
    "pointsDone": 14.0,
    "pointsRaised": 4.0
   },
@@ -2405,7 +2405,7 @@
   },
   {
    "at": "2026-11-21T05:28:51+11:00",
-   "change": "Advisor group 17 merged",
+   "change": "Adviser group 17 merged",
    "pointsDone": 5.0,
    "pointsRaised": 1.0
   },
@@ -2434,7 +2434,7 @@
   },
   {
    "at": "2026-11-21T06:12:13+11:00",
-   "change": "Advisor group 18 merged: every filter works",
+   "change": "Adviser group 18 merged: every filter works",
    "pointsDone": 5.0
   },
   {
@@ -2466,7 +2466,7 @@
   },
   {
    "at": "2026-11-21T09:35:55+11:00",
-   "change": "Advisor group 19 merged: paper copy shown",
+   "change": "Adviser group 19 merged: paper copy shown",
    "pointsDone": 1.0,
    "pointsRaised": 1.0
   },
@@ -2478,7 +2478,7 @@
   },
   {
    "at": "2026-11-21T10:09:36+11:00",
-   "change": "Advisor group 20 merged (F-141 on the real read, F-158)",
+   "change": "Adviser group 20 merged (F-141 on the real read, F-158)",
    "pointsDone": 4.0
   },
   {
@@ -2560,7 +2560,7 @@
   },
   {
    "at": "2026-11-21T18:57:06+11:00",
-   "change": "Advisor group 21 merged: B-125 fixed; F-159, F-160 built on a mock",
+   "change": "Adviser group 21 merged: B-125 fixed; F-159, F-160 built on a mock",
    "pointsDone": 1.0,
    "pointsRaised": 7.0
   },
@@ -2572,7 +2572,7 @@
   },
   {
    "at": "2026-11-21T19:18:41+11:00",
-   "change": "Advisor group 22 merged: F-159, F-160 done",
+   "change": "Adviser group 22 merged: F-159, F-160 done",
    "pointsDone": 6.0
   },
   {
@@ -2639,7 +2639,7 @@
   },
   {
    "at": "2026-11-24T02:08:53+11:00",
-   "change": "Compliance group 42 merged (retired a withdrawn test scenario, no points); Advisor group 41 raised 12 points of new items on its branch, counted once it merges",
+   "change": "Compliance group 42 merged (retired a withdrawn test scenario, no points); Adviser group 41 raised 12 points of new items on its branch, counted once it merges",
    "pointsDone": 1.0,
    "pointsRaised": 1.0
   },
@@ -2681,7 +2681,7 @@
   },
   {
    "at": "2026-11-24T03:49:00+11:00",
-   "change": "Advisor group 41 merged to main (358015dc): ADVISOR-DASHBOARD-F-163 the State Manager's ended-arrangements bell lists the last 2 weeks, B-126 Closures S-Account links to the account, B-127 the Closures chip line becomes a tip, B-128 no false 'Missing Q1' on Submit, B-129 a forecast that cannot be saved is locked, B-130 the questionnaire's own share of the stutter fixed. 10 points.",
+   "change": "Adviser group 41 merged to main (358015dc): ADVISOR-DASHBOARD-F-163 the State Manager's ended-arrangements bell lists the last 2 weeks, B-126 Closures S-Account links to the account, B-127 the Closures chip line becomes a tip, B-128 no false 'Missing Q1' on Submit, B-129 a forecast that cannot be saved is locked, B-130 the questionnaire's own share of the stutter fixed. 10 points.",
    "pointsDone": 10.0,
    "pointsRaised": 14.0
   },
@@ -2698,7 +2698,7 @@
   },
   {
    "at": "2026-11-24T04:41:00+11:00",
-   "change": "Advisor group 46 merged to main (99ef8570): ADVISOR-DASHBOARD-B-133 the questionnaire Notes name the author, not the login; B-134 four older board-check failures fixed or traced to board gaps (row B96). 3 points.",
+   "change": "Adviser group 46 merged to main (99ef8570): ADVISOR-DASHBOARD-B-133 the questionnaire Notes name the author, not the login; B-134 four older board-check failures fixed or traced to board gaps (row B96). 3 points.",
    "pointsDone": 3.0,
    "pointsRaised": 2.0
   },
@@ -2737,7 +2737,7 @@
   },
   {
    "at": "2026-11-24T09:49:17+11:00",
-   "change": "Advisor group 47 merged to main (3ec1ac7b): ADVISOR-DASHBOARD-F-165 the test site keeps its data in the Misc database. 3 points. Compliance group 50 merged to main (c601ac3d): COMPLIANCE-DASHBOARD-F-054 the test site keeps its data in the Misc database (engineering work, 1 point, outside the product figures).",
+   "change": "Adviser group 47 merged to main (3ec1ac7b): ADVISOR-DASHBOARD-F-165 the test site keeps its data in the Misc database. 3 points. Compliance group 50 merged to main (c601ac3d): COMPLIANCE-DASHBOARD-F-054 the test site keeps its data in the Misc database (engineering work, 1 point, outside the product figures).",
    "pointsDone": 3.0,
    "pointsRaised": 3.0
   },
@@ -2783,13 +2783,13 @@
   },
   {
    "at": "2026-11-24T11:06:44+11:00",
-   "change": "Advisor group 48 merged to main (9663eea1): ADVISOR-DASHBOARD-B-126, B-127, B-134 and B-136 to B-141, the designer's round B92-B100. Closures: Confirm to the client only once terminated, the follow-up resend dialog's sentence, the S-Account link, the status line as the chip's tip, the Show all events switch's name, and the wording order. The scope line for several codes; the Renewal tracker filter Reset; a smaller Arrangements empty card; the resend dialogs now show the client's name beside the S-Account. 8 points. ADVISOR-DASHBOARD-B-142 raised and held as group 49 (pick another address for a bounced signing email); design row B101 raised. Checks: Jest 2275 passed; board business tests 272 passed, 0 failed, 54 skipped. Built-app checks owed in the next stack window. Next for Advisor: group 49 (B-142).",
+   "change": "Adviser group 48 merged to main (9663eea1): ADVISOR-DASHBOARD-B-126, B-127, B-134 and B-136 to B-141, the designer's round B92-B100. Closures: Confirm to the client only once terminated, the follow-up resend dialog's sentence, the S-Account link, the status line as the chip's tip, the Show all events switch's name, and the wording order. The scope line for several codes; the Renewal tracker filter Reset; a smaller Arrangements empty card; the resend dialogs now show the client's name beside the S-Account. 8 points. ADVISOR-DASHBOARD-B-142 raised and held as group 49 (pick another address for a bounced signing email); design row B101 raised. Checks: Jest 2275 passed; board business tests 272 passed, 0 failed, 54 skipped. Built-app checks owed in the next stack window. Next for Adviser: group 49 (B-142).",
    "pointsDone": 8.0,
    "pointsRaised": 10.0
   },
   {
    "at": "2026-11-24T12:58:26+11:00",
-   "change": "Advisor B-143 merged to main (c37bb43f): ADVISOR-DASHBOARD-B-143, the test site's sign-in group is now named \"Shaw Portal UAT Testers\", with the space the directory group carries, in the Advisor settings and their checks. 1 point. The PMBook also records the ruling that an Adviser may re-send a bounced signing request (B-142). Checks: test-site settings checks 13 passed.",
+   "change": "Adviser B-143 merged to main (c37bb43f): ADVISOR-DASHBOARD-B-143, the test site's sign-in group is now named \"Shaw Portal UAT Testers\", with the space the directory group carries, in the Adviser settings and their checks. 1 point. The PMBook also records the ruling that an Adviser may re-send a bounced signing request (B-142). Checks: test-site settings checks 13 passed.",
    "pointsDone": 1.0,
    "pointsRaised": 1.0
   },
@@ -2825,7 +2825,7 @@
   },
   {
    "at": "2026-11-24T15:30:13+11:00",
-   "change": "Advisor ADVISOR-DASHBOARD-B-144 merged: the questionnaire store test checks the shape of the data, not one row",
+   "change": "Adviser ADVISOR-DASHBOARD-B-144 merged: the questionnaire store test checks the shape of the data, not one row",
    "pointsDone": 0.0
   },
   {
@@ -2847,7 +2847,7 @@
   },
   {
    "at": "2026-11-24T15:30:13+11:00",
-   "change": "Advisor group 49 merged (ADVISOR-DASHBOARD-B-142): pick another address for a bounced signing email",
+   "change": "Adviser group 49 merged (ADVISOR-DASHBOARD-B-142): pick another address for a bounced signing email",
    "pointsDone": 3.0,
    "pointsRaised": 1.0
   },
@@ -2917,7 +2917,7 @@
   },
   {
    "at": "2026-11-24T16:46:14+11:00",
-   "change": "Test site deploy 1 is complete: all nine parts are up and the test data is loaded. Acceptance testing starts on 2026-11-25; the remaining build work and any bugs found in testing are now worked alongside it. On main: Advisor group 50 (ADVISOR-DASHBOARD-B-145), Shell SHELL-B-195 (business-test finder fixes), SHELL-B-193 (the first sign-in check retries once) and the Profile page's Release card design (SHELL-F-184), and Portfolio Services OFA-B-242 (expired renewal for fee turned off); OFA-B-244 raised",
+   "change": "Test site deploy 1 is complete: all nine parts are up and the test data is loaded. Acceptance testing starts on 2026-11-25; the remaining build work and any bugs found in testing are now worked alongside it. On main: Adviser group 50 (ADVISOR-DASHBOARD-B-145), Shell SHELL-B-195 (business-test finder fixes), SHELL-B-193 (the first sign-in check retries once) and the Profile page's Release card design (SHELL-F-184), and Portfolio Services OFA-B-242 (expired renewal for fee turned off); OFA-B-244 raised",
    "pointsDone": 5.0,
    "pointsRaised": 5.0
   },
@@ -2935,7 +2935,7 @@
   },
   {
    "at": "2026-11-24T21:58:18+11:00",
-   "change": "Advisor group 52 merged (B-147, B-148, B-132); Shell groups 54-56 on main (F-185, B-196, B-197, B-198, F-159)",
+   "change": "Adviser group 52 merged (B-147, B-148, B-132); Shell groups 54-56 on main (F-185, B-196, B-197, B-198, F-159)",
    "pointsDone": 10.0,
    "pointsRaised": 2.0
   },
@@ -2988,7 +2988,7 @@
   },
   {
    "at": "2026-11-25T16:44:49+11:00",
-   "change": "Designer prompt sent: every waiting design row (Portfolio Services, Advisor, Compliance, Shell) is with the designer",
+   "change": "Designer prompt sent: every waiting design row (Portfolio Services, Adviser, Compliance, Shell) is with the designer",
    "pointsDone": 0.0
   },
   {
@@ -2999,7 +2999,7 @@
   },
   {
    "at": "2026-11-25T17:20:10+11:00",
-   "change": "Advisor: warehouse switch done (F-166 to F-169, 14 points): its warehouse and PowerBI reads go through the OFA database",
+   "change": "Adviser: warehouse switch done (F-166 to F-169, 14 points): its warehouse and PowerBI reads go through the OFA database",
    "pointsDone": 14.0,
    "pointsRaised": 1.0
   },
@@ -3050,7 +3050,7 @@
   },
   {
    "at": "2026-11-26T02:41:31+11:00",
-   "change": "Advisor Dashboard: A2 merged (parity backlog and nine designer rows; board parity 6/6)",
+   "change": "Adviser Dashboard: A2 merged (parity backlog and nine designer rows; board parity 6/6)",
    "pointsDone": 0.0
   },
   {
@@ -3149,7 +3149,7 @@
   },
   {
    "at": "2026-11-30T09:46:06+11:00",
-   "change": "advisor F-179 merged (UAT national seat testers)",
+   "change": "adviser F-179 merged (UAT national seat testers)",
    "pointsDone": 1.0,
    "pointsRaised": 4.0
   },
@@ -3178,7 +3178,7 @@
   },
   {
    "at": "2026-11-30T10:33:52+11:00",
-   "change": "advisor F-178 merged (Act As reads the shell switch)",
+   "change": "adviser F-178 merged (Act As reads the shell switch)",
    "pointsDone": 0.0
   },
   {
@@ -3198,12 +3198,17 @@
   },
   {
    "at": "2026-11-30T11:12:21+11:00",
-   "change": "Queue refreshed (advisor group 3)",
+   "change": "Queue refreshed (adviser group 3)",
    "pointsDone": 0.0
   },
   {
    "at": "2026-11-30T11:20:56+11:00",
    "change": "Maintenance and Fixes replaces User Acceptance Testing; the build components' open points count there",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-11-30T11:22:26+11:00",
+   "change": "The status page says Adviser (SHELL-F-072)",
    "pointsDone": 0.0
   }
  ],
@@ -3234,8 +3239,8 @@
    "status": "Open, 11 items"
   },
   {
-   "id": "Advisor",
-   "item": "Advisor: bug fixes, discoveries and changes raised after the build",
+   "id": "Adviser",
+   "item": "Adviser: bug fixes, discoveries and changes raised after the build",
    "size": 12,
    "phase": "Fixes and changes",
    "owner": "Development team",
