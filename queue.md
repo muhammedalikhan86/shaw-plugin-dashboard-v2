@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-11-30 11:00
+Updated: 2026-11-30 11:11
 
 ## Hub
 
@@ -54,12 +54,15 @@ Updated: 2026-11-30 11:00
 | | X | OFA-B-345 | The next reference date on the record (scenario part merged) | Functional | 1 | Waits on its design row |
 | | X | OFA-F-032 | Attachment mover | Functional | - | Blocked: SharePoint live check, after go-live |
 
-## Advisor (pointer: B-162)
+## Advisor (pointer: group 3, building)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 3 | ADVISOR-DASHBOARD-B-162 | UAT reads turned on (EstateReads:Mode Procedures); Book and Portfolio show the seeded figures for test people; book scenarios rewritten to seeded data | Bug | 3 | Urgent: runs as soon as PS group 88 is on main |
-| | 4 | ADVISOR-DASHBOARD-B-163 | Flaky AttachmentOptionsValidatorTests case | Bug | ?? | After B-162 |
+| >> | 3 | ADVISOR-DASHBOARD-B-162 | UAT reads turned on (EstateReads:Mode Procedures); Book and Portfolio show the seeded figures for test people | Bug | 3 | Passed review |
+| >> | 3 | ADVISOR-DASHBOARD-B-164 | 41 advisor tests red on main after the stricter test warehouse (test code only) | Bug | 2 | Building |
+| >> | 3 | ADVISOR-DASHBOARD-B-165 | DA Portfolio screen: two dropdowns stacked, should sit side by side | Bug | 1 | From Muhammed 2026-11-30 |
+| >> | 3 | ADVISOR-DASHBOARD-B-166 | Every Act As test account and the three UAT testers see Portfolio and Book data, locally and on UAT | Bug | 3 | From Muhammed 2026-11-30; local make up reads the test data |
+| >> | 3 | ADVISOR-DASHBOARD-B-163 | Flaky AttachmentOptionsValidatorTests case | Bug | ?? | Same group |
 | | X | PM-114..PM-126, PM-115 | Flaky business tests | Functional | ?? | Could: revisit only if they recur |
 
 ## Compliance (pointer: stand by)
