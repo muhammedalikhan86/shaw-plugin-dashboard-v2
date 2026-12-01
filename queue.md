@@ -42,14 +42,14 @@ Updated: 2026-12-02 08:40
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
-## Shell (pointer: standby)
+## Shell (pointer: closed by Muhammed 02-12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: standby)
+## Portfolio Services (pointer: closed by Muhammed 02-12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Updated: 2026-12-02 08:40
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: standby)
+## Advisor (pointer: closed by Muhammed 02-12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
