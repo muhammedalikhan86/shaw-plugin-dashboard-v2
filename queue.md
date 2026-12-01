@@ -3,13 +3,13 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 17:10
+Updated: 2026-12-01 18:30
 
 ## Hub
 
 0. UAT 10 released 01-12 15:40 (portfolio-services, compliance-dashboard); test-site mail confirmed working. The load test runs on UAT 10 only when Muhammed says go; before it, the approval hold goes off after the reset and load (back on after), and the hub runs the cleanup.
 0b. Designer round 01-12: B129-B147 done by the designer, being synced. B148-B151 wait for the next round.
-1. Workers: shell on group 2 (SHELL-B-250, B-249, REL-026 gist with Muhammed, feature-switches expander fix), then the pilot tool; ps on OFA-B-401, then the PS docs mail correction; OFA-F-281 with Muhammed for review and TFS check-in (error handling built; the Get route a 501 stub until Agility names its read method); ps2 on the PS sweep fixes and OFA-B-417; advisor Adviser fixes being merged, then the Compliance sweep fixes. Waiting on Muhammed: the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: shell on the pilot tool, SHELL-F-213..F-216 (REL-026 on main 64743f145) (group 2 on main 328ba5876); ps on the Agility relay contract-impact read (Muhammed 01-12) and the B-401 .NET full run (merged 13b4c70fd); OFA-F-281 blocked until Agility names its document read method (Muhammed approves only with a working Get); ps2 on the PS sweep fixes and OFA-B-417; advisor on the Compliance sweep fixes plus ADVISOR-DASHBOARD-B-184 (unheld by B-401, 13b4c70fd). Waiting on Muhammed: the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -41,24 +41,22 @@ Updated: 2026-12-01 17:10
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
-## Shell (pointer: group 2, SHELL-B-250, B-249, REL-026 (gist with Muhammed), feature-switches expander fix; then the pilot tool)
+## Shell (pointer: the pilot tool; group 2 on main 328ba5876)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 2 | SHELL-B-250, B-249 | Landing breadcrumb and greeting when the plugin list is unavailable (regression from B-241); rail's active Home row weight and tint | Cosmetic | 1 | Next group, with REL-026; after the load test |
-| | 2 | (raise SHELL-B) | Feature switches page: a parent switch's arrow shows open on load but its rows are closed, so it takes two clicks; arrow and rows agree on load, with a regression spec | Cosmetic | 1 | Folded into group 2 (Muhammed 01-12) |
-| | 2 | REL-026 | Product brief follow-up: renewal-cycle diagram title, three open points, DART filing wording | Functional | 0 | After the sweep group |
-| | 3 | (raise) | Pilot tool, reusable: named pilots, each with its plugins, its member list and its own switch shell.pilot.<name>; on, only members with the right role reach those plugins (screens and APIs); developers always in; members managed on a developer-only admin page with history; not-in-pilot page; Act As follows the acted-as person. Production default on, UAT off and untouched. A cross-cutting contract, so each plugin gets a wiring item | Functional | ~8 | After the load test, after group 2 (Muhammed 01-12) |
+| >> | 3 | SHELL-F-213..F-216 | Pilot tool, reusable: named pilots, each with its plugins, its member list and its own switch shell.pilot.<name>; on, only members with the right role reach those plugins (screens and APIs); developers always in; members managed on a developer-only admin page with history; not-in-pilot page; Act As follows the acted-as person. Production default on, UAT off and untouched. A cross-cutting contract, so each plugin gets a wiring item | Functional | ~8 | Contract on main 8f8855870 (architecture v190); building with design rows B160, B161 and the Plugin0 wiring row |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: OFA-B-401, then the PS docs mail correction; OFA-F-281 with Muhammed)
+## Portfolio Services (pointer: Agility relay contract-impact read, then the B-401 .NET full run; then held items only)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-F-283 | API honours pilots (AddShellPilotGate) | Functional | 1 | After SHELL-F-216 is merged |
 | | X | OFA-F-277 | "In Complii" mark on the record's Documents, with Open: the screen | Functional | 3 | API Done; screen after design rows O64, O65 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
-| | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Built, with Muhammed for review and check-in (parts 1 and 2 built in the WebApis relay, Reviewer PASS; Get route a 501 stub until Agility's read method exists) |
+| | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Blocked: Muhammed approves only once the Get route works; waits on Agility naming its read method (error handling built, Reviewer PASS) |
 
 ## Portfolio Services 2 (pointer: load-test approval-hold pre-flight and runbook, then the 7 PS sweep fixes)
 
@@ -67,12 +65,12 @@ Updated: 2026-12-01 17:10
 | >> | 1 | OFA-B-417 | Complii documents test data on UAT: the file list table plus 1-2 fake accounts pointing at real Complii files | Functional | 2 | In the sweep group; S-Accounts come with ready-to-merge |
 | | 1 | REL-012 | PS end sweep: list first (moved from ps) | Cosmetic | - | Standby; fixes once Muhammed sees the list |
 
-## Advisor (pointer: Adviser sweep fixes' tests and ready-to-merge, then Compliance sweep fixes)
+## Advisor (pointer: Compliance sweep fixes; Adviser fixes merged f19e01c73)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (sweep S group) | Adviser sweep fixes: tile height, control wrap, top-aligned cells, layout check, controls offset, B125 scenarios, State Manager Adviser · state column | Cosmetic | 6 | |
-| | 2 | (sweep S group) | Compliance sweep fixes: SMA name, Wording widths and date wrap, dialog spacing, tab weight, Period colour | Cosmetic | 7 | |
+| | X | ADVISOR-DASHBOARD-F-181, COMPLIANCE-DASHBOARD-F-058 | Adviser Dashboard and Compliance Dashboard APIs honour pilots | Functional | 2 | After SHELL-F-216 is merged |
+| >> | 2 | (sweep S group) | Compliance sweep fixes: SMA name, Wording widths and date wrap, dialog spacing, tab weight, Period colour | Cosmetic | 7 | |
 | | X | (sweep D) | Five board fixes for the designer prompt | Cosmetic | - | Designer prompt |
 | | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
 
