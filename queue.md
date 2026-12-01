@@ -3,17 +3,12 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 11:45
+Updated: 2026-12-02 12:30
 
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
 2. When you say the designer is done: sync the round and check the rows below.
-3. PS docs: correct any "held at Mimecast" line (test-site mail works; the Outbox hold explains the wait).
-
-### Waiting on Muhammed
-
-1. Live check on UAT: OFA-F-032 (moving attachments to another store), unless you drop it.
 
 ### Waiting on others
 
@@ -48,6 +43,7 @@ Updated: 2026-12-02 11:45
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
+| | X | REL-034 | Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
 ## Shell (pointer: idle)
 
