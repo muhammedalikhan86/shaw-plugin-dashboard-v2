@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:27
+Updated: 2026-12-02 09:31
 
 ## Hub
 
@@ -76,6 +76,8 @@ Group 1, "Complii into DART": before the code freeze (2026-12-11); ready, starts
 | ready | 1 | (design row) | Board: a note per changed answer when entering answers; the whole-record note in History | Design | - | Only if the board draws one note; ps2 checks first |
 | ready | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Packet written 30-11; starts on Muhammed's go |
 
-## Compliance
+## Compliance (pointer: closed)
 
-Nothing queued.
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| ready | 1 | REL-032 | UAT Runbook: one document per user (Compliance Officer, Adviser, OFA Team), every flow the tool offers, end to end | Functional | 8 | Starts on Muhammed's go |

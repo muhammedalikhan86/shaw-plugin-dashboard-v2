@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 512.0,
-   "pointsRemaining": 56.0,
-   "pointsTotal": 568.0,
-   "itemsRemaining": 17,
+   "pointsRemaining": 64.0,
+   "pointsTotal": 576.0,
+   "itemsRemaining": 18,
    "itemsRemainingUnsized": [
     "REL-024"
    ],
@@ -366,7 +366,7 @@
     "rateWhole": 21.85
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-04",
+    "optimistic": "2026-12-07",
     "likely": "2026-12-07",
     "pessimistic": "2026-12-07",
     "rateLast10": 21.5,
@@ -374,14 +374,14 @@
    }
   },
   "overall": {
-   "optimistic": "2026-12-04",
+   "optimistic": "2026-12-07",
    "likely": "2026-12-07",
    "pessimistic": "2026-12-07",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 200.53,
-   "pointsRemaining": 56.0,
-   "itemsRemaining": 17
+   "pointsRemaining": 64.0,
+   "itemsRemaining": 18
   }
  },
  "milestones": [
@@ -464,7 +464,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:27:28+11:00",
+ "updatedAt": "2026-12-02T09:31:26+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3604,6 +3604,16 @@
    "at": "2026-12-02T09:27:28+11:00",
    "change": "ADVISOR-DASHBOARD-F-180 taken in",
    "pointsRaised": 3.0
+  },
+  {
+   "at": "2026-12-02T09:31:13+11:00",
+   "change": "REL-032 UAT Runbook scheduled",
+   "pointsRaised": 8.0
+  },
+  {
+   "at": "2026-12-02T09:31:26+11:00",
+   "change": "REL-032 UAT Runbook scheduled",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -3716,6 +3726,14 @@
    "id": "REL-031",
    "item": "Adviser spelling in the product brief and the state of play",
    "size": 1,
+   "phase": "Housekeeping",
+   "owner": "Development team",
+   "status": "Open"
+  },
+  {
+   "id": "REL-032",
+   "item": "UAT Runbook: test flows for the Compliance Officer, the Adviser and the OFA Team",
+   "size": 8,
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Open"
