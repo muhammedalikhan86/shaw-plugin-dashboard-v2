@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:23
+Updated: 2026-12-02 09:24
 
 ## Hub
 
@@ -38,13 +38,13 @@ Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 pr
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last |
-| | X | REL-025 | Adviser spelling in the product brief and state of play | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
 ## Shell (pointer: closed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | REL-031 | Adviser spelling in the product brief and state of play | Cosmetic | 1 | Scheduled; starts on Muhammed's go |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | After go-live |
 | | X | PM-059 | Rate limiting | Functional | - | Kept, not now |
 

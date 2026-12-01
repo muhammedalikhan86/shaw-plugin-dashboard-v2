@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 512.0,
-   "pointsRemaining": 52.0,
-   "pointsTotal": 564.0,
-   "itemsRemaining": 15,
+   "pointsRemaining": 53.0,
+   "pointsTotal": 565.0,
+   "itemsRemaining": 16,
    "itemsRemainingUnsized": [
     "REL-024",
     "ADVISOR-DASHBOARD-F-180"
@@ -381,8 +381,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 200.53,
-   "pointsRemaining": 52.0,
-   "itemsRemaining": 15
+   "pointsRemaining": 53.0,
+   "itemsRemaining": 16
   }
  },
  "milestones": [
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:23:31+11:00",
+ "updatedAt": "2026-12-02T09:24:27+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3585,6 +3585,11 @@
    "at": "2026-12-02T09:23:31+11:00",
    "change": "REL-030 raised",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T09:24:27+11:00",
+   "change": "REL-031 scheduled for shell",
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
@@ -3689,6 +3694,14 @@
    "id": "REL-012",
    "item": "Final tidy-up and checks before go-live",
    "size": 3,
+   "phase": "Housekeeping",
+   "owner": "Development team",
+   "status": "Open"
+  },
+  {
+   "id": "REL-031",
+   "item": "Adviser spelling in the product brief and the state of play",
+   "size": 1,
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Open"
