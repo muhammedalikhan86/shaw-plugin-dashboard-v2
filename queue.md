@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 13:00
+Updated: 2026-12-02 13:15
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-02 13:00
 
 ### Waiting on others
 
-1. Luke: joint-account signing (OFA-F-023) and the product correction (OFA-F-141).
+1. Luke: joint-account signing (OFA-F-023); the product correction (OFA-F-141); one greeting for both parties of a joint account on the renewal notice (design row T44).
 2. Agility: create the DART type `OFAREN`; answer on the empty Data from DART's Get document (OFA-F-281).
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
@@ -21,7 +21,7 @@ Updated: 2026-12-02 13:00
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
 | Adviser | B127 | Fold the Advisor-Portfolio page into ofa-advisor-dashboard (a round of its own) | Board clean-up | Back; shell checking |
-| Adviser | T44 | One greeting for both parties of a joint account? | - | Waiting on Luke |
+| Adviser | T44 | Renewal notice: one greeting for both parties of a joint account ("Mr and Mrs Adams")? | - | Waiting on Luke |
 | Portfolio Services | O64 | Documents list shows Complii files not yet in DART, with a status chip | OFA-F-277 (PS group 1) | Back; shell checking |
 | Portfolio Services | O65 | Opening a Complii file files it into DART (three outcomes) | OFA-F-277 (PS group 1) | Back; shell checking |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Back; shell checking |
@@ -66,12 +66,9 @@ Updated: 2026-12-02 13:00
 
 Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
-## Advisor (pointer: closed)
+## Advisor (pointer: idle)
 
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-180 | Process manual for the network release: a draft, gaps marked where the production release is not done | Functional | 3 | Building |
-| >> | 1 | (new ID) | Renewal tracker menu count (left out of F-061) | Functional | 2 | Building |
+Nothing queued.
 
 ## Portfolio Services 2 (pointer: closed)
 
