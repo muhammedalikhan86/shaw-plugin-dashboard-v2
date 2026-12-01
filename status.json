@@ -460,7 +460,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T00:08:57+11:00",
+ "updatedAt": "2026-12-02T00:38:43+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3529,6 +3529,11 @@
   {
    "at": "2026-12-02T00:08:57+11:00",
    "change": "Status pass: queue synced (advisor on the 6 PortfolioServices .NET reds from the B155 seed; shell and ps on standby)",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T00:38:43+11:00",
+   "change": "Queue synced: main green at cb427dd06 and ready for the UAT release 02-12; all workers on standby",
    "pointsDone": 0.0
   }
  ],
