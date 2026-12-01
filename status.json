@@ -338,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 310.55
+    "rateWhole": 317.67
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 860.65
+    "rateWhole": 880.96
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 326.08
+    "rateWhole": 334.31
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 63.97
+    "rateWhole": 65.05
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1342.5
+    "rateWhole": -1379.23
    }
   },
   "overall": {
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T16:13:15+11:00",
+ "updatedAt": "2026-12-01T16:14:39+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3449,6 +3449,11 @@
    "change": "Status pass: counts from the PMBooks; UAT load test on hold until Muhammed's go",
    "pointsDone": 9.0,
    "pointsRaised": 12.0
+  },
+  {
+   "at": "2026-12-01T16:14:39+11:00",
+   "change": "UAT 10 released; load-test email line corrected",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -3676,7 +3681,7 @@
      "heading": "Real and fake",
      "items": [
       "Real: the app server, the database server, and the document maker.",
-      "Emails are real for the first 1,000 notices, all going to the testers' mailbox. Mimecast's limit is about 3,000, so the rest are held back and counted.",
+      "Emails are real for the first 1,000 notices, all going to the testers' mailbox; the rest are held back and counted. The OFA Team's approval hold is switched off for the run and back on after.",
       "Fake: Annature (nothing is sent for signing). DART filing is switched off."
      ]
     },
