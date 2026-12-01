@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 11:05
+Updated: 2026-12-02 11:45
 
 ## Hub
 
@@ -14,7 +14,6 @@ Updated: 2026-12-02 11:05
 ### Waiting on Muhammed
 
 1. Live check on UAT: OFA-F-032 (moving attachments to another store), unless you drop it.
-2. DART checks for OFA-F-209 (doing now): see `OFA-RN-20261130213016` on `S110438` in DART, check its warehouse row, have DART admin delete it.
 
 ### Waiting on others
 
@@ -59,7 +58,6 @@ Nothing queued.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | O64, O65 | Designer draws the Documents list with Complii files, and opening one | Design | - | With the designer (sent 02-12) |
-| >> | 1 | OFA-F-209 | Live DART filing (part 2) | Functional | 3 | Muhammed's DART checks (runbook steps 6-8) |
 | >> | 1 | REL-013 | Production settings: Adviser link, OFA inbox, DART relay, OFAREN, Complii address | Functional | 1 | Building |
 | >> | 1 | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data) |
 | >> | 1 | OFA-F-277 | Complii files on the record's Documents: the screen | Functional | 3 | After O64, O65 |
@@ -83,8 +81,6 @@ Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Packet written 30-11 |
 
-## Compliance (pointer: REL-033)
+## Compliance (pointer: idle)
 
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| >> | 1 | REL-033 | Release runbook brought up to date: every switch, adding a pilot member, stale lines removed | Functional | 2 | Building |
+Nothing queued.
