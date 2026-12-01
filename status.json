@@ -460,7 +460,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:15:31+11:00",
+ "updatedAt": "2026-12-02T09:21:25+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3559,6 +3559,11 @@
   {
    "at": "2026-12-02T09:15:31+11:00",
    "change": "Queue: ready rows drawn grey",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T09:21:25+11:00",
+   "change": "Milestone: Luke's acceptance testing closes 04-12; queue without dates",
    "pointsDone": 0.0
   }
  ],

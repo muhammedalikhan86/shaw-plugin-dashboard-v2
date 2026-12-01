@@ -3,14 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:15
+Updated: 2026-12-02 09:21
 
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
 2. Next designer round: the rows in **Designer rows** below.
-3. With a stack up: load the wording starters (`docs/stash/OFA Workflow/references/Wording/Starters/`) into Muhammed's local database.
-4. PS docs: correct any "held at Mimecast" line (test-site mail works; the Outbox hold explains the wait).
+3. PS docs: correct any "held at Mimecast" line (test-site mail works; the Outbox hold explains the wait).
 
 Waiting on Muhammed: Luke's login (pilot at the Production release); 5 PS live values (REL-013); the Initial vs renewal check; live checks of OFA-F-032, OFA-F-120, OFA-F-141; DART retest (OFA-F-209 part 2).
 Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 product correction (OFA-F-141); Agility and Lachlan for the Complii into DART group (below).
