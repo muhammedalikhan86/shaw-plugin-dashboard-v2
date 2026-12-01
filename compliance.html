@@ -76,6 +76,7 @@
         <button mat-menu-item role="menuitem" onClick="{{ goPrefs }}"><mat-icon>manage_accounts</mat-icon>Profile &amp; Preferences</button>
         <sc-if value="{{ isDev }}" hint-placeholder-val="{{ true }}">
           <button mat-menu-item role="menuitem" onClick="{{ goSwitches }}"><mat-icon>toggle_on</mat-icon>Feature switches</button>
+          <button mat-menu-item role="menuitem" onClick="{{ goPilots }}"><mat-icon>science</mat-icon>Pilots</button><!-- B161 (SHELL-F-214): developers only -->
         </sc-if>
       </mat-menu>
     </sc-if>
@@ -446,7 +447,7 @@ const WHIST = { rn: { v: "v4" /* W46: every wording starts at its v1 starter; th
 ["ann", "conf", "amr", "aeod", "awf"].forEach(id => { WHIST[id] = { v: "v1", ap: "Dervla Keane · 20-08-2026", ld: "Dervla Keane · 21-08-2026", hist: [D1] }; });
 /* O57: each email wording's own subject, naming that email */
 const SUBJS = { conf: "Renewal confirmation", crf: "Renewal follow-up", ccc: "Client closure confirmation", aotr: "OFA termination reminder", aurf: "Unsigned renewal follow-up", aiof: "Initial OFA follow-up", anof: "Fee on a No OFA account", amr: "Questionnaire due today", aeod: "Questionnaire not yet answered", awf: "Weekly follow-up", pre: "Weekly Pending report", xre: "Weekly Expired report" };
-const WORD = WL.map(([id, nm, used, subj, f, marks]) => Object.assign({ id, nm, used, subj: subj ? SUBJS[id] : null, sq: f === null, marks, can: f === null ? [] : ["%TODAY%"].concat(f) }, WHIST[id] || { v: "v1", ap: "Compliance · 01-09-2026", ld: "OFA tool · 01-09-2026", hist: [["v1", "01-09-2026", "Compliance", "01-09-2026 · the OFA tool"]] } /* B-160: every wording has its v1 */));
+const WORD = WL.map(([id, nm, used, subj, f, marks]) => Object.assign({ id, nm, used, subj: subj ? SUBJS[id] : null, sq: f === null, marks, can: f === null ? [] : ["%TODAY%"].concat(f) }, WHIST[id] || { v: "v1", ap: "Compliance · 01-09-2026", ld: "the OFA tool · 01-09-2026" /* B155: as built (B138) */, hist: [["v1", "01-09-2026", "Compliance", "01-09-2026 · the OFA tool"]] } /* B-160: every wording has its v1 */));
 // the fields each version in effect carries (sample)
 const VF = { rn: RNF, ann: ["%CLIENT_ACCOUNTID%"], conf: sp("%TODAY% %S_ACCOUNT% %ACCOUNT_NAME% %SIGNED_DATE%"), amr: sp("%MONTH_YEAR% %ADVISERNAME% %FOR_DATE% %S_ACCOUNTS%"), aeod: sp("%ADVISERNAME% %FOR_DATE% %S_ACCOUNTS% %OFA_DASHBOARD_LINK%"), awf: sp("%ADVISERNAME% %MONTH_YEAR% %S_ACCOUNTS%") };
 // W41: the sample files in each wording's file picker, with the fields found in the document and its subject
