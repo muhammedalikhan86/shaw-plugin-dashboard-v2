@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; two parts (functional, design) each split by product */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6; --design: #7a4b12; --design-soft: #f6eddf;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+.part.design .part-head { border-color: var(--design); }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.part.design .tag { background: var(--design-soft); color: var(--design); }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 02-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">This note lists what has changed on the Shaw Portal test site since the test release of 01-12-2026. The portal itself and the Adviser Dashboard were last released on 30-11-2026, so their lists cover everything since then. Changes to how the screens work are listed first, then changes to how they look.</p>
+</header>
+<nav hidden>
+  <a href="#functional">How it works</a>
+  <a href="#design">How it looks</a>
+</nav>
+
+<section class="part" id="functional">
+  <div class="part-head"><h2>How it works</h2><span class="tag">Functional changes</span></div>
+
+  <h3>Whole portal</h3>
+  <ol>
+    <li>A product can now be opened to a named group of people only, as a pilot. The OFA products (Portfolio Services, the Adviser Dashboard and the Compliance Dashboard) form one pilot. Someone outside the group who opens one of them sees "This page is in a pilot".</li>
+    <li>Signing in no longer stays on "Signing in…" when the list of products cannot be loaded; a message says so instead.</li>
+    <li>An address that does not exist now shows a "Page not found" page.</li>
+    <li>When the list of products cannot be loaded, the Home page still shows its greeting.</li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>Platforms are now shown by their names wherever a platform account appears: "Shaw Managed Accounts" in place of "SMA", and Macquarie Wrap, Netwealth, HUB24 and BT Panorama. Search, filters and downloads keep the short code.</li>
+    <li>On the Outbox, the To, Cc, Subject, Kind, Account and Queued at headings now sort the list.</li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>A State Manager's Renewal tracker gains an "Adviser · state" column after S-Account, naming each line's Adviser and their state.</li>
+    <li>On the Questionnaire, the Salutation and Email headings now sort the list.</li>
+    <li>"Past 12 months ASF" now has the ⓘ tip, as "Forecast ASF" has.</li>
+  </ol>
+
+  <h3>Compliance Dashboard</h3>
+  <ol>
+    <li>On "Closed months", the Issued list's Notice and Answers headings now sort the list, and the download follows the order on screen.</li>
+    <li>On "Signing and expiry", the platform account now reads "Shaw Managed Accounts" in place of "SMA", as on every other screen.</li>
+  </ol>
+</section>
+
+<section class="part design" id="design">
+  <div class="part-head"><h2>How it looks</h2><span class="tag">Design changes</span></div>
+
+  <h3>Whole portal</h3>
+  <ol>
+    <li>The sidebar now highlights the page you are on, as in the design.</li>
+    <li>The account menu opens beside the sidebar, with icons and a divider above "Keep open".</li>
+    <li>Notifications: unread ones show a bold title, and the panel's spacing and headings match the design.</li>
+    <li>Profile &amp; Preferences and the Act As page now use the design's wording, weights and colours.</li>
+    <li>A search with no results shows the empty message as drawn.</li>
+    <li>In tables with a count bar, the bar sits where the design places it, with a small gap between each count and its bar.</li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>On Adviser review, the Changed, Before and Reason cells stay on one line, cut short, with the full text on hover.</li>
+    <li>On Initial OFAs, each platform line stays on one line, with a divider between a joint account's platforms.</li>
+    <li>The Outbox heading row is taller, as drawn.</li>
+    <li>On "The monthly cycle" and Initial OFAs, there is a little more space between the tabs and the table below them.</li>
+    <li>On Settings, the "Who receives the reports" table runs edge to edge of its card.</li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>On Portfolio, the tiles are taller, so a long title no longer cuts off the figure, and the tile titles are written in sentence case, as drawn.</li>
+    <li>The row of pickers stays on one line for State Managers and the whole-firm view.</li>
+    <li>Status chips that showed grey now show their colours, among them the follow-up stages, "Address requested", "Ready to submit", "Not answered", "Accepted by the OFA Team", "Sent to the client" and "Clock running".</li>
+    <li>On the Renewal tracker, each cell sits at the top of its row.</li>
+    <li>On "Book of business", the controls line up with the design, and the Account name and Adviser columns are their drawn widths.</li>
+    <li>On the S-Account page, the Platform account number, Reference Date and Payment frequency headings stay on one line.</li>
+  </ol>
+
+  <h3>Compliance Dashboard</h3>
+  <ol>
+    <li>On Wording, the Current column is narrower and the Wording column wider, as drawn, and a waiting version's date stays on one line.</li>
+    <li>In the Notes box on Compliance review, the "Add a note" label and field match the design.</li>
+    <li>The Quarantine history box's Close button sits where the design places it.</li>
+    <li>On the record, the OFA History and Account History tabs use the brand orange at regular weight, and the Period field's date hint is grey.</li>
+  </ol>
+</section>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>Whole portal: the OFA pilot is switched off on the test site, so everyone who could open the OFA products still can.</li>
+    <li>Portfolio Services: electronic signing through Annature is still switched off on the test site.</li>
+    <li>Portfolio Services: bringing a client's existing OFA files across from Complii into DART is in this release but switched off, and is not yet shown on screen.</li>
+  </ul>
+</aside>
+</div>
+</html>
