@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:24
+Updated: 2026-12-02 09:25
 
 ## Hub
 
@@ -23,6 +23,7 @@ Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 pr
 | Adviser | T44 | One greeting for both parties of a joint account? | - | Waiting on Luke |
 | Portfolio Services | O64 | Documents list shows Complii files not yet in DART, with a status chip | OFA-F-277 (PS group 1) | Written, not sent |
 | Portfolio Services | O65 | Opening a Complii file files it into DART (three outcomes) | OFA-F-277 (PS group 1) | Written, not sent |
+| Portfolio Services | (new) | A note per changed answer, if the board draws one note | OFA-F-244 (PS2 group 1) | ps2 checks the board first |
 | Shell | (new) | A Shell-Pilots page in the design project | Pilot tool | No row ID yet |
 | Shell | (new) | Pilots links outside shell/ by bare file name | Pilot tool | No row ID yet |
 
@@ -59,7 +60,6 @@ Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 pr
 | ready | 1 | OFA-F-271 | Complii documents fetched and filed into DART on open (closes with F-277) | Functional | 8 | After F-277 |
 | | X | OFA-F-120 | Word converter for the notice PDF | Functional | 5 | Built; Muhammed's live check |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| | X | OFA-F-244 | Review the answer: a note per changed answer | Functional | 8 | Open, not yet scheduled |
 
 Group 1, "Complii into DART": before the code freeze (2026-12-11); ready, starts on Muhammed's go. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
@@ -69,6 +69,13 @@ Group 1, "Complii into DART": before the code freeze (2026-12-11); ready, starts
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
 
-## Compliance, Portfolio Services 2
+## Portfolio Services 2 (pointer: closed)
+
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| ready | 1 | (design row) | Board: a note per changed answer when entering answers; the whole-record note in History | Design | - | Only if the board draws one note; ps2 checks first |
+| ready | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Packet written 30-11; starts on Muhammed's go |
+
+## Compliance
 
 Nothing queued.
