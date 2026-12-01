@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:21
+Updated: 2026-12-02 09:23
 
 ## Hub
 
@@ -32,6 +32,7 @@ Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 pr
 |---|---|---|---|---|---|---|
 | >> | 1 | REL-012 | End sweep: Adviser fixes tested and merged after the load test, then Compliance; PS sweep list first | Cosmetic | 3 | After the load test |
 | | 2 | REL-013 | Live settings filled in | Functional | 2 | Waits on Muhammed's 5 PS values and Luke's login |
+| | 3 | REL-030 | Approved test-site wordings replace the starters before the production build | Functional | 2 | Before REL-016; ps |
 | | 3 | REL-016 | Live release with every safety switch thrown; the OFA pilot on with Luke only | Functional | 2 | After the load test; Muhammed deploys |
 | | 3 | REL-022 | Check: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | At the live release |
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
