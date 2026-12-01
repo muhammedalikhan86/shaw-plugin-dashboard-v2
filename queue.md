@@ -14,8 +14,6 @@ Updated: 2026-12-02 09:21
 Waiting on Muhammed: Luke's login (pilot at the Production release); 5 PS live values (REL-013); the Initial vs renewal check; live checks of OFA-F-032, OFA-F-120, OFA-F-141; DART retest (OFA-F-209 part 2).
 Waiting on others: Luke, Q2 joint-account signing (PRD Q17, OFA-F-023) and Q3 product correction (OFA-F-141); Agility and Lachlan for the Complii into DART group (below).
 
-Dates: Luke's acceptance testing closes 2026-12-04; code freeze 2026-12-11; production live before the office closure (2026-12-17 to 2027-01-05).
-
 ## Designer rows (piled up, not yet sent)
 
 | Board | Row | What the designer does | For | Status |

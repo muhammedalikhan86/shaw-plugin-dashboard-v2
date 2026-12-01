@@ -422,6 +422,11 @@
    "kind": "actual"
   },
   {
+   "name": "Luke's acceptance testing closes",
+   "date": "2026-12-04",
+   "kind": "planned"
+  },
+  {
    "name": "Code freeze",
    "date": "2026-12-11",
    "kind": "planned"
@@ -460,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:21:25+11:00",
+ "updatedAt": "2026-12-02T09:21:53+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3564,6 +3569,11 @@
   {
    "at": "2026-12-02T09:21:25+11:00",
    "change": "Milestone: Luke's acceptance testing closes 04-12; queue without dates",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T09:21:53+11:00",
+   "change": "Milestone: Luke's acceptance testing closes 04-12",
    "pointsDone": 0.0
   }
  ],
