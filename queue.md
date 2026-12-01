@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 09:25
+Updated: 2026-12-02 09:27
 
 ## Hub
 
@@ -67,7 +67,7 @@ Group 1, "Complii into DART": before the code freeze (2026-12-11); ready, starts
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
+| ready | 1 | ADVISOR-DASHBOARD-F-180 | Process manual for the network release: a draft, gaps marked where the production release is not done | Functional | 3 | Starts on Muhammed's go |
 
 ## Portfolio Services 2 (pointer: closed)
 

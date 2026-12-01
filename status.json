@@ -145,12 +145,11 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 512.0,
-   "pointsRemaining": 53.0,
-   "pointsTotal": 565.0,
-   "itemsRemaining": 16,
+   "pointsRemaining": 56.0,
+   "pointsTotal": 568.0,
+   "itemsRemaining": 17,
    "itemsRemainingUnsized": [
-    "REL-024",
-    "ADVISOR-DASHBOARD-F-180"
+    "REL-024"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -368,7 +367,7 @@
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
-    "likely": "2026-12-04",
+    "likely": "2026-12-07",
     "pessimistic": "2026-12-07",
     "rateLast10": 21.5,
     "rateWhole": 31.56
@@ -376,13 +375,13 @@
   },
   "overall": {
    "optimistic": "2026-12-04",
-   "likely": "2026-12-04",
+   "likely": "2026-12-07",
    "pessimistic": "2026-12-07",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 200.53,
-   "pointsRemaining": 53.0,
-   "itemsRemaining": 16
+   "pointsRemaining": 56.0,
+   "itemsRemaining": 17
   }
  },
  "milestones": [
@@ -465,7 +464,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:25:50+11:00",
+ "updatedAt": "2026-12-02T09:27:28+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3600,6 +3599,11 @@
    "at": "2026-12-02T09:25:50+11:00",
    "change": "OFA-F-244 scheduled for ps2",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T09:27:28+11:00",
+   "change": "ADVISOR-DASHBOARD-F-180 taken in",
+   "pointsRaised": 3.0
   }
  ],
  "foundDuringBuild": {
@@ -3623,10 +3627,10 @@
   {
    "id": "Adviser",
    "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
+   "size": 3,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 1 item (1 not sized yet)"
+   "status": "Open, 1 item"
   },
   {
    "id": "REL-022",
