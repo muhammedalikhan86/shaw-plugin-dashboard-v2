@@ -3,13 +3,13 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 22:02
+Updated: 2026-12-02 00:08
 
 ## Hub
 
 0. UAT 10 released 01-12 15:40 (portfolio-services, compliance-dashboard); test-site mail confirmed working. 02-12, when Muhammed is back: he releases the pilot work to UAT (every pilot item merged and green tonight), then the load test runs on it (Muhammed 01-12); the hub runs the cleanup. The UAT mail hold is off (Muhammed 01-12; all UAT mail goes to the test mailbox).
 0b. Designer round 01-12 (2) synced 3fbd34394 (13 rows Done); demo pushed (v2 d0e92bd). Next round: B127 (fold Advisor-Portfolio), a Shell-Pilots page in the design project, Pilots links outside shell/ by bare file name, O64/O65.
-1. Workers: shell and ps on standby; ps B162 and OFA-B-420 merged (58690dc3b); advisor still on B155 and the two column-sort findings. Hub: full rerun after advisor merges. Waiting on Muhammed: Luke's login (for the pilot at Production release); the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: advisor on the 6 PortfolioServices .NET reds from the B155 seed (blocks the UAT release 02-12); shell and ps on standby. ps B162 and OFA-B-420 merged (58690dc3b); advisor fixes (B155, COMPLIANCE-DASHBOARD-B-174, B-175, ADVISOR-DASHBOARD-B-187) merged (f3978b5b1). Full rerun done: lint, typecheck, Jest 7873, build, e2e 73, business tests 805 (P44, B162, B155 in) all green; .NET red: 6 PortfolioServices tests (TestDataSetsTests wording store, 4 AdvisorSurfaceClosureConfirmationTests, Migration0228ClientFollowUpPreviewTests) fail alone too, after B155's seed pins the starters to 01-09-2026; advisor fixes them in the PS tests or the pin, without undoing B155. Waiting on Muhammed: Luke's login (for the pilot at Production release); the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -62,12 +62,11 @@ Updated: 2026-12-01 22:02
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: B155 and two sort findings)
+## Advisor (pointer: 6 PS .NET reds from the B155 seed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | B155 | Compliance starter wordings show today's loaded date, not the board's 01-09-2026; fix the test data | Cosmetic | 1 | Red in the full run |
-| >> | 1 | (finding) | Compliance Closed months: Notice and Answers columns sort; Adviser Questionnaire: Selection, Salutation, Email columns sort | Functional | 2 | Findings 2026-12-01-all-2; no stack until ps's is down |
+| >> | 1 | (full-run red) | 6 PortfolioServices .NET tests red after the B155 seed day change (wording store, closure confirmations, Migration0228); make them green without undoing B155 | Functional | 1 | Blocks the UAT release 02-12 |
 | | X | (sweep D) | Five board fixes for the designer prompt | Cosmetic | - | Designer prompt |
 | | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
 
