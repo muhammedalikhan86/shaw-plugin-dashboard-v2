@@ -3,12 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 12:30
+Updated: 2026-12-02 12:55
 
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
-2. When you say the designer is done: sync the round and check the rows below.
 
 ### Waiting on others
 
@@ -17,18 +16,18 @@ Updated: 2026-12-02 12:30
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
 
-## Designer rows (not yet back)
+## Designer rows (back 02-12, shell checking)
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Adviser | B127 | Fold the Advisor-Portfolio page into ofa-advisor-dashboard (a round of its own) | Board clean-up | Sent 02-12 |
+| Adviser | B127 | Fold the Advisor-Portfolio page into ofa-advisor-dashboard (a round of its own) | Board clean-up | Back; shell checking |
 | Adviser | T44 | One greeting for both parties of a joint account? | - | Waiting on Luke |
-| Portfolio Services | O64 | Documents list shows Complii files not yet in DART, with a status chip | OFA-F-277 (PS group 1) | Sent 02-12 |
-| Portfolio Services | O65 | Opening a Complii file files it into DART (three outcomes) | OFA-F-277 (PS group 1) | Sent 02-12 |
-| Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Sent 02-12 |
-| Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Sent 02-12 |
-| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written at ps Finalise |
-| Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Sent 02-12 |
+| Portfolio Services | O64 | Documents list shows Complii files not yet in DART, with a status chip | OFA-F-277 (PS group 1) | Back; shell checking |
+| Portfolio Services | O65 | Opening a Complii file files it into DART (three outcomes) | OFA-F-277 (PS group 1) | Back; shell checking |
+| Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Back; shell checking |
+| Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Back; shell checking |
+| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Back; shell checking |
+| Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Back; shell checking |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -53,7 +52,7 @@ Nothing queued.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | O64, O65 | Designer draws the Documents list with Complii files, and opening one | Design | - | With the designer (sent 02-12) |
+| >> | 1 | O64, O65 | Designer draws the Documents list with Complii files, and opening one | Design | - | Back; shell checking |
 | >> | 1 | REL-013 | Production settings: Adviser link, OFA inbox, DART relay, OFAREN, Complii address | Functional | 1 | Building |
 | >> | 1 | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data) |
 | >> | 1 | OFA-F-277 | Complii files on the record's Documents: the screen | Functional | 3 | After O64, O65 |
