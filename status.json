@@ -72,10 +72,10 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 176.0,
+    "pointsDone": 177.0,
     "pointsRemaining": 3.0,
-    "pointsTotal": 179.0,
-    "itemsDone": 89,
+    "pointsTotal": 180.0,
+    "itemsDone": 90,
     "itemsRemaining": 1
    },
    "buildDoneOn": "2026-11-24"
@@ -147,7 +147,7 @@
    "pointsDone": 465.0,
    "pointsRemaining": 47.0,
    "pointsTotal": 512.0,
-   "itemsRemaining": 16,
+   "itemsRemaining": 15,
    "itemsRemainingUnsized": [
     "REL-024",
     "ADVISOR-DASHBOARD-F-180"
@@ -338,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 252.61
+    "rateWhole": 259.61
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 696.26
+    "rateWhole": 716.41
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 265.07
+    "rateWhole": 272.61
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 55.33
+    "rateWhole": 56.41
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1054.96
+    "rateWhole": -1090.73
    }
   },
   "overall": {
@@ -377,7 +377,7 @@
    "rateLast10": 113.0,
    "rateWhole": 192.72,
    "pointsRemaining": 47.0,
-   "itemsRemaining": 16
+   "itemsRemaining": 15
   }
  },
  "milestones": [
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T10:16:19+11:00",
+ "updatedAt": "2026-12-01T11:11:53+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3406,13 +3406,18 @@
    "at": "2026-12-01T10:16:19+11:00",
    "change": "Status pass: queue synced, go-live checks",
    "pointsRaised": -3.0
+  },
+  {
+   "at": "2026-12-01T11:11:53+11:00",
+   "change": "Status pass: queue synced (ps merging main, load-test group in Integration, shell sweep fixes)",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 322.0,
+  "pointsDone": 323.0,
   "pointsRemaining": 3.0,
-  "pointsTotal": 325.0,
-  "itemsDone": 158,
+  "pointsTotal": 326.0,
+  "itemsDone": 159,
   "itemsRemaining": 1
  },
  "buildCompletedOn": "2026-11-23",
@@ -3464,7 +3469,7 @@
    "size": 0,
    "phase": "Prod site",
    "owner": "Muhammed",
-   "status": "Open"
+   "status": "Done"
   },
   {
    "id": "REL-016",
@@ -3523,13 +3528,12 @@
    "status": "Done"
   }
  ],
- "waitingOnOthers": 7,
+ "waitingOnOthers": 6,
  "waitingOnOthersRefs": [
   "W-07",
   "W-08",
   "W-09",
   "W-11",
-  "W-12",
   "W-17",
   "W-19"
  ],
