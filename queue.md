@@ -3,13 +3,13 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 14:41
+Updated: 2026-12-01 15:08
 
 ## Hub
 
-0. UAT 10 (Muhammed 01-12: well before the load test): planned before 16:00, parts portfolio-services and compliance-dashboard, after the full run is green: a clean tree, every stack down, Muhammed pushes main, then release.ps1 -Environment UAT. After: changelog, uat-notes row, status page, v2 push. The load test (merged b0e58f48f) runs on UAT 10 at 16:00; the hub runs the cleanup.
+0. UAT 10: planned, parts portfolio-services and compliance-dashboard, ON HOLD until Muhammed says go (main is pushed, e4200a5d7). On his go: a clean tree, every stack down, then release.ps1 -Environment UAT. After: changelog, uat-notes row, status page, v2 push. Then the load test (merged b0e58f48f) runs on UAT 10; the hub runs the cleanup.
 0b. Designer round 01-12: B129-B147 done by the designer, being synced. B148-B151 wait for the next round.
-1. Workers: ps is on OFA-F-281 part 2, code written, building on the hub's go (OFA-F-271 group merged 66e03123d: F-273, F-275, F-279, F-277 API); ps2 down, standby (PS end sweep REL-012, list first; load-test group merged b0e58f48f: OFA-F-274, F-276, F-278); shell's sweep group is on main (7d8259b9d), shell down until the load test ends, then SHELL-B-250, B-249, REL-026; advisor down until 16:00, then the Adviser group's tests and ready-to-merge, then the Compliance sweep fixes. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+1. Workers: ps down until after the load test; OFA-F-281 parts 1 and 2 built in the WebApis relay, Reviewer PASS, with Muhammed for review and TFS check-in (OFA-F-271 group merged 66e03123d: F-273, F-275, F-279, F-277 API); ps2 standby for the load test (CompliiFileFiling cleanup fix merged 16cd62314; PS end sweep REL-012, list first; load-test group merged b0e58f48f: OFA-F-274, F-276, F-278); shell's sweep group is on main (7d8259b9d), shell down until the load test ends, then SHELL-B-250, B-249, REL-026; advisor down until the load test ends, then the Adviser group's tests and ready-to-merge, then the Compliance sweep fixes. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -24,7 +24,7 @@ Updated: 2026-12-01 14:41
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
 13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Agility creates it; Muhammed mailed them 01-12) and how to tell OFACON from OFAREN (Lachlan built the endpoint; Muhammed asks him); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
-15. Not ours: the testers' mailbox cannot receive mail it sends to itself (Mimecast); IT's issue.
+15. Test-site mail (01-12): NOT Mimecast. Muhammed's A/B/C test from sic2iws1 (testers to testers included) all arrived. The UAT outbox (Misc .MailOutbox) holds 27 Queued with 0 attempts (24-11 to 30-11), and only 1 was ever Sent (24-11): the app's mail sender never tries. Check the mail and jobs.mail-sender switches on UAT. Correct the PS docs' "held at Mimecast" lines (PMBook, handoff) after the load test.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -36,7 +36,7 @@ Updated: 2026-12-01 14:41
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
-| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | shell's Shell and Landing fixes on main (7d8259b9d); advisor Adviser fixes to test and merge after 16:00, then Compliance; ps2 PS sweep on standby, list first; designer round B129-B147 being synced |
+| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | shell's Shell and Landing fixes on main (7d8259b9d); advisor Adviser fixes to test and merge after the load test, then Compliance; ps2 PS sweep on standby, list first; designer round B129-B147 being synced |
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
@@ -49,21 +49,21 @@ Updated: 2026-12-01 14:41
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: OFA-F-281 part 2)
+## Portfolio Services (pointer: down until after the load test; OFA-F-281 with Muhammed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-277 | "In Complii" mark on the record's Documents, with Open: the screen | Functional | 3 | API Done; screen after design rows O64, O65 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
-| >> | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Part 2 written: Get route with a 501 stub until Agility's read method exists; builds on the hub's go; Neeraj OK; Muhammed checks in |
+| | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Built, with Muhammed for review and check-in (parts 1 and 2 built in the WebApis relay, Reviewer PASS; Get route a 501 stub until Agility's read method exists) |
 
-## Portfolio Services 2 (pointer: down, standby)
+## Portfolio Services 2 (pointer: standby for the load test)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | REL-012 | PS end sweep: list first (moved from ps) | Cosmetic | - | Standby; fixes once Muhammed sees the list |
 
-## Advisor (pointer: down until 16:00; then the Adviser sweep fixes' tests and ready-to-merge)
+## Advisor (pointer: down until the load test ends; then the Adviser sweep fixes' tests and ready-to-merge)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
