@@ -144,9 +144,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 504.0,
+   "pointsDone": 506.0,
    "pointsRemaining": 54.0,
-   "pointsTotal": 558.0,
+   "pointsTotal": 560.0,
    "itemsRemaining": 17,
    "itemsRemainingUnsized": [
     "REL-024",
@@ -164,7 +164,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 199.84,
+  "pointsPerWorkingDayWholePeriod": 199.99,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -324,8 +324,8 @@
    },
    {
     "date": "2026-12-01",
-    "pointsDone": 2626.5,
-    "pointsDoneThatDay": 107.5
+    "pointsDone": 2628.5,
+    "pointsDoneThatDay": 109.5
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -366,7 +366,7 @@
     "likely": "2026-12-04",
     "pessimistic": "2026-12-04",
     "rateLast10": 21.5,
-    "rateWhole": 30.95
+    "rateWhole": 31.1
    }
   },
   "overall": {
@@ -375,7 +375,7 @@
    "pessimistic": "2026-12-04",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 199.84,
+   "rateWhole": 199.99,
    "pointsRemaining": 54.0,
    "itemsRemaining": 17
   }
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T21:38:57+11:00",
+ "updatedAt": "2026-12-01T22:08:59+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3508,6 +3508,12 @@
    "at": "2026-12-01T21:38:57+11:00",
    "change": "Status pass: queue synced (shell on standby; ps fixing B162 test data and the SMA wording; advisor fixing B155 and two sort findings, one stack at a time)",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T22:08:59+11:00",
+   "change": "Status pass: counts from the PMBooks (OFA-B-420 done); queue synced (ps B162 and OFA-B-420 merged; shell and ps on standby; advisor on B155 and two sort findings; hub reruns everything after advisor merges)",
+   "pointsDone": 2.0,
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
