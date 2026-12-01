@@ -460,7 +460,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T00:38:43+11:00",
+ "updatedAt": "2026-12-02T08:21:12+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3534,6 +3534,11 @@
   {
    "at": "2026-12-02T00:38:43+11:00",
    "change": "Queue synced: main green at cb427dd06 and ready for the UAT release 02-12; all workers on standby",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T08:21:12+11:00",
+   "change": "Status pass: counts from the PMBooks; queue synced (main pushed at c0ae09d9f; UAT 11 release running for shell, plugin0, portfolio-services, advisor-dashboard and compliance-dashboard; load test after it on Muhammed's go; all workers closed)",
    "pointsDone": 0.0
   }
  ],
