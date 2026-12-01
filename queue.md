@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 15:08
+Updated: 2026-12-01 16:00
 
 ## Hub
 
@@ -24,7 +24,7 @@ Updated: 2026-12-01 15:08
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
 13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Agility creates it; Muhammed mailed them 01-12) and how to tell OFACON from OFAREN (Lachlan built the endpoint; Muhammed asks him); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
-15. Test-site mail (01-12): NOT Mimecast. Muhammed's A/B/C test from sic2iws1 (testers to testers included) all arrived. The UAT outbox (Misc .MailOutbox) holds 27 Queued with 0 attempts (24-11 to 30-11), and only 1 was ever Sent (24-11): the app's mail sender never tries. Check the mail and jobs.mail-sender switches on UAT. Correct the PS docs' "held at Mimecast" lines (PMBook, handoff) after the load test.
+15. Test-site mail works (01-12): never Mimecast and never a bug. The approval Outbox hold (dbo.MailHold, on since 24-11, Nick) keeps every email until the OFA Team approves it; Muhammed approved, and the mail arrived. To do: correct the PS docs' "held at Mimecast" lines (PMBook, handoff); ps2 adds the hold to the load-test pre-flight and runbook. Load test paused until Muhammed says go.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -32,7 +32,7 @@ Updated: 2026-12-01 15:08
 |---|---|---|---|---|---|---|
 | | 2 | REL-013 | Live settings filled in | Functional | 2 | Before the live release |
 | | 3 | REL-022 | Check the database pathway: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | A check at the live release |
-| | 3 | REL-016 | Live release, labelled and recorded | Functional | 2 | Muhammed deploys (DEP-3) |
+| | 3 | REL-016 | Live release, labelled and recorded, with every safety switch thrown (Muhammed 01-12): mail off, advisor-dashboard.version2pages off, DART filing off, reminder emails off, Annature off, the OFA pilot on with Luke its only member (no Adviser or Compliance access) | Functional | 2 | After the load test and the pilot tool; Muhammed deploys (DEP-3) |
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
@@ -40,7 +40,7 @@ Updated: 2026-12-01 15:08
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
-## Shell (pointer: down until the load test ends; then group 2)
+## Shell (pointer: group 2, SHELL-B-250, B-249, REL-026, B159 scenario, seed.UAT.json stray switch; then the pilot tool)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Updated: 2026-12-01 15:08
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: down until after the load test; OFA-F-281 with Muhammed)
+## Portfolio Services (pointer: OFA-B-401, then the PS docs mail correction; OFA-F-281 with Muhammed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -58,13 +58,13 @@ Updated: 2026-12-01 15:08
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 | | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Built, with Muhammed for review and check-in (parts 1 and 2 built in the WebApis relay, Reviewer PASS; Get route a 501 stub until Agility's read method exists) |
 
-## Portfolio Services 2 (pointer: standby for the load test)
+## Portfolio Services 2 (pointer: load-test approval-hold pre-flight and runbook, then the 7 PS sweep fixes)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | REL-012 | PS end sweep: list first (moved from ps) | Cosmetic | - | Standby; fixes once Muhammed sees the list |
 
-## Advisor (pointer: down until the load test ends; then the Adviser sweep fixes' tests and ready-to-merge)
+## Advisor (pointer: Adviser sweep fixes' tests and ready-to-merge, then Compliance sweep fixes)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|

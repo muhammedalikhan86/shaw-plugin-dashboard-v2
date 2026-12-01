@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 468.5,
-   "pointsRemaining": 55.0,
-   "pointsTotal": 523.5,
-   "itemsRemaining": 19,
+   "pointsRemaining": 56.0,
+   "pointsTotal": 524.5,
+   "itemsRemaining": 20,
    "itemsRemainingUnsized": [
     "REL-024",
     "ADVISOR-DASHBOARD-F-180"
@@ -338,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 296.31
+    "rateWhole": 303.43
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 820.03
+    "rateWhole": 840.34
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 310.31
+    "rateWhole": 317.85
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 61.81
+    "rateWhole": 62.89
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1270.42
+    "rateWhole": -1306.46
    }
   },
   "overall": {
@@ -376,8 +376,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 196.41,
-   "pointsRemaining": 55.0,
-   "itemsRemaining": 19
+   "pointsRemaining": 56.0,
+   "itemsRemaining": 20
   }
  },
  "milestones": [
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T15:48:25+11:00",
+ "updatedAt": "2026-12-01T15:58:38+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3438,6 +3438,11 @@
    "at": "2026-12-01T15:48:25+11:00",
    "change": "UAT 10 released",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T15:58:38+11:00",
+   "change": "UAT site health: works after UAT 10 (Muhammed)",
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
@@ -3461,10 +3466,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 39,
+   "size": 40,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 8 items"
+   "status": "Open, 9 items"
   },
   {
    "id": "Adviser",
