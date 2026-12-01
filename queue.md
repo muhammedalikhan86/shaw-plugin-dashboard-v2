@@ -66,9 +66,11 @@ Updated: 2026-12-02 13:15
 
 Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
-## Advisor (pointer: idle)
+## Advisor (pointer: recount)
 
-Nothing queued.
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 1 | - | Find 4 .NET tests missing since B-174 (2299, expected 2303) | Functional | - | Checking |
 
 ## Portfolio Services 2 (pointer: closed)
 
