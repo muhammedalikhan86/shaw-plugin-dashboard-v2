@@ -460,7 +460,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T09:04:50+11:00",
+ "updatedAt": "2026-12-02T09:07:33+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3550,6 +3550,11 @@
    "at": "2026-12-02T09:04:50+11:00",
    "change": "Counts corrected: SHELL-B-013, LANDING-PAGE-B-008 and OFA-B-399 were done but misread",
    "pointsDone": 4.0
+  },
+  {
+   "at": "2026-12-02T09:07:33+11:00",
+   "change": "Queue cleaned to what is left",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
