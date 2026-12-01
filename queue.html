@@ -28,6 +28,9 @@ td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
 tr.now td{background:var(--now)}
 tr.now td:nth-child(2){color:var(--accent);font-weight:500}
+/* Ready rows: grouped and ready, start on the user's go (grey). */
+tr.ready td{background:var(--ready-bg);color:var(--wait)}
+.pill.ready{background:var(--ready-bg);border-color:var(--wait);color:var(--wait)}
 #err{color:var(--accent)}
 a.jump{text-decoration:underline;text-underline-offset:2px}
 @keyframes flash{from{box-shadow:inset 4px 0 0 var(--accent);background:var(--now)}to{box-shadow:inset 4px 0 0 transparent}}
@@ -48,9 +51,9 @@ tbody tr[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.show{opacity:1}
 /* Worker map: one lane per worker, one pill per group in queue order, an orange cursor where the worker is. Drawn from queue.md. */
-:root{--done:#2a78d6;--done-soft:#E3EEFB;--wait:#898781}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--done:#3987e5;--done-soft:#18324F;--wait:#8E8C86}}
-:root[data-theme="dark"]{--done:#3987e5;--done-soft:#18324F;--wait:#8E8C86}
+:root{--done:#2a78d6;--done-soft:#E3EEFB;--wait:#898781;--ready-bg:#EEEDEA}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--done:#3987e5;--done-soft:#18324F;--wait:#8E8C86;--ready-bg:#2A2A28}}
+:root[data-theme="dark"]{--done:#3987e5;--done-soft:#18324F;--wait:#8E8C86;--ready-bg:#2A2A28}
 .map{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 0 8px;margin:0 0 8px}
 .map .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);padding:0 20px 12px;border-bottom:1px solid var(--line)}
 .map .legend span{display:inline-flex;align-items:center;gap:6px}
@@ -121,6 +124,7 @@ function buildMap(){
       if(!byKey.has(g)){const o={key:g,rows:[],now:false};byKey.set(g,o);groups.push(o)}
       const o=byKey.get(g);
       if(cellText(tr.cells[iNow])==='>>')o.now=true;
+      if(cellText(tr.cells[iNow]).toLowerCase()==='ready')o.ready=true;
       o.rows.push({id:cellText(tr.cells[iId]),item:cellText(tr.cells[iItem]),size:iSize<0?'':cellText(tr.cells[iSize]),st:iSt<0?'':cellText(tr.cells[iSt])});
     });
     // Waiting rows that wait on the designer become their own "After the design sync" group, just before the other waiting rows.
@@ -138,7 +142,7 @@ function buildMap(){
   const map=document.createElement('div');map.className='map';map.setAttribute('aria-label','Worker map');
   map.innerHTML='<div class="legend"><span><i class="sw" style="background:var(--done-soft);border-color:var(--done)"></i>Done</span>'+
     '<span><i class="sw" style="background:var(--accent);border-color:var(--accent)"></i>Being worked on</span>'+
-    '<span><i class="sw"></i>Next, in order</span><span><i class="sw" style="border-style:dashed;border-color:var(--wait)"></i>Waiting (blocked or held)</span>'+
+    '<span><i class="sw"></i>Next, in order</span><span><i class="sw" style="background:var(--ready-bg);border-color:var(--wait)"></i>Ready, starts on your go</span><span><i class="sw" style="border-style:dashed;border-color:var(--wait)"></i>Waiting (blocked or held)</span>'+
     '<span><i class="sw" style="border-style:dotted;border-width:2px;border-color:#7B5CD6"></i>Unblocked by the design sync</span>'+
     '<span><i class="sw" style="width:2px;border:0;border-radius:0;background:var(--accent)"></i>Where the worker is</span></div>';
   if(SYNC){
@@ -161,7 +165,7 @@ function buildMap(){
       if(!placed&&((nowAt>=0&&i===nowAt)||(nowAt<0&&(i===firstNext||(firstNext<0&&i===0))))){track.appendChild(cursor(nowAt>=0?'now':'parked'));placed=true}
       if(g.key==='SYNC'){const el=pill('After sync'+(SYNC?' '+SYNC.time:''),items(g.rows.length),'sync');
         el._tip={title:'Unblocked by the design sync'+(SYNC?' at '+SYNC.time:'')+' · '+items(g.rows.length),rows:g.rows};track.appendChild(el);return}
-      const el=pill(wait?'Waiting':'Grp '+g.key,wait?items(g.rows.length):pts,wait?'wait':(g.now?'now':''));
+      const el=pill(wait?'Waiting':(g.ready&&!g.now?'Ready':'Grp')+' '+(wait?'':g.key),wait?items(g.rows.length):pts,wait?'wait':(g.now?'now':(g.ready?'ready':'')));
       el._tip={title:(wait?'Waiting':'Group '+g.key)+' · '+g.rows.length+(g.rows.length===1?' item':' items')+(wait?'':' · '+pts),rows:g.rows};
       track.appendChild(el);
     });
@@ -204,7 +208,7 @@ function render(md){
   // The map is extra: if it fails, the tables below still draw.
   try{buildMap()}catch(e){console.error('Worker map:',e)}
   out.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.parentNode.insertBefore(w,t);w.appendChild(t);
-    const iNow=nowCol(t);t.querySelectorAll('tbody tr').forEach(tr=>{if(tr.cells[iNow]&&tr.cells[iNow].textContent.trim()==='>>')tr.classList.add('now')})});
+    const iNow=nowCol(t);t.querySelectorAll('tbody tr').forEach(tr=>{if(tr.cells[iNow]&&tr.cells[iNow].textContent.trim()==='>>')tr.classList.add('now');if(tr.cells[iNow]&&tr.cells[iNow].textContent.trim().toLowerCase()==='ready')tr.classList.add('ready')})});
   // Each worker row gets an anchor from its ID; an ID in "Depends on" or "Status" that names a row here becomes an in-page link to it.
   const rows=new Map();
   out.querySelectorAll('table').forEach(t=>{const i=col(t,'ID');if(i<0)return;
