@@ -204,6 +204,9 @@ mat-accordion:is(.da,[classname~="da"]) mat-expansion-panel>.body{padding:0 24px
 .rolebox{max-height:156px;overflow-y:auto;padding-right:8px}
 body{min-width:1280px;min-height:720px}
 .page{min-width:0}
+/* B134: in the Book of business, Account name 200px and Adviser 136px (P89), each name on one line */
+td[mat-cell].b134n{width:200px;min-width:200px;max-width:200px;white-space:nowrap}
+td[mat-cell].b134a{width:136px;min-width:136px;max-width:136px;white-space:nowrap}
 </style>
 <style>
 .adgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
@@ -842,15 +845,14 @@ class Component extends DCLogic {
       const qRow = (pa, q) => { const o2 = sums([[pa, q]], []); return [num(o2.fua)].concat(HOLD.map(h => numZ(o2.hb[h])), NNv(o2), SMC.map(() => ({ v: "" })), OFC.map(() => ({ v: "" }))); };
       const mRow = (pa, md) => [{ v: "", cls: "num" }].concat(HOLD.map(() => ({ v: "", cls: "num" })), NNC.map(() => ({ v: "", cls: "num" })), (smaPast ? [{ v: "—", color: "var(--mat-sys-on-surface-variant)" }, { v: "—", cls: "num", color: "var(--mat-sys-on-surface-variant)" }] : [{ v: md.code }, { v: wPc(md.w), cls: "num" }]), OFC.map(() => ({ v: "" })));
       const G0 = () => [{ v: "" }, { v: "" }, { v: "" }, { v: "" }, { v: "" }];
-      const gen = (x) => [{ v: x.client }, { v: x.adv, ws: "nowrap" }, { v: x.type }, { v: x.cls }, { v: x.opened, cls: "nw" }]; /* the adviser is the third column, frozen with S-Account and Account name */ // B53: no State (and no branch) for now
+      const gen = (x) => [{ v: x.client, ws: "nowrap", cls: "b134n", tip: x.client }, { v: x.adv, ws: "nowrap", cls: "b134a", tip: x.adv } /* B134: Account name 200px and Adviser 136px, as P89 declares, each on one line */, { v: x.type }, { v: x.cls }, { v: x.opened, cls: "nw" }]; /* the adviser is the third column, frozen with S-Account and Account name */ // B53: no State (and no branch) for now
       const sasIn = SASb.filter(x => x.pas.some(inPa)), pasIn = (x) => x.pas.filter(inPa);
       const paRows = (x, pa, k0, ind) => { const k = k0 + "|" + pa.no, kids = leafQ(pa).length + leafM(pa).length, out = [{ cls: "kid", cells: [{ v: pa.plat, sub: pa.no, ind, exp: kids ? ex(k, pa.models ? "products and models" : "products") : null, ws: "nowrap" }].concat(G0(), figRow([pa], pa)) }];
         if (bx[k] || this._all) { leafQ(pa).forEach(q => out.push({ cls: "kid", cells: [{ v: q.nm, ind: (parseInt(ind) + 80) + "px" }].concat(G0(), qRow(pa, q)) })); leafM(pa).forEach(md => out.push({ cls: "kid", cells: [{ v: md.code, sub: "Model", ind: (parseInt(ind) + 80) + "px" }].concat(G0(), mRow(pa, md)) })); } return out; };
       const keyFig = (pas) => m === "ofa" ? pas.length : m === "sma" ? sums([], mOf(pas)).wt : m === "nnm" ? sums(qOf(pas), []).net : sums(qOf(pas), []).fua;
       const first = "S-Account";
-      const units = sasIn.map(x => ({ key: x.s, fig: keyFig(pasIn(x)), build: () => { const k1 = "s|" + x.s, k2 = "c|" + x.s, ps = pasIn(x), rows = [{ cls: s.hot === x.s ? "hot" : "", cells: [{ v: x.s, rec: recGo(x), exp: ex(k1, "client"), fw: "500" }].concat(gen(x), figRow(ps)) }];
-          if (bx[k1] || this._all) { rows.push({ cls: "kid", cells: [{ v: x.client, sub: x.ent, ind: "0px", exp: ex(k2, "platform accounts") }].concat(G0(), figRow(ps)) });
-            if (bx[k2] || this._all) ps.forEach(pa => rows.push(...paRows(x, pa, k2, "40px"))); } return rows; } }));
+      const units = sasIn.map(x => ({ key: x.s, fig: keyFig(pasIn(x)), build: () => { const k1 = "s|" + x.s, k2 = "c|" + x.s, ps = pasIn(x), rows = [{ cls: s.hot === x.s ? "hot" : "", cells: [{ v: x.s, rec: recGo(x), fw: "500" }].concat(gen(x), figRow(ps)) }];
+          /* B131 (ADVISOR-DASHBOARD-F-080 part 2): no Show client chevron and no levels under an S-Account (B90 withdrawn) */ void k2; return rows; } }));
       units.sort((p, q2) => q2.fig - p.fig);
       const GR = (l) => HOLD.includes(l) || l === "Funds Under Advice" ? "Holdings" : NNC.includes(l) ? "Net New Money" : SMC.includes(l) ? "SMA models" : "Ongoing fee arrangement";
       const cols = [col(first, { w: "260px" }), col("Account name", { w: "200px", pin: true }), col("Adviser", { w: "136px", pin: true }) /* P89: the three frozen columns are ticked and disabled in Show or hide columns */, col("Type", { w: "88px" }), col("Class", { w: "88px" }), col("Opened", { w: "104px", cls: "nw" })].concat(FC.map(l => numC.includes(l) ? ncol(l, "1%", { grp: GR(l) }) : l === "Expiry Date" ? col(l, { w: "112px", tip: "Reference Date + 150 days", tipIcon: true, grp: GR(l) }) : col(l, { w: "112px", grp: GR(l) })));
@@ -874,7 +876,7 @@ class Component extends DCLogic {
       const nU = units.length, unitN = nU === 1 ? "1 S-Account" : nU + " S-Accounts";
       const footF = (() => { const allP = sasIn.flatMap(pasIn), ms = mOf(allP), o2 = sums(qOf(allP), ms), r = { "Funds Under Advice": money(o2.fua), "Weight": !ms.length ? "" : smaPast ? "—" : wPc(o2.wt) }; HOLD.forEach(h => { r[h] = o2.hb[h] ? money(o2.hb[h]) : ""; }); if (!old) { r["Net New Money"] = money(o2.net); NTY.forEach(t => { r["Net New Money · " + t] = money(o2.ty[t] || 0); }); } return r; })();
       // the columns each opening shows; every other column is one tick away in Show or hide columns
-      const VIS = { fua: ["Funds Under Advice"].concat(HOLD), all: ["Funds Under Advice"].concat(HOLD, ["Net New Money"]), nnm: NNC, sma: SMC, ofa: OFC }[m] || ["Funds Under Advice"];
+      const VIS = { fua: ["Funds Under Advice"].concat(HOLD), all: ["Funds Under Advice"].concat(HOLD, NNC) /* B135 (ADVISOR-DASHBOARD-F-062): from the sidebar, the four Net New Money split columns beside Net New Money */, nnm: NNC, sma: SMC, ofa: OFC }[m] || ["Funds Under Advice"];
       this._bookHid = {}; FC.forEach(l => { if (!VIS.includes(l)) this._bookHid[l] = true; });
       const hidNow = Object.assign({}, this._bookHid, (s.hid || {})[id] || {}); this._nnmVis = NNC.some(l => !hidNow[l]);
       const dirty = fN || q || JSON.stringify(F) !== JSON.stringify(bk.f0 || {}) || (bk.mon0 != null && mon !== bk.mon0) || Object.keys((s.hid || {})[id] || {}).length;
@@ -954,6 +956,7 @@ class Component extends DCLogic {
     const s = this.state, open = s.pinned || s.hover, seat = this._effSeat();
     const mgr = seat !== "advisor", many = seat === "all" || seat === "sel" || seat === "own2";
     const allNames = seatNames(seat), pk = this._pick(seat), pS = this._pickSet(seat), names = pS && !pk ? allNames.filter(n => pS.includes(n.replace(/ \(you\)$/, ""))) : pk ? allNames.filter(n => n.replace(/ \(you\)$/, "") === pk) : allNames;
+    const apMany = many || (seat === "nat" && !pk); /* B130 */
     const scope = this._isDa() ? "The portfolio of the Adviser you picked." /* B77: the DA's scope line */ : pk ? pk + "'s dashboard. Figures are this adviser's alone." : seat === "nat" ? "Every figure is the sum of all " + names.length + " advisers in the country." : seat === "advisor" ? "Your own book." : seat === "all" ? "Every figure is the sum of all 6 of your advisers." : seat === "sel" ? "Every figure is the sum of the 2 advisers selected." /* B73 */ : seat === "own2" ? "Your own clients and 2 advisers. Every figure is the sum of the three books." : "Tobias Marlow. Figures are this adviser's alone.";
     const order = s.order.filter(id => !s.hidden.includes(id)).map(id => CARDS.filter(c => c.id === id)[0]).filter(c => (mgr || !c.mgr) && !c.table && (!c.nat || (seat === "nat" && !s.natAdv)));
     const move = (id, d) => () => { const o = s.order.slice(), i = o.indexOf(id), j = Math.max(0, Math.min(o.length - 1, i + d)); o.splice(i, 1); o.splice(j, 0, id); this.setState({ order: o }); };
@@ -981,8 +984,8 @@ class Component extends DCLogic {
             const setT = (arr) => this.setState({ natSet: arr.length === plain.length ? null : arr, natAdv: null });
             return { advQ: s.advQ || "", advOnQ: (e) => this.setState({ advQ: e.target.value }), advCount: tick.length + " of " + plain.length, advAllOn: allOn || some ? "true" : null, advAllAc: allOn ? "true" : some ? "mixed" : "false", advAllIc: some ? "remove" : "check", advAllGo: () => setT(allOn ? [] : plain.slice()), advNone: shown.length ? null : "true",
               advChk: shown.map(n => { const k = n.replace(/ \(you\)$/, ""), on = tick.includes(k); return { label: n, on: on ? "true" : null, ac: on ? "true" : "false", go: () => setT(on ? tick.filter(x => x !== k) : plain.filter(x => x === k || tick.includes(x))) }; }) }; })() }; })(),
-      showApport: mgr, apportOn: many ? "true" : null, apportDisabled: many ? "true" : null, apportLocked: many,
-      apportNote: many ? "On and locked while more than one book is shown. A book two of them share would otherwise be counted once for each." : "Off. One book is shown, so nothing is counted twice.",
+      showApport: mgr, apportOn: apMany ? "true" : null, apportDisabled: apMany ? "true" : null, apportLocked: apMany, /* B130: locked on whenever several advisers are in view, the National seat included */
+      apportNote: apMany ? "On and locked while more than one book is shown. A book two of them share would otherwise be counted once for each." : "Off. One book is shown, so nothing is counted twice.",
       noHidden: !(s.hidden || []).length, notArranging: !s.arranging, resetLayout: () => this.setState({ order: CARDS.map(c => c.id), spans: {}, hidden: [], sz: {}, tOrder: null, tHidden: [] }, () => this.saveLayout && this.saveLayout()), arranging: s.arranging, toggleArrange: () => this.setState({ arranging: !s.arranging }), /* B74: Help opens its panel */ helpOpen: !!s.helpOpen, helpAe: s.helpOpen ? "true" : "false", helpGo: () => this.setState({ helpOpen: !this.state.helpOpen }), helpClose: () => this.setState({ helpOpen: false }), arrangeLabel: s.arranging ? "Done" : "Arrange", arrangeBg: s.arranging ? "var(--mat-sys-primary-container)" : "transparent",
       tiles,
       ...(() => { const open = s.dateOpen ?? (this.props.dateOpen ?? false); const months = ["September 2026","August 2026","July 2026","June 2026","May 2026","April 2026","March 2026","February 2026","January 2026","December 2025","November 2025","October 2025"];

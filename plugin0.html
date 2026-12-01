@@ -237,7 +237,7 @@ table.mt td[mat-cell]{white-space:nowrap}
 .sopt.on{background:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 .sopt mat-icon{font-size:20px!important;width:20px!important;height:20px!important;color:inherit}
 body{min-width:1280px;min-height:720px}
-.page{min-width:1440px}
+.page{min-width:0} /* B145: fits 1440px with the rail open (was 1440px, which scrolled sideways) */
 mat-chip[data-oc]{font-weight:500!important;padding:0 10px!important;letter-spacing:.06em!important;text-transform:uppercase!important;white-space:nowrap!important}
 mat-chip[data-oc][data-tone="teal"]{background:#007B84!important;border:1px solid #007B84!important;color:#FFFFFF!important}
 mat-chip[data-oc][data-tone="lime"]{background:#A9B819!important;border:1px solid #A9B819!important;color:#000000!important}
@@ -907,9 +907,7 @@ mat-chip[data-oc][data-tone="grey"]{background:#404040!important;border:1px soli
         </sc-if>
         <mat-list style="padding:0">
           <sc-for list="{{ notes }}" as="n" hint-placeholder-count="2">
-            <mat-list-item style="min-height:0;padding:12px 16px;border-bottom:1px solid var(--mat-sys-outline-variant)">
-              <span class="lines"><span matListItemTitle style="font-weight:{{ n.fw }}">{{ n.title }}</span><span matListItemLine style="font:400 12px/16px var(--f)">{{ n.line }}</span></span>
-            </mat-list-item>
+            <mat-list-item style="height:56px;min-height:56px;padding:8px 16px;border-bottom:1px solid var(--mat-sys-outline-variant)"><mat-icon aria-hidden="true" style="font-size:24px;color:var(--mat-sys-on-surface-variant);font-variation-settings:{{ n.fvs }}">{{ n.icon }}</mat-icon><span class="lines"><span matListItemTitle style="font-weight:{{ n.fw }}">{{ n.title }}</span><span matListItemLine>{{ n.line }}</span></span></mat-list-item><!-- B141 (SHELL-F-026): each row its plugin's icon, the message, then when it was posted; 56px -->
           </sc-for>
         </mat-list>
       </mat-card>
@@ -1068,7 +1066,7 @@ const CHARTS = buildCharts(CHART_PALETTE);
 
 class Component extends DCLogic {
   state = {
-    nav: "buttons", pinned: false, hover: false, query: "",
+    nav: "buttons", pinned: true /* B144 (SHELL-F-209): the rail starts pinned open, Keep open on */, hover: false, query: "",
     bell: null, acct: null, readAll: false, user: false, menu: false, dialog: false, snack: false, tip: false,
     seg: 1, chipOne: true, chipTwo: false, cbA: true, cbB: false, radio: 0,
     tog: true, pct: 60, name: "Harrison Family Trust", branch: "NSW", tab: 0, panels: [true, false, false],
@@ -1275,8 +1273,8 @@ class Component extends DCLogic {
         { client: "Calder Superannuation", advisor: "M. Osei", status: "Active", fee: "$7,640" },
       ],
       notes: nMode === "Empty" ? [] : [ /* K8: the NotificationPanel's sample items, kept as drawn */
-        { title: "Sample notification one", line: "Sample plugin", fw: nMode === "Two unread" ? 700 : 400 },
-        { title: "Sample notification two", line: "Sample plugin", fw: nMode === "Two unread" ? 700 : 400 },
+        { title: "Sample notification one", line: "Just now", icon: "menu_book", fvs: null, fw: nMode === "Two unread" ? 700 : 400 }, /* B141: the time on the second line; the Plugin0 glyph */
+        { title: "Sample notification two", line: "9 minutes ago", icon: "menu_book", fvs: null, fw: nMode === "Two unread" ? 700 : 400 },
       ],
       panels: [
         { title: "What Plugin0 is for", body: "A demo plugin. It renders one card per Angular Material component so the team can see the Shaw theme applied." },
