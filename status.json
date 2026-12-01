@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T18:38:58+11:00",
+ "updatedAt": "2026-12-01T19:38:57+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3493,6 +3493,11 @@
    "at": "2026-12-01T18:38:58+11:00",
    "change": "Status pass: counts from the PMBooks; queue synced (all pilot work on main; REL-013 live-settings list and PS live switch merged; shell and ps on standby until the design sync)",
    "pointsDone": 1.0
+  },
+  {
+   "at": "2026-12-01T19:38:57+11:00",
+   "change": "Status pass: counts from the PMBooks; queue synced (design round 01-12 (2) synced; ps on the B162 test steps; advisor reopened for the compliance build red; shell on standby)",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {

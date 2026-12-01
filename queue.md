@@ -3,13 +3,13 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 18:40
+Updated: 2026-12-01 19:38
 
 ## Hub
 
 0. UAT 10 released 01-12 15:40 (portfolio-services, compliance-dashboard); test-site mail confirmed working. 02-12, when Muhammed is back: he releases the pilot work to UAT (every pilot item merged and green tonight), then the load test runs on it (Muhammed 01-12); the hub runs the cleanup. The UAT mail hold is off (Muhammed 01-12; all UAT mail goes to the test mailbox).
-0b. Designer round 01-12: B129-B147 done by the designer, being synced. B148-B151 wait for the next round.
-1. Workers: all pilot work is on main (shell group 3a4f4e7d6, advisor wiring cdcd250d8, ps OFA-F-283 468b18e20); shell also merged SHELL-B-252 (67a01f982), SHELL-B-253 (8be6ca0d9), the REL-013 live-settings list (44dddc5e0, e41c18de7) and the Portfolio Services live switch on at Production release (5eb522460); ps load-test readiness and O64/O65 rows merged 79d654a07. shell and ps: standby until the design sync. ps2 and advisor closed by Muhammed (reopened only if work needs them). Hub: full test run (helper) running; design sync at about 19:13; then fixes, a full parity check and a full test run; whatever is done by morning goes into Muhammed's UAT release 02-12, then the load test. Waiting on Muhammed: Luke's login (for the pilot at Production release); the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+0b. Designer round 01-12 (2) synced 3fbd34394 (13 rows Done); demo pushed (v2 d0e92bd). Next round: B127 (fold Advisor-Portfolio), a Shell-Pilots page in the design project, Pilots links outside shell/ by bare file name, O64/O65.
+1. Workers: all pilot work is on main (shell group 3a4f4e7d6, advisor wiring cdcd250d8, ps OFA-F-283 468b18e20); shell also merged SHELL-B-252 (67a01f982), SHELL-B-253 (8be6ca0d9), the REL-013 live-settings list (44dddc5e0, e41c18de7) and the Portfolio Services live switch on at Production release (5eb522460); ps load-test readiness and O64/O65 rows merged 79d654a07. Design sync done (3fbd34394): ps on the B162 test steps; shell on standby; advisor reopened for the compliance build red; ps2 closed by Muhammed (reopened only if work needs it). Hub: full test run (helper) running; then fixes, a full parity check and a full test run; whatever is done by morning goes into Muhammed's UAT release 02-12, then the load test. Waiting on Muhammed: Luke's login (for the pilot at Production release); the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -38,7 +38,7 @@ Updated: 2026-12-01 18:40
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
-| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | shell's Shell and Landing fixes on main (7d8259b9d); advisor Adviser fixes to test and merge after the load test, then Compliance; ps2 PS sweep on standby, list first; designer round B129-B147 being synced |
+| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | shell's Shell and Landing fixes on main (7d8259b9d); advisor Adviser fixes to test and merge after the load test, then Compliance; ps2 PS sweep on standby, list first; designer round 01-12 (2) synced 3fbd34394 |
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
@@ -49,10 +49,11 @@ Updated: 2026-12-01 18:40
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: standby until the design sync)
+## Portfolio Services (pointer: B162 test steps)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | B162 | Add the two missing "not cut" test steps and turn the B162 scenario on | Cosmetic | 1 | Design round synced 3fbd34394 |
 | | X | OFA-F-277 | "In Complii" mark on the record's Documents, with Open: the screen | Functional | 3 | API Done; screen after design rows O64, O65 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
 | >> | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | Muhammed checks it in now (01-12); the Get returns files once Agility answers the empty-Data question |
@@ -62,10 +63,11 @@ Updated: 2026-12-01 18:40
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: closed by Muhammed; pilot wiring merged cdcd250d8)
+## Advisor (pointer: reopened 01-12 for the release-blocking build red)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (build red) | Compliance production build: arrangements.scss 78 bytes over the 8 kB style budget; trim it, budget unchanged. Also say whether the renewal-tracker width test (F-047) is the B158 board red | Functional | 1 | Blocks the UAT release 02-12 |
 | | X | (sweep D) | Five board fixes for the designer prompt | Cosmetic | - | Designer prompt |
 | | X | ADVISOR-DASHBOARD-F-180 | Process manual for the network release | Functional | ?? | Held until January 2027 |
 
