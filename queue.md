@@ -46,6 +46,7 @@ Updated: 2026-12-01 15:08
 |---|---|---|---|---|---|---|
 | | 2 | SHELL-B-250, B-249 | Landing breadcrumb and greeting when the plugin list is unavailable (regression from B-241); rail's active Home row weight and tint | Cosmetic | 1 | Next group, with REL-026; after the load test |
 | | 2 | REL-026 | Product brief follow-up: renewal-cycle diagram title, three open points, DART filing wording | Functional | 0 | After the sweep group |
+| | 3 | (raise) | Pilot tool, reusable: named pilots, each with its plugins, its member list and its own switch shell.pilot.<name>; on, only members with the right role reach those plugins (screens and APIs); developers always in; members managed on a developer-only admin page with history; not-in-pilot page; Act As follows the acted-as person. Production default on, UAT off and untouched. A cross-cutting contract, so each plugin gets a wiring item | Functional | ~8 | After the load test, after group 2 (Muhammed 01-12) |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 

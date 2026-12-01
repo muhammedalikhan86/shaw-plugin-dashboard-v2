@@ -338,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 289.19
+    "rateWhole": 296.31
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 799.72
+    "rateWhole": 820.03
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 302.77
+    "rateWhole": 310.31
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 60.73
+    "rateWhole": 61.81
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1234.38
+    "rateWhole": -1270.42
    }
   },
   "overall": {
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T15:09:08+11:00",
+ "updatedAt": "2026-12-01T15:48:25+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3432,6 +3432,11 @@
   {
    "at": "2026-12-01T15:09:08+11:00",
    "change": "Status pass: queue synced (UAT 10 on hold until Muhammed's go, then the load test; OFA-F-281 built, with Muhammed for review and check-in; workers down or on standby until the load test ends); counts from the PMBooks",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T15:48:25+11:00",
+   "change": "UAT 10 released",
    "pointsDone": 0.0
   }
  ],
