@@ -144,10 +144,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 468.5,
-   "pointsRemaining": 56.0,
-   "pointsTotal": 524.5,
-   "itemsRemaining": 20,
+   "pointsDone": 477.5,
+   "pointsRemaining": 59.0,
+   "pointsTotal": 536.5,
+   "itemsRemaining": 21,
    "itemsRemainingUnsized": [
     "REL-024",
     "ADVISOR-DASHBOARD-F-180"
@@ -164,7 +164,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 196.41,
+  "pointsPerWorkingDayWholePeriod": 197.1,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -324,8 +324,8 @@
    },
    {
     "date": "2026-12-01",
-    "pointsDone": 2582.0,
-    "pointsDoneThatDay": 63.0
+    "pointsDone": 2591.0,
+    "pointsDoneThatDay": 72.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -338,35 +338,35 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 303.43
+    "rateWhole": 310.55
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 840.34
+    "rateWhole": 860.65
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 317.85
+    "rateWhole": 326.08
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 62.89
+    "rateWhole": 63.97
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
     "likely": null,
     "pessimistic": null,
     "rateLast10": 21.5,
-    "rateWhole": -1306.46
+    "rateWhole": -1342.5
    }
   },
   "overall": {
@@ -375,9 +375,9 @@
    "pessimistic": "2026-12-02",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 196.41,
-   "pointsRemaining": 56.0,
-   "itemsRemaining": 20
+   "rateWhole": 197.1,
+   "pointsRemaining": 59.0,
+   "itemsRemaining": 21
   }
  },
  "milestones": [
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T15:58:38+11:00",
+ "updatedAt": "2026-12-01T16:13:15+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3443,6 +3443,12 @@
    "at": "2026-12-01T15:58:38+11:00",
    "change": "UAT site health: works after UAT 10 (Muhammed)",
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-01T16:13:15+11:00",
+   "change": "Status pass: counts from the PMBooks; UAT load test on hold until Muhammed's go",
+   "pointsDone": 9.0,
+   "pointsRaised": 12.0
   }
  ],
  "foundDuringBuild": {
@@ -3474,10 +3480,10 @@
   {
    "id": "Adviser",
    "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
+   "size": 3,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 1 item (1 not sized yet)"
+   "status": "Open, 2 items (1 not sized yet)"
   },
   {
    "id": "REL-022",
@@ -3652,7 +3658,7 @@
    "title": "UAT environment load test (OFA tool)",
    "what": "The same busiest month, run on the real test site, with 20 advisers and the OFA Team using the tool at the same time.",
    "ref": "OFA-F-062",
-   "result": "Planned",
+   "result": "On hold",
    "date": "2026-12-01",
    "sections": [
     {

@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 16:00
+Updated: 2026-12-01 16:45
 
 ## Hub
 
@@ -24,6 +24,7 @@ Updated: 2026-12-01 16:00
     Type assumption: the account opening date rule (Initial OFA vs renewal). Depends on OFA-F-138 and OFA-S-001.
 13. DART: filing works and is in the warehouse (DataWarehouse.dbo.Documents, ImportId 24249187 = DART's ID). The test doc stays in DART. Open: the OFAREN type (Agility creates it; Muhammed mailed them 01-12) and how to tell OFACON from OFAREN (Lachlan built the endpoint; Muhammed asks him); the download route (spike OFA-S-009, ps). Until then Open goes to DART's account page.
 14. Later (Muhammed 30-11, "can wait"): cost-benefit, the software engineer's hours given back a year should be the hours a traditional build would have taken.
+16. Complii documents on UAT: no UAT record has a Complii file (all 152 are test accounts) and UAT Misc has no datawarehouse_complii.OFAFileDetails table, so portfolio-services.complii.documents stays off on UAT. Muhammed 01-12: ps2 adds the table and 1-2 fake accounts pointing at real Complii files to the UAT test-data load.
 15. Test-site mail works (01-12): never Mimecast and never a bug. The approval Outbox hold (dbo.MailHold, on since 24-11, Nick) keeps every email until the OFA Team approves it; Muhammed approved, and the mail arrived. To do: correct the PS docs' "held at Mimecast" lines (PMBook, handoff); ps2 adds the hold to the load-test pre-flight and runbook. Load test paused until Muhammed says go.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -40,11 +41,12 @@ Updated: 2026-12-01 16:00
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
-## Shell (pointer: group 2, SHELL-B-250, B-249, REL-026, B159 scenario, seed.UAT.json stray switch; then the pilot tool)
+## Shell (pointer: group 2, SHELL-B-250, B-249, REL-026 (gist with Muhammed), feature-switches expander fix; then the pilot tool)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 2 | SHELL-B-250, B-249 | Landing breadcrumb and greeting when the plugin list is unavailable (regression from B-241); rail's active Home row weight and tint | Cosmetic | 1 | Next group, with REL-026; after the load test |
+| | 2 | (raise SHELL-B) | Feature switches page: a parent switch's arrow shows open on load but its rows are closed, so it takes two clicks; arrow and rows agree on load, with a regression spec | Cosmetic | 1 | Folded into group 2 (Muhammed 01-12) |
 | | 2 | REL-026 | Product brief follow-up: renewal-cycle diagram title, three open points, DART filing wording | Functional | 0 | After the sweep group |
 | | 3 | (raise) | Pilot tool, reusable: named pilots, each with its plugins, its member list and its own switch shell.pilot.<name>; on, only members with the right role reach those plugins (screens and APIs); developers always in; members managed on a developer-only admin page with history; not-in-pilot page; Act As follows the acted-as person. Production default on, UAT off and untouched. A cross-cutting contract, so each plugin gets a wiring item | Functional | ~8 | After the load test, after group 2 (Muhammed 01-12) |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
@@ -62,6 +64,7 @@ Updated: 2026-12-01 16:00
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | OFA-B-417 | Complii documents test data on UAT: the file list table plus 1-2 fake accounts pointing at real Complii files | Functional | 2 | In the sweep group; S-Accounts come with ready-to-merge |
 | | 1 | REL-012 | PS end sweep: list first (moved from ps) | Cosmetic | - | Standby; fixes once Muhammed sees the list |
 
 ## Advisor (pointer: Adviser sweep fixes' tests and ready-to-merge, then Compliance sweep fixes)
