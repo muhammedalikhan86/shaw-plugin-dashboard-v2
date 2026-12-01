@@ -3,7 +3,7 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 11:38
+Updated: 2026-12-01 12:03
 
 ## Hub
 
@@ -45,18 +45,18 @@ Updated: 2026-12-01 11:38
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | (sweep group) | Shell and Landing sweep fixes (SHELL-B-225..B-247, LANDING-PAGE-B-009, B-010): notification title style, Landing cards, B1 centred error card, B2 Last changed shows the name, Signing-in hang check | Cosmetic | 22 | |
+| | 2 | SHELL-B-250, B-249 | Landing breadcrumb and greeting when the plugin list is unavailable (regression from B-241); rail's active Home row weight and tint | Cosmetic | 1 | Next group, with REL-026; makes UAT 10 if ready |
 | | 2 | REL-026 | Product brief follow-up: renewal-cycle diagram title, three open points, DART filing wording | Functional | 0 | After the sweep group |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: OFA-B-399)
+## Portfolio Services (pointer: OFA-F-281 part 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-277 | "In Complii" mark on the record's Documents, with Open: the screen | Functional | 3 | API Done; screen after design rows O64, O65 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
-| >> | 1 | OFA-B-399 | Renewal notice page 1: body text over the letterhead footer | Functional | ?? | |
-| | 2 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | After OFA-B-399; route waits on Agility's read method and Windows auth on the relay; Neeraj OK; Muhammed checks in |
+| >> | 1 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | After OFA-B-399; route waits on Agility's read method and Windows auth on the relay; Neeraj OK; Muhammed checks in |
 
 ## Portfolio Services 2 (pointer: PS end sweep, list first)
 
