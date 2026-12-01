@@ -3,11 +3,13 @@
 What each worker does next, in order. Forward view only: what is next, never what is behind. Ordered from `docs/leftovers.md` and the PMBooks' open rows; finished work is recorded only in its PMBook.
 **>>** = being worked on now. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-01 11:12
+Updated: 2026-12-01 11:38
 
 ## Hub
 
-1. Workers: ps resolves 7 conflicts merging main into its branch (OFA-F-271 group built: F-273, F-275, F-279 Done, F-277 API Done), then OFA-B-399, the PS sweep, OFA-F-281; ps2 has the UAT load-test group (OFA-F-276, F-278, F-274) in Integration, go/no-go 15:00; shell builds the Shell and Landing sweep fixes (SHELL-B-225..B-244, LANDING-PAGE-B-009/B-010), then REL-026; advisor builds the Adviser, then the Compliance sweep fixes; the designer prompt (about 18 rows) is being written. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
+0. UAT 10 (Muhammed 01-12: well before the load test): when the workers' current groups are back and merged (ps OFA-B-399; shell Shell and Landing sweep fixes; advisor Adviser and Compliance sweep fixes; ps2's PS sweep fixes once Muhammed sees its list), the hub plans UAT 10: parts, a clean tree, every stack down, Muhammed pushes main, then release.ps1 -Environment UAT. After: changelog, uat-notes row, status page, v2 push. The load test (merged b0e58f48f) runs on UAT 10 afterwards; the hub runs the cleanup.
+0b. Designer round 01-12: B129-B147 done by the designer, being synced. B148-B151 wait for the next round.
+1. Workers: ps builds OFA-B-399, then OFA-F-281 (OFA-F-271 group merged 66e03123d: F-273, F-275, F-279, F-277 API); ps2 runs the PS end sweep (REL-012, moved from ps), list first (load-test group merged b0e58f48f: OFA-F-274, F-276, F-278); shell builds the Shell and Landing sweep fixes (SHELL-B-225..B-247, LANDING-PAGE-B-009/B-010, about 22 pts), then REL-026; advisor builds the Adviser, then the Compliance sweep fixes. Compliance closed. Done: ps2's compliance.docx re-take (merged 22a9f8d0b) and the DART re-run (01-12 08:30, worked; item 13). Waiting on Muhammed: the relay log; the Initial vs renewal check; the live checks of OFA-F-032, OFA-F-120 and OFA-F-141.
 2. UAT 8: released 30-11 15:49, data loaded, changelog and status committed locally (v2 4f64a98, 5f9d78b). Blocked: the plugins' feature switches were never created on UAT (shell API started before the new manifests landed), so Portfolio and Book of business stay hidden and PS mail and timed jobs read off. No recycle (Muhammed 30-11): SHELL-B-222 done (a5d0d9485); ps2 full run merged (58e583caa, all green); UAT 9 released 30-11 17:04 from e89ba60e1 (resumed from step 3 after a dirty-tree stop, Muhammed OK); changelog and status published; its first switch read seeds the missing switches; then the per-user checks.
 3. Go-live switches (Muhammed 30-11): Production ships with every risky feature off (Annature e-signing, outbound mail, timed jobs, DART, and anything else that could break unsupported over the closure), each turned on from an admin page only developers see. Audit done (docs/hub/analysis/2026-11-30-go-live-switches.md). One feature-switch table in the shell database and a developer-only admin page in the shell; every new feature ships with a switch there (Muhammed 30-11). Shell raises the table, page and contract; PS registers and reads its switches.
 4. Acceptance testing (Luke): a timebox, no points, closes 2026-12-04. Feedback after that waits until after the office closure.
@@ -34,7 +36,7 @@ Updated: 2026-12-01 11:12
 | | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
 | | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
 | | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last, in the agreed order |
-| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | advisor (Adviser, Compliance) and shell (Shell, Landing) building; designer prompt (about 18 rows) being written; ps after OFA-B-399 |
+| >> | 1 | REL-012 | End sweep: fresh disparity checks, list first, then designer prompt / small fixes / big ones to Muhammed | Cosmetic | 3 | advisor (Adviser, Compliance) and shell (Shell, Landing) building fixes; ps2 PS sweep, list first; designer round B129-B147 being synced |
 | | X | REL-025 | Adviser spelling in the product brief and state of play (~230 tracked changes) | Cosmetic | 1 | Held until Muhammed takes it in |
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 
@@ -42,29 +44,25 @@ Updated: 2026-12-01 11:12
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (sweep group) | Shell and Landing sweep fixes (SHELL-B-225..B-244, LANDING-PAGE-B-009, B-010): notification title style, Landing cards, B1 centred error card, B2 Last changed shows the name, Signing-in hang check | Cosmetic | 19 | |
+| >> | 1 | (sweep group) | Shell and Landing sweep fixes (SHELL-B-225..B-247, LANDING-PAGE-B-009, B-010): notification title style, Landing cards, B1 centred error card, B2 Last changed shows the name, Signing-in hang check | Cosmetic | 22 | |
 | | 2 | REL-026 | Product brief follow-up: renewal-cycle diagram title, three open points, DART filing wording | Functional | 0 | After the sweep group |
 | | X | SHELL-F-176 | Move committed credentials to a secrets store | Functional | 3 | Held until after go-live (Muhammed 2026-11-25) |
 | | X | PM-059 | No rate limiting | Functional | - | Kept, not now (Muhammed) |
 
-## Portfolio Services (pointer: merging main in, 7 conflicts, to land the OFA-F-271 group)
+## Portfolio Services (pointer: OFA-B-399)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (merge) | Merge main into portfolio-services (7 conflicts), then the OFA-F-271 group merges to main | Functional | - | |
 | | X | OFA-F-277 | "In Complii" mark on the record's Documents, with Open: the screen | Functional | 3 | API Done; screen after design rows O64, O65 |
 | | X | OFA-F-141 | Correct a product, logged in the trail (plus migration 0222) | Functional | 5 | Blocked: Luke, Q3 of the 30-11 email (in the tool, or in the source system); he will come back |
-| | 2 | OFA-B-399 | Renewal notice page 1: body text over the letterhead footer | Functional | ?? | Next after the merge |
-| | 3 | REL-012 | PS end sweep: list first | Cosmetic | - | After OFA-B-399 |
-| | 4 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | After the F-271 group; route waits on Agility's read method and Windows auth on the relay; Neeraj OK; Muhammed checks in |
+| >> | 1 | OFA-B-399 | Renewal notice page 1: body text over the letterhead footer | Functional | ?? | |
+| | 2 | OFA-F-281 | Data connector (WebApis): Add errors passed back and logged (2 pts), then the DART Get document route (3 pts) | Functional | 5 | After OFA-B-399; route waits on Agility's read method and Windows auth on the relay; Neeraj OK; Muhammed checks in |
 
-## Portfolio Services 2 (pointer: UAT load-test group, Integration; go/no-go 15:00)
+## Portfolio Services 2 (pointer: PS end sweep, list first)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-276 | Stub signing on UAT for the load test (UAT only, refused elsewhere), mail limit, stand-in notice emails, send-rate reread | Functional | 5 | Integration |
-| >> | 1 | OFA-F-278 | Load-test seed into the Misc stand-ins, and cleanup (hub runs the cleanup after the run) | Functional | 5 | Integration |
-| >> | 1 | OFA-F-274 | UAT load test: NBomber harness, 20 advisers + OFA Team, the full monthly flow | Functional | 8 | Integration; the run waits on Muhammed's answers |
+| >> | 1 | REL-012 | PS end sweep: list first (moved from ps) | Cosmetic | - | Fixes once Muhammed sees the list |
 
 ## Advisor (pointer: Adviser sweep fixes)
 
