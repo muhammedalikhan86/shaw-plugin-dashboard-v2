@@ -338,41 +338,41 @@
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 35.55,
-    "rateWhole": 347.44
+    "rateWhole": 40.99
    },
    "Portfolio Services": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 38.95,
-    "rateWhole": 964.79
+    "rateWhole": 79.48
    },
    "Adviser": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 18.12,
-    "rateWhole": 367.69
+    "rateWhole": 48.09
    },
    "Compliance": {
     "optimistic": "2026-12-02",
     "likely": "2026-12-02",
     "pessimistic": "2026-12-02",
     "rateLast10": 20.38,
-    "rateWhole": 70.45
+    "rateWhole": 21.85
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-04",
-    "likely": null,
-    "pessimistic": null,
+    "optimistic": "2026-12-03",
+    "likely": "2026-12-04",
+    "pessimistic": "2026-12-04",
     "rateLast10": 21.5,
-    "rateWhole": -1529.07
+    "rateWhole": 30.75
    }
   },
   "overall": {
-   "optimistic": "2026-12-04",
-   "likely": "2026-12-02",
-   "pessimistic": "2026-12-02",
+   "optimistic": "2026-12-03",
+   "likely": "2026-12-04",
+   "pessimistic": "2026-12-04",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 199.64,
@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T17:39:34+11:00",
+ "updatedAt": "2026-12-01T17:44:09+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3476,6 +3476,11 @@
   {
    "at": "2026-12-01T17:39:34+11:00",
    "change": "Status pass: counts from the PMBooks (shell pilot tool SHELL-F-213..F-217 and PLUGIN0-F-018 merged); queue synced (pilot wiring started in ps and advisor; OFA-F-281 with Muhammed to check in)",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T17:44:09+11:00",
+   "change": "Forecast fix: per-component whole-period rates recounted from the folded figures (Maintenance and Fixes had gone negative)",
    "pointsDone": 0.0
   }
  ],

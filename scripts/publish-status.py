@@ -60,11 +60,19 @@ def build(args, stamp, tmp):
     # Counts, velocity and forecast: the hub skill's patcher, on a copy.
     work = os.path.join(tmp, 'status.json')
     shutil.copyfile(os.path.join(sc.SITE, 'status.json'), work)
+    # The page holds folded figures; the patcher compares them with raw PMBook counts, so its per-component
+    # done deltas (and the rateWhole it moves with them) are wrong once folded. Keep the page's own, and move
+    # rateWhole below by the folded deltas instead. The overall rate and the series use the sum, which is right.
+    before = json.load(open(work, encoding='utf-8'))
+    old_done = {c['name']: c['pointsDone'] for c in before['components']}
+    old_rate = {n: pc['rateWhole'] for n, pc in before['forecast']['perComponent'].items()}
     cmd = [sys.executable, '-I', os.path.join(scripts, 'status_patch.py'), '--hub', hub, day, args.note, '--status', work]
     if args.rebase:
         cmd.append('--rebase')
     r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
-    sys.stdout.write(r.stdout)
+    # Its "done points fell" note compares raw counts with folded figures; the folded check is printed below.
+    sys.stdout.write(''.join(ln for ln in r.stdout.splitlines(True)
+                             if 'NOTE: done points fell' not in ln))
     sys.stdout.flush()
     if r.returncode != 0:
         raise sc.SourceError(f'status_patch.py failed: {(r.stderr or r.stdout).strip()}')
@@ -83,6 +91,17 @@ def build(args, stamp, tmp):
             c['buildDoneOn'] = plan['buildDoneOn'][c['name']]
         else:
             c.pop('buildDoneOn', None)
+    nw = d['velocity']['wholePeriodWorkingDays']
+    for c in d['components']:
+        n = c['name']
+        if n not in old_done or n not in d['forecast']['perComponent']:
+            continue
+        dd = c['pointsDone'] - old_done[n]
+        if dd < 0 and not args.rebase:
+            print(f'  NOTE: {n} done points fell ({dd:+g}, folded); a row was tagged [engineering] or reopened. '
+                  'If it was a tag, publish with --rebase.')
+        d['forecast']['perComponent'][n]['rateWhole'] = (old_rate[n] if args.rebase
+                                                         else round(old_rate[n] + dd / nw, 2))
     sc.reforecast(d)
     per = d['forecast']['perComponent']
     ms = []
