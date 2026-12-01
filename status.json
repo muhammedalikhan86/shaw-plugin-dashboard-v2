@@ -455,7 +455,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-01T20:09:12+11:00",
+ "updatedAt": "2026-12-01T21:38:57+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3502,6 +3502,11 @@
   {
    "at": "2026-12-01T20:09:12+11:00",
    "change": "Status pass: queue synced (advisor compliance build fix merged; ps B162 merged; shell, ps and advisor on standby; hub running the full test run and parity check)",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-01T21:38:57+11:00",
+   "change": "Status pass: queue synced (shell on standby; ps fixing B162 test data and the SMA wording; advisor fixing B155 and two sort findings, one stack at a time)",
    "pointsDone": 0.0
   }
  ],
