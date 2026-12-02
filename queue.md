@@ -49,14 +49,12 @@ Updated: 2026-12-02 19:26
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: building G1)
+## Shell (pointer: standing by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-B-255 | Add member: search field shows no label or placeholder (B168 parity) | Cosmetic | 0.5 | tier: component; Integration go 20:12 |
-| >> | 1 | SHELL-B-256 | Add member: staff rows on two lines as the board draws them (B168 parity) | Cosmetic | 0.5 | tier: component; Integration go 20:12 |
-| >> | 1 | SHELL-B-257 | Add member: staff list scrolls at 320px (B168 parity) | Cosmetic | 0.5 | tier: component; Integration go 20:12 |
-| >> | 1 | SHELL-B-258 | Add member: minor gaps; the rest follow shell rules and the board is redrawn (B169); plus the B167 and app-only scenarios | Cosmetic | 1 | tier: component; Integration go 20:12 |
+
+Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 ## Portfolio Services (pointer: building G1)
 
