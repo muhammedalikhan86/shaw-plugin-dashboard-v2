@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 06:13
+Updated: 2026-12-03 06:15
 
 ## Hub
 
@@ -56,14 +56,14 @@ Updated: 2026-12-03 06:13
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: standing by)
+## Portfolio Services (pointer: building G1)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
-| | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
+| >> | 1 | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | tier: affected; go 03-12 (O71 built); quiet 09:15 until the hub says the load test is done |
+| >> | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | tier: affected; same group (O72 built) |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
+| >> | 1 | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | tier: affected; same group (O68 built) |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
