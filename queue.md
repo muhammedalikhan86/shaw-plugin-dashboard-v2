@@ -34,6 +34,7 @@ Updated: 2026-12-02 18:10
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; goes when Muhammed logs in |
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | ps2 writes it; goes when Muhammed logs in |
+| Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | ps2 checks and writes it; goes when Muhammed logs in |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -81,7 +82,7 @@ Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merge
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Done on its branch; merging main in (doc conflicts with PS group 1) |
-| | 2 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check the build allows a mixed account, raise an item if not | Docs | - | After F-244 merges |
+| | 2 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | After F-244 merges |
 | | X | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Raised 02-12; grouped after F-244 |
 
 ## Compliance (pointer: idle)
