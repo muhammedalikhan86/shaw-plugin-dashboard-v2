@@ -8,7 +8,7 @@ Updated: 2026-12-02 16:20
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
-2. UAT 12: after the load test, once PS group 1 and PS2 OFA-F-244 merge (OFA-F-281 may miss it); needs main pushed first.
+2. UAT 12: once PS group 1 and PS2 OFA-F-244 merge (OFA-F-281 may miss it); needs main pushed first. Order against the load test re-decided after lunch (maybe: Muhammed logs in, design bits closed, UAT 12, then load test).
 
 ### Waiting on others
 
@@ -26,8 +26,8 @@ Updated: 2026-12-02 16:20
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | advisor switches it to "Dear"; next prompt with O66, O68 |
-| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | ps writes it; next prompt with O66, T44 |
+| Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Written; next prompt with O66, O68 |
+| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Written (ps branch); next prompt with O66, T44 |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | ps writes it at Finalise; goes in the next prompt |
@@ -71,7 +71,7 @@ Updated: 2026-12-02 16:20
 
 Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
-## Advisor (pointer: T44 wording)
+## Advisor (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
