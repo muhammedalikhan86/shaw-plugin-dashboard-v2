@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 17:00
+Updated: 2026-12-02 18:10
 
 ## Hub
 
@@ -12,7 +12,7 @@ Updated: 2026-12-02 17:00
 
 ### Waiting on others
 
-1. Luke: joint-account signing (OFA-F-023); the product correction (OFA-F-141).
+1. Luke: the product correction (OFA-F-141).
 2. Agility: create the DART type `OFAREN`; answer on the empty Data from DART's Get document (OFA-F-281).
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
@@ -81,6 +81,7 @@ Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merge
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Done on its branch; merging main in (doc conflicts with PS group 1) |
+| | 2 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check the build allows a mixed account, raise an item if not | Docs | - | After F-244 merges |
 | | X | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Raised 02-12; grouped after F-244 |
 
 ## Compliance (pointer: idle)
