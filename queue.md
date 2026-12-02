@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 15:00
+Updated: 2026-12-02 15:30
 
 ## Hub
 
@@ -53,7 +53,7 @@ Updated: 2026-12-02 15:00
 | | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live (one line in leftovers) | Functional | 0 | Folded into shell's next group |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed adds Shell-Pilots to the design project |
 
-## Portfolio Services (pointer: closed)
+## Portfolio Services (pointer: group 1)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -73,11 +73,11 @@ Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-
 |---|---|---|---|---|---|---|
 | >> | 1 | T44 | Luke's answer: one greeting for every party, first names, on all three OFA documents; write the design row, raise the build items | Design | - | Writing |
 
-## Portfolio Services 2 (pointer: closed)
+## Portfolio Services 2 (pointer: F-244)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Packet written 30-11 |
+| >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Building |
 
 ## Compliance (pointer: idle)
 
