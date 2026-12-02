@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 13:55
+Updated: 2026-12-02 14:10
 
 ## Hub
 
@@ -48,12 +48,12 @@ Updated: 2026-12-02 13:55
 | | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: designer sync)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN (one line in leftovers) | Functional | 0 | Folded into shell's next group |
-| | X | - | B166-B168 back from the designer, then the B168 parity check | Design | - | Waits on "pilots added" |
+| >> | 1 | - | Designer sync: check O67 and B166-B168, then the B168 parity check | Design | - | Syncing |
 
 ## Portfolio Services (pointer: closed)
 
