@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 17:24
+Updated: 2026-12-02 17:26
 
 ## Hub
 
@@ -15,9 +15,10 @@ Updated: 2026-12-02 17:24
 ### Waiting on others
 
 1. Luke: the product correction (OFA-F-141).
-2. Agility: create the DART type `OFAREN` (OFA-F-281). Empty Data fixed by Agility: the UAT relay's Get returned the filed PDF on 02-12.
+2. Agility: create the DART type `OFAREN` (DART filing).
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+5. Muhammed: the DataConnectors relay's Get route (OFA-F-281, checked in to TFS 01-12) deployed to the live relay before go-live; the live path answered 404 on 02-12.
 
 ### When Muhammed logs in (John's account cannot add design files)
 
@@ -73,11 +74,10 @@ Updated: 2026-12-02 17:24
 | | 1 | OFA-F-293 | Pilot load preview: full spreadsheet staged, one block per pilot code, shared and unlinked accounts apart | Functional | 5 | same group |
 | | 1 | OFA-F-295 | Selective load: only the ticked S-Accounts; a later full load tops up; audit table (0246) | Functional | 5 | same group |
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
-| | X | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Get works on the UAT relay (02-12 hub read: the filed test PDF came back); waits on OFAREN; not in group 1 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
 
-Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on Agility (the OFAREN type); Lachlan to tell OFACON from OFAREN.
+Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
 ## Advisor (pointer: idle)
 
