@@ -59,6 +59,7 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 | >> | 2 | OFA-B-435 | Accept works out signatories one account at a time: move onto the set-based functions | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-439 | Review the answers read 36.5 s: parses answers twice, returns every version's text | Functional | 3 | P1; group 2 |
+| >> | 2 | Wrapper read (ID pending) | advisor.usp_Answers_Save reads ~15,000 pages a call vs 60 for the register's save (routed from Advisor; register DB is PS's) | Functional | ?? | P1; group 2, routed 03-12 |
 | >> | 2 | OFA-B-441 | Load-test harness submits after a failed save (the 120 × 409) | Functional | 1 | P2; group 2 |
 | >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
 | >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
@@ -70,7 +71,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503; advisor.usp_Answers_Save reads ~15,000 pages a call vs 60 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
+| >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on OFA-F-290's API (T95 built) |
 
 ## Portfolio Services 2 (pointer: standing by)
