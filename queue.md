@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 15:30
+Updated: 2026-12-02 15:50
 
 ## Hub
 
@@ -13,6 +13,7 @@ Updated: 2026-12-02 15:30
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
+3. Joint greeting: which three OFA documents, and does "Hi" replace "Dear".
 
 ### Waiting on others
 
@@ -25,7 +26,8 @@ Updated: 2026-12-02 15:30
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Adviser | T44 | One greeting naming every party of the account ("Hi Luke, Muhammed and Nick") on all three OFA documents | - | Luke answered 02-12; advisor writes the row |
+| Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Written; next prompt |
+| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | Initial OFA greeting (ps raises) | ps writes it; next prompt |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | ps writes it at Finalise; goes in the next prompt |
@@ -64,14 +66,16 @@ Updated: 2026-12-02 15:30
 | >> | 1 | OFA-B-421 | Drop the 'termination email can now be sent' message (that email is retired) | Functional | 1 | Building |
 | ready | 2 | OFA-F-271 | Complii documents fetched and filed into DART on open (closes with F-277) | Functional | 8 | With F-277 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
+| | X | (ps raises) | Renewal notice: every party's copy greets all parties by first name | Functional | 2 | Waits on Muhammed: which three documents, Hi or Dear |
+| | X | (ps raises) | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 and the same answers |
 
 Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
-## Advisor (pointer: T44)
+## Advisor (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | T44 | Luke's answer: one greeting for every party, first names, on all three OFA documents; write the design row, raise the build items | Design | - | Writing |
+| | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
 
 ## Portfolio Services 2 (pointer: F-244)
 
