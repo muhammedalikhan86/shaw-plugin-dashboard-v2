@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 15:46
+Updated: 2026-12-02 15:55
 
 ## Hub
 
@@ -81,7 +81,11 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (PS2 raises) | Load test run 1 findings: the month held 0 S-Accounts with 3,400 loaded; Review the answers 500 after 30 s (22 s entries query); harness fixes; plus Playwright UI load and action times run beside the harness (Muhammed 15:53) | Functional | ?? | tier: affected; urgent (the load test waits on it); go 02-12 15:46 |
+| >> | 1 | OFA-B-426 | Review the answers times out on a full month (entries query 22 s; set-wise fix) | Functional | 3 | tier: affected; urgent, the load test waits; building first |
+| | 1 | OFA-B-428 | Load-test harness stops after step 1 when the review read fails or the book is empty | Functional | 1 | same group |
+| | 1 | OFA-B-430 | Load-test harness step 4 quarantines the held accounts (OfaTeamMoved) so step 7 can work | Functional | 1 | same group |
+| | 1 | OFA-F-292 | Adviser screens and Issuance under 2 s at the peak | Functional | 3 | same group |
+| | 1 | OFA-F-294 | Playwright browser timings beside the load test, idle vs loaded | Functional | 5 | same group; then UAT release and the re-run |
 | | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
 
 ## Compliance (pointer: idle)
