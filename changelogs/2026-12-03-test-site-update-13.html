@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; two parts (functional, design) each split by product */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6; --design: #7a4b12; --design-soft: #f6eddf;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+.part.design .part-head { border-color: var(--design); }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.part.design .tag { background: var(--design-soft); color: var(--design); }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 03-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">This note lists what has changed on the Shaw Portal test site since the earlier test release of 03-12-2026. Portfolio Services and the Adviser Dashboard have changed; the rest of the portal is unchanged. The new dialogs follow the agreed designs.</p>
+</header>
+<nav hidden>
+  <a href="#functional">How it works</a>
+</nav>
+
+<section class="part" id="functional">
+  <div class="part-head"><h2>How it works</h2><span class="tag">Functional changes</span></div>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>After the OFA Team upload the master spreadsheet, a new dialog shows the accounts the pilot will load, grouped under each pilot adviser code. Accounts shared with an adviser code outside the pilot are listed apart, each with a box the OFA Team tick to include it; accounts linked to no adviser code, and the number left for the full load, are shown too. Only the ticked accounts are loaded, and Cancel loads nothing.</li>
+    <li>The same dialog names each account under its S-Account number, so the OFA Team can see whose account it is before loading it.</li>
+    <li>The import buttons now read "Stage the master spreadsheet" and "Stage from Complii".</li>
+    <li>On an OFA record's Documents card, a document held in DART can now be previewed inside the portal, with no DART login needed. If the document cannot be read, the dialog says so and asks the user to try again in a moment.</li>
+    <li>When preparing an Initial OFA, the greeting is no longer typed. It is built from the first names of the signers ticked in the dialog ("Dear A", "Dear A and B", "Dear A, B and C") and updates as signers are ticked or unticked. At least one signer must be ticked.</li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>In the adviser's OFA questionnaire, the Salutation column now shows one joint greeting per account, "Dear" followed by every party's first name, with the last joined by "and". It is no longer edited in the row, and a row is marked as changed only when an email address has changed.</li>
+    <li>The questionnaire's sorting, filtering and Excel export use the same joint greeting as the screen.</li>
+  </ol>
+</section>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>Whole portal: the OFA pilot is still switched off on the test site, so everyone who could open the OFA products still can.</li>
+  </ul>
+</aside>
+</div>
+</html>
