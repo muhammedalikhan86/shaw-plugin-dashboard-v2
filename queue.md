@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 09:52
+Updated: 2026-12-03 10:12
 
 ## Hub
 
@@ -74,12 +74,15 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on OFA-F-290's API (T95 built) |
 
-## Portfolio Services 2 (pointer: standing by)
+## Portfolio Services 2 (pointer: the database-pattern sweep, read only)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | DB-pattern sweep | Read-only sweep of all five APIs and the register migrations for the load-test patterns: a connection or SQL call per item in a loop, one-at-a-time work in procs where set-based exists, whole-table scans in hot procs, default 30 s timeouts on bulk calls, catch-alls that map every SQL error to 503. One findings file per component; the hub routes them | Functional | ?? | Muhammed 03-12 10:3x; go |
 | | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group (O70 and T95 built) |
 
-## Compliance (pointer: standing by)
+## Compliance (pointer: design sync, round 2026-12-03)
 
-Nothing queued.
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 1 | Design sync | Sync the designer's round 2026-12-03 (B169 to B181, O73 to O77, 18 rows, all done per Muhammed) and check them; report rows that need build work | Functional | ?? | Muhammed 03-12; go |
