@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-03T10:26:01+11:00",
+  "published": "2026-12-03T10:30:10+11:00",
   "parts": {},
   "releases": [
     {
@@ -83,6 +83,12 @@
       "from": "2026-12-03T08:51",
       "html": "changelogs/2026-12-03-test-site-update-12.html",
       "pdf": "changelogs/2026-12-03-test-site-update-12.pdf"
+    },
+    {
+      "name": "UAT 15 deployment",
+      "from": "2026-12-03T10:14",
+      "html": "changelogs/2026-12-03-test-site-update-13.html",
+      "pdf": "changelogs/2026-12-03-test-site-update-13.pdf"
     }
   ],
   "prodStatus": [
