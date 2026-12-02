@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 10:12
+Updated: 2026-12-03 10:18
 
 ## Hub
 
@@ -12,6 +12,7 @@ Updated: 2026-12-03 10:12
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 is built (PS G1, 7677cd399) and merges after the load test. Luke names the advisers.
 4. Parity findings 03-12, merged (e4a91f055; all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
 5. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
+6. UAT 16 (Muhammed, 03-12): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items). Then the load test again.
 
 ### Waiting on others
 
