@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 13:50
+Updated: 2026-12-02 13:51
 
 ## Hub
 
@@ -53,11 +53,11 @@ Updated: 2026-12-02 13:50
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: raising make test-targeted)
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | - | Raise and size a shell item: `make test-targeted C=<c> ITEMS=<ids>` (Jest --findRelatedTests on files changed vs origin/main, dotnet test --filter on the classes covering touched files, business tests by @<item-id>); hub 0.19.0 test tiers | Functional | ?? | Raising (hub, 02-12); build after UAT 12; tier: component |
+| | X | SHELL-F-219 | `make test-targeted C=<c> ITEMS=<ids>`: run only the tests a change touches (hub test tiers) | Functional | 3 | Build after UAT 12; tier: component; then hub.json testing.affectedCommand switches to it |
 | | X | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
