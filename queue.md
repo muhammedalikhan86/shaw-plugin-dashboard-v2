@@ -59,7 +59,8 @@ Updated: 2026-12-02 19:26
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
-| >> | 1 | - | Load-test re-run follow-ups: 503s on adviser answers/submit under the burst (advisor traced them to SQL timeouts in advisor.usp_Answers_Save/Submit, blocking the questionnaire read); send tail timed nothing (no notice run took notices). ps raises and sizes them | Functional | - | go 02-12 after the OFA-F-299 merge (d9db3d785); ps raises, sizes, proposes the group |
+| >> | 1 | OFA-B-423 | Questionnaire save, bulk save and submit time out (503) under the 20-adviser burst: blocking in usp_Answers_Save/_Submit/usp_Questionnaire_Read; fix by migration, plus a capture plan for the next UAT re-run | Functional | 5 | tier: affected; go 02-12 20:00, speed round 2 |
+| >> | 1 | OFA-B-425 | Load test send tail timed nothing (0 go out, 2,880 to settle): find why, and the harness stops with a clear "nothing to send: <why>" | Functional | 2 | tier: affected; same group, after B-423 |
 | | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
