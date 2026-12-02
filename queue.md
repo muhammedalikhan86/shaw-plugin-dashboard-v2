@@ -7,8 +7,8 @@ Updated: 2026-12-02 12:35
 
 ## Hub
 
-1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
-2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first. Order against the load test re-decided after lunch (maybe: Muhammed logs in, design bits closed, UAT 12, then load test).
+1. Load test on UAT 11 (OFA-F-062): next, once PS group 2 and PS2's fold + OFA-B-424 group are merged (Muhammed, 02-12); the hub runs the cleanup after.
+2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first.
 3. Account switch to Muhammed: once PS group 2 is merged (PS2 OFA-F-244 merged), park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
