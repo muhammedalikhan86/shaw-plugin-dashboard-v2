@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 13:55
+Updated: 2026-12-02 13:57
 
 ## Hub
 
-1. Load test on UAT 11 (OFA-F-062): next, once PS2's fold + OFA-B-424 group is merged (PS group 2 merged 02-12; Muhammed, 02-12); the hub runs the cleanup after.
+1. Load test on UAT 11 (OFA-F-062): ready now: PS group 2 and PS2 (OFA-B-424) merged 02-12; the hub runs the cleanup after; the PS component test run goes in the background alongside it.
 2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first.
 3. Account switch to Muhammed: after the load test (Muhammed, 02-12), park every worker, then tell Muhammed to switch; the design round follows.
 
@@ -35,7 +35,7 @@ Updated: 2026-12-02 13:55
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; goes when Muhammed logs in |
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Written on ps2's branch (lands with the F-244 merge); goes when Muhammed logs in |
-| Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Written by ps2 (Initial OFA forces one format today); goes when Muhammed logs in |
+| Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Written (review-portfolio-services.md); goes when Muhammed logs in |
 | Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Written (review-advisor-dashboard.md); goes when Muhammed logs in |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -78,13 +78,11 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
-## Portfolio Services 2 (pointer: merging main in for OFA-B-424)
+## Portfolio Services 2 (pointer: idle; OFA-F-290 next, after the design round)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | Fold done (PRD v54); O70 written |
-| >> | 1 | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Built, gates PASS; merging main in (docs conflicts with PS group 2), then merge; tier: affected |
-| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
+| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
 
 ## Compliance (pointer: idle)
 
