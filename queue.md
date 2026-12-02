@@ -25,10 +25,7 @@ Updated: 2026-12-02 19:26
 |---|---|---|---|---|
 | Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Sent 02-12 (prompt 2026-12-02 (3)) |
-| Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
-| Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Sent 02-12 (prompt 2026-12-02 (3)) |
-| Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Sent 02-12 (prompt 2026-12-02 (4)) |
@@ -55,9 +52,8 @@ Updated: 2026-12-02 19:26
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-219 | `make test-targeted C=<c> ITEMS=<ids>`: run only the tests a change touches (hub test tiers) | Functional | 3 | tier: component; Integration go 19:33 (component tier) |
 | >> | 1 | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
-| | X | - | B166-B168 check and B168 parity | Design | - | After the designer returns prompt 2026-12-02 (5) |
+| >> | 1 | - | B168 parity and B167 test: built Add member dialog against the B168 board (SHELL-F-218 is Done), plus the B167 plugin-names scenario | Design | - | tier: component; go 19:50 |
 
 ## Portfolio Services (pointer: building G1)
 
