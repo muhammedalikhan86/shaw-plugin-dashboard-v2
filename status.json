@@ -4712,15 +4712,19 @@
   ],
   "rows": [
    {
-    "name": "Overall: every interactive request",
-    "target": "< 2 s",
-    "op": "lt",
-    "limit": 2,
+    "name": "Overall: worst case",
+    "target": "—",
+    "op": "",
     "unit": "s",
     "values": [
-     5.63,
-     31.33,
-     5.01
+     30.11,
+     61.41,
+     36.5
+    ],
+    "calls": [
+     "GET /cycles/{month}/answers",
+     "GET /ofa/questionnaire",
+     "GET /cycles/{month}/answers"
     ],
     "group": "Overall"
    },

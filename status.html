@@ -67,7 +67,7 @@ details li:last-child{margin-bottom:0}
 .ltruns{margin-top:16px}
 .ltruns .lead{margin:0 0 6px;font-size:15px;line-height:22px;font-weight:500;color:var(--ink)}
 .ltruns td.num,.ltruns th.num{text-align:right}
-.ltruns th small{display:block;font-weight:400;color:var(--faint)}
+.ltruns th small,.ltruns td small{display:block;font-weight:400;color:var(--faint)}
 .ltruns tr.grp td{font-weight:500;color:var(--muted);font-size:13px;padding-top:14px}
 .ltruns td.miss{color:var(--added);font-weight:500}
 .ltruns td.miss::after{content:" ✕";font-size:11px}
@@ -335,7 +335,8 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
         lh+='<tr><td>'+esc(r.name)+'</td><td>'+esc(r.target)+'</td>'+r.values.map(function(v,i){
           var f=(r.notes&&r.notes[i])?'<sup>'+esc(r.notes[i])+'</sup>':'';
           if(v==null)return '<td class="num">—'+f+'</td>';
-          return '<td class="num'+(ltMiss(r,v)?' miss':'')+'"'+(ltMiss(r,v)?' title="Misses '+esc(r.target)+'"':'')+'>'+ltFmt(r,v)+f+'</td>';}).join("")+'</tr>';
+          var c=(r.calls&&r.calls[i])?'<small>'+esc(r.calls[i])+'</small>':'';
+          return '<td class="num'+(ltMiss(r,v)?' miss':'')+'"'+(ltMiss(r,v)?' title="Misses '+esc(r.target)+'"':'')+'>'+ltFmt(r,v)+f+c+'</td>';}).join("")+'</tr>';
       });
       lh+='</tbody></table></div><ol class="fn">'+Object.keys(lr.footnotes||{}).sort().map(function(k){return '<li>'+esc(lr.footnotes[k])+'</li>';}).join("")+'</ol><p class="sub" style="margin:10px 0 0">'+esc(lr.where)+'</p>';
       $("loadTestRuns").innerHTML=lh;$("loadTestRuns").hidden=false;
