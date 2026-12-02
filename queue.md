@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 08:52
+Updated: 2026-12-03 09:14
 
 ## Hub
 
-1. Speed round 2 (Muhammed, 02-12): ps's OFA-B-423/B-427/B-425 merged 03-12 (dd346df0c) and Advisor F-187/F-188 merged 03-12 (d656e5ba7). Now: the UAT release of portfolio-services and advisor-dashboard together (from 08:49, run by the hub), then the UAT load-test re-run, month 2027-01: uat-refresh.ps1, run, restore, cleanup.
+1. Speed round 2 (Muhammed, 02-12): UAT re-run 03-12 08:58-09:10, month 2027-01: FAIL but p95 31.3 → 5.0 s (report dist/load-test/ofa-f-274/2026-12-03-rerun). UAT cleaned (ExpectClean). ps diagnosing the rest. Next: second UAT release (Muhammed, 03-12) of ps group 1 (merged 2debfeea5) and Advisor F-183/F-189 after its built-app proof, needs Muhammed's push; then uat-refresh.ps1 for the normal register.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 is built (PS G1, 7677cd399) and merges after the load test. Luke names the advisers.
 4. Parity findings 03-12, merged (e4a91f055; all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
@@ -49,21 +49,18 @@ Updated: 2026-12-03 08:52
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: G1 built 7677cd399, merges after the load test)
+## Portfolio Services (pointer: diagnosing the 03-12 load-test fails, group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Built 7677cd399; waiting merge, after the load test |
-| >> | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Built 7677cd399; waiting merge, after the load test |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| >> | 1 | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Built 7677cd399; waiting merge, after the load test |
-| >> | 1 | OFA-F-303 | The pilot preview names each S-Account's account | Functional | 2 | Built 7677cd399; waiting merge, after the load test |
+| >> | 2 | Load-test fails | 03-12 re-run FAIL (p95 5.0 s, was 31.3): issue 500, 120 answer 503s, 120 submit 409s, review read 36.5 s, accept 67 s, issue 32 s; diagnose, raise, propose group 2 | Functional | ?? | go 03-12 09:20 |
 | | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; after the load test |
 | | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; same group |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: G1 built dfdf0531a, waits on the load test)
+## Advisor (pointer: G1 built-app proof, then merge)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
