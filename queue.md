@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 08:17
+Updated: 2026-12-03 08:18
 
 ## Hub
 
@@ -57,7 +57,7 @@ Updated: 2026-12-03 08:17
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: G1 built ba95c2aae, merges after the load test)
+## Portfolio Services (pointer: G1 built 7677cd399, merges after the load test)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -66,6 +66,8 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | >> | 1 | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | tier: affected; same group (O68 built) |
 | >> | 1 | OFA-F-303 | The pilot preview names each S-Account's account | Functional | 2 | tier: affected; folded into group 1 with the OFA-F-297 button renames |
+| | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; after the load test |
+| | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; same group |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
