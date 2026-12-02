@@ -52,7 +52,7 @@ Updated: 2026-12-02 19:26
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | - | B168 parity and B167 test: built Add member dialog against the B168 board (SHELL-F-218 is Done), plus the B167 plugin-names scenario | Design | - | tier: component; go 19:50 |
+| >> | 1 | - | B168 parity and B167 test: built Add member dialog against the B168 board (SHELL-F-218 is Done), plus the B167 plugin-names scenario; plus a bug: make test prints "test FAILED: jest" with all tests passing (from F-219, seen on advisor) | Design | - | tier: component; go 19:50 |
 
 ## Portfolio Services (pointer: building G1)
 
