@@ -23,6 +23,7 @@ Updated: 2026-12-02 19:26
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
+| Shell | B169 | Both Pilots dialogs (Add member, New pilot) redrawn to the build: outline fields, 20px title, 12px label, grey hint, black name, 18px input | SHELL-B-258 | Not sent; next designer prompt |
 | Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Sent 02-12 (prompt 2026-12-02 (3)) |
