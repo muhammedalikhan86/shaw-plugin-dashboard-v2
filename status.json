@@ -470,7 +470,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-03T09:17:41+11:00",
+ "updatedAt": "2026-12-03T09:20:15+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -4293,6 +4293,11 @@
    "at": "2026-12-03T09:17:41+11:00",
    "change": "deploy log: UAT 14 deployment",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-03T09:20:15+11:00",
+   "change": "Load test: the three UAT runs side by side, against their targets",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -4550,8 +4555,8 @@
    "title": "UAT environment load test (OFA tool)",
    "what": "The same busiest month, run on the real test site, with 20 advisers and the OFA Team using the tool at the same time.",
    "ref": "OFA-F-062",
-   "result": "On hold",
-   "date": "2026-12-01",
+   "result": "Failed",
+   "date": "2026-12-03",
    "sections": [
     {
      "heading": "Where it runs",
@@ -4604,5 +4609,384 @@
    ],
    "where": "Run after hours on the test site"
   }
- ]
+ ],
+ "loadTestRuns": {
+  "title": "UAT load test: each run against its targets",
+  "summary": "The 03-12 run still fails, but the overall p95 went from 31.3 s to 5.0 s.",
+  "unitNote": "Seconds, p95 (95 in 100 requests were this fast or faster) unless the row says otherwise. Red cells miss their target.",
+  "runs": [
+   {
+    "release": "UAT 12",
+    "run": "02-12 14:55",
+    "month": "2027-02",
+    "report": "dist/load-test/ofa-f-274/20261202-035524/report.md"
+   },
+   {
+    "release": "UAT 13",
+    "run": "02-12 19:23",
+    "month": "2027-02",
+    "report": "dist/load-test/ofa-f-274/2026-12-02-rerun/report.md"
+   },
+   {
+    "release": "UAT 14",
+    "run": "03-12 08:58",
+    "month": "2027-01",
+    "report": "dist/load-test/ofa-f-274/2026-12-03-rerun/report.md"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Overall: every interactive request",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     5.63,
+     31.33,
+     5.01
+    ],
+    "group": "Overall"
+   },
+   {
+    "name": "GET /ofa/questionnaire",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     5.63,
+     32.45,
+     4.36
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "POST /ofa/questionnaire/answers",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     null,
+     60.18,
+     5.84
+    ],
+    "notes": [
+     "a",
+     null,
+     null
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "POST /ofa/questionnaire/answers (bulk)",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     null,
+     58.62,
+     31.54
+    ],
+    "notes": [
+     "a",
+     null,
+     null
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "POST /ofa/questionnaire/submit",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     null,
+     30.64,
+     4.54
+    ],
+    "notes": [
+     "a",
+     null,
+     null
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /ofa/counts",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     1.9,
+     2.33,
+     1.97
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /ofa/freshness",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     1.77,
+     2.07,
+     1.89
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /ofa/change-requests",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     1.81,
+     1.03,
+     1.93
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /ofa/missing-details-requests",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     1.81,
+     1.9,
+     1.94
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /cycles/{month}",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     2.99,
+     2.65,
+     2.15
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /cycles/{month}/answers",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     30.11,
+     3.07,
+     36.5
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /cycles/{month}/issuance",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     4.28,
+     0.87,
+     1.52
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /cycles/{month}/cull-notes",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     0.32,
+     0.1,
+     0.05
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "GET /renewal-tracker",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     0.6,
+     0.05,
+     4.13
+    ],
+    "group": "Requests"
+   },
+   {
+    "name": "Slowest screen (slowest load, not p95)",
+    "target": "≤ 5 s",
+    "op": "le",
+    "limit": 5,
+    "unit": "s",
+    "values": [
+     30.11,
+     60.1,
+     36.51
+    ],
+    "group": "Screens"
+   },
+   {
+    "name": "Adviser: OFA questionnaire screen",
+    "target": "≤ 5 s",
+    "op": "le",
+    "limit": 5,
+    "unit": "s",
+    "values": [
+     5.63,
+     31.54,
+     4.24
+    ],
+    "group": "Screens"
+   },
+   {
+    "name": "Build (time)",
+    "target": "< 30 s",
+    "op": "lt",
+    "limit": 30,
+    "unit": "s",
+    "values": [
+     1.11,
+     0.75,
+     5.38
+    ],
+    "notes": [
+     "b",
+     null,
+     null
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Publish (time)",
+    "target": "< 30 s",
+    "op": "lt",
+    "limit": 30,
+    "unit": "s",
+    "values": [
+     23.61,
+     18.15,
+     23.99
+    ],
+    "notes": [
+     "b",
+     null,
+     null
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Accept (time)",
+    "target": "< 30 s",
+    "op": "lt",
+    "limit": 30,
+    "unit": "s",
+    "values": [
+     null,
+     29.16,
+     67.46
+    ],
+    "notes": [
+     "b",
+     null,
+     null
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Bring back (time)",
+    "target": "< 30 s",
+    "op": "lt",
+    "limit": 30,
+    "unit": "s",
+    "values": [
+     null,
+     30.03,
+     null
+    ],
+    "notes": [
+     "b",
+     null,
+     "c"
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Issue (time)",
+    "target": "< 30 s",
+    "op": "lt",
+    "limit": 30,
+    "unit": "s",
+    "values": [
+     0.22,
+     0.63,
+     32.07
+    ],
+    "notes": [
+     "b",
+     null,
+     null
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Send tail",
+    "target": "times each batch size",
+    "op": "none",
+    "limit": null,
+    "unit": "s",
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "notes": [
+     "d",
+     "d",
+     "e"
+    ],
+    "group": "Bulk steps"
+   },
+   {
+    "name": "Errors (a count, not seconds)",
+    "target": "0 errors",
+    "op": "le",
+    "limit": 0,
+    "unit": "count",
+    "values": [
+     25,
+     323,
+     242
+    ],
+    "group": "Errors"
+   }
+  ],
+  "footnotes": {
+   "a": "Not measured: the month held no accounts for the advisers (the test month was outside the months advisers can see), so they had nothing to save or submit.",
+   "b": "The month held no accounts, so Build, Publish and Issue ran on an empty month and Accept and Bring back had nothing to take.",
+   "c": "Not measured: the 100 accounts to bring back were not ready to accept on the review read, so none were brought back.",
+   "d": "Not timed: no notice went out, because the month was issued with every accepted answer still to settle.",
+   "e": "Not timed: the issue step failed (error 500), so no notice went out."
+  },
+  "where": "From the three report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
+ }
 }

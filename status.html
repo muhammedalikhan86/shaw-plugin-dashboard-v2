@@ -64,6 +64,15 @@ details li:last-child{margin-bottom:0}
 .lt ol,.lt ul{margin:0 0 4px;padding-left:20px;font-size:13px;line-height:20px;color:var(--muted)}
 @media (max-width:560px){.lt .bar{grid-template-columns:100px 1fr 48px}}
 .ltgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.ltruns{margin-top:16px}
+.ltruns .lead{margin:0 0 6px;font-size:15px;line-height:22px;font-weight:500;color:var(--ink)}
+.ltruns td.num,.ltruns th.num{text-align:right}
+.ltruns th small{display:block;font-weight:400;color:var(--faint)}
+.ltruns tr.grp td{font-weight:500;color:var(--muted);font-size:13px;padding-top:14px}
+.ltruns td.miss{color:var(--added);font-weight:500}
+.ltruns td.miss::after{content:" ✕";font-size:11px}
+.ltruns sup{color:var(--muted);font-size:11px;margin-left:2px}
+.ltruns ol.fn{margin:12px 0 0;padding-left:20px;font-size:13px;line-height:20px;color:var(--muted);list-style:lower-alpha}
 table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
 th{text-align:left;font-weight:500;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle;font-variant-numeric:tabular-nums}
@@ -154,6 +163,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 <h2>Load test</h2>
 <p class="sub" id="loadTestsSub"></p>
 <div class="ltgrid" id="loadTestCards"></div>
+<div class="card ltruns" id="loadTestRuns" hidden></div>
 </section>
 
 <h2>Update log</h2>
@@ -310,6 +320,25 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
           (t.phases?'<p style="margin-top:8px">Limit for each step: '+lim+' s. '+esc(t.totals)+'</p>':'')+
           (t.sections||[]).map(function(x){var tag=x.numbered?'ol':'ul';return '<h4>'+esc(x.heading)+'</h4><'+tag+'>'+x.items.map(function(i){return '<li>'+esc(i)+'</li>';}).join('')+'</'+tag+'>';}).join('')+'<div class="where">'+esc(t.where)+'</div></div>';
       }).join("");
+    }
+    // ---- Load test runs side by side (data in status.json "loadTestRuns")
+    var lr=S.loadTestRuns;
+    if(lr&&lr.runs&&lr.runs.length){
+      $("loadTests").hidden=false;
+      var miss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};
+      var fmt=function(r,v){return r.unit==="count"?n(v):v.toFixed(2)+" s";};
+      var h='<h3 style="margin:0 0 8px;font-size:17px;font-weight:500">'+esc(lr.title)+'</h3><p class="lead">'+esc(lr.summary)+'</p><p class="sub">'+esc(lr.unitNote)+'</p>'+
+        '<div class="tablewrap"><table><thead><tr><th>Measure</th><th>Target</th>'+lr.runs.map(function(u){return '<th class="num">'+esc(u.release)+'<small>run '+esc(u.run)+', month '+esc(u.month)+'</small></th>';}).join("")+'</tr></thead><tbody>';
+      var g=null;
+      lr.rows.forEach(function(r){
+        if(r.group&&r.group!==g){g=r.group;h+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'">'+esc(g)+'</td></tr>';}
+        h+='<tr><td>'+esc(r.name)+'</td><td>'+esc(r.target)+'</td>'+r.values.map(function(v,i){
+          var f=(r.notes&&r.notes[i])?'<sup>'+esc(r.notes[i])+'</sup>':'';
+          if(v==null)return '<td class="num">—'+f+'</td>';
+          return '<td class="num'+(miss(r,v)?' miss':'')+'"'+(miss(r,v)?' title="Misses '+esc(r.target)+'"':'')+'>'+fmt(r,v)+f+'</td>';}).join("")+'</tr>';
+      });
+      h+='</tbody></table></div><ol class="fn">'+Object.keys(lr.footnotes||{}).sort().map(function(k){return '<li>'+esc(lr.footnotes[k])+'</li>';}).join("")+'</ol><p class="sub" style="margin:10px 0 0">'+esc(lr.where)+'</p>';
+      $("loadTestRuns").innerHTML=h;$("loadTestRuns").hidden=false;
     }
 
     // ---- Update log
