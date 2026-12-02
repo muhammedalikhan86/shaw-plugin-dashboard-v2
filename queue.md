@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 12:50
+Updated: 2026-12-02 12:53
 
 ## Hub
 
@@ -75,7 +75,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
-| | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Held for intake (Muhammed); waits on T95 and OFA-F-290's API |
+| | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: joint-consent fold + B-424)
 
@@ -83,7 +83,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on
 |---|---|---|---|---|---|---|
 | >> | 1 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | Fold done (PRD v54); O70 written |
 | >> | 1 | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Building, with the fold |
-| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Raised, held for intake (Muhammed decides); waits on O70 and T95 |
+| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
 
 ## Compliance (pointer: idle)
 
