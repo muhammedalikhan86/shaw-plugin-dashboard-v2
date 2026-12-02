@@ -328,7 +328,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       var ltMiss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};
       var ltFmt=function(r,v){return r.unit==="count"?n(v):v.toFixed(2)+" s";};
       var lh='<h3 style="margin:0 0 8px;font-size:17px;font-weight:500">'+esc(lr.title)+'</h3><p class="lead">'+esc(lr.summary)+'</p><p class="sub">'+esc(lr.unitNote)+'</p>'+
-        '<div class="tablewrap"><table><thead><tr><th>Measure</th><th>Target</th>'+lr.runs.map(function(u){return '<th class="num">'+esc(u.release)+'<small>run '+esc(u.run)+', month '+esc(u.month)+'</small></th>';}).join("")+'</tr></thead><tbody>';
+        '<div class="tablewrap"><table><thead><tr><th>Measure</th><th>Target</th>'+lr.runs.map(function(u){return '<th class="num">'+esc(u.release)+'</th>';}).join("")+'</tr></thead><tbody>';
       var ltG=null;
       lr.rows.forEach(function(r){
         if(r.group&&r.group!==ltG){ltG=r.group;lh+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'">'+esc(ltG)+'</td></tr>';}
