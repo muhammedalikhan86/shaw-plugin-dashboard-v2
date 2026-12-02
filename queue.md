@@ -3,12 +3,12 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 13:57
+Updated: 2026-12-02 14:03
 
 ## Hub
 
-1. Load test on UAT 11 (OFA-F-062): ready now: PS group 2 and PS2 (OFA-B-424) merged 02-12; the hub runs the cleanup after; the PS component test run goes in the background alongside it.
-2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first.
+1. UAT 12 release first (Muhammed, 02-12 14:03): parts shell, portfolio-services, advisor-dashboard; the hub runs release.ps1 once main is pushed and the tree is clean.
+2. Load test on UAT 12 (was UAT 11) (OFA-F-062): ready now: PS group 2 and PS2 (OFA-B-424) merged 02-12; the hub runs the cleanup after; the PS component test run goes in the background alongside it.
 3. Account switch to Muhammed: after the load test (Muhammed, 02-12), park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
