@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 16:59
+Updated: 2026-12-02 17:16
 
 ## Hub
 
 1. Load test on UAT 12 (OFA-F-062): run 1 (02-12 14:55, scripted) not valid: the month held 0 S-Accounts though 3,400 were loaded (Issuance saw 3,000 to settle), Review the answers answered 500 after 30 s, the adviser questionnaire took 5.3 s; UAT restored (switches, hold off as found, settings out, restarted), load-test data still in for the fix. Next: PS2 finds why and fixes; then the hub re-runs prep, run, restore, cleanup (Annature on again only on Muhammed's yes).
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
-3. Production pilot (Luke, 02-12): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): ps building now, in parallel with PS2 (artboard first for the modal). Luke names the advisers.
+3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): ps building now, in parallel with PS2 (artboard first for the modal). Luke names the advisers.
 4. Account switch to Muhammed: after the load test (Muhammed, 02-12), park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
@@ -49,9 +49,11 @@ Updated: 2026-12-02 16:59
 | | 3 | REL-030 | PROD: Approved test-site wordings replace the starters before the production build | Functional | 2 | Before REL-016; ps |
 | | 3 | REL-016 | PROD: Live release with every safety switch thrown; the OFA pilot on with Luke only | Functional | 2 | After the load test; Muhammed deploys |
 | | 3 | REL-022 | PROD: Check: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | At the live release |
-| | 3 | REL-017 | PROD: Go-live load from the master spreadsheet | Functional | 2 | After the live release |
+| | 3 | REL-017 | PROD: Pilot load, only the pilot advisers' ticked accounts | Functional | 2 | After the live release; needs OFA-F-295 and F-297 |
 | | 3 | REL-018 | PROD: Live checks, the read-only checklist | Functional | 3 | After the load |
-| | 3 | REL-019 | PROD: Go-live switch-on from the admin page | Functional | 1 | Last |
+| | 3 | REL-035 | PROD: Pilot start: advisers on the pilot, Adviser Dashboard on for them, mail held for Luke | Functional | 1 | After REL-018; Luke names the advisers |
+| | 4 | REL-036 | PROD: Full go-live load (top-up) | Functional | 1 | After the pilot and W-11: stakeholder sign-off (Luke, pilot advisers, Compliance) |
+| | 4 | REL-019 | PROD: Go-live switch-on from the admin page | Functional | 1 | Last |
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 

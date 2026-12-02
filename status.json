@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 551.0,
-   "pointsRemaining": 53.0,
-   "pointsTotal": 604.0,
-   "itemsRemaining": 19,
+   "pointsRemaining": 55.0,
+   "pointsTotal": 606.0,
+   "itemsRemaining": 21,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-034"
@@ -381,8 +381,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 204.76,
-   "pointsRemaining": 53.0,
-   "itemsRemaining": 19
+   "pointsRemaining": 55.0,
+   "itemsRemaining": 21
   }
  },
  "milestones": [
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T16:59:50+11:00",
+ "updatedAt": "2026-12-02T17:16:54+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3935,6 +3935,11 @@
    "at": "2026-12-02T16:59:50+11:00",
    "change": "auto: hub main 55ef31855",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T17:16:54+11:00",
+   "change": "auto: hub main d3dda8665",
+   "pointsRaised": 2.0
   }
  ],
  "foundDuringBuild": {
@@ -4005,7 +4010,7 @@
   },
   {
    "id": "REL-017",
-   "item": "Load the register from the master spreadsheet",
+   "item": "Pilot load: the pilot advisers' accounts from the master spreadsheet",
    "size": 2,
    "phase": "Prod site",
    "owner": "Muhammed",
@@ -4017,6 +4022,22 @@
    "size": 3,
    "phase": "Prod site",
    "owner": "Development team",
+   "status": "Open"
+  },
+  {
+   "id": "REL-035",
+   "item": "Pilot start: chosen advisers use the live site",
+   "size": 1,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-036",
+   "item": "Full load: the rest of the master spreadsheet",
+   "size": 1,
+   "phase": "Prod site",
+   "owner": "Muhammed",
    "status": "Open"
   },
   {
