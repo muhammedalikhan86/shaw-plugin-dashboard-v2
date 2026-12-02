@@ -470,7 +470,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-03T08:52:25+11:00",
+ "updatedAt": "2026-12-03T08:53:25+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -4266,6 +4266,16 @@
   {
    "at": "2026-12-03T08:52:25+11:00",
    "change": "auto: hub main a8835996b",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-03T08:53:01+11:00",
+   "change": "Overnight: merged Portfolio Services OFA-B-423, B-425, B-427 (speed round 2), Adviser F-187, F-188, the design sync and the parity findings for all five components. Built, held until after the load test: Portfolio Services OFA-F-289, F-297, F-301, F-303; Adviser F-183, F-189. Raised: OFA-B-429, B-431. Now: the UAT release of Portfolio Services and Adviser Dashboard, then the UAT load-test re-run (month 2027-01).",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-03T08:53:25+11:00",
+   "change": "Overnight: merged Portfolio Services OFA-B-423, B-425, B-427 (speed round 2), Adviser F-187, F-188, the design sync and the parity findings for all five components. Built, held until after the load test: Portfolio Services OFA-F-289, F-297, F-301, F-303; Adviser F-183, F-189. Raised: OFA-B-429, B-431. Now: the UAT release of Portfolio Services and Adviser Dashboard, then the UAT load-test re-run (month 2027-01).",
    "pointsDone": 0.0
   }
  ],
