@@ -149,7 +149,8 @@
    "pointsTotal": 590.0,
    "itemsRemaining": 17,
    "itemsRemainingUnsized": [
-    "REL-024"
+    "REL-024",
+    "REL-034"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -464,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T12:34:49+11:00",
+ "updatedAt": "2026-12-02T12:40:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3797,6 +3798,11 @@
    "at": "2026-12-02T12:34:49+11:00",
    "change": "auto: hub main f6bed6664",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T12:40:23+11:00",
+   "change": "auto: hub main 75b4fa137",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -3928,6 +3934,14 @@
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Done"
+  },
+  {
+   "id": "REL-034",
+   "item": "Remove the unused database attachment store, after go-live",
+   "size": null,
+   "phase": "Housekeeping",
+   "owner": "Development team",
+   "status": "Open"
   },
   {
    "id": "OFA-F-062",

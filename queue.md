@@ -9,6 +9,7 @@ Updated: 2026-12-02 12:35
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
 2. UAT 12: once PS2 OFA-F-244 merges (PS group 1 merged 02-12; OFA-F-281 may miss it); needs main pushed first. Order against the load test re-decided after lunch (maybe: Muhammed logs in, design bits closed, UAT 12, then load test).
+3. Account switch to Muhammed: once PS group 2 and PS2 OFA-F-244 are merged, park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
 
@@ -40,16 +41,16 @@ Updated: 2026-12-02 12:35
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | REL-012 | End sweep on main before go-live | Cosmetic | 3 | Every component's sweep fixes on main; D-04 (PS sweep list picks) waits on Muhammed |
-| | 2 | REL-013 | Live settings filled in | Functional | 2 | PS values in (merged 02-12); the rest at the live release |
-| | 3 | REL-030 | Approved test-site wordings replace the starters before the production build | Functional | 2 | Before REL-016; ps |
-| | 3 | REL-016 | Live release with every safety switch thrown; the OFA pilot on with Luke only | Functional | 2 | After the load test; Muhammed deploys |
-| | 3 | REL-022 | Check: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | At the live release |
-| | 3 | REL-017 | Go-live load from the master spreadsheet | Functional | 2 | After the live release |
-| | 3 | REL-018 | Live checks, the read-only checklist | Functional | 3 | After the load |
-| | 3 | REL-019 | Go-live switch-on from the admin page | Functional | 1 | Last |
-| | X | REL-024 | Handover: training, user documents, sign-off | Functional | ?? | Unsized |
-| | X | REL-034 | Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
+| >> | 1 | REL-012 | UAT: End sweep on main before go-live | Cosmetic | 3 | Every component's sweep fixes on main; D-04 (PS sweep list picks) waits on Muhammed |
+| | 2 | REL-013 | PROD: Live settings filled in | Functional | 2 | PS values in (merged 02-12); the rest at the live release |
+| | 3 | REL-030 | PROD: Approved test-site wordings replace the starters before the production build | Functional | 2 | Before REL-016; ps |
+| | 3 | REL-016 | PROD: Live release with every safety switch thrown; the OFA pilot on with Luke only | Functional | 2 | After the load test; Muhammed deploys |
+| | 3 | REL-022 | PROD: Check: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | At the live release |
+| | 3 | REL-017 | PROD: Go-live load from the master spreadsheet | Functional | 2 | After the live release |
+| | 3 | REL-018 | PROD: Live checks, the read-only checklist | Functional | 3 | After the load |
+| | 3 | REL-019 | PROD: Go-live switch-on from the admin page | Functional | 1 | Last |
+| | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
+| | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
 ## Shell (pointer: idle)
 
