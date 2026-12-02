@@ -62,8 +62,8 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 |---|---|---|---|---|---|---|
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
 | >> | 1 | OFA-B-423 | Questionnaire save, bulk save and submit time out (503) under the 20-adviser burst: blocking in usp_Answers_Save/_Submit/usp_Questionnaire_Read; fix by migration, plus a capture plan for the next UAT re-run | Functional | 5 | tier: affected; go 02-12 20:00, speed round 2 |
+| >> | 1 | OFA-B-427 | Questionnaire SQL cost: one register call returning every month it shows (optional parameter or new procedure; old calls unchanged), plus usp_Signatories_Read and usp_MasterList_Read cost | Functional | 5 | tier: affected; folded into group 1 after B-423 (same procedure) |
 | >> | 1 | OFA-B-425 | Load test send tail timed nothing (0 go out, 2,880 to settle): find why, and the harness stops with a clear "nothing to send: <why>" | Functional | 2 | tier: affected; same group, after B-423 |
-| | 2 | - | Questionnaire read cost: one register call for its months instead of ~3, plus usp_Signatories_Read and usp_MasterList_Read cost (advisor's F-185 finding); ps raises and sizes it | Functional | - | Routed 02-12; into group 1 if it shares B-423's procedures |
 | | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
@@ -77,6 +77,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
 | >> | 1 | ADVISOR-DASHBOARD-F-185 | Questionnaire read makes ~11 register calls one after another (2.9-4.8 s at 20 at once after PS 0245); light reads (/ofa/counts, /ofa/freshness) lose ~1.5 s inside the Advisor API (scope per request, uncached guard read, new DB session per read) | Functional | 3 | built, Reviewer 20:31; closes on what is built (questionnaire p95 5.0 → 4.1 s locally, light reads under 1 s); tier: affected |
 | >> | 1 | ADVISOR-DASHBOARD-F-186 | Questionnaire prefill stops the unused usp_ViewCounts_Read (~160 ms a request) | Functional | 1 | folded into the F-185 group 02-12 |
+| | 2 | ADVISOR-DASHBOARD-F-187 | Questionnaire reads all its months in one register call (adopts OFA-B-427) | Functional | 2 | Waits on OFA-B-427 merging; after the F-185 group |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: standing by)
