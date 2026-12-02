@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 10:18
+Updated: 2026-12-03 10:25
 
 ## Hub
 
@@ -12,14 +12,13 @@ Updated: 2026-12-03 10:18
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 is built (PS G1, 7677cd399) and merges after the load test. Luke names the advisers.
 4. Parity findings 03-12, merged (e4a91f055; all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
 5. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
-6. UAT 16 (Muhammed, 03-12): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items). Then the load test again.
+6. UAT 16 (Muhammed, 03-12; also OFA-F-290, ADVISOR-DASHBOARD-F-184 and OFA-F-141's product part): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items). Then the load test again.
 
 ### Waiting on others
 
-1. Luke: the product correction (OFA-F-141).
-2. Agility: create the DART type `OFAREN` (DART filing).
-3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
-4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+1. Agility: create the DART type `OFAREN` (DART filing).
+2. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
+3. No owner yet: DART's open-a-document address, and whether staff have DART logins.
 
 ## Designer rows (not yet back)
 
@@ -55,7 +54,7 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
+| | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
 | >> | 2 | OFA-B-433 | Issue times out at 30 s (one month-wide transaction), 500 and roll back: long bulk timeout, timeout → 503, then the slow statement | Functional | 3 | P1; go 03-12 09:26, tier affected + LocalDB timing |
 | >> | 2 | OFA-B-435 | Accept works out signatories one account at a time: move onto the set-based functions | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
@@ -73,14 +72,14 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
-| | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on OFA-F-290's API (T95 built) |
+| | 3 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
 
 ## Portfolio Services 2 (pointer: the database-pattern sweep, read only)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | DB-pattern sweep | Read-only sweep of all five APIs and the register migrations for the load-test patterns: a connection or SQL call per item in a loop, one-at-a-time work in procs where set-based exists, whole-table scans in hot procs, default 30 s timeouts on bulk calls, catch-alls that map every SQL error to 503. One findings file per component; the hub routes them | Functional | ?? | Muhammed 03-12 10:3x; go |
-| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group (O70 and T95 built) |
+| | 2 | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Muhammed 03-12: scheduled in, after the DB-pattern sweep; UAT 16 |
 
 ## Compliance (pointer: design sync, round 2026-12-03)
 
