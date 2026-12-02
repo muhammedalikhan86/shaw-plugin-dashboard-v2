@@ -53,7 +53,10 @@ Updated: 2026-12-02 19:26
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | - | B168 parity and B167 test: built Add member dialog against the B168 board (SHELL-F-218 is Done), plus the B167 plugin-names scenario: SHELL-B-254 done on main (8840b91c6); then SHELL-B-255, B-256, B-257 (parity majors) + 8 minor gaps + app-only and B167 scenarios | Design | - | tier: component; go 19:50 |
+| >> | 1 | SHELL-B-255 | Add member: search field shows no label or placeholder (B168 parity) | Cosmetic | 0.5 | tier: component; Reviewer 20:2x |
+| >> | 1 | SHELL-B-256 | Add member: staff rows on two lines as the board draws them (B168 parity) | Cosmetic | 0.5 | tier: component; Reviewer 20:2x |
+| >> | 1 | SHELL-B-257 | Add member: staff list scrolls at 320px (B168 parity) | Cosmetic | 0.5 | tier: component; Reviewer 20:2x |
+| >> | 1 | SHELL-B-258 | Add member: minor gaps; the rest follow shell rules and the board is redrawn (B169); plus the B167 and app-only scenarios | Cosmetic | 1 | tier: component; Reviewer 20:2x |
 
 ## Portfolio Services (pointer: building G1)
 
