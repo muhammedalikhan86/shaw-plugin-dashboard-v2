@@ -25,10 +25,10 @@ Updated: 2026-12-02 19:26
 |---|---|---|---|---|
 | Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Sent 02-12 (prompt 2026-12-02 (3)) |
-| Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Designer done 02-12 (6); sync with ps2 (hub job) |
-| Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Designer done 02-12 (6); sync with ps2 (hub job) |
+| Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
+| Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Sent 02-12 (prompt 2026-12-02 (3)) |
-| Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Designer done 02-12 (6); sync with ps2 (hub job) |
+| Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Synced Done 02-12 by ps2 (d86088adb on its branch); waiting merge |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Sent 02-12 (prompt 2026-12-02 (4)) |
@@ -64,7 +64,7 @@ Updated: 2026-12-02 19:26
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
-| >> | 1 | OFA-F-299 | DART document preview, API: reads through the relay's Get with the API's identity; a read relay address apart from filing so UAT reads while filing stays off | Functional | 5 | tier: affected; building; F-301 joins if O72 back before Integration |
+| >> | 1 | OFA-F-299 | DART document preview, API: reads through the relay's Get with the API's identity; a read relay address apart from filing so UAT reads while filing stays off | Functional | 5 | tier: affected, downscoped to the PS .NET suite (API-only); Integration since 19:38; F-301 stays out (O72 not back) |
 | | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
