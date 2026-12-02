@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 09:14
+Updated: 2026-12-03 09:15
 
 ## Hub
 
@@ -46,6 +46,7 @@ Updated: 2026-12-03 09:14
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
