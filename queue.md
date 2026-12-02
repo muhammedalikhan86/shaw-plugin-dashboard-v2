@@ -55,7 +55,7 @@ Updated: 2026-12-02 19:26
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-219 | `make test-targeted C=<c> ITEMS=<ids>`: run only the tests a change touches (hub test tiers) | Functional | 3 | tier: component; building |
+| >> | 1 | SHELL-F-219 | `make test-targeted C=<c> ITEMS=<ids>`: run only the tests a change touches (hub test tiers) | Functional | 3 | tier: component; Integration go 19:33 (component tier) |
 | >> | 1 | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
 | | X | - | B166-B168 check and B168 parity | Design | - | After the designer returns prompt 2026-12-02 (5) |
 
