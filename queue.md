@@ -8,6 +8,7 @@ Updated: 2026-12-02 16:00
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
+2. UAT 12: after the load test, once PS group 1 and PS2 OFA-F-244 merge (OFA-F-281 may miss it); needs main pushed first.
 
 ### Waiting on Muhammed
 
