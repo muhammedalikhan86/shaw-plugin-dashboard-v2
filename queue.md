@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 16:51
+Updated: 2026-12-02 16:59
 
 ## Hub
 
@@ -23,7 +23,7 @@ Updated: 2026-12-02 16:51
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
-3. Send the designer prompt 2026-12-02 (3): O66, O68, O69 and O70 (`review-portfolio-services.md`), T44 and T95 (`review-advisor-dashboard.md`); one design session closes them with B166-B168.
+3. Send the designer prompt 2026-12-02 (3): O66, O68, O69, O70 and O71 (`review-portfolio-services.md`), T44 and T95 (`review-advisor-dashboard.md`); one design session closes them with B166-B168.
 
 ## Designer rows (not yet back)
 
@@ -37,6 +37,7 @@ Updated: 2026-12-02 16:51
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Written on ps2's branch (lands with the F-244 merge); goes when Muhammed logs in |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Written (review-portfolio-services.md); goes when Muhammed logs in |
+| Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Being written by ps; goes when Muhammed logs in |
 | Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Written (review-advisor-dashboard.md); goes when Muhammed logs in |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -66,7 +67,10 @@ Updated: 2026-12-02 16:51
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | - | Production pilot loader: go-live load picks only the pilot advisers' accounts from the full master spreadsheet; select modal, shared accounts apart (raise as items, then build the API part; modal waits on its design row) | Functional | ?? | tier: affected; in parallel with PS2; migrations from 0246 |
+| >> | 1 | OFA-F-291 | Pilot advisers and their codes, from the shell's ofa pilot members | Functional | 3 | tier: affected; building; in parallel with PS2; migrations from 0246 |
+| | 1 | OFA-F-293 | Pilot load preview: full spreadsheet staged, one block per pilot code, shared and unlinked accounts apart | Functional | 5 | same group |
+| | 1 | OFA-F-295 | Selective load: only the ticked S-Accounts; a later full load tops up; audit table (0246) | Functional | 5 | same group |
+| | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
 | | X | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data); not in group 1 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
