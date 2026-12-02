@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 00:00
+Updated: 2026-12-03 00:39
 
 ## Hub
 
-1. Speed round 2 (Muhammed, 02-12): ps's group OFA-B-423/B-427/B-425 merged 03-12 (dd346df0c; Advisor .NET 2323 green). Next UAT load-test re-run, month 2027-01, run by the hub (Muhammed, 02-12): waits on Muhammed's push of main, then the UAT release of portfolio-services, uat-refresh.ps1, run, restore, cleanup. Advisor building F-187/F-188.
+1. Speed round 2 (Muhammed, 02-12): ps's group OFA-B-423/B-427/B-425 merged 03-12 (dd346df0c; Advisor .NET 2323 green). Next UAT load-test re-run, month 2027-01, run by the hub (Muhammed, 02-12): waits on Muhammed's push of main, then the UAT release of portfolio-services, uat-refresh.ps1, run, restore, cleanup. Advisor F-187/F-188 merged 03-12 (d656e5ba7; ships with or after PS 0248). Release parts: portfolio-services and advisor-dashboard together.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 waits on O71 (designer prompt 2026-12-02 (4), not yet sent). Luke names the advisers.
 4. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
@@ -67,13 +67,11 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: building G2)
+## Advisor (pointer: standing by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
-| >> | 2 | ADVISOR-DASHBOARD-F-187 | Questionnaire reads all its months in one register call (adopts OFA-B-427) | Functional | 2 | tier: affected; go 03-12 after OFA-B-427 merged (dd346df0c) |
-| >> | 2 | ADVISOR-DASHBOARD-F-188 | Six master-list readers drop the unused usp_ViewCounts_Read (as F-186 did) | Functional | 2 | tier: affected; same group as F-187 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: standing by)
