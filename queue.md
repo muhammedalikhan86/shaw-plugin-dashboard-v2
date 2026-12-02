@@ -17,7 +17,7 @@ Updated: 2026-12-02 13:40
 
 ### Waiting on others
 
-1. Luke: joint-account signing (OFA-F-023); the product correction (OFA-F-141); one greeting for both parties of a joint account on the renewal notice (design row T44).
+1. Luke: joint-account signing (OFA-F-023); the product correction (OFA-F-141); one greeting for both parties of a joint account on the renewal notice (design row T44; asked 02-12).
 2. Agility: create the DART type `OFAREN`; answer on the empty Data from DART's Get document (OFA-F-281).
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
@@ -26,7 +26,7 @@ Updated: 2026-12-02 13:40
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Adviser | T44 | Renewal notice: one greeting for both parties of a joint account ("Mr and Mrs Adams")? | - | Waiting on Luke |
+| Adviser | T44 | Renewal notice: one greeting for both parties of a joint account ("Mr and Mrs Adams")? | - | Asked Luke 02-12 |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | ps writes it at Finalise; goes in the next prompt |
