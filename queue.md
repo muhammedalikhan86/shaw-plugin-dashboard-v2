@@ -70,14 +70,13 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: building F-185)
+## Advisor (pointer: standing by, F-187 waits on OFA-B-427)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
-| >> | 1 | ADVISOR-DASHBOARD-F-185 | Questionnaire read makes ~11 register calls one after another (2.9-4.8 s at 20 at once after PS 0245); light reads (/ofa/counts, /ofa/freshness) lose ~1.5 s inside the Advisor API (scope per request, uncached guard read, new DB session per read) | Functional | 3 | Integration 20:48, downscoped to the Advisor .slnx (API-only); closes on what is built (questionnaire p95 5.0 → 4.1 s locally, light reads under 1 s); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-F-186 | Questionnaire prefill stops the unused usp_ViewCounts_Read (~160 ms a request) | Functional | 1 | folded into the F-185 group 02-12 |
 | | 2 | ADVISOR-DASHBOARD-F-187 | Questionnaire reads all its months in one register call (adopts OFA-B-427) | Functional | 2 | Waits on OFA-B-427 merging; after the F-185 group |
+| | 2 | ADVISOR-DASHBOARD-F-188 | Six master-list readers drop the unused usp_ViewCounts_Read (as F-186 did) | Functional | 2 | Folded into the F-187 group; waits on OFA-B-427 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: standing by)

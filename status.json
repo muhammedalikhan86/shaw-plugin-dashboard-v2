@@ -110,11 +110,11 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 39.0,
-    "pointsRemaining": 0.0,
-    "pointsTotal": 39.0,
-    "itemsDone": 21,
-    "itemsRemaining": 0
+    "pointsDone": 43.0,
+    "pointsRemaining": 4.0,
+    "pointsTotal": 47.0,
+    "itemsDone": 23,
+    "itemsRemaining": 2
    },
    "buildDoneOn": "2026-11-23"
   },
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T20:48:07+11:00",
+ "updatedAt": "2026-12-02T20:55:39+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -4171,14 +4171,29 @@
    "at": "2026-12-02T20:48:07+11:00",
    "change": "auto: hub main 5815ef7c1",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T20:55:01+11:00",
+   "change": "auto: hub main 7ed311054",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T20:55:25+11:00",
+   "change": "auto: hub main 1a49f393f",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T20:55:39+11:00",
+   "change": "auto: hub main 0aa8dbe1a",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 329.0,
-  "pointsRemaining": 0.0,
-  "pointsTotal": 329.0,
-  "itemsDone": 163,
-  "itemsRemaining": 0
+  "pointsDone": 333.0,
+  "pointsRemaining": 4.0,
+  "pointsTotal": 337.0,
+  "itemsDone": 165,
+  "itemsRemaining": 2
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
