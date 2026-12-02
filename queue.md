@@ -46,7 +46,7 @@ Updated: 2026-12-03 10:33
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | Search: two "Renewal tracker" results (ID pending) | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | ?? | Routed 03-12; UAT 16; with B172 |
+| >> | 1 | SHELL-B-259 | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | 1 | Go 03-12; UAT 16; B172 joins after compliance's sync merges |
 | | 1 | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
