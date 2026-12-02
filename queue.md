@@ -72,6 +72,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | tier: affected; go 03-12 (T44 built, sync 69e42cbd5); urgent: refits the 3 red @review-B116 business tests; quiet 09:15 until the load test is done |
+| >> | 1 | ADVISOR-DASHBOARD-F-189 | API Excel export writes the joint greeting, as the screen shows | Functional | 1 | tier: affected; folded into the F-183 group |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: design sync and full parity check)
