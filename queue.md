@@ -60,7 +60,7 @@ Updated: 2026-12-02 19:26
 |---|---|---|---|---|---|---|
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
 | >> | 1 | OFA-F-299 | DART document preview, API: reads through the relay's Get with the API's identity; a read relay address apart from filing so UAT reads while filing stays off | Functional | 5 | tier: affected, downscoped to the PS .NET suite (API-only); Integration since 19:38; F-301 stays out (O72 not back) |
-| | 2 | - | Load-test re-run follow-ups: 503s on adviser answers/submit under the burst; send tail timed nothing (no notice run took notices). ps raises and sizes them | Functional | - | Next after OFA-F-299 merges; speed round 2 |
+| | 2 | - | Load-test re-run follow-ups: 503s on adviser answers/submit under the burst (advisor traced them to SQL timeouts in advisor.usp_Answers_Save/Submit, blocking the questionnaire read); send tail timed nothing (no notice run took notices). ps raises and sizes them | Functional | - | Next after OFA-F-299 merges; speed round 2 |
 | | 1 | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
