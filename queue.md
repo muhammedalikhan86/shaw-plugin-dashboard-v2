@@ -8,8 +8,8 @@ Updated: 2026-12-02 12:35
 ## Hub
 
 1. Load test on UAT 11 (OFA-F-062): on Muhammed's "load test go"; the hub runs the cleanup after.
-2. UAT 12: once PS2 OFA-F-244 merges (PS group 1 merged 02-12; OFA-F-281 may miss it); needs main pushed first. Order against the load test re-decided after lunch (maybe: Muhammed logs in, design bits closed, UAT 12, then load test).
-3. Account switch to Muhammed: once PS group 2 and PS2 OFA-F-244 are merged, park every worker, then tell Muhammed to switch; the design round follows.
+2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first. Order against the load test re-decided after lunch (maybe: Muhammed logs in, design bits closed, UAT 12, then load test).
+3. Account switch to Muhammed: once PS group 2 is merged (PS2 OFA-F-244 merged), park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
 
@@ -78,13 +78,12 @@ Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merge
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
 
-## Portfolio Services 2 (pointer: F-244)
+## Portfolio Services 2 (pointer: joint-consent fold + B-424)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Done on its branch, waiting merge; merging main in (doc conflicts with PS group 1) |
-| | 2 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | After F-244 merges |
-| | X | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Raised 02-12; grouped after F-244 |
+| >> | 1 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | Building |
+| >> | 1 | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Building, with the fold |
 
 ## Compliance (pointer: idle)
 
