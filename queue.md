@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 15:50
+Updated: 2026-12-02 16:00
 
 ## Hub
 
@@ -11,9 +11,7 @@ Updated: 2026-12-02 15:50
 
 ### Waiting on Muhammed
 
-1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, so B166-B168 come back.
-2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
-3. Joint greeting: which three OFA documents, and does "Hi" replace "Dear".
+1. Joint greeting: which three OFA documents, and does "Hi" replace "Dear".
 
 ### Waiting on others
 
@@ -21,6 +19,11 @@ Updated: 2026-12-02 15:50
 2. Agility: create the DART type `OFAREN`; answer on the empty Data from DART's Get document (OFA-F-281).
 3. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 4. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+
+### When Muhammed logs in (John's account cannot add design files)
+
+1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
+2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
 
 ## Designer rows (not yet back)
 
@@ -53,7 +56,7 @@ Updated: 2026-12-02 15:50
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live (one line in leftovers) | Functional | 0 | Folded into shell's next group |
-| | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed adds Shell-Pilots to the design project |
+| | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
 ## Portfolio Services (pointer: group 1)
 
