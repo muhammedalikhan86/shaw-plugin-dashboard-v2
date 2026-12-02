@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 06:15
+Updated: 2026-12-03 06:26
 
 ## Hub
 
@@ -67,11 +67,11 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: standing by)
+## Advisor (pointer: building G1)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
+| >> | 1 | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | tier: affected; go 03-12 (T44 built, sync 69e42cbd5); urgent: refits the 3 red @review-B116 business tests; quiet 09:15 until the load test is done |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: design sync and full parity check)
