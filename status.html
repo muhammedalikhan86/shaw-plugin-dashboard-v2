@@ -325,20 +325,20 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     var lr=S.loadTestRuns;
     if(lr&&lr.runs&&lr.runs.length){
       $("loadTests").hidden=false;
-      var miss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};
-      var fmt=function(r,v){return r.unit==="count"?n(v):v.toFixed(2)+" s";};
-      var h='<h3 style="margin:0 0 8px;font-size:17px;font-weight:500">'+esc(lr.title)+'</h3><p class="lead">'+esc(lr.summary)+'</p><p class="sub">'+esc(lr.unitNote)+'</p>'+
+      var ltMiss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};
+      var ltFmt=function(r,v){return r.unit==="count"?n(v):v.toFixed(2)+" s";};
+      var lh='<h3 style="margin:0 0 8px;font-size:17px;font-weight:500">'+esc(lr.title)+'</h3><p class="lead">'+esc(lr.summary)+'</p><p class="sub">'+esc(lr.unitNote)+'</p>'+
         '<div class="tablewrap"><table><thead><tr><th>Measure</th><th>Target</th>'+lr.runs.map(function(u){return '<th class="num">'+esc(u.release)+'<small>run '+esc(u.run)+', month '+esc(u.month)+'</small></th>';}).join("")+'</tr></thead><tbody>';
-      var g=null;
+      var ltG=null;
       lr.rows.forEach(function(r){
-        if(r.group&&r.group!==g){g=r.group;h+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'">'+esc(g)+'</td></tr>';}
-        h+='<tr><td>'+esc(r.name)+'</td><td>'+esc(r.target)+'</td>'+r.values.map(function(v,i){
+        if(r.group&&r.group!==ltG){ltG=r.group;lh+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'">'+esc(ltG)+'</td></tr>';}
+        lh+='<tr><td>'+esc(r.name)+'</td><td>'+esc(r.target)+'</td>'+r.values.map(function(v,i){
           var f=(r.notes&&r.notes[i])?'<sup>'+esc(r.notes[i])+'</sup>':'';
           if(v==null)return '<td class="num">—'+f+'</td>';
-          return '<td class="num'+(miss(r,v)?' miss':'')+'"'+(miss(r,v)?' title="Misses '+esc(r.target)+'"':'')+'>'+fmt(r,v)+f+'</td>';}).join("")+'</tr>';
+          return '<td class="num'+(ltMiss(r,v)?' miss':'')+'"'+(ltMiss(r,v)?' title="Misses '+esc(r.target)+'"':'')+'>'+ltFmt(r,v)+f+'</td>';}).join("")+'</tr>';
       });
-      h+='</tbody></table></div><ol class="fn">'+Object.keys(lr.footnotes||{}).sort().map(function(k){return '<li>'+esc(lr.footnotes[k])+'</li>';}).join("")+'</ol><p class="sub" style="margin:10px 0 0">'+esc(lr.where)+'</p>';
-      $("loadTestRuns").innerHTML=h;$("loadTestRuns").hidden=false;
+      lh+='</tbody></table></div><ol class="fn">'+Object.keys(lr.footnotes||{}).sort().map(function(k){return '<li>'+esc(lr.footnotes[k])+'</li>';}).join("")+'</ol><p class="sub" style="margin:10px 0 0">'+esc(lr.where)+'</p>';
+      $("loadTestRuns").innerHTML=lh;$("loadTestRuns").hidden=false;
     }
 
     // ---- Update log
