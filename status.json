@@ -72,11 +72,11 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 177.0,
-    "pointsRemaining": 3.0,
+    "pointsDone": 180.0,
+    "pointsRemaining": 0.0,
     "pointsTotal": 180.0,
-    "itemsDone": 90,
-    "itemsRemaining": 1
+    "itemsDone": 91,
+    "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-24"
   },
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T19:37:51+11:00",
+ "updatedAt": "2026-12-02T19:38:39+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -4066,14 +4066,19 @@
    "at": "2026-12-02T19:37:51+11:00",
    "change": "auto: hub main 0ab7e6e23",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T19:38:39+11:00",
+   "change": "auto: hub main 773e1c278",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 325.0,
-  "pointsRemaining": 3.0,
+  "pointsDone": 328.0,
+  "pointsRemaining": 0.0,
   "pointsTotal": 328.0,
-  "itemsDone": 161,
-  "itemsRemaining": 1
+  "itemsDone": 162,
+  "itemsRemaining": 0
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
