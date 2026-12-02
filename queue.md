@@ -81,6 +81,7 @@ Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merge
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Building |
+| | X | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Raised 02-12; grouped after F-244 |
 
 ## Compliance (pointer: idle)
 
