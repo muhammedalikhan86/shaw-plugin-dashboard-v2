@@ -1303,3 +1303,6 @@ mat-dialog:is(.field-library-dialog,[classname~="field-library-dialog"]){width:m
 mat-dialog:is(.field-library-dialog,[classname~="field-library-dialog"])>mat-dialog-content{overflow:hidden!important}
 mat-dialog:is(.field-library-dialog,[classname~="field-library-dialog"]) .l3scroll{flex:1 1 auto!important;min-height:0;max-height:none!important;overflow:auto!important}
 mat-dialog:is(.field-library-dialog,[classname~="field-library-dialog"]) .l3scroll th[mat-header-cell]{z-index:2}
+/* O69: the quarantine change dialog's note box and the review's whole-record Note, at the app's heights */
+.app-layer mat-form-field:is(.mof,[classname~="mof"]) textarea:is(.moft,[classname~="moft"])[data-h="72"]{height:72px!important;min-height:72px!important}
+.app-layer mat-form-field:is(.mof,[classname~="mof"]) textarea:is(.moft,[classname~="moft"])[data-h="54"]{height:54px!important;min-height:54px!important}
