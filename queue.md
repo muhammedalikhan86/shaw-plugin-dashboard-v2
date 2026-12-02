@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 07:34
+Updated: 2026-12-03 07:45
 
 ## Hub
 
@@ -69,7 +69,7 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: building G1)
+## Advisor (pointer: G1 built dfdf0531a, waits on the load test)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
