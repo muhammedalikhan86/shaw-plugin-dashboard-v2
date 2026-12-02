@@ -144,9 +144,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 550.0,
-   "pointsRemaining": 33.0,
-   "pointsTotal": 583.0,
+   "pointsDone": 551.0,
+   "pointsRemaining": 40.0,
+   "pointsTotal": 591.0,
    "itemsRemaining": 14,
    "itemsRemainingUnsized": [
     "REL-024",
@@ -164,7 +164,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 204.68,
+  "pointsPerWorkingDayWholePeriod": 204.76,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -329,8 +329,8 @@
    },
    {
     "date": "2026-12-02",
-    "pointsDone": 2689.5,
-    "pointsDoneThatDay": 58.0
+    "pointsDone": 2690.5,
+    "pointsDoneThatDay": 59.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -367,21 +367,21 @@
     "rateWhole": 21.85
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-03",
+    "optimistic": "2026-12-04",
     "likely": "2026-12-04",
     "pessimistic": "2026-12-04",
     "rateLast10": 21.5,
-    "rateWhole": 34.48
+    "rateWhole": 34.56
    }
   },
   "overall": {
-   "optimistic": "2026-12-03",
+   "optimistic": "2026-12-04",
    "likely": "2026-12-04",
    "pessimistic": "2026-12-04",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 204.68,
-   "pointsRemaining": 33.0,
+   "rateWhole": 204.76,
+   "pointsRemaining": 40.0,
    "itemsRemaining": 14
   }
  },
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T13:55:31+11:00",
+ "updatedAt": "2026-12-02T13:57:29+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3864,6 +3864,12 @@
    "at": "2026-12-02T13:55:31+11:00",
    "change": "auto: hub main 17138a50e",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-02T13:57:29+11:00",
+   "change": "auto: hub main a9bc849f8",
+   "pointsDone": 1.0,
+   "pointsRaised": 8.0
   }
  ],
  "foundDuringBuild": {
@@ -3879,7 +3885,7 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 13,
+   "size": 20,
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 4 items"
