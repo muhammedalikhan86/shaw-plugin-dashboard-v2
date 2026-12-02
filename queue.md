@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 12:35
+Updated: 2026-12-02 12:49
 
 ## Hub
 
-1. Load test on UAT 11 (OFA-F-062): next, once PS group 2 and PS2's fold + OFA-B-424 group are merged (Muhammed, 02-12); the hub runs the cleanup after.
+1. Load test on UAT 11 (OFA-F-062): next, once PS2's fold + OFA-B-424 group is merged (PS group 2 merged 02-12; Muhammed, 02-12); the hub runs the cleanup after.
 2. UAT 12: ready on main (PS group 1 and PS2 OFA-F-244 merged 02-12; OFA-F-281 misses it); needs main pushed first.
 3. Account switch to Muhammed: after the load test (Muhammed, 02-12), park every worker, then tell Muhammed to switch; the design round follows.
 
@@ -22,7 +22,7 @@ Updated: 2026-12-02 12:35
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
-3. Send the designer prompt 2026-12-02 (3): O66, O68, O69 and O70 if ps2 raises it (`review-portfolio-services.md`), T44 (`review-advisor-dashboard.md`); one design session closes them with B166-B168.
+3. Send the designer prompt 2026-12-02 (3): O66, O68, O69 and O70 (`review-portfolio-services.md`), T44 and T95 (`review-advisor-dashboard.md`); one design session closes them with B166-B168.
 
 ## Designer rows (not yet back)
 
@@ -35,7 +35,8 @@ Updated: 2026-12-02 12:35
 | Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; goes when Muhammed logs in |
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Written on ps2's branch (lands with the F-244 merge); goes when Muhammed logs in |
-| Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | ps2 checks and writes it; goes when Muhammed logs in |
+| Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Written by ps2 (Initial OFA forces one format today); goes when Muhammed logs in |
+| Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Advisor writes it; goes when Muhammed logs in |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -59,31 +60,31 @@ Updated: 2026-12-02 12:35
 | | X | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
-## Portfolio Services (pointer: group 2)
+## Portfolio Services (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data); not in group 1 |
-| >> | 2 | OFA-F-277 | Complii files on the record's Documents: the screen | Functional | 3 | In progress: API done, the screen in group 2; fit @review-O64/O65 to the Demo card, drop @skip |
-| >> | 2 | OFA-F-271 | Complii documents fetched and filed into DART on open (closes with F-277) | Functional | 8 | With F-277 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| >> | 2 | OFA-F-287 | Renewal notice: every party's copy greets all parties by first name ("Dear Luke, Muhammed and Nick") | Functional | 2 | With group 2 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
 
-Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merged 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
+Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on Agility (the OFAREN type); Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: idle)
+## Advisor (pointer: writing T95)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
+| | X | - | Adviser share of OFA-F-290: OFA Notification Form chooses consent format per holder; "Show signatories" for paper | Functional | ?? | Advisor raises its item ID and sizes it; held for intake; waits on T95 |
+| >> | - | - | Write design row T95 (Adviser OFA Notification Form: consent format per holder) | Design | - | Writing; goes when Muhammed logs in |
 
 ## Portfolio Services 2 (pointer: joint-consent fold + B-424)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | Building |
+| >> | 1 | - | Fold Compliance's joint-account answer (OFA-F-023, PRD Q17): written consent from each holder, formats may differ; check board and build allow a mixed account; if not, design row O70 (for the round after Muhammed switches) and a build item | Docs | - | Fold done (PRD v54); O70 written |
 | >> | 1 | OFA-B-424 | History: "Save the answers" on a quarantined row logs "Answers saved by the OFA Team" with the note, as the board draws | Functional | 1 | Building, with the fold |
+| | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Raised, held for intake (Muhammed decides); waits on O70 and T95 |
 
 ## Compliance (pointer: idle)
 
