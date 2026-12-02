@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 18:25
+Updated: 2026-12-02 18:36
 
 ## Hub
 
@@ -82,6 +82,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Waits on design row T44 |
+| | X | - | Raise: questionnaire read makes ~11 register calls one after another (2.9-4.8 s at 20 at once after PS 0245); light reads (/ofa/counts, /ofa/freshness) lose ~1.5 s inside the Advisor API (scope per request, uncached guard read, new DB session per read) | Functional | ?? | From PS2's OFA-F-292 (02-12); raise and size after the switch; the load-test re-run still shows the questionnaire over 2 s until it lands |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
 ## Portfolio Services 2 (pointer: >> load-test run 1 findings)
