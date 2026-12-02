@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 16:48
+Updated: 2026-12-02 16:51
 
 ## Hub
 
 1. Load test on UAT 12 (OFA-F-062): run 1 (02-12 14:55, scripted) not valid: the month held 0 S-Accounts though 3,400 were loaded (Issuance saw 3,000 to settle), Review the answers answered 500 after 30 s, the adviser questionnaire took 5.3 s; UAT restored (switches, hold off as found, settings out, restarted), load-test data still in for the fix. Next: PS2 finds why and fixes; then the hub re-runs prep, run, restore, cleanup (Annature on again only on Muhammed's yes).
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
-3. Production pilot (Luke, 02-12): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): raise with Portfolio Services after UAT 13 (artboard first), in parallel with the load test. Luke names the advisers.
+3. Production pilot (Luke, 02-12): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): ps building now, in parallel with PS2 (artboard first for the modal). Luke names the advisers.
 4. Account switch to Muhammed: after the load test (Muhammed, 02-12), park every worker, then tell Muhammed to switch; the design round follows.
 
 ### Waiting on others
@@ -62,10 +62,11 @@ Updated: 2026-12-02 16:48
 | | X | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: >> Production pilot loader)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | - | Production pilot loader: go-live load picks only the pilot advisers' accounts from the full master spreadsheet; select modal, shared accounts apart (raise as items, then build the API part; modal waits on its design row) | Functional | ?? | tier: affected; in parallel with PS2; migrations from 0246 |
 | | X | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data); not in group 1 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
