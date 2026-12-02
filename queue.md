@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 09:15
+Updated: 2026-12-03 09:26
 
 ## Hub
 
@@ -50,14 +50,19 @@ Updated: 2026-12-03 09:15
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: diagnosing the 03-12 load-test fails, group 2)
+## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| >> | 2 | Load-test fails | 03-12 re-run FAIL (p95 5.0 s, was 31.3): issue 500, 120 answer 503s, 120 submit 409s, review read 36.5 s, accept 67 s, issue 32 s; diagnose, raise, propose group 2 | Functional | ?? | go 03-12 09:20 |
-| | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; after the load test |
-| | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; same group |
+| >> | 2 | OFA-B-433 | Issue times out at 30 s (one month-wide transaction), 500 and roll back: long bulk timeout, timeout → 503, then the slow statement | Functional | 3 | P1; go 03-12 09:26, tier affected + LocalDB timing |
+| >> | 2 | OFA-B-435 | Accept works out signatories one account at a time: move onto the set-based functions | Functional | 3 | P1; group 2 |
+| >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
+| >> | 2 | OFA-B-439 | Review the answers read 36.5 s: parses answers twice, returns every version's text | Functional | 3 | P1; group 2 |
+| >> | 2 | OFA-B-441 | Load-test harness submits after a failed save (the 120 × 409) | Functional | 1 | P2; group 2 |
+| >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
+| >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
+| | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
@@ -67,6 +72,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Built dfdf0531a; waiting merge, after the load test (refits the 3 red @review-B116 business tests) |
 | >> | 1 | ADVISOR-DASHBOARD-F-189 | API Excel export writes the joint greeting, as the screen shows | Functional | 1 | Built dfdf0531a; waiting merge, after the load test |
+| | 2 | Bulk save (ID pending) | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on OFA-F-290's API (T95 built) |
 
 ## Portfolio Services 2 (pointer: standing by)
