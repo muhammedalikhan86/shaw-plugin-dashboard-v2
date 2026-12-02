@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 16:20
+Updated: 2026-12-02 16:50
 
 ## Hub
 
@@ -27,10 +27,10 @@ Updated: 2026-12-02 16:20
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
 | Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Written; next prompt with O66, O68 |
-| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Written (ps branch); next prompt with O66, T44 |
+| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Written; next prompt with O66, T44 |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Built outside the project; waits on Muhammed adding the file |
-| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | ps writes it at Finalise; goes in the next prompt |
+| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; next prompt with T44, O68 |
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -38,7 +38,7 @@ Updated: 2026-12-02 16:20
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | REL-012 | End sweep: Adviser fixes tested and merged after the load test, then Compliance; PS sweep list first | Cosmetic | 3 | After the load test |
-| | 2 | REL-013 | Live settings filled in | Functional | 2 | ps puts the PS values in (group 1) |
+| | 2 | REL-013 | Live settings filled in | Functional | 2 | PS values in (merged 02-12); the rest at the live release |
 | | 3 | REL-030 | Approved test-site wordings replace the starters before the production build | Functional | 2 | Before REL-016; ps |
 | | 3 | REL-016 | Live release with every safety switch thrown; the OFA pilot on with Luke only | Functional | 2 | After the load test; Muhammed deploys |
 | | 3 | REL-022 | Check: live, the OFA tool reads the warehouse and PowerBI only through OFA procedures | Functional | 0 | At the live release |
@@ -55,21 +55,18 @@ Updated: 2026-12-02 16:20
 | | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live (one line in leftovers) | Functional | 0 | Folded into shell's next group |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
-## Portfolio Services (pointer: group 1)
+## Portfolio Services (pointer: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | REL-013 | Production settings: Adviser link, OFA inbox, DART relay, OFAREN, Complii address | Functional | 1 | Building |
-| >> | 1 | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data) |
-| ready | 2 | OFA-F-277 | Complii files on the record's Documents: the screen | Functional | 3 | After group 1 merges; fit @review-O64/O65 to the Demo card, drop @skip |
-| >> | 1 | OFA-F-285 | The signed Initial OFA is filed in DART as OFACON (part of OFA-F-271) | Functional | 5 | Building |
-| >> | 1 | OFA-B-421 | Drop the 'termination email can now be sent' message (that email is retired) | Functional | 1 | Building |
-| ready | 2 | OFA-F-271 | Complii documents fetched and filed into DART on open (closes with F-277) | Functional | 8 | With F-277 |
+| | X | OFA-F-281 | Data connector: DART Get document route | Functional | 5 | Waits on Agility (empty Data); not in group 1 |
+| >> | 2 | OFA-F-277 | Complii files on the record's Documents: the screen | Functional | 3 | After group 1 merges; fit @review-O64/O65 to the Demo card, drop @skip |
+| >> | 2 | OFA-F-271 | Complii documents fetched and filed into DART on open (closes with F-277) | Functional | 8 | With F-277 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
-| ready | 2 | OFA-F-287 | Renewal notice: every party's copy greets all parties by first name ("Dear Luke, Muhammed and Nick") | Functional | 2 | With group 2 |
+| >> | 2 | OFA-F-287 | Renewal notice: every party's copy greets all parties by first name ("Dear Luke, Muhammed and Nick") | Functional | 2 | With group 2 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
 
-Group 1, "Complii into DART": before the code freeze (2026-12-11); started 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
+Group 2, "Complii into DART": before the code freeze (2026-12-11); group 1 merged 2026-12-02. Also waits on Agility (the OFAREN type) and Lachlan (telling OFACON from OFAREN).
 
 ## Advisor (pointer: idle)
 
