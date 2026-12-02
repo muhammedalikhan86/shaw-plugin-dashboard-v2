@@ -3,13 +3,14 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 06:51
+Updated: 2026-12-03 07:34
 
 ## Hub
 
 1. Speed round 2 (Muhammed, 02-12): ps's group OFA-B-423/B-427/B-425 merged 03-12 (dd346df0c; Advisor .NET 2323 green). Next UAT load-test re-run, month 2027-01, run by the hub (Muhammed, 02-12): waits on Muhammed's push of main, then the UAT release of portfolio-services, uat-refresh.ps1, run, restore, cleanup. Advisor F-187/F-188 merged 03-12 (d656e5ba7; ships with or after PS 0248). Release parts: portfolio-services and advisor-dashboard together.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 waits on O71 (designer prompt 2026-12-02 (4), not yet sent). Luke names the advisers.
+5. Parity findings 03-12 (ps2, all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
 4. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
 
 ### Waiting on others
@@ -76,11 +77,10 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 1 | ADVISOR-DASHBOARD-F-189 | API Excel export writes the joint greeting, as the screen shows | Functional | 1 | tier: affected; folded into the F-183 group |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on T95 and OFA-F-290's API |
 
-## Portfolio Services 2 (pointer: design sync and full parity check)
+## Portfolio Services 2 (pointer: standing by)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 0 | Sync + parity | Design sync, then the full parity check across every component (Muhammed, 03-12) | Chore | ?? | go 03-12 06:15; stack down and done by 09:15, before the 09:30 UAT release |
 | | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
 
 ## Compliance (pointer: standing by)
