@@ -81,7 +81,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 still waits on
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (PS2 raises) | Load test run 1 findings: the month held 0 S-Accounts with 3,400 loaded; Review the answers 500 after 30 s; adviser questionnaire 5.3 s p95 | Functional | ?? | tier: affected; urgent (the load test waits on it); go 02-12 15:46 |
+| >> | 1 | (PS2 raises) | Load test run 1 findings: the month held 0 S-Accounts with 3,400 loaded; Review the answers 500 after 30 s (22 s entries query); harness fixes; plus Playwright UI load and action times run beside the harness (Muhammed 15:53) | Functional | ?? | tier: affected; urgent (the load test waits on it); go 02-12 15:46 |
 | | X | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | tier: affected; Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); PS2's next group; waits on O70 and T95 |
 
 ## Compliance (pointer: idle)
