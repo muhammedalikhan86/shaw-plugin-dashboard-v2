@@ -3,14 +3,14 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 18:08
+Updated: 2026-12-02 18:23
 
 ## Hub
 
 1. Load test on UAT 12 (OFA-F-062): run 1 (02-12 14:55, scripted) not valid: the month held 0 S-Accounts though 3,400 were loaded (Issuance saw 3,000 to settle), Review the answers answered 500 after 30 s, the adviser questionnaire took 5.3 s; UAT restored (switches, hold off as found, settings out, restarted), load-test data still in for the fix. Next: PS2 finds why and fixes; then the hub re-runs prep, run, restore, cleanup (Annature on with the Stub for the window only); then Muhammed runs scripts\uat\uat-refresh.ps1 to refill the OFA register (the early cleanup on 02-12 restored the Book; the register stays empty until the refresh).
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 waits on O71 (designer prompt 2026-12-02 (4), not yet sent). Luke names the advisers.
-4. Account switch to Muhammed: once the queue now running is finished (PS2's load-test fixes merged, UAT 13, the load-test re-run, ps's pilot loader group OFA-F-291/293/295 merged) and the designer is back from prompt 2026-12-02 (3) (synced), park every worker, then tell Muhammed to switch; he carries on with the hub; the design round follows.
+4. Account switch to Muhammed: once the queue now running is finished (PS2's load-test fixes merged, UAT 13, the load-test re-run, ps's pilot loader group OFA-F-291/293/295 merged) and the designer is back from prompts 2026-12-02 (3) and (4) (synced), park every worker, then tell Muhammed to switch; he carries on with the hub; the design round follows.
 
 ### Waiting on others
 
@@ -23,7 +23,7 @@ Updated: 2026-12-02 18:08
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
-3. Next designer prompt: 2026-12-02 (4) holds O71 (pilot load dialog) and O72 (DART preview), ready to send; B166-B168 when Muhammed logs in.
+3. Next designer prompt: B166-B168 when Muhammed logs in (Shell-Pilots added to the design project).
 
 ## Designer rows (not yet back)
 
@@ -37,8 +37,8 @@ Updated: 2026-12-02 18:08
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Sent 02-12 (prompt 2026-12-02 (3)) |
-| Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Being written by ps; goes when Muhammed logs in |
-| Portfolio Services | O72 | DART document preview dialog from the record's Documents card | OFA-F-301 | Written in prompt 2026-12-02 (4), not yet sent |
+| Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Sent 02-12 (prompt 2026-12-02 (4)) |
+| Portfolio Services | O72 | DART document preview dialog from the record's Documents card | OFA-F-301 | Sent 02-12 (prompt 2026-12-02 (4)) |
 | Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Sent 02-12 (prompt 2026-12-02 (3)) |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
