@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 07:45
+Updated: 2026-12-03 08:17
 
 ## Hub
 
@@ -57,7 +57,7 @@ Updated: 2026-12-03 07:45
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: building G1)
+## Portfolio Services (pointer: G1 built ba95c2aae, merges after the load test)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
