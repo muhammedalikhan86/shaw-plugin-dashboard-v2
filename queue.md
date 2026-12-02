@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 16:50
+Updated: 2026-12-02 17:00
 
 ## Hub
 
@@ -21,16 +21,17 @@ Updated: 2026-12-02 16:50
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
+3. Send the designer prompt 2026-12-02 (3): O66, T44, O68 (`review-portfolio-services.md`).
 
 ## Designer rows (not yet back)
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Written; next prompt with O66, O68 |
-| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Written; next prompt with O66, T44 |
+| Adviser | T44 | Questionnaire Salutation column: one greeting naming every party by first name | ADVISOR-DASHBOARD-F-183 | Written; goes when Muhammed logs in |
+| Portfolio Services | O68 | Prepare dialog: the greeting built from the ticked signers' first names | OFA-F-289 | Written; goes when Muhammed logs in |
 | Shell | B166 | Shell-Pilots becomes a page of the design project (Muhammed adds the file first) | Pilot tool | Built outside the project; waits on Muhammed adding the file |
 | Shell | B167 | Pilots page names its plugins as the app does | Pilot tool | Built outside the project; waits on Muhammed adding the file |
-| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; next prompt with T44, O68 |
+| Portfolio Services | O66 | Drop "The termination email can now be sent." from the terminate snackbar | OFA-B-421 | Written; goes when Muhammed logs in |
 | Shell | B168 | Pilots page: pick members from the staff list | SHELL-F-218 | Built outside the project; waits on Muhammed adding the file |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
