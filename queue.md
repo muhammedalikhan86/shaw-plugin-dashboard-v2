@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 09:26
+Updated: 2026-12-03 09:52
 
 ## Hub
 
@@ -66,13 +66,11 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: G1 built-app proof, then merge)
+## Advisor (pointer: B-188, the bulk-save fix for UAT 16)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-183 | Questionnaire Salutation column follows the joint greeting | Functional | 2 | Built dfdf0531a; waiting merge, after the load test (refits the 3 red @review-B116 business tests) |
-| >> | 1 | ADVISOR-DASHBOARD-F-189 | API Excel export writes the joint greeting, as the screen shows | Functional | 1 | Built dfdf0531a; waiting merge, after the load test |
-| | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
+| >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Taken in: before go-live, after the load test and UAT 12 (Muhammed, 02-12); waits on OFA-F-290's API (T95 built) |
 
 ## Portfolio Services 2 (pointer: standing by)
