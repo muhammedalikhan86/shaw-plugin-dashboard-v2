@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 17:37
+Updated: 2026-12-02 17:39
 
 ## Hub
 
@@ -38,6 +38,7 @@ Updated: 2026-12-02 17:37
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Written on ps2's branch (lands with the F-244 merge); goes when Muhammed logs in |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Written (review-portfolio-services.md); goes when Muhammed logs in |
 | Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Being written by ps; goes when Muhammed logs in |
+| Portfolio Services | O72 | DART document preview dialog from the record's Documents card | DART preview (to raise) | To write with the item; goes when Muhammed logs in |
 | Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Written (review-advisor-dashboard.md); goes when Muhammed logs in |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -73,6 +74,7 @@ Updated: 2026-12-02 17:37
 | | 1 | OFA-F-293 | Pilot load preview: full spreadsheet staged, one block per pilot code, shared and unlinked accounts apart | Functional | 5 | same group |
 | | 1 | OFA-F-295 | Selective load: only the ticked S-Accounts; a later full load tops up; audit table (0246) | Functional | 5 | same group |
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
+| | X | - | DART document preview in the app: the PS API reads the document through the relay's Get (own Windows identity), a preview dialog on the record's Documents card; UAT gets a read-only RelayBaseUrl with filing still off | Functional | ?? | Raise after the pilot loader group merges; design row O72 first; staff need no DART login |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
 
