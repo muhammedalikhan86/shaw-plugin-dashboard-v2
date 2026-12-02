@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 569.0,
-   "pointsRemaining": 53.0,
-   "pointsTotal": 622.0,
-   "itemsRemaining": 21,
+   "pointsRemaining": 61.0,
+   "pointsTotal": 630.0,
+   "itemsRemaining": 23,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-034"
@@ -368,7 +368,7 @@
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-04",
-    "likely": "2026-12-04",
+    "likely": "2026-12-07",
     "pessimistic": "2026-12-07",
     "rateLast10": 21.5,
     "rateWhole": 35.94
@@ -376,13 +376,13 @@
   },
   "overall": {
    "optimistic": "2026-12-04",
-   "likely": "2026-12-04",
+   "likely": "2026-12-07",
    "pessimistic": "2026-12-07",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 206.14,
-   "pointsRemaining": 53.0,
-   "itemsRemaining": 21
+   "pointsRemaining": 61.0,
+   "itemsRemaining": 23
   }
  },
  "milestones": [
@@ -465,7 +465,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-02T18:07:04+11:00",
+ "updatedAt": "2026-12-02T18:08:18+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -3991,6 +3991,11 @@
    "change": "auto: hub main 1f268697c",
    "pointsDone": 18.0,
    "pointsRaised": 16.0
+  },
+  {
+   "at": "2026-12-02T18:08:18+11:00",
+   "change": "auto: hub main 005bf986a",
+   "pointsRaised": 8.0
   }
  ],
  "foundDuringBuild": {
@@ -4006,10 +4011,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 31,
+   "size": 39,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 9 items"
+   "status": "Open, 11 items"
   },
   {
    "id": "Adviser",

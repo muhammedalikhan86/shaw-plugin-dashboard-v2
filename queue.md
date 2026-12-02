@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 18:06
+Updated: 2026-12-02 18:08
 
 ## Hub
 
@@ -23,7 +23,7 @@ Updated: 2026-12-02 18:06
 
 1. Design project: add the handed-back Shell-Pilots copy (or `docs/design/artboards/shell/Shell-Pilots.dc.html`) as `project/Shell-Pilots.dc.html`, then the B166 prompt, so B166-B168 come back.
 2. Design project: remove `Advisor-Portfolio.dc.html` (B127 is done).
-3. Next designer prompt: 2026-12-02 (4) holds O71 (pilot load dialog); O72 (DART preview) to add; B166-B168 when Muhammed logs in.
+3. Next designer prompt: 2026-12-02 (4) holds O71 (pilot load dialog) and O72 (DART preview), ready to send; B166-B168 when Muhammed logs in.
 
 ## Designer rows (not yet back)
 
@@ -38,7 +38,7 @@ Updated: 2026-12-02 18:06
 | Portfolio Services | O69 | Review the answer: note boxes drawn at the app's 72/54px dialog rows, not 110px | OFA-F-244 | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O70 | Initial OFA prepare: each holder consents their own way (online or wet signature) on one account, if the board forces one format | OFA-F-023 answer | Sent 02-12 (prompt 2026-12-02 (3)) |
 | Portfolio Services | O71 | Pilot load dialog on the Import screen: accounts per pilot adviser code, shared ones apart with select boxes | OFA-F-297 | Being written by ps; goes when Muhammed logs in |
-| Portfolio Services | O72 | DART document preview dialog from the record's Documents card | DART preview (to raise) | To write with the item; goes when Muhammed logs in |
+| Portfolio Services | O72 | DART document preview dialog from the record's Documents card | OFA-F-301 | Written in prompt 2026-12-02 (4), not yet sent |
 | Adviser | T95 | OFA Notification Form: consent format chosen per holder, signatories shown for paper | OFA-F-290 (Adviser share) | Sent 02-12 (prompt 2026-12-02 (3)) |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -65,12 +65,13 @@ Updated: 2026-12-02 18:06
 | | X | - | REL-019 line in leftovers: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live on the live site | Docs | - | Folded into shell's next group (REL-019 itself is sized under Go-live) |
 | | X | - | B166-B168 check and B168 parity | Design | - | When Muhammed logs in: Shell-Pilots added to the design project |
 
-## Portfolio Services (pointer: >> raise the DART document preview)
+## Portfolio Services (pointer: parked)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-297 | Pilot load dialog on the Import screen | Functional | 3 | Waits on design row O71 |
-| >> | 1 | - | DART document preview in the app: the PS API reads the document through the relay's Get (own Windows identity), a preview dialog on the record's Documents card; UAT gets a read-only RelayBaseUrl with filing still off | Functional | ?? | Raising now (pilot loader merged 02-12); design row O72 first; staff need no DART login |
+| | X | OFA-F-299 | DART document preview, API: reads through the relay's Get with the API's identity; a read relay address apart from filing so UAT reads while filing stays off | Functional | 5 | After the account switch |
+| | X | OFA-F-301 | DART document preview dialog from the record's Documents card | Functional | 3 | Waits on design row O72 |
 | | X | OFA-F-141 | Correct a product, logged in the trail | Functional | 5 | Built; waits on Luke's Q3 |
 | | X | OFA-F-289 | Initial OFA: greeting built from the ticked signers' first names | Functional | 2 | Waits on design row O68 |
 
