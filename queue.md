@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 10:25
+Updated: 2026-12-03 10:33
 
 ## Hub
 
@@ -24,7 +24,7 @@ Updated: 2026-12-03 10:25
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| Shell | B169 | Both Pilots dialogs (Add member, New pilot) redrawn to the build: outline fields, 20px title, 12px label, grey hint, black name, 18px input | SHELL-B-258 | Not sent; next designer prompt |
+| OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Not sent; next designer prompt |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
@@ -46,7 +46,8 @@ Updated: 2026-12-03 10:25
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
+| | 1 | Search: two "Renewal tracker" results (ID pending) | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | ?? | Routed 03-12; UAT 16; with B172 |
+| | 1 | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
 Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
