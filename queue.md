@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-02 14:10
+Updated: 2026-12-02 14:15
 
 ## Hub
 
@@ -52,7 +52,7 @@ Updated: 2026-12-02 14:10
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN (one line in leftovers) | Functional | 0 | Folded into shell's next group |
+| | X | REL-019 | Go-live steps: DART filing only after Agility confirms OFAREN and the DataConnectors relay is live (one line in leftovers) | Functional | 0 | Folded into shell's next group |
 | >> | 1 | - | Designer sync: check O67 and B166-B168, then the B168 parity check | Design | - | Syncing |
 
 ## Portfolio Services (pointer: closed)
@@ -79,6 +79,8 @@ Nothing queued.
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-244 | Review the answer: a note per changed answer, the whole-record note in History | Functional | 8 | Packet written 30-11 |
 
-## Compliance (pointer: idle)
+## Compliance (pointer: runbook line)
 
-Nothing queued.
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 1 | REL-033 | Release runbook: deploy the DataConnectors relay to its live site before DART filing goes on | Functional | 0 | Writing |
