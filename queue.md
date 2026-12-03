@@ -53,6 +53,7 @@ Updated: 2026-12-03 11:10
 |---|---|---|---|---|---|---|
 
 
+| >> | X | SHELL (ID pending) | Table toolkit status track: equal-width bands, day axis, per-band number colour, centred wrapping legend (for PS Overview open cards; PS follow-up moves them back) | Functional | ?? | Raised 03-12 from ps 2d89a54dc; PMBook row only, build after UAT 16 |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
