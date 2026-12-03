@@ -84,6 +84,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on OFA-F-315 |
 | | 5 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
 | >> | 6 | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | OFA-F-316 merged 03-12 22:38 (aee657bce); go |
+| | 7 | (follow-up, advisor) | F-191: switch paper-holder matching from name to PersonKey once the ps2 read carries it | Functional | 0.5 | Hub 03-12 22:42: after the ps2 PersonKey item merges |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
 
@@ -97,6 +98,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 6 | OFA-B-468 | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 | >> | 6 | OFA-B-460 | About 15 more display reads swallow a failed read silently; log each (findings 2026-12-03-db-patterns C7) | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
 | >> | 6 | OFA-B-462 | Warehouse switched off by configuration: an issue could still go out with blank client names; block it | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
+| >> | 6 | (new, ps2) | Initial OFA signatories read (0274, F-316): add PersonKey as a last column, so Advisor F-191 matches paper holders by key, not name | Functional | 1 | Hub 03-12 22:42: found by advisor F-191 |
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
