@@ -64,12 +64,9 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 6 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 6 with F-307 |
-| >> | 4b | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
-| >> | 4b | OFA-B-519 | After the Adviser supersedes an OFA-Team-saved submission, the review screen names the latest complete version's author, and a later OFA Team edit is recorded "changed" (not "entered") | Functional | 2 | Hub 03-12 23:07: found by ps building F-313; with F-305, next after group 5 |
-| >> | 4b | OFA-B-521 | PeakReadUnchangedTests: the pre-0245 reference questionnaire read gains the EnteredByOfaTeam column 0282 (OFA-F-315) added; red on main since PS group 5 (test only) | Functional | 1 | Hub 04-12 05:01: found by ps; folded into group 4b's Integration |
+| >> | 6 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 6 with F-307 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Hub 04-12 00:15: parked after UAT 17; raise when ps is next free |
-| | 6 | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221; Hub 03-12 22:43: SHELL-F-221 on main (a1ddcb64d); ps group 6 |
+| >> | 6 | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221; Hub 03-12 22:43: SHELL-F-221 on main (a1ddcb64d); ps group 6 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 
@@ -79,6 +76,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Hub 04-12 00:15: parked after UAT 17 (shortest path); depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Hub 04-12 01:27: from advisor group 7; parked after UAT 17, with B-209 |
+| >> | 8 | (doc, advisor) | OFA-F-305 (on main c8fafaeda): the register now holds the name, entity type, wholesale, postal address and account emails captured at intake; correct any advisor doc that calls these live warehouse reads (deceased estate, adviser and QAC expiry stay live) | Docs | 0.5 | Hub 04-12 05:38: from ps group 4b |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
 
@@ -92,3 +90,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
+| >> | 4 | (doc, compliance) | OFA-F-305 (on main c8fafaeda): the register now holds the name, entity type, wholesale, postal address and account emails captured at intake; correct any compliance doc that calls these live warehouse reads (deceased estate, adviser and QAC expiry stay live) | Docs | 0.5 | Hub 04-12 05:38: from ps group 4b |
