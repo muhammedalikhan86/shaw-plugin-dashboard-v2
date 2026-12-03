@@ -58,6 +58,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | OFA-B-541 | UAT 17, Move to cull list dialog: the Termination date's two-line hint ('It can be in the past... loses its Reference Date') runs into the Reason field's label below it; every hint and field keeps its own space, at any number of platform accounts | Cosmetic | ?? | Hub 04-12 10:22: Muhammed on UAT 17, S19598; screenshot docs/design/screenshots/uat17-cull-dialog-overlap.png; ships with UAT 18 |
+| | 4 | (new, ps) | Local stack with the test site's data: one command (e.g. make test-site-data) loads the same day-one seed the UAT refresh loads (uat-load-warehouse, uat-reset-register, uat-seed-register --seed day-one) into this checkout's LocalDB, so Muhammed checks locally beside UAT 18; run it in the hub checkout once OFA-B-543 is merged | Functional | ?? | Hub 04-12 10:29: Muhammed; after B-541 |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
