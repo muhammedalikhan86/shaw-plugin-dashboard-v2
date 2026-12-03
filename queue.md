@@ -43,13 +43,12 @@ Updated: 2026-12-03 11:10
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: product brief update; UAT 16 group on main 03-12, 6aabc5756 + 69e5a407b)
+## Shell (pointer: standing by; REL-037 brief done 12610a52c; UAT 16 group on main 03-12, 6aabc5756 + 69e5a407b)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
 
-| >> | 1 | Product brief: Luke's answer (REL ID pending) | Product correction settled (tool corrects, history logs; tool is source of truth from go-live); one open question left; Word copy rebuilt | Docs | ?? | Muhammed 03-12: update now |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
