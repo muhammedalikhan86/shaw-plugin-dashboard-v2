@@ -87,6 +87,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | ADVISOR-DASHBOARD-B-201 | Questionnaire freezes on middle-click scroll (Muhammed 03-12) | Functional | 3 | After UAT 16; profile first |
 | >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on OFA-F-315 |
 | >> | 5 | (doc, advisor) | Adviser runbook step 17.3 (OFA History, the OFA PDF "opens in a new tab"): check against F-190 and correct it if F-190 changed it | Functional | 0.5 | Hub 03-12 20:11: found by compliance; folds into group 5 |
+| >> | 5 | (findings intake) | Check the open disparity findings in docs/advisor-dashboard/findings/2026-11-20-all.md and 2026-12-01-all-2.md (untracked, hub checkout) against the PMBook; raise what is not yet raised and propose a group | Functional | 1 | Hub 03-12 20:29: while B-201/B-204/B-206 wait |
 | | 5 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
@@ -112,3 +113,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
+| >> | 3 | (findings intake) | Check the open disparity findings in docs/compliance-dashboard/findings/2026-11-20-all.md and 2026-12-01-all-2.md (untracked, hub checkout) against the PMBook; raise what is not yet raised and propose a group | Functional | 1 | Hub 03-12 20:29: while REL-032 waits on Muhammed |
