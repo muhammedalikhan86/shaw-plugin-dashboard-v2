@@ -53,10 +53,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-B-269 | UAT 17: deploy/Web.config sends no-cache for index.html and remoteEntry*.json, so a release reaches every open browser on its next load (Muhammed's tab ran the UAT 16 front end after the UAT 17 release) | Functional | ?? | Hub 04-12 09:42: go, affected tests (scripts/test-ship-scripts.ps1); edit the file only, never run anything under deploy/ |
 
-## Portfolio Services (pointer: free for the next UAT 17 bug)
+## Portfolio Services (pointer: group 3, UAT 17 cull dialog overlap)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3 | (new, ps) | UAT 17, Move to cull list dialog: the Termination date's two-line hint ('It can be in the past... loses its Reference Date') runs into the Reason field's label below it; every hint and field keeps its own space, at any number of platform accounts | Cosmetic | ?? | Hub 04-12 10:22: Muhammed on UAT 17, S19598; screenshot docs/design/screenshots/uat17-cull-dialog-overlap.png; ships with UAT 18 |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
