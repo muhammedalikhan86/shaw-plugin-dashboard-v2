@@ -57,7 +57,6 @@ Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509,
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | (findings intake) | Check the open disparity findings in docs/shell/findings/2026-12-01-all-2.md and docs/landing-page/findings/2026-12-01-all-2.md (untracked, hub checkout) against the PMBooks; raise functional ones not yet raised, build them as one group | Functional | 1 | Hub 03-12 23:01: SHELL-F-220 merged (673cded45), docs finishing |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
