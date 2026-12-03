@@ -43,14 +43,11 @@ Updated: 2026-12-03 11:10
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: standing by)
+## Shell (pointer: standing by; UAT 16 group on main 03-12, 6aabc5756 + 69e5a407b)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-B-259 | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | 1 | Go 03-12; UAT 16; B172 joins after compliance's sync merges |
-| >> | 1 | SHELL-B-260 (B172) | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
-| >> | 1 | SHELL-B-261, B-262, B-263 | Sweep Lows: Act As lookup cache, feature-switch pilot-names read, pilot endpoints 503 vs 500; plus plugin0's stale search comment | Functional | 2.5 | Muhammed 03-12: every sweep finding in UAT 16 |
 
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
