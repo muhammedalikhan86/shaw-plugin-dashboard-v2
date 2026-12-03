@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:42
+Updated: 2026-12-03 18:45
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merge main) once B-511/B-513 merge, before the release (Muhammed 03-12); down for the UAT 16 release when he says he is done testing; up again after.
+Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merge main) once B-511/B-513 merge, before the release (Muhammed 03-12), and compliance swaps B-513/B-511 labels into month-cycle.md; down for the UAT 16 release when he says he is done testing; up again after.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
@@ -105,9 +105,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
-## Compliance (pointer: REL-032 runbook flows, then :4230 stack once B-511/B-513 merge; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
+## Compliance (pointer: REL-032 month-cycle runbook merged 03-12 (401395bb6); :4230 stack once B-511/B-513 merge; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | REL-032 (runbook flows) | UAT runbook gains an end-to-end month-cycle document across all roles (open month, publish, adviser answers, OFA review, Compliance board, issue, Renewal tracker), with today's issues at the step they occur: start a Not opened month and publish; quarantined account the adviser answers; questionnaire clicks, middle-click scroll, double Submit; issuance renewal notice adviser and amount; salutation editable | Docs | 2 | Muhammed 03-12; docs only, merges with UAT 16 if ready, else after |
-| | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client) | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
+| | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client); with it, UAT runbook OFA Team 16.8 and Adviser 17.7 change Open document to Preview, and the month-cycle start-month and send-on-its-own steps take B-513/B-511's real labels | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |

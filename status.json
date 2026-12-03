@@ -145,9 +145,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 664.5,
-   "pointsRemaining": 75.0,
-   "pointsTotal": 739.5,
-   "itemsRemaining": 33,
+   "pointsRemaining": 80.0,
+   "pointsTotal": 744.5,
+   "itemsRemaining": 34,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-034"
@@ -386,8 +386,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 213.83,
-   "pointsRemaining": 75.0,
-   "itemsRemaining": 33
+   "pointsRemaining": 80.0,
+   "itemsRemaining": 34
   }
  },
  "milestones": [
@@ -470,7 +470,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-03T18:42:52+11:00",
+ "updatedAt": "2026-12-03T18:45:33+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -5085,6 +5085,16 @@
    "at": "2026-12-03T18:42:52+11:00",
    "change": "auto: hub main 0e24962a5",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-03T18:45:12+11:00",
+   "change": "auto: hub main 401395bb6",
+   "pointsRaised": 5.0
+  },
+  {
+   "at": "2026-12-03T18:45:33+11:00",
+   "change": "auto: hub main 3a8304731",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -5120,6 +5130,14 @@
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 2 items"
+  },
+  {
+   "id": "Compliance",
+   "item": "Compliance: bug fixes, discoveries and changes raised after the build",
+   "size": 5,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 1 item"
   },
   {
    "id": "REL-022",
