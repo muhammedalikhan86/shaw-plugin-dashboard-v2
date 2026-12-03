@@ -64,9 +64,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 6 with F-307 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Hub 04-12 00:15: parked after UAT 17; raise when ps is next free |
-| >> | 6 | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221; Hub 03-12 22:43: SHELL-F-221 on main (a1ddcb64d); ps group 6 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 
