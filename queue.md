@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:11
+Updated: 2026-12-03 19:12
 
 ## Hub
 
@@ -73,8 +73,9 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | >> | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 4 | OFA-B-515 | Two PS migration in-place tests red on main (advisor.AttachmentList missing) | Functional | 2 | Folded into group 4; merges after UAT 16 |
-| | 4 | OFA-F-311 | Quarantined · answered rows can be accepted for issue: row menu Accept, and the row can be ticked for Accept ticked (today only Enter the answers / Move to cull list) | Functional | 2 | Muhammed 03-12 on :4230; after UAT 16 (he ruled), after group 4 |
-| | 5 | (ps to raise) | Adviser surface, three user rules 03-12: (a) the adviser's save/submit accepts an entry the OFA Team saved but did not accept (S20231; replaces ruling Q1); (b) an open Back Office signatory request no longer blocks the adviser's Submit (code 320, S20266); (c) an entry the OFA Team entered and accepted stays in the open month's questionnaire read as Accepted, entered by the OFA Team, with who (S19602, for ADVISOR-DASHBOARD-B-204) | Functional | ?? | Muhammed 03-12; after group 4, with OFA-F-311; after UAT 16 |
+| | 5 | OFA-F-311 | Quarantined · answered rows can be accepted for issue: row menu Accept, and the row can be ticked for Accept ticked (today only Enter the answers / Move to cull list) | Functional | 2 | Muhammed 03-12 on :4230; after UAT 16 (he ruled), after group 4 |
+| | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
+| | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
@@ -88,8 +89,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | ADVISOR-DASHBOARD-B-203 | Questionnaire submit: one at a time (a second click opened a second dialog that stayed after the submit) | Functional | 2 | After UAT 16 (older code, not UAT 16's) |
 | >> | 5 | ADVISOR-DASHBOARD-B-201 | Questionnaire freezes on middle-click scroll (Muhammed 03-12) | Functional | 3 | After UAT 16; profile first |
 | >> | 5 | ADVISOR-DASHBOARD-B-202 | Questionnaire freezes briefly on No OFA / row checkbox clicks; save ~1.5 s after the last change and on leaving (runbook note 6) | Functional | 3 | After UAT 16; built as one with B-201 if one cause |
-| >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on ps's surface change (ps row) |
-| | 5 | (advisor to raise) | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; with ps's row; after UAT 16 |
+| >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on OFA-F-315 |
+| | 5 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
 | >> | 5 | ADVISOR-DASHBOARD-B-205 | Questionnaire Forecast fee: one click opens the field with the cursor in it, ready to type (now a second click is needed) | Cosmetic | 1 | Muhammed 03-12 local test; after UAT 16 |
 | | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
