@@ -24,10 +24,16 @@ Updated: 2026-12-03 11:10
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Sent 03-12 |
-| OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Sent 03-12 |
-| OFA | O83 | Account record: "Correct the product" action and dialog (by-hand Product list, note required), like Correct the Reference Date | OFA-F-141 | Sent 03-12 |
-| OFA | O84 | Account History line "Product corrected from X to Y" | OFA-F-141 | Sent 03-12 |
+| OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Back 03-12; compliance syncing |
+| OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Back 03-12; compliance syncing |
+| OFA | O83 | Account record: "Correct the product" action and dialog (by-hand Product list, note required), like Correct the Reference Date | OFA-F-141 | Back 03-12; compliance syncing |
+| OFA | O84 | Account History line "Product corrected from X to Y" | OFA-F-141 | Back 03-12; compliance syncing |
+## Runbook notes (Muhammed 03-12, noted only; not acted on until the runbook session after UAT 16 and its load test)
+
+1. Issuance: the renewal notice preview shows "Missing: AdviserName" and "Missing: Annual_amount", though the ready row had the ASF and adviser.
+2. Issuance: S18977, S19602, S20278 show no adviser on the Issuance screen, while the account record shows one; the renewal notice also lacks the adviser.
+3. Adviser questionnaire: the salutation is not editable; it should show the default and be editable.
+
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
@@ -86,7 +92,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 3 | OFA-F-310 | powerbi.GetBookNetNewMoneyByMonth (@Slots) and datawarehouse.GetBookAccountsByMonth (@Months), for ADVISOR-DASHBOARD-B-197 | Functional | 3 | Routed 03-12; migration 0271; UAT 16 |
 | | 3 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | After F-290; UAT 16 |
 
-## Compliance (pointer: standing by; UAT 16 group B-176 to B-181 merged 03-12 as 4540c8cfb; B-182 waits on OFA-B-449)
+## Compliance (pointer: designer sync, round 2026-12-03 (2): O78, O79, O83, O84; then standing by, B-182 closes with OFA-B-449)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
