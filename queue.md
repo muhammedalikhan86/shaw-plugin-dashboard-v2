@@ -3,12 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:12
+Updated: 2026-12-03 17:29
 
 ## Hub
 
-0. Account switch to Lachlan (Muhammed, 03-12 ~16:55): every worker parking. ps finishes group 3 to ready-to-merge, ps2 finishes C batch 2, shell safe stop on SHELL-F-222, advisor and compliance park now.
-   next hub: tell advisor 'main has ps2 and ps'; tell compliance to close B-182 (Fixed by OFA-B-449); tell ps2 + compliance that compliance.MasterList reads the register (0258); full PS .NET suite before the UAT 16 push
+0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; advisor merges main and comes to merge; compliance closes B-182; ps builds OFA-B-511; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
 1. Speed round 2 (Muhammed, 02-12): UAT re-run 03-12 08:58-09:10, month 2027-01: FAIL but p95 31.3 → 5.0 s (report dist/load-test/ofa-f-274/2026-12-03-rerun). UAT cleaned (ExpectClean). ps diagnosing the rest. Next: second UAT release (Muhammed, 03-12) of ps group 1 (merged 2debfeea5) and Advisor F-183/F-189 after its built-app proof, needs Muhammed's push; then uat-refresh.ps1 for the normal register.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
@@ -59,13 +58,13 @@ Updated: 2026-12-03 17:12
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time; dev-only "Run month end now" from the chip); local only, never UAT or Production | Functional | 3+ | Muhammed 03-12 go; board row B182 first; shell also does the PS, Advisor, Compliance adoption on main (Muhammed wants it now) |
+| >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time; dev-only "Run month end now" from the chip); local only, never UAT or Production | Functional | 5 | tier: affected; commit for UAT 16 (03-12); Muhammed 03-12 go; board row B182 first; shell also does the PS, Advisor, Compliance adoption on main (Muhammed wants it now) |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: group 3 merged 03-12 17:11 (923a9b8c6); next OFA-B-511 (UAT 16); unstarted items after UAT 16)
+## Portfolio Services (pointer: OFA-B-511 (UAT 16); everything else after UAT 16)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -74,17 +73,16 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
 | | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
-| | 3b | OFA-B-511 | P1: a quarantined entry the adviser submitted reads "Quarantined · answered" (not With us) on Adviser review and the Quarantine list; design row O85 | Functional | ?? | Muhammed 03-12: in UAT 16, after group 3 merges |
-| >> | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
+| >> | 3b | OFA-B-511 | P1: a quarantined entry the adviser submitted reads "Quarantined · answered" (not With us) on Adviser review and the Quarantine list; design row O85 | Functional | 1 | tier: affected; Muhammed 03-12: in UAT 16; go 03-12 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
-| >> | 3 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
+| | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
 
 ## Advisor (pointer: UAT 16 cut 03-12: B-196 + B-197 only; merge main in after ps2 and ps land, then Integration (affected); F-184 after UAT 16)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | group 3, 03-12; UAT 16 |
+| >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | tier: affected; merge main in, Integration, ready to merge; UAT 16 |
 | >> | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16; committed 624463c04 03-12, waits for main |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
 
@@ -93,11 +91,15 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16; committed d2f153a71 03-12, board check after C batches |
-| >> | 4 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | Muhammed 03-12: after UAT 16 |
+| >> | 4 | OFA-B-436 | Bulk accept after issue: one call per month, atomic | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
+|  | 4 | OFA-B-448 | Follow-up emailer queues on one connection | Functional | 2 | C# sweep (C1-C13); after UAT 16 |
+|  | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
+|  | 4 | OFA-B-454 | Pilot load writes set-based | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
+|  | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
 ## Compliance (pointer: standing by; knock-ons merged ec4a22e7d; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; closes as Fixed by OFA-B-449 once ps group 3 is on main |
+| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; ps group 3 on main (923a9b8c6): close now as Fixed by OFA-B-449 |
