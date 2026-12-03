@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:12
+Updated: 2026-12-03 19:13
 
 ## Hub
 
@@ -73,7 +73,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | >> | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 4 | OFA-B-515 | Two PS migration in-place tests red on main (advisor.AttachmentList missing) | Functional | 2 | Folded into group 4; merges after UAT 16 |
-| | 5 | OFA-F-311 | Quarantined · answered rows can be accepted for issue: row menu Accept, and the row can be ticked for Accept ticked (today only Enter the answers / Move to cull list) | Functional | 2 | Muhammed 03-12 on :4230; after UAT 16 (he ruled), after group 4 |
+| | 5 | OFA-F-311 | Anniversary List / Adviser review: Quarantined · answered rows can be accepted (row Accept, tickable); a select-all for the Quarantined · answered rows and for the With us rows, each with an Accept all for that set | Functional | ?? (was 2) | Muhammed 03-12 on :4230 (select-all added 03-12); after UAT 16 |
 | | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 
