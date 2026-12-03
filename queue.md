@@ -26,9 +26,6 @@ Updated: 2026-12-03 11:10
 |---|---|---|---|---|
 | OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Not sent; next designer prompt |
 | OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Not sent; next designer prompt |
-| OFA | O80 | Renewal tracker board: search box full vs compact; board follows the build | ps group 3 intake | Not sent; next designer prompt |
-| OFA | O81 | Settings board: "Who receives the reports" table shows only its heading row | ps group 3 intake | Not sent; next designer prompt |
-| OFA | O82 | Exceptions board: "No Record: Wholesale" tab wraps to two lines | ps group 3 intake | Not sent; next designer prompt |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
