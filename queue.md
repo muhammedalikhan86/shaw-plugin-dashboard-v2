@@ -77,7 +77,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | group 3, 03-12; UAT 16 |
-| >> | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16 |
+| >> | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16; committed 624463c04 03-12, waits for main |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
 
 ## Portfolio Services 2 (pointer: UAT 16 cut 03-12: finish OFA-F-306, then Integration (affected) and merge with F-310; F-308 and C# sweep after UAT 16)
