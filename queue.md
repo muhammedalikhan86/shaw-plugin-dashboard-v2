@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:29
+Updated: 2026-12-03 17:33
 
 ## Hub
 
-0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; advisor merges main and comes to merge; compliance closes B-182; ps builds OFA-B-511; full PS .NET suite on main; then push, release, uat-refresh for Luke.
+0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; advisor merges main and comes to merge; ps builds OFA-B-511; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
 1. Speed round 2 (Muhammed, 02-12): UAT re-run 03-12 08:58-09:10, month 2027-01: FAIL but p95 31.3 → 5.0 s (report dist/load-test/ofa-f-274/2026-12-03-rerun). UAT cleaned (ExpectClean). ps diagnosing the rest. Next: second UAT release (Muhammed, 03-12) of ps group 1 (merged 2debfeea5) and Advisor F-183/F-189 after its built-app proof, needs Muhammed's push; then uat-refresh.ps1 for the normal register.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
@@ -98,8 +98,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |  | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
-## Compliance (pointer: standing by; knock-ons merged ec4a22e7d; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
+## Compliance (pointer: standing by; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; ps group 3 on main (923a9b8c6): close now as Fixed by OFA-B-449 |
