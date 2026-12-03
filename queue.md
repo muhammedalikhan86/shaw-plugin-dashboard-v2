@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:01
+Updated: 2026-12-03 19:03
 
 ## Hub
 
@@ -89,6 +89,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Submitted, by the OFA Team, read-only, like any submitted row (now the row disappears) | Functional | ?? | Muhammed 03-12 local test; after UAT 16 (he ruled it does not block); PS surface change, if needed, routed via hub |
 | >> | 5 | ADVISOR-DASHBOARD-B-205 | Questionnaire Forecast fee: one click opens the field with the cursor in it, ready to type (now a second click is needed) | Cosmetic | 1 | Muhammed 03-12 local test; after UAT 16 |
 | >> | 0 | (advisor to triage) | URGENT triage: S20231 shows Quarantined on the Adviser's questionnaire but its fields are disabled (PRD: a quarantined account can still be answered). Check first whether OFA-B-511 (on :4230) caused it; if so it blocks UAT 16 | Functional | ?? | Muhammed 03-12 on :4230; triage now |
+| >> | 0 | (advisor to triage) | S20266 shows no salutation, so the Adviser cannot submit it. The salutation is editable, starting from today's value (runbook note 3); an empty one can be typed in. Triage with S20231: B-511 regression or older | Functional | ?? | Muhammed 03-12 on :4230; triage now |
 | | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
