@@ -61,6 +61,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 |---|---|---|---|---|---|---|
 | >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
 | | 4 | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
+| >> | 3 | Reference Date check (ID if needed) | Confirm no code moves the Reference Date from the SOA or Complii after intake; P2 bug if any does | Functional | ?? | Muhammed 03-12 ruling; group 3 |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
@@ -69,10 +70,11 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 | >> | 3 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16 |
 
-## Advisor (pointer: standing by; G2 merged 03-12 as 75992b5c7; next F-184 after OFA-F-306, B-196 on OFA-B-447, B-197 on OFA-F-310)
+## Advisor (pointer: group 3 for UAT 16, go 03-12: B-196 now (OFA-B-447 at 40b0ca2df), B-197 on OFA-F-310, F-184 on OFA-F-306; Integration after ps group 3 is on main)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | group 3, 03-12; UAT 16 |
 | | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16 |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
 
