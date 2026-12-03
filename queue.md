@@ -52,12 +52,10 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 7, two full-run reds, then parked until after UAT 17)
+## Portfolio Services (pointer: parked until after UAT 17)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-B-523 | Full run red, built app: master-list.feature "A product correction is a line in the record's Account History" (@OFA-F-141 @review-O84): the History text "Product corrected from Macquarie Investment Consolidator II - Elevate to Macquarie Super Consolidator II - Elevate" is never shown; fails alone too | Functional | 1 | Hub 04-12 08:30: from the hub's full run; blocks UAT 17 |
-| >> | 7 | OFA-B-527 | Full run red, artboards only: intake.feature "A joint account with one holder on each format can be sent, downloaded and uploaded, and reads signed only after both" (@OFA-F-308 @review-O70): the dialog backdrop (div.dlgb) still covers the row after Escape, so choosing "Download to print and sign" for S20358 times out; artboards last changed a0ee1103d (F-141) | Functional | 1 | Hub 04-12 08:30: from the hub's full run |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
 ## Advisor (pointer: parked until after UAT 17)
