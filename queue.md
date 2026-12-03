@@ -58,7 +58,7 @@ Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509,
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
-| | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
+| | 3 | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16; Hub 03-12 22:43: UAT 16 out; shell group 3 after F-221 docs |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
@@ -66,16 +66,16 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16 |
+| | 6 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 6 with F-307 |
 | | 4b | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
-| | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
+| | 6 | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221; Hub 03-12 22:43: SHELL-F-221 on main (a1ddcb64d); ps group 6 |
 | >> | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information; the OFA Team's accept into the run still waits for the Back Office (user 03-12), refused in words such as waiting for the Back Office to add <name>; every rule refusal in Enter the answers reads in words, with no raw key ('SignatoryRequested') and no 'try again in a moment' (seen on the OFA Team's Enter the answers, S20266) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | >> | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | >> | 5 | OFA-F-317 | PS test data: one document row with no DART id (a document not yet in DART), so business scenario M30 "Being filed in DART" runs on the built app again | Functional | 1 | Hub 03-12 20:11: found by compliance F-059 (S20114 now has a DART id); folds into ps group 5 |
 | >> | 5 | OFA-B-517 | TestRegisterReset reds: the cancelled-rebuild test fails on main (red before ps2 group 5), and 2 more fail under load but pass alone; fix or de-flake | Functional | 2 | Hub ruling 03-12 17:56 sent them to ps after UAT 16; queued 22:38 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
-| | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
+| | 7 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run |
 
 ## Advisor (pointer: G4 + G5 merged 03-12 (343c60656, UAT 17); F-190 building; B-204/B-206 wait on OFA-F-315/F-313)
 
@@ -98,7 +98,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 6 | OFA-B-468 | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 | >> | 6 | OFA-B-460 | About 15 more display reads swallow a failed read silently; log each (findings 2026-12-03-db-patterns C7) | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
 | >> | 6 | OFA-B-462 | Warehouse switched off by configuration: an issue could still go out with blank client names; block it | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
-| >> | 6 | (new, ps2) | Initial OFA signatories read (0274, F-316): add PersonKey as a last column, so Advisor F-191 matches paper holders by key, not name | Functional | 1 | Hub 03-12 22:42: found by advisor F-191 |
+| >> | 6 | OFA-F-322 | Initial OFA signatories read (0274, F-316): add PersonKey as a last column, so Advisor F-191 matches paper holders by key, not name | Functional | 1 | Hub 03-12 22:42: found by advisor F-191 |
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
