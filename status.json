@@ -4711,7 +4711,7 @@
  ],
  "loadTestRuns": {
   "title": "UAT load test: each run against its targets",
-  "summary": "The 03-12 run still fails, but the overall p95 went from 31.3 s to 5.0 s.",
+  "summary": "UAT 15 (no speed fixes yet) still fails: p95 5.0 s → 4.0 s, but bulk steps and 167 errors remain. The fixes ship in UAT 16.",
   "unitNote": "Seconds, p95 (95 in 100 requests were this fast or faster) unless the row says otherwise. Red cells miss their target.",
   "runs": [
    {
@@ -4731,6 +4731,12 @@
     "run": "03-12 08:58",
     "month": "2027-01",
     "report": "dist/load-test/ofa-f-274/2026-12-03-rerun/report.md"
+   },
+   {
+    "release": "UAT 15",
+    "run": "03-12 10:32",
+    "month": "2027-01",
+    "report": "dist/load-test/ofa-f-274/2026-12-03-uat15/report.md"
    }
   ],
   "rows": [
@@ -4742,12 +4748,14 @@
     "values": [
      30.11,
      61.41,
-     36.5
+     36.5,
+     54.34
     ],
     "calls": [
      "GET /cycles/{month}/answers",
      "GET /ofa/questionnaire",
-     "GET /cycles/{month}/answers"
+     "GET /cycles/{month}/answers",
+     "POST /cycles/{month}/publish"
     ],
     "group": "Overall"
    },
@@ -4760,7 +4768,8 @@
     "values": [
      5.63,
      32.45,
-     4.36
+     4.36,
+     4.24
     ],
     "group": "Requests"
    },
@@ -4773,10 +4782,12 @@
     "values": [
      null,
      60.18,
-     5.84
+     5.84,
+     2.89
     ],
     "notes": [
      "a",
+     null,
      null,
      null
     ],
@@ -4791,10 +4802,12 @@
     "values": [
      null,
      58.62,
-     31.54
+     31.54,
+     32.1
     ],
     "notes": [
      "a",
+     null,
      null,
      null
     ],
@@ -4809,10 +4822,12 @@
     "values": [
      null,
      30.64,
-     4.54
+     4.54,
+     2.43
     ],
     "notes": [
      "a",
+     null,
      null,
      null
     ],
@@ -4827,7 +4842,8 @@
     "values": [
      1.9,
      2.33,
-     1.97
+     1.97,
+     4.67
     ],
     "group": "Requests"
    },
@@ -4840,7 +4856,8 @@
     "values": [
      1.77,
      2.07,
-     1.89
+     1.89,
+     4.29
     ],
     "group": "Requests"
    },
@@ -4853,7 +4870,8 @@
     "values": [
      1.81,
      1.03,
-     1.93
+     1.93,
+     4.25
     ],
     "group": "Requests"
    },
@@ -4866,7 +4884,8 @@
     "values": [
      1.81,
      1.9,
-     1.94
+     1.94,
+     4.3
     ],
     "group": "Requests"
    },
@@ -4879,7 +4898,8 @@
     "values": [
      2.99,
      2.65,
-     2.15
+     2.15,
+     4.51
     ],
     "group": "Requests"
    },
@@ -4892,7 +4912,8 @@
     "values": [
      30.11,
      3.07,
-     36.5
+     36.5,
+     11.92
     ],
     "group": "Requests"
    },
@@ -4905,7 +4926,8 @@
     "values": [
      4.28,
      0.87,
-     1.52
+     1.52,
+     29.5
     ],
     "group": "Requests"
    },
@@ -4918,7 +4940,8 @@
     "values": [
      0.32,
      0.1,
-     0.05
+     0.05,
+     0.1
     ],
     "group": "Requests"
    },
@@ -4931,7 +4954,8 @@
     "values": [
      0.6,
      0.05,
-     4.13
+     4.13,
+     0.22
     ],
     "group": "Requests"
    },
@@ -4944,7 +4968,8 @@
     "values": [
      30.11,
      60.1,
-     36.51
+     36.51,
+     30.23
     ],
     "group": "Screens"
    },
@@ -4957,7 +4982,8 @@
     "values": [
      5.63,
      31.54,
-     4.24
+     4.24,
+     5.39
     ],
     "group": "Screens"
    },
@@ -4970,10 +4996,12 @@
     "values": [
      1.11,
      0.75,
-     5.38
+     5.38,
+     1.32
     ],
     "notes": [
      "b",
+     null,
      null,
      null
     ],
@@ -4988,10 +5016,12 @@
     "values": [
      23.61,
      18.15,
-     23.99
+     23.99,
+     54.34
     ],
     "notes": [
      "b",
+     null,
      null,
      null
     ],
@@ -5006,10 +5036,12 @@
     "values": [
      null,
      29.16,
-     67.46
+     67.46,
+     75.6
     ],
     "notes": [
      "b",
+     null,
      null,
      null
     ],
@@ -5024,12 +5056,14 @@
     "values": [
      null,
      30.03,
-     null
+     null,
+     30.05
     ],
     "notes": [
      "b",
      null,
-     "c"
+     "c",
+     null
     ],
     "group": "Bulk steps"
    },
@@ -5042,10 +5076,12 @@
     "values": [
      0.22,
      0.63,
-     32.07
+     32.07,
+     32.56
     ],
     "notes": [
      "b",
+     null,
      null,
      null
     ],
@@ -5060,11 +5096,13 @@
     "values": [
      null,
      null,
+     null,
      null
     ],
     "notes": [
      "d",
      "d",
+     "e",
      "e"
     ],
     "group": "Bulk steps"
@@ -5078,7 +5116,8 @@
     "values": [
      25,
      323,
-     242
+     242,
+     167
     ],
     "group": "Errors"
    }
@@ -5090,6 +5129,6 @@
    "d": "Not timed: no notice went out, because the month was issued with every accepted answer still to settle.",
    "e": "Not timed: the issue step failed (error 500), so no notice went out."
   },
-  "where": "From the three report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
+  "where": "From the four report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
  }
 }
