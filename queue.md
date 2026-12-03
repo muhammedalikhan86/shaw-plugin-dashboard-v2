@@ -89,6 +89,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16 |
 | >> | 3 | OFA-F-310 | powerbi.GetBookNetNewMoneyByMonth (@Slots) and datawarehouse.GetBookAccountsByMonth (@Months), for ADVISOR-DASHBOARD-B-197 | Functional | 3 | Routed 03-12; migration 0271; UAT 16; committed ea3a697ae 03-12 |
 | | 4 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | Muhammed 03-12: after UAT 16 |
+| | X | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16 |
 
 ## Compliance (pointer: standing by; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
 
