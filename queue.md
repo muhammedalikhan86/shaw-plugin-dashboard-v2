@@ -105,6 +105,9 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | 6 | OFA-F-320 | Test-site seed "day 1 of the current month": every earlier month built, published and issued; the current month (December on 04-12) not opened, holding about 80 accounts due in it (the September story's mix, moved), so Luke opens, builds and publishes it himself; months relative to the run date; uat-refresh loads it by default | Functional | 5 | Muhammed 03-12 19:57; second in group 6; loaded on UAT right after the UAT 17 release |
 | | 6 | OFA-F-318 | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first, design row O91) | Cosmetic | 2 | Muhammed 03-12 19:25; after UAT 16 |
 | | 6 | OFA-B-468 | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
+| | 6 | OFA-B-460 | About 15 more display reads swallow a failed read silently; log each (findings 2026-12-03-db-patterns C7) | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
+| | 6 | OFA-B-462 | Warehouse switched off by configuration: an issue could still go out with blank client names; block it | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
+| | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
 
