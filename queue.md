@@ -53,11 +53,11 @@ Updated: 2026-12-03 11:10
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16; Integration A and B green 03-12, stack down 12:31; finalizers, then ready to merge)
+## Portfolio Services (pointer: group 3 for UAT 16, go 03-12: 3a intake + OFA-F-141 + audit + OFA-B-447/449 first, then 3b sweep waves + OFA-B-451; group 2 merging)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
+| >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
 | >> | 2 | OFA-B-433 | Issue times out at 30 s (one month-wide transaction), 500 and roll back: long bulk timeout, timeout → 503, then the slow statement | Functional | 3 | P1; go 03-12 09:26, tier affected + LocalDB timing |
 | >> | 2 | OFA-B-435 | Accept works out signatories one account at a time: move onto the set-based functions | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
@@ -67,12 +67,13 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 2 | OFA-B-441 | Load-test harness submits after a failed save (the 120 × 409) | Functional | 1 | P2; group 2 |
 | >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
 | >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
-| | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
-| | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
-| | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
-| | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
+| >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
+| >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
+| >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
+| >> | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
+| >> | 3 | PS SQL sweep 3b | Adviser reads S2, S4-S8, S13, S14; compliance S9, S17, S18; register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (OFA-B IDs at intake) | Functional | ?? | group 3, 03-12; UAT 16 |
 
 ## Advisor (pointer: standing by; G2 merged 03-12 as 75992b5c7; next F-184 after OFA-F-306, B-196 on OFA-B-447, B-197 on OFA-F-310)
 
