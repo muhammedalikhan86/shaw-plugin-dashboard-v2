@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:31
+Updated: 2026-12-03 18:40
 
 ## Hub
 
@@ -105,8 +105,9 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
-## Compliance (pointer: standing by; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
+## Compliance (pointer: REL-032 runbook flows, then :4230 stack once B-511/B-513 merge; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | REL-032 (runbook flows) | UAT runbook covers today's issues as flows: start a Not opened month and publish; quarantined account the adviser answers; questionnaire clicks, middle-click scroll, double Submit; issuance renewal notice adviser and amount; salutation editable | Docs | 2 | Muhammed 03-12; docs only, merges with UAT 16 if ready, else after |
 | | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client) | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
