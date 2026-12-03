@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:14
+Updated: 2026-12-03 19:15
 
 ## Hub
 
@@ -70,12 +70,12 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a): screen part | Functional | 5 | API part merged 923a9b8c6 03-12; screen to the O83/O84 board (on main 099570d08) after UAT 16 |
-| >> | 4 | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
+| | 4b | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
 | | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
 | >> | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | >> | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 4 | OFA-B-515 | Two PS migration in-place tests red on main (advisor.AttachmentList missing) | Functional | 2 | Folded into group 4; merges after UAT 16 |
-| | 5 | OFA-F-311 | Anniversary List / Adviser review: Quarantined · answered rows can be accepted (row Accept, tickable); a select-all for the Quarantined · answered rows and for the With us rows, each with an Accept all for that set | Functional | 3 | Muhammed 03-12 on :4230 (select-all added 03-12); design row O90; after UAT 16 |
+| >> | 4 | OFA-F-311 | Anniversary List / Adviser review: Quarantined · answered rows can be accepted (row Accept, tickable); a select-all for the Quarantined · answered rows and for the With us rows, each with an Accept all for that set | Functional | 3 | Muhammed 03-12 on :4230 (select-all added 03-12); design row O90; split into group 4 with B-515 + F-309 (ready ~21:15); F-305 resumes after |
 | | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 
