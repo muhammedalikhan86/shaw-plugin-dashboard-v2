@@ -19,7 +19,6 @@ Updated: 2026-12-03 17:42
 ### Waiting on others
 
 1. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
-2. No owner yet: whether the OFA Team staff who press Open have their own DART logins (the document link only opens for signed-in DART users). The link address itself was settled 01-12.
 
 ## Designer rows (not yet back)
 
