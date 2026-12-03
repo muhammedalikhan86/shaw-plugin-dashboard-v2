@@ -76,12 +76,12 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Hub 04-12 01:27: from advisor group 7; parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Hub 04-12 05:43: from the hub's post-merge run; parked after UAT 17, with B-209 |
 
-## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
+## Portfolio Services 2 (pointer: group 7 (sweep 3b wave 1) merged 04-12 (3ad87312e, UAT 17); waves 2-3 after UAT 17)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
-| >> | 7 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run; moved to ps2 04-12 00:21 (ps2 free after group 6) |
+| | 8 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 merged 04-12 (3ad87312e); left: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run; moved to ps2 04-12 00:21 (ps2 free after group 6); Hub 04-12 07:44: wave 1 merged; waves 2-3 after UAT 17 (full run and release first) |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Hub 04-12 07:20: tried in group 7 and not shipped (RECOMPILE costs CPU on one code); parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
