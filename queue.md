@@ -17,8 +17,7 @@ Updated: 2026-12-03 11:10
 ### Waiting on others
 
 1. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
-2. Agility: does DART accept several documents under one reference (OFA-B-458 files each holder's signed copy under OFA-IO-<id>)?
-3. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+2. No owner yet: DART's open-a-document address, and whether staff have DART logins.
 
 ## Designer rows (not yet back)
 
