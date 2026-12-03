@@ -89,4 +89,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), compliance checks whether B-182 needs any code |
+| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; closes as Fixed by OFA-B-449 once ps group 3 is on main |
