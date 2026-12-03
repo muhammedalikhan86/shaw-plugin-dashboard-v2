@@ -1,0 +1,129 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; two parts (functional, design) each split by product */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6; --design: #7a4b12; --design-soft: #f6eddf;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; --design: #e2b57a; --design-soft: #2e2418; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+.part.design .part-head { border-color: var(--design); }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.part.design .tag { background: var(--design-soft); color: var(--design); }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 04-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">This note lists what has changed on the Shaw Portal test site since the last test release of 03-12-2026. The portal itself, Portfolio Services, the Adviser Dashboard and the Compliance Dashboard have changed; the Landing Page is unchanged. The issues listed as known on the last release are fixed, and the test site's data has been refreshed.</p>
+</header>
+<nav>
+  <a href="#functional">How it works</a>
+  <a href="#design">How it looks</a>
+  <a href="#known">Known issues</a>
+  <a href="#data">Test site data</a>
+</nav>
+
+<section class="part" id="functional">
+  <div class="part-head"><h2>How it works</h2><span class="tag">Functional changes</span></div>
+
+  <h3>The portal</h3>
+  <ol>
+    <li>Clicking a tick box or button inside a table no longer pauses the screen for about a second.</li>
+    <li>The portal's latest security updates are applied.</li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>Issued renewal notices keep the formatting of the Word wording: headings, bold, spacing and table lines. Emails built from such wording are sent whole, and the Weekly report preview shows the email as it is sent, with its table in place.</li>
+    <li>Once a month is issued, Issue the month greys out, reads "Issued", and its hover note gives the date it was issued.</li>
+    <li>A "Quarantined · answered" account can be accepted as it stands, from its row menu or by ticking it. On the Anniversary List, the "Quarantined · answered" rows and the With us rows each have a Select all and an Accept all.</li>
+    <li>Answers the OFA Team has saved but not accepted no longer lock the Adviser's row: the Adviser can still change and submit them until the OFA Team accepts. Once the Adviser submits, Review the answers names the Adviser as the one who answered.</li>
+    <li>An open Back Office request, for example to add a signatory, no longer stops the Adviser submitting. The OFA Team still cannot accept the account into the month until the Back Office has finished, and the message names the signatory and the date of the request.</li>
+    <li>On an account's record, the Actions menu has Correct the product, so the OFA Team can change the product recorded for a platform account, with a note. The change shows in the account's History.</li>
+    <li>Preview is now the only way to open a document, so no one needs their own DART login. A Complii file not yet in DART is filed in DART and shown in the preview on one click, and the Initial OFAs statement of advice and the Renewal tracker's signed document open in the preview too.</li>
+    <li>An account's name, type, postal address and email addresses are taken in once, when the account joins the OFA register, and are read from the register after that.</li>
+    <li>A signed Initial OFA where the holders signed in different ways now files every holder's signed copy in DART.</li>
+    <li>If the client details cannot be read at the time of issue, the issue is refused and nothing is sent, instead of going out with blank client names.</li>
+    <li>A new month's Anniversary List is built on the 1st, once that day's GridPay data has arrived. Publish still builds the month if it has not been built yet.</li>
+    <li>Many screens and monthly steps respond faster, including the Adviser's questionnaire, the master list and taking in new accounts.</li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>An account the OFA Team entered and accepted stays on the questionnaire as Accepted, entered by the OFA Team. Its S-Account page History shows who entered the answers and who accepted them, and the State Manager's Tracking tab counts it.</li>
+    <li>Answers the OFA Team has saved but not accepted stay open for the Adviser to change and submit, and an open Back Office request no longer stops Submit.</li>
+    <li>On a joint account, the OFA Notification Form asks how each holder signs, and Show signatories shows each paper holder's own consent: whether it is signed, and when.</li>
+    <li>On an account's record, a DART document opens in a preview inside the dashboard.</li>
+    <li>On the questionnaire, ticking a box, choosing No OFA and scrolling no longer pause the screen; Forecast fee is ready to type on the first click; and the confirmation closes once Submit is pressed.</li>
+  </ol>
+
+  <h3>Compliance Dashboard</h3>
+  <ol>
+    <li>On an account's record, a DART document opens in a preview inside the dashboard.</li>
+    <li>In the Wording library, a Word file's own header and footer are left out, so a renewal notice's preview no longer shows a stray "Page 1".</li>
+  </ol>
+</section>
+
+<section class="part design" id="design">
+  <div class="part-head"><h2>How it looks</h2><span class="tag">Design changes</span></div>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>On the Overview, the bars on the open expiry and closure cards follow the agreed design.</li>
+    <li>The Correct the product dialog follows the agreed design.</li>
+  </ol>
+</section>
+
+<aside class="off" id="known" style="break-inside: avoid">
+  <h2>Known issues</h2>
+  <p>This is known on this test release and is fixed in a later one.</p>
+  <ul>
+    <li>On the Adviser's S-Account page, the History line for answers the OFA Team entered does not yet say how many of the questions and the forecast were answered.</li>
+  </ul>
+</aside>
+
+<aside class="off" id="data" style="break-inside: avoid">
+  <h2>Test site data</h2>
+  <p>The test site's data has been refreshed. The months up to November 2026 are issued, and December 2026 is ready for the OFA Team to open, build and publish.</p>
+</aside>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>Portfolio Services: the automatic month-end steps and the automatic build of the month on the 1st are switched off on the test site until the OFA Team opens December.</li>
+  </ul>
+</aside>
+</div>
+</html>
