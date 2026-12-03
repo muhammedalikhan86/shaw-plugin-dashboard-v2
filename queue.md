@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:03
+Updated: 2026-12-03 19:04
 
 ## Hub
 
@@ -93,22 +93,22 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
-## Portfolio Services 2 (pointer: F-306 + F-310 merged 03-12 (430363b85); now group 4, merges after UAT 16: OFA-B-458, then OFA-F-308, then C# sweep C1-C13)
+## Portfolio Services 2 (pointer: group 4 ready 6255350bf, merge held until after UAT 16 (full PS suite to decide then); group 5 building)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16; committed d2f153a71 03-12, O70 board check after UAT 16 (user 03-12), group 4 gated on affected tests |
-| >> | 4 | OFA-B-436 | Bulk accept after issue: one call per month, atomic | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
-|  | 4 | OFA-B-448 | Follow-up emailer queues on one connection | Functional | 2 | C# sweep (C1-C13); after UAT 16 |
-|  | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
-|  | 4 | OFA-B-454 | Pilot load writes set-based | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
-|  | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16 |
-| | 5 | OFA-F-312 | Preview a Complii file in one click (download from Complii, file in DART, show in the tool's preview with the app's login); remove the Open document button, Preview is the only way | Functional | 5 | Muhammed 03-12; after UAT 16; design row O86 |
-| | 5 | OFA-F-314 | Initial OFAs SOA and Renewal tracker signed-doc links open in the tool's preview (app login); PS's DART link setting then retired | Functional | 3 | After UAT 16; design rows O87, O88 first |
-| | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
+| >> | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16; committed d2f153a71 03-12, O70 board check after UAT 16 (user 03-12), group 4 gated on affected tests; waiting merge 6255350bf |
+| >> | 4 | OFA-B-436 | Bulk accept after issue: one call per month, atomic | Functional | 3 | C# sweep (C1-C13); after UAT 16; waiting merge 6255350bf |
+| >> | 4 | OFA-B-448 | Follow-up emailer queues on one connection | Functional | 2 | C# sweep (C1-C13); after UAT 16; waiting merge 6255350bf |
+| >> | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16; waiting merge 6255350bf |
+| >> | 4 | OFA-B-454 | Pilot load writes set-based | Functional | 3 | C# sweep (C1-C13); after UAT 16; waiting merge 6255350bf |
+| >> | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16; waiting merge 6255350bf |
+| >> | 5 | OFA-F-312 | Preview a Complii file in one click (download from Complii, file in DART, show in the tool's preview with the app's login); remove the Open document button, Preview is the only way | Functional | 5 | Muhammed 03-12; after UAT 16; design row O86 |
+| >> | 5 | OFA-F-314 | Initial OFAs SOA and Renewal tracker signed-doc links open in the tool's preview (app login); PS's DART link setting then retired | Functional | 3 | After UAT 16; design rows O87, O88 first |
+| >> | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 6 | OFA-B-464 | Issuance preview (PreviewAsync/PreviewPdfAsync) reads the whole month's entries and signatories to show one S-Account | Functional | 1 | Raised by ps2 03-12; after group 5 |
 | | 6 | OFA-B-466 | Five senders open one database session per email (SigningFollowUpEmailer, ClosureConfirmationSender, BackOfficeChangeRequestSender, ClientRenewalFollowUpSender, RenewalConfirmationSender) | Functional | 2 | Raised by ps2 03-12 (sweep C9); after group 5 |
-| | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
+| >> | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12; waiting merge 6255350bf |
 
 ## Compliance (pointer: REL-032 month-cycle runbook merged 03-12 (401395bb6); :4230 stack once B-511/B-513 merge; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
 
