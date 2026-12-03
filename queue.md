@@ -55,7 +55,7 @@ Updated: 2026-12-03 11:10
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL (ID pending) | OFA test data: months close in order (2026-08 loads open while 2026-09 is closed) | Functional | 1 | Muhammed 03-12; no data reload until Muhammed says |
-| >> | 1 | SHELL (ID pending) | Test clock shown beside Act As (read-only; dev and UAT only, never Production) | Functional | ?? | Muhammed 03-12; shell scoping (where the clock lives, size, artboard), no build until go |
+| >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time); local only, never UAT or Production | Functional | 3+ | Muhammed 03-12 go; board row B182 first; plugin adoption items (PS, Advisor, Compliance, 1 each) raised after the contract |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
