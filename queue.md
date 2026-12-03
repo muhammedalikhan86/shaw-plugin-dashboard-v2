@@ -31,7 +31,7 @@ Updated: 2026-12-03 11:10
 4. (Being fixed in UAT 16, Muhammed 03-12) Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
 5. Adviser questionnaire (Advisor Dashboard): the salutation is not amendable; keep today's value as the starting value, make it editable (repeat of 3, confirmed 03-12 local).
 6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
-7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data: August open while September closed, being fixed by shell.
+7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data fixed (SHELL-B-264): S9971023 now carried to October's quarantine, answerable there.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -54,7 +54,6 @@ Updated: 2026-12-03 11:10
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL (ID pending) | OFA test data: June-August close in order; the List built / Cull done / Ready to issue test-data twins removed, TD100/TD101 rewritten to closed | Functional | 1 | Muhammed 03-12 (a1); first, then SHELL-F-222; hub reloads the data |
 | >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time; dev-only "Run month end now" from the chip); local only, never UAT or Production | Functional | 3+ | Muhammed 03-12 go; board row B182 first; shell also does the PS, Advisor, Compliance adoption on main (Muhammed wants it now) |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
@@ -71,6 +70,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 3 | OFA-B-507 | DART type: MISC stand-in switched to OFAREN (settings and test locks) | Functional | 1 | Committed d9ed55ffb 03-12; UAT filing stays off (SHELL-ADR-031); group 3; UAT 16 |
 | >> | 3 | OFA-B-509 | P1: Publish builds an opened-but-unbuilt month first (UAT: publish refused, BuiltUtc empty after month-end open) | Functional | 2 | Muhammed 03-12: in UAT 16; committed 6d686be11; main merged in; 0280 fixes 0270 over 0258 (usp_InitialOfas_Read) |
 | | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
+| | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
@@ -95,8 +95,9 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 4 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | Muhammed 03-12: after UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
-## Compliance (pointer: standing by; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
+## Compliance (pointer: test-data knock-ons (03-12); designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (test data) | SHELL-B-264 knock-ons: September/October quarantine rows, 5 more pending August notices, stale "September 2026 cycle" reason text | Cosmetic | ?? | Routed 03-12 |
 | | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; closes as Fixed by OFA-B-449 once ps group 3 is on main |
