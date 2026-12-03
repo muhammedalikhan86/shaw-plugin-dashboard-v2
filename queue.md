@@ -53,7 +53,7 @@ Updated: 2026-12-03 11:10
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16; Integration A go 03-12 11:45, then part B: stack is ps's from 11:44)
+## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16; Integration A and B green 03-12, stack down 12:31; finalizers, then ready to merge)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
