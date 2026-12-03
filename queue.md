@@ -33,6 +33,8 @@ Updated: 2026-12-03 11:10
 6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
 7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data fixed (SHELL-B-264): S9971023 now carried to October's quarantine, answerable there.
 
+8. Quarantined account answered by the adviser: Muhammed expects 'With us' on the OFA Dashboard; as built (dbo.CycleEntryAnswerState, 0040) a quarantined entry reads 'Quarantined' whether answered or not.
+
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
