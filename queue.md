@@ -72,17 +72,12 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: G4 + G5 merged 03-12 (343c60656, UAT 17); F-190 building; B-204/B-206 wait on OFA-F-315/F-313)
+## Advisor (pointer: group 7 merged 04-12 (56dbbd12d, UAT 17); queue parked until after UAT 17)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on OFA-F-315 |
-| >> | 7 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
-| >> | 7 | ADVISOR-DASHBOARD-B-207 | S-Account History lines for an OFA-entered-and-accepted entry (who entered, who accepted), board T74 | Functional | 1 | Hub 04-12 00:03: found on B-204; folded while group 7 waits on PS group 5 |
-| >> | 7 | ADVISOR-DASHBOARD-B-208 | State Manager Tracking tab: an Accepted row shows in no column; count it | Functional | 1 | Hub 04-12 00:03: found on B-204; folded while group 7 waits on PS group 5 |
-| >> | 7 | (doc, advisor) | The @review-T96 @skip reason on s-account.feature ("every S-Account's Initial OFA in DART") is out of date for S20114 once OFA-F-317 merges; correct it | Functional | 0.5 | Hub 04-12 00:05: from ps F-317 |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Hub 04-12 00:15: parked after UAT 17 (shortest path); depends on the PS counts item |
-| >> | 7 | ADVISOR-DASHBOARD-F-192 | F-191: switch paper-holder matching from name to PersonKey once the ps2 read carries it | Functional | 0.5 | Hub 03-12 22:42: after the ps2 PersonKey item merges |
+| | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Hub 04-12 01:27: from advisor group 7; parked after UAT 17, with B-209 |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
 
