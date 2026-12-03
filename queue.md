@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:43
+Updated: 2026-12-03 19:44
 
 ## Hub
 
@@ -53,14 +53,14 @@ Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509,
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: standing by; SHELL-F-222 on main 9c29b17b2 + a19baac0d + 56b1526d7)
+## Shell (pointer: overnight 03-12: group 1 (B-265, B-266, B-267) then group 2 (F-221); affected tests only; UAT 17)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | SHELL-B-265 | Test clock panel's Time field: schedule icon and 24-hour time, as the board; drop @skip from test-clock.feature; tests: affected only (test-clock.feature + the panel spec), no parity run | Cosmetic | 1 | After the UAT 16 release (needs the hub tree) |
-| | 1 | SHELL-B-266 | Table toolkit refits every table on each click: table-fit.ts PASSING_CHROME lacks `.mat-ripple-element` (~1 s freeze per click; cause of ADVISOR-DASHBOARD-B-201/B-202); add it plus a changeMatters() test | Functional | 1 | Found by advisor 03-12; after the UAT 16 release, with SHELL-B-265 |
-| | 1 | SHELL-B-267 | npm audit --omit=dev: 4 new production advisories on Angular 20 (@angular/common GHSA-jfgx-762w-99vr high; forms, platform-browser, router); not in the baseline or PM-007. Raise or fold into PM-007; patch-level upgrade overnight if one exists | Security | 2 | Found by advisor 03-12; Angular 20.3.30 → 20.3.36 patch; tonight with B-265/B-266; every part ships together next release |
-| | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
+| >> | 1 | SHELL-B-265 | Test clock panel's Time field: schedule icon and 24-hour time, as the board; drop @skip from test-clock.feature; tests: affected only (test-clock.feature + the panel spec), no parity run | Cosmetic | 1 | After the UAT 16 release (needs the hub tree) |
+| >> | 1 | SHELL-B-266 | Table toolkit refits every table on each click: table-fit.ts PASSING_CHROME lacks `.mat-ripple-element` (~1 s freeze per click; cause of ADVISOR-DASHBOARD-B-201/B-202); add it plus a changeMatters() test | Functional | 1 | Found by advisor 03-12; after the UAT 16 release, with SHELL-B-265 |
+| >> | 1 | SHELL-B-267 | npm audit --omit=dev: 4 new production advisories on Angular 20 (@angular/common GHSA-jfgx-762w-99vr high; forms, platform-browser, router); not in the baseline or PM-007. Raise or fold into PM-007; patch-level upgrade overnight if one exists | Security | 2 | Found by advisor 03-12; Angular 20.3.30 → 20.3.36 patch; tonight with B-265/B-266; every part ships together next release |
+| | 2 | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
@@ -78,8 +78,6 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 4 | OFA-F-311 | Anniversary List / Adviser review: Quarantined · answered rows can be accepted (row Accept, tickable); a select-all for the Quarantined · answered rows and for the With us rows, each with an Accept all for that set; a No OFA answer is accepted by its move to the cull list (Accept does that), and Enter the answers on a No OFA row offers that action instead of Save and add to this month's run (S20294, refused today) | Functional | 5 | Muhammed 03-12 on :4230 (select-all added 03-12); design row O90; split into group 4 with B-515 + F-309 (ready ~21:45); F-305 resumes after |
 | | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information; the OFA Team's accept into the run still waits for the Back Office (user 03-12), refused in words such as waiting for the Back Office to add <name>; every rule refusal in Enter the answers reads in words, with no raw key ('SignatoryRequested') and no 'try again in a moment' (seen on the OFA Team's Enter the answers, S20266) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
-| | 5 | (new, ps) | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first) | Cosmetic | 1 | Muhammed 03-12 19:25; after UAT 16 |
-| | 5 | (new, ps) | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
@@ -103,10 +101,12 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 6 | OFA-B-464 | Issuance preview (PreviewAsync/PreviewPdfAsync) reads the whole month's entries and signatories to show one S-Account | Functional | 1 | Raised by ps2 03-12; after group 5 |
 | | 6 | OFA-B-466 | Five senders open one database session per email (SigningFollowUpEmailer, ClosureConfirmationSender, BackOfficeChangeRequestSender, ClientRenewalFollowUpSender, RenewalConfirmationSender) | Functional | 2 | Raised by ps2 03-12 (sweep C9); after group 5 |
+| | 6 | (new, ps2) | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first) | Cosmetic | 1 | Muhammed 03-12 19:25; after UAT 16 |
+| | 6 | (new, ps2) | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 
-## Compliance (pointer: B-183 merged 03-12 (25d5be5e4, UAT 17); parked, waiting on Muhammed's A/B for the clock journeys)
+## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
-| | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client); with it, UAT runbook OFA Team 16.8 and Adviser 17.7 change Open document to Preview, and the month-cycle start-month and send-on-its-own steps take B-513/B-511's real labels | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
+| >> | 3 | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client); with it, UAT runbook OFA Team 16.8 and Adviser 17.7 change Open document to Preview, and the month-cycle start-month and send-on-its-own steps take B-513/B-511's real labels | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
