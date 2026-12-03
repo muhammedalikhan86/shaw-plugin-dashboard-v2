@@ -26,6 +26,8 @@ Updated: 2026-12-03 11:10
 |---|---|---|---|---|
 | OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Not sent; next designer prompt |
 | OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Not sent; next designer prompt |
+| OFA | O83 | Account record: "Correct the product" action and dialog (by-hand Product list, note required), like Correct the Reference Date | OFA-F-141 | Not sent; next designer prompt |
+| OFA | O84 | Account History line "Product corrected from X to Y" | OFA-F-141 | Not sent; next designer prompt |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
