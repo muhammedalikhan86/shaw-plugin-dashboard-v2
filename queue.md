@@ -26,6 +26,9 @@ Updated: 2026-12-03 11:10
 |---|---|---|---|---|
 | OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Not sent; next designer prompt |
 | OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Not sent; next designer prompt |
+| OFA | O80 | Renewal tracker board: search box full vs compact; board follows the build | ps group 3 intake | Not sent; next designer prompt |
+| OFA | O81 | Settings board: "Who receives the reports" table shows only its heading row | ps group 3 intake | Not sent; next designer prompt |
+| OFA | O82 | Exceptions board: "No Record: Wholesale" tab wraps to two lines | ps group 3 intake | Not sent; next designer prompt |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
@@ -53,20 +56,11 @@ Updated: 2026-12-03 11:10
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: group 3 for UAT 16, go 03-12: 3a intake + OFA-F-141 + audit + OFA-B-447/449 first, then 3b sweep waves + OFA-B-451; group 2 merging)
+## Portfolio Services (pointer: group 3 for UAT 16, go 03-12: 3a intake + OFA-F-141 + audit + OFA-B-447/449 first, then 3b sweep waves + OFA-B-451; group 2 merged 03-12 as fc28ac75d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
-| >> | 2 | OFA-B-433 | Issue times out at 30 s (one month-wide transaction), 500 and roll back: long bulk timeout, timeout → 503, then the slow statement | Functional | 3 | P1; go 03-12 09:26, tier affected + LocalDB timing |
-| >> | 2 | OFA-B-435 | Accept works out signatories one account at a time: move onto the set-based functions | Functional | 3 | P1; group 2 |
-| >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
-| >> | 2 | OFA-B-439 | Review the answers read 36.5 s: parses answers twice, returns every version's text | Functional | 3 | P1; group 2 |
-| >> | 2 | OFA-B-443 | advisor.usp_Answers_Save reads ~15,000 pages a call vs 60 for the register's save (routed from Advisor; register DB is PS's) | Functional | 3 | P1; group 2, routed 03-12 |
-| >> | 2 | OFA-B-445 | Fix dbo.AnswersMissing itself (parses all twelve answers per question per entry), drop B-439's copy | Functional | 3 | P1; group 2, migration 0255 |
-| >> | 2 | OFA-B-441 | Load-test harness submits after a failed save (the 120 × 409) | Functional | 1 | P2; group 2 |
-| >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
-| >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
