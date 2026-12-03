@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:41
+Updated: 2026-12-03 17:42
 
 ## Hub
 
-0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; advisor merges main and comes to merge; ps builds OFA-B-511; full PS .NET suite on main; then push, release, uat-refresh for Luke.
+0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; advisor merges main and comes to merge; ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
 1. Speed round 2 (Muhammed, 02-12): UAT re-run 03-12 08:58-09:10, month 2027-01: FAIL but p95 31.3 → 5.0 s (report dist/load-test/ofa-f-274/2026-12-03-rerun). UAT cleaned (ExpectClean). ps diagnosing the rest. Next: second UAT release (Muhammed, 03-12) of ps group 1 (merged 2debfeea5) and Advisor F-183/F-189 after its built-app proof, needs Muhammed's push; then uat-refresh.ps1 for the normal register.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
@@ -64,7 +64,7 @@ Updated: 2026-12-03 17:41
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
-## Portfolio Services (pointer: OFA-B-511 (UAT 16); everything else after UAT 16)
+## Portfolio Services (pointer: OFA-B-511 + OFA-B-513 (UAT 16); everything else after UAT 16)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -74,6 +74,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 3b | OFA-B-511 | P1: a quarantined entry the adviser submitted reads "Quarantined · answered" (not With us) on Adviser review and the Quarantine list; design row O85 | Functional | 1 | tier: affected; Muhammed 03-12: in UAT 16; go 03-12 |
+| >> | 3b | OFA-B-513 | P1: a "Not opened" month can be started: Publish opens and builds it when the month before is issued, otherwise refuses in words (not a bare 404) | Functional | 2 | Same run as B-511; UAT 16; Luke blocked on UAT 03-12 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
