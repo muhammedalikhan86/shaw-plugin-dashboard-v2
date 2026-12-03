@@ -82,7 +82,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
 | >> | 7 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run; moved to ps2 04-12 00:21 (ps2 free after group 6) |
-| >> | 7 | (new, ps2) | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Hub 04-12 06:44: found by ps2 B-481; folded into the 0285 rework |
+| >> | 7 | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Hub 04-12 06:44: found by ps2 B-481; folded into the 0285 rework |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
 
