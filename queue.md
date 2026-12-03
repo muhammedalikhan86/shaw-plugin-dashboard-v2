@@ -95,7 +95,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |  | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-454 | Pilot load writes set-based | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16 |
-| | 5 | (new, ps2 raising) | Preview a Complii file in one click: download from Complii, file in DART, show in the tool's preview (app login, not the user's) | Functional | ?? | Muhammed 03-12; after UAT 16; replaces the bulk move as the main route |
+| | 5 | (new, ps2 raising) | Preview a Complii file in one click (download from Complii, file in DART, show in the tool's preview with the app's login); remove the Open document button, Preview is the only way | Functional | ?? | Muhammed 03-12; after UAT 16; replaces the bulk move as the main route |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
 ## Compliance (pointer: standing by; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
