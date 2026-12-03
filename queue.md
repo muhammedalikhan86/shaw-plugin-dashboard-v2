@@ -69,12 +69,10 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
 
-## Portfolio Services 2 (pointer: group 8, UAT 17 November issue diagnosis; rest after UAT 17)
+## Portfolio Services 2 (pointer: free for the next UAT 17 bug)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 8 | OFA-B-529 | UAT 17: a rule refusal (409) in the Issue dialog shows only the rule ('November is already issued.'), no 'not saved... try again' wording; the dialog re-reads the month so the button turns to Issued | Functional | ?? | Hub 04-12 09:42: go, affected tests; diagnosis done (button: stale front end in Muhammed's tab; mail: by design, seed signs with a fake client; November already closed) |
-| >> | 8 | OFA-B-533 | UAT 17: after issue, each Issuance row's chip shows the notice's state (Sent / Queued / Held back / Signed) instead of the constant 'Goes Out' | Functional | ?? | Hub 04-12 09:41: Muhammed: build now, no design row; same group as B-529 |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
