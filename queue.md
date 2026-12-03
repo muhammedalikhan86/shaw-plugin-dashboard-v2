@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:37
+Updated: 2026-12-03 17:41
 
 ## Hub
 
@@ -19,7 +19,7 @@ Updated: 2026-12-03 17:37
 ### Waiting on others
 
 1. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
-2. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+2. No owner yet: whether the OFA Team staff who press Open have their own DART logins (the document link only opens for signed-in DART users). The link address itself was settled 01-12.
 
 ## Designer rows (not yet back)
 
