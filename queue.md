@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:15
+Updated: 2026-12-03 19:16
 
 ## Hub
 
@@ -60,6 +60,7 @@ Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509,
 |---|---|---|---|---|---|---|
 | | 1 | SHELL-B-265 | Test clock panel's Time field: schedule icon and 24-hour time, as the board; drop @skip from test-clock.feature; tests: affected only (test-clock.feature + the panel spec), no parity run | Cosmetic | 1 | After the UAT 16 release (needs the hub tree) |
 | | 1 | SHELL-B-266 | Table toolkit refits every table on each click: table-fit.ts PASSING_CHROME lacks `.mat-ripple-element` (~1 s freeze per click; cause of ADVISOR-DASHBOARD-B-201/B-202); add it plus a changeMatters() test | Functional | 1 | Found by advisor 03-12; after the UAT 16 release, with SHELL-B-265 |
+| | 1 | (shell to raise) | npm audit --omit=dev: 4 new production advisories on Angular 20 (@angular/common GHSA-jfgx-762w-99vr high; forms, platform-browser, router); not in the baseline or PM-007. Raise or fold into PM-007; patch-level upgrade overnight if one exists | Security | ?? | Found by advisor 03-12; after the UAT 16 release, with B-265/B-266 |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
