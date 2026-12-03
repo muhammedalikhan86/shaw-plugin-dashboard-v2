@@ -101,8 +101,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 6 | OFA-B-464 | Issuance preview (PreviewAsync/PreviewPdfAsync) reads the whole month's entries and signatories to show one S-Account | Functional | 1 | Raised by ps2 03-12; after group 5 |
 | | 6 | OFA-B-466 | Five senders open one database session per email (SigningFollowUpEmailer, ClosureConfirmationSender, BackOfficeChangeRequestSender, ClientRenewalFollowUpSender, RenewalConfirmationSender) | Functional | 2 | Raised by ps2 03-12 (sweep C9); after group 5 |
-| | 6 | (new, ps2) | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first) | Cosmetic | 1 | Muhammed 03-12 19:25; after UAT 16 |
-| | 6 | (new, ps2) | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
+| | 6 | OFA-F-318 | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first, design row O91) | Cosmetic | 2 | Muhammed 03-12 19:25; after UAT 16 |
+| | 6 | OFA-B-468 | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
 
