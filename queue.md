@@ -28,6 +28,7 @@ Updated: 2026-12-03 11:10
 1. Issuance: the renewal notice preview shows "Missing: AdviserName" and "Missing: Annual_amount", though the ready row had the ASF and adviser.
 2. Issuance: S18977, S19602, S20278 show no adviser on the Issuance screen, while the account record shows one; the renewal notice also lacks the adviser.
 3. Adviser questionnaire: the salutation is not editable; it should show the default and be editable.
+4. Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
