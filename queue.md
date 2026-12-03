@@ -31,7 +31,7 @@ Updated: 2026-12-03 11:10
 4. (Being fixed in UAT 16, Muhammed 03-12) Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
 5. Adviser questionnaire (Advisor Dashboard): the salutation is not amendable; keep today's value as the starting value, make it editable (repeat of 3, confirmed 03-12 local).
 6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
-7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). Test data oddity: August still open while September is closed.
+7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data: August open while September closed, being fixed by shell.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -50,10 +50,11 @@ Updated: 2026-12-03 11:10
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: standing by; REL-037 brief done 12610a52c; UAT 16 group on main 03-12, 6aabc5756 + 69e5a407b)
+## Shell (pointer: test-data month order fix (03-12); REL-037 brief done 12610a52c; UAT 16 group on main 03-12, 6aabc5756 + 69e5a407b)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL (ID pending) | OFA test data: months close in order (2026-08 loads open while 2026-09 is closed) | Functional | 1 | Muhammed 03-12; no data reload until Muhammed says |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
