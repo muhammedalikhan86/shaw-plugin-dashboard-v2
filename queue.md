@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:23
+Updated: 2026-12-03 18:31
 
 ## Hub
 
@@ -94,7 +94,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16; committed d2f153a71 03-12, board check after C batches |
+| | 4 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16; Muhammed 03-12: after UAT 16; committed d2f153a71 03-12, O70 board check after UAT 16 (user 03-12), group 4 gated on affected tests |
 | >> | 4 | OFA-B-436 | Bulk accept after issue: one call per month, atomic | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-448 | Follow-up emailer queues on one connection | Functional | 2 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
