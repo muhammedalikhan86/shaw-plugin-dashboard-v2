@@ -33,7 +33,7 @@ Updated: 2026-12-03 11:10
 6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
 7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data fixed (SHELL-B-264): S9971023 now carried to October's quarantine, answerable there.
 
-8. Quarantined account answered by the adviser: Muhammed expects 'With us' on the OFA Dashboard; as built (dbo.CycleEntryAnswerState, 0040) a quarantined entry reads 'Quarantined' whether answered or not.
+8. (Being fixed in UAT 16) Quarantined account answered by the adviser: Muhammed expects 'With us' on the OFA Dashboard; as built (dbo.CycleEntryAnswerState, 0040) a quarantined entry reads 'Quarantined' whether answered or not.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -73,6 +73,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 3 | OFA-B-509 | P1: Publish builds an opened-but-unbuilt month first (UAT: publish refused, BuiltUtc empty after month-end open) | Functional | 2 | Muhammed 03-12: in UAT 16; committed 6d686be11; main merged in; 0280 fixes 0270 over 0258 (usp_InitialOfas_Read) |
 | | 4 | OFA-F-309 | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch; after the month's first GridPay sync) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
+| | 3b | OFA (ID pending) | P1: a quarantined entry the adviser submitted reads "Quarantined · answered" (not With us) on Adviser review and the Quarantine list; design row O85 | Functional | ?? | Muhammed 03-12: in UAT 16, after group 3 merges |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
