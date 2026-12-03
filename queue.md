@@ -16,9 +16,8 @@ Updated: 2026-12-03 11:10
 
 ### Waiting on others
 
-1. Agility: create the DART type `OFAREN` (DART filing).
-2. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
-3. No owner yet: DART's open-a-document address, and whether staff have DART logins.
+1. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
+2. No owner yet: DART's open-a-document address, and whether staff have DART logins.
 
 ## Designer rows (not yet back)
 
@@ -63,12 +62,13 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16; screen part to the O83/O84 board (on main 099570d08) |
 | | 4 | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
 | | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
+| >> | 3 | OFA (ID pending) | DART type: MISC stand-in switched to OFAREN (settings and test locks) | Functional | 1 | Muhammed 03-12: OFAREN created in DART; group 3; UAT 16 |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
 | >> | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
 
-Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
+Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | >> | 3 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16 |
 
 ## Advisor (pointer: group 3 for UAT 16, go 03-12: B-196 now (OFA-B-447 at 40b0ca2df), B-197 on OFA-F-310, F-184 on OFA-F-306; Integration after ps group 3 is on main)
