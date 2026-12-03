@@ -76,16 +76,16 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | group 3, 03-12; UAT 16 |
-| | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16 |
+| >> | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16 |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
 
-## Portfolio Services 2 (pointer: OFA-F-306 and OFA-F-310 in parallel since 13:21 (F-306 hash ~15:15), then F-308 and C# sweep C1-C13)
+## Portfolio Services 2 (pointer: OFA-F-306 (F-310 committed ea3a697ae), then F-308 and C# sweep C1-C13)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-290 → OFA-F-306 | (a) DB + PS API: each holder's own consent format, per-holder paper upload, advisor surface field | Functional | 5 | Go 03-12; tell the hub when committed (F-184 waits); UAT 16 |
 | >> | 2 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16 |
-| >> | 3 | OFA-F-310 | powerbi.GetBookNetNewMoneyByMonth (@Slots) and datawarehouse.GetBookAccountsByMonth (@Months), for ADVISOR-DASHBOARD-B-197 | Functional | 3 | Routed 03-12; migration 0271; UAT 16 |
+| >> | 3 | OFA-F-310 | powerbi.GetBookNetNewMoneyByMonth (@Slots) and datawarehouse.GetBookAccountsByMonth (@Months), for ADVISOR-DASHBOARD-B-197 | Functional | 3 | Routed 03-12; migration 0271; UAT 16; committed ea3a697ae 03-12 |
 | | 3 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | After F-290; UAT 16 |
 
 ## Compliance (pointer: standing by; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
