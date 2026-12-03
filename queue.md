@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:02
+Updated: 2026-12-03 18:04
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout, http://localhost:4230; restarting with main incl. SHELL-F-222 (test clock); leave running.
+Stack for Muhammed's testing: compliance checkout, http://localhost:4230, up with the test clock (main b80c03452); leave running.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
