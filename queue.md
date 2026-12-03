@@ -28,7 +28,7 @@ Updated: 2026-12-03 11:10
 1. Issuance: the renewal notice preview shows "Missing: AdviserName" and "Missing: Annual_amount", though the ready row had the ASF and adviser.
 2. Issuance: S18977, S19602, S20278 show no adviser on the Issuance screen, while the account record shows one; the renewal notice also lacks the adviser.
 3. Adviser questionnaire: the salutation is not editable; it should show the default and be editable.
-4. Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
+4. (Being fixed in UAT 16, Muhammed 03-12) Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -64,6 +64,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | 4 | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
 | | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
 | >> | 3 | OFA-B-507 | DART type: MISC stand-in switched to OFAREN (settings and test locks) | Functional | 1 | Committed d9ed55ffb 03-12; UAT filing stays off (SHELL-ADR-031); group 3; UAT 16 |
+| >> | 3 | OFA (ID pending) | P1: Publish builds an opened-but-unbuilt month first (UAT: publish refused, BuiltUtc empty after month-end open) | Functional | 2 | Muhammed 03-12: in UAT 16 |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
