@@ -95,4 +95,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | COMPLIANCE-DASHBOARD-B-176 to B-181 | Sweep items: IsIssued from compliance.Cycle, long timeout for month-wide reads, 503 + Retry-After handler, Wording one query, History UNION ALL, Cull list note counts | Functional | 11 | Go 03-12; UAT 16 |
-| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on ps's S19 event-type index; UAT 16 |
+| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16 |
