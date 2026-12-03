@@ -3,9 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:46
+Updated: 2026-12-03 17:48
 
 ## Hub
+
+Stack for Muhammed's testing: compliance checkout (merging main, make test-data, make up), 03-12 evening.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
@@ -84,6 +86,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; tracked known-red; after UAT 16 |
 | >> | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
+| | X | (raising) | DART links open in the tool's preview with the app's login (Muhammed 03-12) | Functional | ?? | After UAT 16 |
+| | X | (raising) | F-184 follow-up: read each paper holder's consent once PS adds it | Functional | ?? | After OFA-F-316 |
 
 ## Portfolio Services 2 (pointer: F-306 + F-310 merged 03-12 (430363b85); now group 4, merges after UAT 16: OFA-B-458, then OFA-F-308, then C# sweep C1-C13)
 
@@ -95,10 +99,13 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |  | 4 | OFA-B-450 | Exceptions add to master list in one batch | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-454 | Pilot load writes set-based | Functional | 3 | C# sweep (C1-C13); after UAT 16 |
 |  | 4 | OFA-B-456 | Pilot advisers' codes read in one call | Functional | 1 | C# sweep (C1-C13); after UAT 16 |
-| | 5 | (new, ps2 raising) | Preview a Complii file in one click (download from Complii, file in DART, show in the tool's preview with the app's login); remove the Open document button, Preview is the only way | Functional | ?? | Muhammed 03-12; after UAT 16; replaces the bulk move as the main route |
+| | 5 | OFA-F-312 | Preview a Complii file in one click (download from Complii, file in DART, show in the tool's preview with the app's login); remove the Open document button, Preview is the only way | Functional | 5 | Muhammed 03-12; after UAT 16; design row O86 |
+| | 5 | OFA-F-314 | Initial OFAs SOA and Renewal tracker signed-doc links open in the tool's preview (app login); PS's DART link setting then retired | Functional | 3 | After UAT 16; design rows O87, O88 first |
+| | 5 | OFA-F-316 | Paper holder's own consent on the Initial OFA signatories read (optional column) for Advisor F-184 | Functional | 2 | After UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
 ## Compliance (pointer: standing by; B-182 closed (Fixed by OFA-B-449), merged 03-12 94cfb5f1d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | (raising) | DART links open in the tool's preview with the app's login (Muhammed 03-12) | Functional | ?? | After UAT 16 |
