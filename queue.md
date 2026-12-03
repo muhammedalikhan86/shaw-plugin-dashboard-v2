@@ -57,7 +57,7 @@ Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509,
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16; Hub 03-12 22:43: UAT 16 out; shell group 3 after F-221 docs |
+| >> | 4 | (findings intake) | Check the open disparity findings in docs/shell/findings/2026-12-01-all-2.md and docs/landing-page/findings/2026-12-01-all-2.md (untracked, hub checkout) against the PMBooks; raise functional ones not yet raised, build them as one group | Functional | 1 | Hub 03-12 23:01: SHELL-F-220 merged (673cded45), docs finishing |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
