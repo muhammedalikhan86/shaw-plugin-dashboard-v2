@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 10:33
+Updated: 2026-12-03 11:08
 
 ## Hub
 
@@ -12,7 +12,7 @@ Updated: 2026-12-03 10:33
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 is built (PS G1, 7677cd399) and merges after the load test. Luke names the advisers.
 4. Parity findings 03-12, merged (e4a91f055; all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
 5. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
-6. UAT 16 (Muhammed, 03-12; also OFA-F-290, ADVISOR-DASHBOARD-F-184 and OFA-F-141's product part): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items). Then the load test again.
+6. UAT 16 (Muhammed, 03-12; also OFA-F-290, ADVISOR-DASHBOARD-F-184 and OFA-F-141's product part): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items); all 50 sweep findings (Muhammed 03-12). Then the load test again.
 
 ### Waiting on others
 
@@ -25,6 +25,7 @@ Updated: 2026-12-03 10:33
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
 | OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Not sent; next designer prompt |
+| OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Not sent; next designer prompt |
 ## Go-live (Maintenance and Fixes, hub-owned)
 
 | # | Grp | ID | Item | Category | Size | Status |
@@ -47,9 +48,11 @@ Updated: 2026-12-03 10:33
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-B-259 | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | 1 | Go 03-12; UAT 16; B172 joins after compliance's sync merges |
-| | 1 | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
+| >> | 1 | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
-Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub item 2).
+| >> | 1 | Shell sweep | The 3 Low items in docs/shell/findings/2026-12-03-db-patterns.md, plus plugin0's stale search comment (apps/plugin0/src/app/app.ts) | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
+
+Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 ## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16)
 
@@ -61,10 +64,12 @@ Nothing queued. Next: the telemetry collector, after triage with Muhammed (Hub i
 | >> | 2 | OFA-B-437 | Every save on a quarantined entry times out (scans AnswerVersion) | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-439 | Review the answers read 36.5 s: parses answers twice, returns every version's text | Functional | 3 | P1; group 2 |
 | >> | 2 | OFA-B-443 | advisor.usp_Answers_Save reads ~15,000 pages a call vs 60 for the register's save (routed from Advisor; register DB is PS's) | Functional | 3 | P1; group 2, routed 03-12 |
+| >> | 2 | OFA-B-445 | Fix dbo.AnswersMissing itself (parses all twelve answers per question per entry), drop B-439's copy | Functional | 3 | P1; group 2, migration 0255 |
 | >> | 2 | OFA-B-441 | Load-test harness submits after a failed save (the 120 × 409) | Functional | 1 | P2; group 2 |
 | >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
 | >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
-| | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2 |
+| | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
+| | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
@@ -73,17 +78,19 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
-| | 3 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
+| >> | 3 | Advisor sweep | The 8 items of docs/advisor-dashboard/findings/2026-12-03-db-patterns.md (dashboard tiles ~66 proc calls a load; the 503 catch-alls first) | Functional | ?? | Go 03-12; UAT 16 |
+| | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
 
-## Portfolio Services 2 (pointer: the database-pattern sweep, read only)
-
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| >> | 1 | DB-pattern sweep | Read-only sweep of all five APIs and the register migrations for the load-test patterns: a connection or SQL call per item in a loop, one-at-a-time work in procs where set-based exists, whole-table scans in hot procs, default 30 s timeouts on bulk calls, catch-alls that map every SQL error to 503. One findings file per component; the hub routes them | Functional | ?? | Muhammed 03-12 10:3x; go |
-| | 2 | OFA-F-290 | Initial OFA: each holder chooses their own consent format (online or wet signature) on one account; DB, PS API, PS screen | Functional | 8 | Muhammed 03-12: scheduled in, after the DB-pattern sweep; UAT 16 |
-
-## Compliance (pointer: design sync, round 2026-12-03)
+## Portfolio Services 2 (pointer: OFA-F-290 as F-306 + F-308)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | Design sync | Sync the designer's round 2026-12-03 (B169 to B181, O73 to O77, 18 rows, all done per Muhammed) and check them; report rows that need build work | Functional | ?? | Muhammed 03-12; go |
+| >> | 2 | OFA-F-290 → OFA-F-306 | (a) DB + PS API: each holder's own consent format, per-holder paper upload, advisor surface field | Functional | 5 | Go 03-12; tell the hub when committed (F-184 waits); UAT 16 |
+| >> | 2 | OFA-F-308 | (b) PS screen for OFA-F-290: row menu, both prepare dialogs, per-signatory upload, Signed column (O70) | Functional | 3 | Same run; UAT 16 |
+| | 3 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | After F-290; UAT 16 |
+
+## Compliance (pointer: the database-pattern findings)
+
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 1 | Compliance sweep | The 7 items of docs/compliance-dashboard/findings/2026-12-03-db-patterns.md | Functional | ?? | Go 03-12; UAT 16 |
