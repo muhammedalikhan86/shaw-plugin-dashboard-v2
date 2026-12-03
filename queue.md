@@ -76,7 +76,6 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Hub 04-12 00:15: parked after UAT 17 (shortest path); depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Hub 04-12 01:27: from advisor group 7; parked after UAT 17, with B-209 |
-| >> | 8 | (doc, advisor) | OFA-F-305 (on main c8fafaeda): the register now holds the name, entity type, wholesale, postal address and account emails captured at intake; correct any advisor doc that calls these live warehouse reads (deceased estate, adviser and QAC expiry stay live) | Docs | 0.5 | Hub 04-12 05:38: from ps group 4b |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
 
