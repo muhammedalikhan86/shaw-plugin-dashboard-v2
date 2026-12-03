@@ -75,7 +75,6 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 5 | OFA-B-517 | TestRegisterReset reds: the cancelled-rebuild test fails on main (red before ps2 group 5), and 2 more fail under load but pass alone; fix or de-flake | Functional | 2 | Hub ruling 03-12 17:56 sent them to ps after UAT 16; queued 22:38 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
-| | 7 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run |
 
 ## Advisor (pointer: G4 + G5 merged 03-12 (343c60656, UAT 17); F-190 building; B-204/B-206 wait on OFA-F-315/F-313)
 
@@ -94,6 +93,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
+| >> | 7 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16; Hub 03-12 22:43: UAT 16 out; ps group 7, wave 1 first, one wave per run; moved to ps2 04-12 00:21 (ps2 free after group 6) |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
 
