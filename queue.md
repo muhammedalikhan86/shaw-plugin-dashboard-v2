@@ -87,23 +87,12 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 7 | ADVISOR-DASHBOARD-B-208 | State Manager Tracking tab: an Accepted row shows in no column; count it | Functional | 1 | Hub 04-12 00:03: found on B-204; folded while group 7 waits on PS group 5 |
 | >> | 7 | (doc, advisor) | The @review-T96 @skip reason on s-account.feature ("every S-Account's Initial OFA in DART") is out of date for S20114 once OFA-F-317 merges; correct it | Functional | 0.5 | Hub 04-12 00:05: from ps F-317 |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Hub 04-12 00:15: parked after UAT 17 (shortest path); depends on the PS counts item |
-| | 7 | ADVISOR-DASHBOARD-F-192 | F-191: switch paper-holder matching from name to PersonKey once the ps2 read carries it | Functional | 0.5 | Hub 03-12 22:42: after the ps2 PersonKey item merges |
+| >> | 7 | ADVISOR-DASHBOARD-F-192 | F-191: switch paper-holder matching from name to PersonKey once the ps2 read carries it | Functional | 0.5 | Hub 03-12 22:42: after the ps2 PersonKey item merges |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | OFA-B-464 | Issuance preview (PreviewAsync/PreviewPdfAsync) reads the whole month's entries and signatories to show one S-Account | Functional | 1 | Raised by ps2 03-12; after group 5 |
-| >> | 6 | OFA-B-466 | Five senders open one database session per email (SigningFollowUpEmailer, ClosureConfirmationSender, BackOfficeChangeRequestSender, ClientRenewalFollowUpSender, RenewalConfirmationSender) | Functional | 2 | Raised by ps2 03-12 (sweep C9); after group 5 |
-| >> | 6 | OFA-B-470 | uat-refresh.ps1: every check (the register's migrations against this checkout's, settings, login) runs before anything is wiped; no typed yes (the hub runs it when Muhammed asks); README and docs/deployment/uat.md say so. First in group 6 | Functional | 3 | Muhammed 03-12 19:53 (an empty test site after a refused seed) |
-| >> | 6 | OFA-F-320 | Test-site seed "day 1 of the current month": every earlier month built, published and issued; the current month (December on 04-12) not opened, holding about 80 accounts due in it (the September story's mix, moved), so Luke opens, builds and publishes it himself; months relative to the run date; uat-refresh loads it by default | Functional | 5 | Muhammed 03-12 19:57; second in group 6; loaded on UAT right after the UAT 17 release |
-| >> | 6 | OFA-F-318 | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first, design row O91) | Cosmetic | 2 | Muhammed 03-12 19:25; after UAT 16 |
-| >> | 6 | OFA-B-468 | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
-| >> | 6 | OFA-B-472 | Mail path: appended content (weekly report notes, totals, table) and the UAT banner go inside <body>; table placeholders not inside <p><span>; every outgoing body and its preview one well-formed document | Functional | 2 | Hub 03-12 23:22: found by ps2 on B-468 (0275 spreads Spire HTML to every starter); ships with it in UAT 17 |
-| >> | 6 | OFA-B-474 | Weekly report preview shows the body the API sends (no literal %REPORT_TABLE%, no table drawn twice) | Functional | 2 | Hub 03-12 23:34: found by ps2 on B-472; ships with B-468/B-472 |
-| >> | 6 | OFA-B-460 | About 15 more display reads swallow a failed read silently; log each (findings 2026-12-03-db-patterns C7) | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
-| >> | 6 | OFA-B-462 | Warehouse switched off by configuration: an issue could still go out with blank client names; block it | Functional | 2 | Hub 03-12 20:03: was unqueued; group 6 tail |
-| >> | 6 | OFA-F-322 | Initial OFA signatories read (0274, F-316): add PersonKey as a last column, so Advisor F-191 matches paper holders by key, not name | Functional | 1 | Hub 03-12 22:42: found by advisor F-191 |
 | | 6 | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Hub 03-12 20:03: parity run needs Muhammed's go (morning 04-12); group 6 merges without it |
 
 ## Compliance (pointer: B-183 merged 03-12 (25d5be5e4); overnight: F-059 (group 3); REL-032 clock journeys wait on Muhammed's A/B)
