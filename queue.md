@@ -3,10 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:04
+Updated: 2026-12-03 18:05
 
 ## Hub
 
+Hub stack (hub checkout, make up 03-12 evening) for shell's SHELL-F-222 board parity.
 Stack for Muhammed's testing: compliance checkout, http://localhost:4230, up with the test clock (main b80c03452); leave running.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
@@ -76,6 +77,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | 4 | (docs) | SHELL-B-264 stale prose: test-runbook.md 3046-3047, 4662; architecture.md 1770-1773; handoff.md 568 | Cosmetic | ?? | After UAT 16 |
 | >> | 3b | OFA-B-511 | P1: a quarantined entry the adviser submitted reads "Quarantined · answered" (not With us) on Adviser review and the Quarantine list; design row O85 | Functional | 1 | tier: affected; Muhammed 03-12: in UAT 16; go 03-12 |
 | >> | 3b | OFA-B-513 | P1: a "Not opened" month can be started: Publish opens and builds it when the month before is issued, otherwise refuses in words (not a bare 404) | Functional | 2 | Same run as B-511; UAT 16; Luke blocked on UAT 03-12 |
+| | X | OFA-B-515 | Two PS migration in-place tests red on main (advisor.AttachmentList missing) | Functional | 2 | After B-513; after UAT 16 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
