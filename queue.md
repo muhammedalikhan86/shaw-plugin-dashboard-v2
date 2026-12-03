@@ -24,10 +24,6 @@ Updated: 2026-12-03 11:10
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-| OFA | O78 | The board's logIt stops putting the OFA Team's whole note on fields; the whole note shows only in Account History (OFA-F-244 ruling, 30-11) | OFA-B-429 | Back 03-12; compliance syncing |
-| OFA | O79 | Settings board: the "Add a note" box sits 40px below the Reporting Configurations card at 1440 since O76 (OFA-B-384 board check fails) | OFA-B-384 | Back 03-12; compliance syncing |
-| OFA | O83 | Account record: "Correct the product" action and dialog (by-hand Product list, note required), like Correct the Reference Date | OFA-F-141 | Back 03-12; compliance syncing |
-| OFA | O84 | Account History line "Product corrected from X to Y" | OFA-F-141 | Back 03-12; compliance syncing |
 ## Runbook notes (Muhammed 03-12, noted only; not acted on until the runbook session after UAT 16 and its load test)
 
 1. Issuance: the renewal notice preview shows "Missing: AdviserName" and "Missing: Annual_amount", though the ready row had the ASF and adviser.
@@ -65,7 +61,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16 |
+| >> | 3 | OFA-F-141 | Correct a product, logged in the trail (Luke 03-12: option a); plus check every value still read live from the warehouse after intake and capture it at intake instead | Functional | 5 | Luke answered 03-12 (stash §6.50); after group 2; UAT 16; screen part to the O83/O84 board (on main 099570d08) |
 | | 4 | OFA-F-305 | Name, entity type, wholesale, postal address, account emails captured at intake (plus a one-off fill), every read switched to it (warehouse-reads audit 03-12) | Functional | 8 | Muhammed 03-12: release after UAT 16; adviser, QAC expiry, deceased estate stay live; DART monthly re-check kept |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
@@ -92,7 +88,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 3 | OFA-F-310 | powerbi.GetBookNetNewMoneyByMonth (@Slots) and datawarehouse.GetBookAccountsByMonth (@Months), for ADVISOR-DASHBOARD-B-197 | Functional | 3 | Routed 03-12; migration 0271; UAT 16 |
 | | 3 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | After F-290; UAT 16 |
 
-## Compliance (pointer: designer sync, round 2026-12-03 (2): O78, O79, O83, O84; then standing by, B-182 closes with OFA-B-449)
+## Compliance (pointer: standing by; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
