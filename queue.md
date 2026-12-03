@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:16
+Updated: 2026-12-03 18:22
 
 ## Hub
 
@@ -26,17 +26,14 @@ Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merg
 
 | Board | Row | What the designer does | For | Status |
 |---|---|---|---|---|
-## Runbook notes (Muhammed 03-12, noted only; not acted on until the runbook session after UAT 16 and its load test)
+## Runbook notes (Muhammed 03-12; open points only, for the runbook session after UAT 16; anything now an item lives in its queue row)
 
 1. Issuance: the renewal notice preview shows "Missing: AdviserName" and "Missing: Annual_amount", though the ready row had the ASF and adviser.
 2. Issuance: S18977, S19602, S20278 show no adviser on the Issuance screen, while the account record shows one; the renewal notice also lacks the adviser.
-3. Adviser questionnaire: the salutation is not editable; it should show the default and be editable.
-4. (Being fixed in UAT 16, Muhammed 03-12) Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
-5. Adviser questionnaire (Advisor Dashboard): the salutation is not amendable; keep today's value as the starting value, make it editable (repeat of 3, confirmed 03-12 local).
-6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
-7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). To check in the runbook: once answered, the OFA side shows the answers came in (design: it stays on the Quarantine list, can be answered, and is sent on its own). Test data fixed (SHELL-B-264): S9971023 now carried to October's quarantine, answerable there.
+3. Adviser questionnaire: the salutation is not editable; keep today's value as the starting value and make it editable (confirmed 03-12 local).
+4. To check in the runbook: a quarantined account the adviser answers (S9971023, now in October's quarantine; S20172) shows "Quarantined · answered" on the OFA side, stays on the Quarantine list and is sent on its own (OFA-B-511).
 
-8. (Being fixed in UAT 16) Quarantined account answered by the adviser: Muhammed expects 'With us' on the OFA Dashboard; as built (dbo.CycleEntryAnswerState, 0040) a quarantined entry reads 'Quarantined' whether answered or not.
+Moved to items 03-12: Publish refused on an opened-but-unbuilt month (OFA-B-509, in UAT 16); a "Not opened" month can't be started (OFA-B-513, UAT 16); quarantined-and-answered label (OFA-B-511, UAT 16); answer clicks and middle-click scroll freeze the questionnaire, save on leaving (ADVISOR-DASHBOARD-B-201, B-202); a double Submit leaves a second dialog open (ADVISOR-DASHBOARD-B-203). Background save already exists (0.6 s after the last change, since 13-11).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
