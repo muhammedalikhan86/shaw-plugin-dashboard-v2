@@ -90,4 +90,3 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
-| >> | 4 | (doc, compliance) | OFA-F-305 (on main c8fafaeda): the register now holds the name, entity type, wholesale, postal address and account emails captured at intake; correct any compliance doc that calls these live warehouse reads (deceased estate, adviser and QAC expiry stay live) | Docs | 0.5 | Hub 04-12 05:38: from ps group 4b |
