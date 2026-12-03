@@ -70,6 +70,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | X | OFA-F-307 | Overview open cards back onto the shell's status track | Cosmetic | 1 | After UAT 16; depends on SHELL-F-221 |
 | >> | 3 | OFA-B-507 | DART type: MISC stand-in switched to OFAREN (settings and test locks) | Functional | 1 | Committed d9ed55ffb 03-12; UAT filing stays off (SHELL-ADR-031); group 3; UAT 16 |
 | >> | 3 | OFA-B-509 | P1: Publish builds an opened-but-unbuilt month first (UAT: publish refused, BuiltUtc empty after month-end open) | Functional | 2 | Muhammed 03-12: in UAT 16; Developer running since 16:3x |
+| | 4 | OFA (ID pending) | The new month's Anniversary List builds on the 1st, right after the GridPay sync lands (timed job, own switch) | Functional | ?? | Muhammed 03-12; after UAT 16, before Production; B-509 stays the safety net |
 | >> | 3 | OFA-B-451 | Test register reset: a cancel mid-SQL surfaces as SqlException, not a cancellation (TestRegisterResetTests flake) | Functional | 1 | P2; group 3, 03-12 |
 | >> | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
 | >> | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
