@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:07
+Updated: 2026-12-03 18:10
 
 ## Hub
 
@@ -86,6 +86,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3c | (raising) | P1?: questionnaire Submit confirmation dialog stays open after Submit (Muhammed 03-12, local) | Functional | ?? | tier: affected; diagnosing; UAT 16 if caused by UAT 16 code |
 | >> | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; tracked known-red; after UAT 16 |
 | >> | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
 | | 5 | ADVISOR-DASHBOARD-B-201 | Questionnaire freezes on middle-click scroll (Muhammed 03-12) | Functional | 3 | After UAT 16; profile first |
