@@ -30,9 +30,8 @@ Updated: 2026-12-03 11:10
 3. Adviser questionnaire: the salutation is not editable; it should show the default and be editable.
 4. (Being fixed in UAT 16, Muhammed 03-12) Monthly cycle: Publish and send to advisers refused, "the month is built before its Anniversary List is published", though the Anniversary List shows 44 rows (dbo.usp_Cycle_Publish: the month's BuiltUtc is empty; build is usp_Cycle_Build via CycleRegister.cs).
 5. Adviser questionnaire (Advisor Dashboard): the salutation is not amendable; keep today's value as the starting value, make it editable (repeat of 3, confirmed 03-12 local).
-6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (per-click vs timed save: Muhammed to pick).
-7. S9971023 shows on the adviser questionnaire but not on the OFA Dashboard (local, month at Adviser review); helper checking why.
-8. Local test data: needs a state where an adviser submits and the OFA side shows it.
+6. Adviser questionnaire (Advisor Dashboard): clicking an answer is slow; the save call blocks the screen. Update the screen at once and save in the background (Muhammed 03-12: save ~1-2 s after the last change, one call; also on leaving or submitting).
+7. S9971023 on the questionnaire but not the OFA Dashboard: expected; it is quarantined in 2026-08 (OFA side: 2026-08 Quarantine list). Test data oddity: August still open while September is closed.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
