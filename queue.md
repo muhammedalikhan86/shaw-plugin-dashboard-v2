@@ -96,4 +96,3 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
-| >> | 3 | (test, compliance) | M30 runs on the built app again: drop the "runs on the artboards only" line in arrangements.feature (~l.658) once OFA-F-317 is on main | Functional | 0.5 | Hub 04-12 00:05: wakes when PS group 5 merges |
