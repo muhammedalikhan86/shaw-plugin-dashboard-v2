@@ -7,7 +7,7 @@ Updated: 2026-12-03 18:31
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merge main) once B-511/B-513 merge; down during the UAT 16 release; up again after.
+Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merge main) once B-511/B-513 merge, before the release (Muhammed 03-12); down for the UAT 16 release when he says he is done testing; up again after.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
