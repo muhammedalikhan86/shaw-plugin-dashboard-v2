@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 11:08
+Updated: 2026-12-03 11:10
 
 ## Hub
 
@@ -48,9 +48,9 @@ Updated: 2026-12-03 11:08
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-B-259 | Portal search shows Adviser Dashboard's and PS's identical results with nothing saying which opens which; show the plugin's name on each result (found by ps, OFA-B-431) | Functional | 1 | Go 03-12; UAT 16; B172 joins after compliance's sync merges |
-| >> | 1 | B172 build | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
+| >> | 1 | SHELL-B-260 (B172) | Pilots and Feature switches: History panel empty and could-not-be-read states (raise the item when the designer returns B172) | Functional | ?? | Muhammed 03-12: into the next UAT release after the designer draws it; waits on design row B172 |
 
-| >> | 1 | Shell sweep | The 3 Low items in docs/shell/findings/2026-12-03-db-patterns.md, plus plugin0's stale search comment (apps/plugin0/src/app/app.ts) | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
+| >> | 1 | SHELL-B-261, B-262, B-263 | Sweep Lows: Act As lookup cache, feature-switch pilot-names read, pilot endpoints 503 vs 500; plus plugin0's stale search comment | Functional | 2.5 | Muhammed 03-12: every sweep finding in UAT 16 |
 
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
@@ -69,6 +69,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | >> | 2 | OFA-B-429 | S20231 shows no "Enter the answers": quarantine and review-answers tests red | Functional | 2 | P2; group 2 |
 | >> | 2 | OFA-B-431 | Portal search card title "Every renewal notice issued" missing (@OFA-F-243) | Functional | 1 | P2; group 2 |
 | | 3 | Findings Intake | docs/portfolio-services/findings/2026-12-03-all.md | Functional | ?? | After group 2; UAT 16 |
+| | 3 | OFA-B-447 | advisor.usp_ClientClosure_List takes a ClientClosureId (or a by-id read) for ADVISOR-DASHBOARD-B-196 | Functional | 2 | Routed 03-12; group 3; UAT 16 |
 | | 3 | PS SQL sweep S1-S19 | The register SQL items of docs/portfolio-services/findings/2026-12-03-db-patterns.md, plus usp_Signatories_Save's ~1,200 reads | Functional | ?? | Muhammed 03-12: every sweep finding in UAT 16 |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
@@ -78,7 +79,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | ADVISOR-DASHBOARD-B-188 | Advisor API bulk answer save: ~20 sequential saves on new connections, batch on one session; catch-all maps every SQL error to 503 (from the 03-12 load test) | Functional | 2 | P1; routed 03-12 09:26, after G1 merges; goes in UAT 16 |
-| >> | 3 | Advisor sweep | The 8 items of docs/advisor-dashboard/findings/2026-12-03-db-patterns.md (dashboard tiles ~66 proc calls a load; the 503 catch-alls first) | Functional | ?? | Go 03-12; UAT 16 |
+| >> | 3 | ADVISOR-DASHBOARD-B-189 to B-196 | The 8 sweep items (B-189 dashboard tiles, B-190 shared 503 classifier and 11 write sites, B-191 to B-195; B-196 waits on ps's ClientClosureId read) | Functional | 14 | G2 go 03-12; UAT 16 |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after OFA-F-290 lands; UAT 16 |
 
 ## Portfolio Services 2 (pointer: OFA-F-290 as F-306 + F-308)
@@ -93,4 +94,5 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | Compliance sweep | The 7 items of docs/compliance-dashboard/findings/2026-12-03-db-patterns.md | Functional | ?? | Go 03-12; UAT 16 |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-176 to B-181 | Sweep items: IsIssued from compliance.Cycle, long timeout for month-wide reads, 503 + Retry-After handler, Wording one query, History UNION ALL, Cull list note counts | Functional | 11 | Go 03-12; UAT 16 |
+| | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on ps's S19 event-type index; UAT 16 |
