@@ -83,19 +83,19 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
 
-## Advisor (pointer: G3 merged 03-12 (a4d02bedc); G4 ready 1d1d8ac40, merge held until after UAT 16; G5 building)
+## Advisor (pointer: G3 merged 03-12 (a4d02bedc); G4 ready 1d1d8ac40, merge held until after UAT 16; G5 ready 00153ac85 (carries G4), both held until after UAT 16; next F-190)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; waiting merge 1d1d8ac40, merge after UAT 16 |
 | >> | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308); waiting merge 1d1d8ac40, board parity owed |
-| >> | 5 | ADVISOR-DASHBOARD-B-203 | Questionnaire submit: one at a time (a second click opened a second dialog that stayed after the submit) | Functional | 2 | After UAT 16 (older code, not UAT 16's) |
+| >> | 5 | ADVISOR-DASHBOARD-B-203 | Questionnaire submit: one at a time (a second click opened a second dialog that stayed after the submit) | Functional | 2 | After UAT 16; waiting merge 00153ac85 |
 | >> | 5 | ADVISOR-DASHBOARD-B-201 | Questionnaire freezes on middle-click scroll (Muhammed 03-12) | Functional | 3 | After UAT 16; profile first |
-| >> | 5 | ADVISOR-DASHBOARD-B-202 | Questionnaire freezes briefly on No OFA / row checkbox clicks; save ~1.5 s after the last change and on leaving (runbook note 6) | Functional | 3 | After UAT 16; built as one with B-201 if one cause |
+| >> | 5 | ADVISOR-DASHBOARD-B-202 | Questionnaire freezes briefly on No OFA / row checkbox clicks; save ~1.5 s after the last change and on leaving (runbook note 6) | Functional | 3 | After UAT 16; waiting merge 00153ac85 |
 | >> | 5 | ADVISOR-DASHBOARD-B-204 | Answers the OFA Team entered and accepted (S19602) stay on the Adviser's questionnaire as Accepted, "Entered by the OFA Team · <name>" (board T74), read-only (now the row disappears) | Functional | 2 | Muhammed 03-12: after UAT 16; waits on OFA-F-315 |
 | | 5 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
-| >> | 5 | ADVISOR-DASHBOARD-B-205 | Questionnaire Forecast fee: one click opens the field with the cursor in it, ready to type (now a second click is needed) | Cosmetic | 1 | Muhammed 03-12 local test; after UAT 16 |
-| | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
+| >> | 5 | ADVISOR-DASHBOARD-B-205 | Questionnaire Forecast fee: one click opens the field with the cursor in it, ready to type (now a second click is needed) | Cosmetic | 1 | Muhammed 03-12 local test; waiting merge 00153ac85 |
+| >> | 6 | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | Overnight go 03-12 (affected tests, no parity); design row T96 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
 ## Portfolio Services 2 (pointer: group 4 ready 6255350bf, merge held until after UAT 16 (full PS suite to decide then); group 5 building)
