@@ -52,6 +52,8 @@ Updated: 2026-12-03 11:10
 
 | >> | 1 | SHELL-B-261, B-262, B-263 | Sweep Lows: Act As lookup cache, feature-switch pilot-names read, pilot endpoints 503 vs 500; plus plugin0's stale search comment | Functional | 2.5 | Muhammed 03-12: every sweep finding in UAT 16 |
 
+| | X | Shared connections (ID pending) | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | ?? | Muhammed 03-12: raise now, build after UAT 16 |
+
 Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 ## Portfolio Services (pointer: group 2, the load-test fixes, for UAT 16)
