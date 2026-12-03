@@ -97,9 +97,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 4 | PS C# sweep C1-C13 | The C# items of docs/portfolio-services/findings/2026-12-03-db-patterns.md (timeouts, one connection per entry, bulk accept per entry, blank client name on a timed-out read) | Functional | ?? | Muhammed 03-12: after UAT 16 |
 | | 4 | OFA-B-458 | DART filing for a mixed electronic/paper Initial OFA files only the latest paper copy, not the envelope document (0243) | Functional | 2 | Raised by ps2 03-12; after UAT 16; before OFA-F-308; committed 00e284cd7 03-12 |
 
-## Compliance (pointer: test-data knock-ons (03-12); designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
+## Compliance (pointer: standing by; knock-ons merged ec4a22e7d; designer round 2026-12-03 (2) merged 03-12 as 099570d08; B-182 closes with OFA-B-449)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (test data) | SHELL-B-264 knock-ons: September/October quarantine rows, 5 more pending August notices, stale "September 2026 cycle" reason text | Cosmetic | ?? | Routed 03-12 |
 | | X | COMPLIANCE-DASHBOARD-B-182 | Signing and expiry confirmed-off read | Functional | ?? | Waits on OFA-B-449 (ps group 3, the event-type index); UAT 16; 03-12: OFA-B-449 committed (5c511171c), no Compliance code needed; closes as Fixed by OFA-B-449 once ps group 3 is on main |
