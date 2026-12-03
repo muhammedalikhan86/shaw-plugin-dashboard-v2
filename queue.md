@@ -73,7 +73,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); the OFAREN type still waits on Agility; Lachlan to tell OFACON from OFAREN.
 
-## Advisor (pointer: B-188, the bulk-save fix for UAT 16)
+## Advisor (pointer: G2 for UAT 16, all reviews passed 03-12; merge main in, Integration go, then merge)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
