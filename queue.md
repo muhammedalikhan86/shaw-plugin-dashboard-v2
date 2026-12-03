@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 19:19
+Updated: 2026-12-03 19:42
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout :4230, up since 03-12 18:50 with B-511/B-513 (c464ccae4), before the release (Muhammed 03-12), and compliance swaps B-513/B-511 labels into month-cycle.md; down for the UAT 16 release when he says he is done testing; up again after.
+Stacks: none up after the UAT 16 release (03-12 19:41); workers start their own, at most 3 at once.
 
-0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): OFA-B-511 and OFA-B-513 merged (9869a1150, affected tests incl. 0258 migrations); Muhammed tests on :4230; then push, release, uat-refresh for Luke.
+0. UAT 16 released 03-12 19:31-19:41 from b768a49b0 (shell, PS, Advisor, Compliance). Next: Muhammed runs uat-refresh.ps1 for Luke. Every new fix goes into UAT 17, released 04-12 when Muhammed is back.
 
 0a. Overnight churn after UAT 16 (Muhammed 03-12, hub supervises): every worker builds and the hub merges through the night, affected tests only, no parity. Must be on main by morning: OFA-F-311 (accept + select-all/Accept all; ps group 5 first, ahead of F-313/F-315), OFA-F-313, OFA-F-315, ADVISOR-DASHBOARD-B-204/B-206, SHELL-B-265/B-266; plus the held merges (ps2 group 4, advisor G4/G5). Hub: merge as each lands, keep the stacks within 3, report at morning.
 
@@ -18,7 +18,6 @@ Stack for Muhammed's testing: compliance checkout :4230, up since 03-12 18:50 wi
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs a new go-live load that picks only the pilot advisers' accounts with a select modal (shared accounts shown apart): API merged 02-12 (OFA-F-291/293/295); the dialog OFA-F-297 is built (PS G1, 7677cd399) and merges after the load test. Luke names the advisers.
 4. Parity findings 03-12, merged (e4a91f055; all five components: shell 20, landing-page 7, portfolio-services 11, advisor-dashboard 14, compliance-dashboard 7): each owning worker runs Findings Intake after the UAT load test.
 5. Speed round 2 scope: take the re-run's slow reads plus the Advisor item below; target every query under 1 s at the peak; numbers kept in docs/hub/speed-log.md (add each run's timings).
-6. UAT 16 cut (Muhammed, 03-12 late): ship what is built or in progress; affected tests only; merge ps2, ps, advisor; push; release; uat-refresh so Luke tests on UAT (no load test for UAT 16, Muhammed 03-12). Earlier scope (Muhammed, 03-12; also OFA-F-290, ADVISOR-DASHBOARD-F-184 and OFA-F-141's product part): compliance G1 (design sync and row builds, B172 by Shell), the database-pattern sweep's fixes, ps group 2, Advisor group 2 (B-188 plus sweep items); all 50 sweep findings (Muhammed 03-12). Then the load test again.
 
 ### Waiting on others
 
@@ -80,7 +79,7 @@ Next: the telemetry collector, after triage with Muhammed (Hub item 2).
 | | 5 | OFA-F-313 | Adviser save/submit stop refusing (a) OFA-saved, not-accepted answers (S20231; replaces ruling Q1) and (b) an open add-signatory Back Office request (code 320, S20266), kept as information; the OFA Team's accept into the run still waits for the Back Office (user 03-12), refused in words such as waiting for the Back Office to add <name>; every rule refusal in Enter the answers reads in words, with no raw key ('SignatoryRequested') and no 'try again in a moment' (seen on the OFA Team's Enter the answers, S20266) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | | 5 | OFA-F-315 | An entry the OFA Team entered and accepted stays in the open month's questionnaire, read as Accepted, entered by the OFA Team, with who (S19602; board T74; for ADVISOR-DASHBOARD-B-204) | Functional | 3 | Muhammed 03-12; after group 4, after UAT 16 |
 | | 5 | (new, ps) | Issuance: once the month is issued, *Issue the month* greys out, reads "Issued", hover gives the issue date (board first) | Cosmetic | 1 | Muhammed 03-12 19:25; after UAT 16 |
-| | 5 | (new, ps) | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): the starter HTML twin keeps only text (OFA-B-337, StarterWording.cs); a new version for every slot still at its starter | Functional | 3 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
+| | 5 | (new, ps) | Notices keep the Word file's formatting (bold headings, sizes, spacing, table lines): starters re-loaded through Compliance's Free Spire.Doc converter (with COMPLIANCE-DASHBOARD-B-183's header/footer clearing) as a new version per slot still at its starter | Functional | 5 | Muhammed 03-12 (S20114 PDF); Muhammed 19:26: overnight, after UAT 16; UAT 16 notes list plain notices as known |
 
 Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (Get proven on UAT); OFAREN created in DART 03-12; Lachlan to tell OFACON from OFAREN.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b: wave 1 adviser reads S2, S4-S8, S13, S14; wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | ?? | group 3, 03-12; UAT 16; Muhammed 03-12: waves not started move after UAT 16 |
@@ -123,4 +122,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
 | | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client); with it, UAT runbook OFA Team 16.8 and Adviser 17.7 change Open document to Preview, and the month-cycle start-month and send-on-its-own steps take B-513/B-511's real labels | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
-| >> | X | (new, compliance) | Wording preview does not match the uploaded Word file (salutation reads "Mrs Name & Mr Name Surname"); find the cause, align with the notice formatting fix | Functional | ?? | Muhammed 03-12 19:25; investigating now (find the cause, report; no fix before the hub says) |
+| >> | 6 | COMPLIANCE-DASHBOARD-B-183 | Free Spire.Doc HTML export leaves Word headers and footers out (a stray "Page 1" in the wording preview) | Functional | 1 | Muhammed 03-12; waiting merge c8fbbd376 |

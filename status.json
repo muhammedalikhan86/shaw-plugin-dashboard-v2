@@ -45,7 +45,17 @@
    "start": "2026-12-01",
    "end": "2026-12-11",
    "isForecast": true,
-   "note": "Ends at the code freeze on 2026-12-11",
+   "segments": [
+    {
+     "start": "2026-12-01",
+     "end": "2026-12-01"
+    },
+    {
+     "start": "2026-12-07",
+     "end": "2026-12-11"
+    }
+   ],
+   "note": "Two stretches: 01-12-2026, then 07-12-2026 to 11-12-2026; ends at the code freeze on 2026-12-11",
    "work": [
     "leftovers:Prod site"
    ]
@@ -470,7 +480,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-03T19:26:04+11:00",
+ "updatedAt": "2026-12-03T19:42:15+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -5264,6 +5274,11 @@
   {
    "at": "2026-12-03T19:26:04+11:00",
    "change": "auto: hub main b768a49b0",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-03T19:42:15+11:00",
+   "change": "auto: hub main cdd21917d",
    "pointsDone": 0.0
   }
  ],

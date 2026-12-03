@@ -255,6 +255,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
         ["Range",f(ov.optimistic)+" – "+f(ov.pessimistic)]])) +
       later.map(function(p){
         var st=p.status||"Planned",col=/progress/i.test(st)?"var(--done)":/^done/i.test(st)?"var(--ok)":"var(--idle)";
+        if(p.segments&&p.segments.length)return phase(p,st,col,p.segments.map(function(g,i){return [i?"Then":"Dates",(g.start===g.end?f(g.start):f(g.start)+" – "+f(g.end))+tag(p)];}));
         return phase(p,st,col,[["Start",p.start?f(p.start)+tag(p):"Not planned yet"],["End",p.end?f(p.end)+tag(p):"Not planned yet"]]);
       }).join("");
 
@@ -476,9 +477,13 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       }else if(r.k==="phase"){
         var P=r.p;
         if(!P.start){label(asOf,yy,"Not planned yet",true);return;}
-        var ps=d(P.start),pe=d(P.end||P.start)+DAY,tip="<b>"+esc(P.name)+"</b><br>"+f(P.start)+" to "+f(P.end)+" ("+esc((P.status||"planned").toLowerCase())+")";
-        if(P.isForecast||ps>asOf)bar(ps,pe,yy,tip,true);
-        else{bar(ps,Math.min(pe,todayEnd),yy,tip);if(pe>todayEnd)bar(todayEnd,pe,yy,tip,true);}
+        var ps=d(P.start),pe=d(P.end||P.start)+DAY,tip="<b>"+esc(P.name)+"</b><br>"+(P.segments&&P.segments.length?P.segments.map(function(g){return g.start===g.end?f(g.start):f(g.start)+" to "+f(g.end);}).join(", then "):f(P.start)+" to "+f(P.end))+" ("+esc((P.status||"planned").toLowerCase())+")";
+        // A phase with segments draws one bar per stretch, with a gap between them.
+        (P.segments&&P.segments.length?P.segments:[{start:P.start,end:P.end}]).forEach(function(g){
+          var gs=d(g.start),ge=d(g.end||g.start)+DAY;
+          if(P.isForecast||gs>asOf)bar(gs,ge,yy,tip,true);
+          else{bar(gs,Math.min(ge,todayEnd),yy,tip);if(ge>todayEnd)bar(Math.max(gs,todayEnd),ge,yy,tip,true);}
+        });
       }else if(r.k==="build"&&buildDone){
         var be=d(build.end)+DAY;
         bar(bStart,be,yy,"<b>Build</b><br>"+fmt(bStart)+" to "+f(build.end)+" (done)<br>Start is when the story-points record begins.");
