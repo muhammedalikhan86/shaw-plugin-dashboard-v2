@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:57
+Updated: 2026-12-03 18:01
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout, up 03-12 at http://localhost:4230 (main 2de9c6e72); leave running.
+Stack for Muhammed's testing: compliance checkout, http://localhost:4230; restarting with main incl. SHELL-F-222 (test clock); leave running.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
@@ -86,6 +86,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; tracked known-red; after UAT 16 |
 | >> | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
+| | 5 | (raising) | Questionnaire freezes: middle-click scroll freezes the screen; No OFA and row checkbox clicks freeze it briefly (Muhammed 03-12; with runbook note 6) | Functional | ?? | After UAT 16, before F-190 |
 | | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
 | | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
