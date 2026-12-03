@@ -3,11 +3,10 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 18:11
+Updated: 2026-12-03 18:14
 
 ## Hub
 
-Hub stack (hub checkout, make up 03-12 evening) for shell's SHELL-F-222 board parity.
 Stack for Muhammed's testing: compliance checkout, http://localhost:4230, up with the test clock (main b80c03452); leave running.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
@@ -60,7 +59,7 @@ Stack for Muhammed's testing: compliance checkout, http://localhost:4230, up wit
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time; dev-only "Run month end now" from the chip); local only, never UAT or Production | Functional | 5 | tier: affected; on main 9c29b17b2 + a19baac0d 03-12; board parity running on the hub stack; Muhammed 03-12 go; board row B182 first; shell also does the PS, Advisor, Compliance adoption on main (Muhammed wants it now) |
+| >> | 1 | SHELL-F-222 | Test clock beside Act As: shows it and sets it (every loaded plugin API pinned to one moment, clear back to real time; dev-only "Run month end now" from the chip); local only, never UAT or Production | Functional | 5 | tier: affected; on main 9c29b17b2 + a19baac0d 03-12; parity FAIL 1 major (Time field: icon, 24h), look fix parked until after the UAT 16 release, then re-check on the hub stack; Muhammed 03-12 go; board row B182 first; shell also does the PS, Advisor, Compliance adoption on main (Muhammed wants it now) |
 | | X | SHELL-F-221 | Table toolkit status track board options: equal-width bands, day axis, per-band number colour, centred wrapping legend (off by default) | Functional | 2 | Raised 80e759980; after UAT 16; PS follow-up moves the Overview open cards back |
 | | X | SHELL-F-220 | Platform rule and helper: a bulk or multi-step operation opens one connection and passes it to the stores it calls (architecture contract + shared helper; each plugin adopts in its own item) | Functional | 5 | Muhammed 03-12: raise now, build after UAT 16 |
 
