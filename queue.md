@@ -7,7 +7,7 @@ Updated: 2026-12-03 18:49
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout :4230, down now; back up (merge main) once B-511/B-513 merge, before the release (Muhammed 03-12), and compliance swaps B-513/B-511 labels into month-cycle.md; down for the UAT 16 release when he says he is done testing; up again after.
+Stack for Muhammed's testing: compliance checkout :4230, up since 03-12 18:50 with B-511/B-513 (c464ccae4), before the release (Muhammed 03-12), and compliance swaps B-513/B-511 labels into month-cycle.md; down for the UAT 16 release when he says he is done testing; up again after.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): OFA-B-511 and OFA-B-513 merged (9869a1150, affected tests incl. 0258 migrations); Muhammed tests on :4230; then push, release, uat-refresh for Luke.
 
