@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:48
+Updated: 2026-12-03 17:49
 
 ## Hub
 
@@ -86,8 +86,8 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; tracked known-red; after UAT 16 |
 | >> | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
-| | X | (raising) | DART links open in the tool's preview with the app's login (Muhammed 03-12) | Functional | ?? | After UAT 16 |
-| | X | (raising) | F-184 follow-up: read each paper holder's consent once PS adds it | Functional | ?? | After OFA-F-316 |
+| | X | ADVISOR-DASHBOARD-F-190 | Documents card opens DART documents in the tool's preview with the app's login (link and template go) | Functional | 5 | After UAT 16; design row T96 |
+| | X | ADVISOR-DASHBOARD-F-191 | Show signatories reads each paper holder's own consent | Functional | 1 | After OFA-F-316 |
 
 ## Portfolio Services 2 (pointer: F-306 + F-310 merged 03-12 (430363b85); now group 4, merges after UAT 16: OFA-B-458, then OFA-F-308, then C# sweep C1-C13)
 
