@@ -53,13 +53,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-B-269 | UAT 17: deploy/Web.config sends no-cache for index.html and remoteEntry*.json, so a release reaches every open browser on its next load (Muhammed's tab ran the UAT 16 front end after the UAT 17 release) | Functional | ?? | Hub 04-12 09:42: go, affected tests (scripts/test-ship-scripts.ps1); edit the file only, never run anything under deploy/ |
 
-## Portfolio Services (pointer: group 1, UAT 17 monthly cycle default stage)
+## Portfolio Services (pointer: free for the next UAT 17 bug)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-535 | UAT 17, The monthly cycle: opening it must land on the month's current active stage (here Issuance), not an earlier one; today November opens with Adviser review highlighted on the timeline while the panel below shows the Anniversary List (stage and panel disagree) | Functional | ?? | Committed 415295ba0, merges with B-537. Hub 04-12 09:37: go on (a) the open stage; (b) the card title stays as the board draws it. 09:35: Muhammed on UAT 17; screenshot docs/design/screenshots/uat17-month-default-stage.png; moved from ps2 to ps 04-12 to share the load; UI only, the November issue stays with ps2 |
-| >> | 2 | OFA-B-537 | UAT 17: notices the seed issues (September to November) are the stub one-page '[Test data] Renewal notice' PDF from SeedNoticeRenderer (OFA-B-151), not the real renewal notice; the seed renders with the API's real notice renderer (the refresh machine has Chromium), the stub stays only as a fallback where none is found | Functional | ?? | Hub 04-12 09:42: Muhammed on UAT 17, S9971016; screenshot docs/design/screenshots/uat17-seed-notice.png; after B-535, same run; then a test-site refresh on Muhammed's go |
-| | X | (new, ps) | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
+| | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
 ## Advisor (pointer: parked until after UAT 17)
