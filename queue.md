@@ -3,11 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:49
+Updated: 2026-12-03 17:51
 
 ## Hub
 
-Stack for Muhammed's testing: compliance checkout (merging main, make test-data, make up), 03-12 evening.
+Stack for Muhammed's testing: compliance checkout, up 03-12 at http://localhost:4230 (main 2de9c6e72); leave running.
 
 0. UAT 16 lead-up (Lachlan's account from 03-12 17:40): shell commits SHELL-F-222; ps builds OFA-B-511 and OFA-B-513; full PS .NET suite on main; then push, release, uat-refresh for Luke.
 
@@ -108,4 +108,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | (raising) | DART links open in the tool's preview with the app's login (Muhammed 03-12) | Functional | ?? | After UAT 16 |
+| | X | COMPLIANCE-DASHBOARD-F-059 | Documents card and Account History's OFA PDF open in the tool's preview with the app's login (new relay client) | Functional | 5 | After UAT 16; after OFA-F-299/F-301 |
