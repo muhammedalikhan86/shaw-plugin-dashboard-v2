@@ -58,7 +58,6 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | OFA-B-541 | UAT 17, Move to cull list dialog: the Termination date's two-line hint ('It can be in the past... loses its Reference Date') runs into the Reason field's label below it; every hint and field keeps its own space, at any number of platform accounts | Cosmetic | ?? | Hub 04-12 10:22: Muhammed on UAT 17, S19598; screenshot docs/design/screenshots/uat17-cull-dialog-overlap.png; ships with UAT 18 |
-| | 4 | (new, ps) | Local stack with the test site's data: one command (e.g. make test-site-data) loads the same day-one seed the UAT refresh loads (uat-load-warehouse, uat-reset-register, uat-seed-register --seed day-one) into this checkout's LocalDB, so Muhammed checks locally beside UAT 18; run it in the hub checkout once OFA-B-543 is merged | Functional | ?? | Hub 04-12 10:29: Muhammed; after B-541 |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
@@ -79,8 +78,9 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
-## Compliance (pointer: REL-032 time-travel journeys wait on Muhammed's A/B)
+## Compliance (pointer: group 1, local stack with the test site's data)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new, compliance) | Local stack with the test site's data: one command (e.g. make test-site-data) loads the same day-one seed the UAT refresh loads (uat-load-warehouse, uat-reset-register, uat-seed-register --seed day-one) into this checkout's LocalDB, so Muhammed checks locally beside UAT 18; run it in the hub checkout once OFA-B-543 is merged | Functional | ?? | Moved from ps to compliance (idle) 10:29; Hub 04-12 10:29: Muhammed |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
