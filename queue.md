@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-03 17:33
+Updated: 2026-12-03 17:37
 
 ## Hub
 
@@ -84,6 +84,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 |---|---|---|---|---|---|---|
 | >> | 3 | ADVISOR-DASHBOARD-B-196 | Closure reads its one row by id (advisor.usp_ClientClosure_List @ClientClosureId, OFA-B-447) | Functional | ?? | tier: affected; merge main in, Integration, ready to merge; UAT 16 |
 | >> | 3 | ADVISOR-DASHBOARD-B-197 | Dashboard tiles batch the months (66 calls a load to ~12); B-189 ships the stop-gap (4 calls in sequence) | Functional | ?? | Waits on OFA-F-310 (PS2 group 3); UAT 16; committed 624463c04 03-12, waits for main |
+| | 4 | ADVISOR-DASHBOARD-B-200 | Questionnaire one-call test picks a month the new test data still holds (red since SHELL-B-264) | Functional | 1 | Raised 03-12 by advisor; tracked known-red; after UAT 16 |
 | | 4 | ADVISOR-DASHBOARD-F-184 | Adviser share of OFA-F-290: the OFA Notification Form chooses consent format per holder; Show signatories on paper forms | Functional | 3 | Muhammed 03-12: after UAT 16 (with OFA-F-308) |
 
 ## Portfolio Services 2 (pointer: F-306 + F-310 merged 03-12 (430363b85); now group 4, merges after UAT 16: OFA-B-458, then OFA-F-308, then C# sweep C1-C13)
