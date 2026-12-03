@@ -84,6 +84,7 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | >> | 7 | ADVISOR-DASHBOARD-B-206 | OFA-saved answers not yet accepted (S20231) stay editable for the Adviser: editable() locks only once accepted; the 'waiting for the Back Office' note reads in words, without blocking Submit (S20266) | Functional | 2 | Muhammed 03-12; waits on OFA-F-313; after UAT 16 |
 | >> | 7 | ADVISOR-DASHBOARD-B-207 | S-Account History lines for an OFA-entered-and-accepted entry (who entered, who accepted), board T74 | Functional | 1 | Hub 04-12 00:03: found on B-204; folded while group 7 waits on PS group 5 |
 | >> | 7 | ADVISOR-DASHBOARD-B-208 | State Manager Tracking tab: an Accepted row shows in no column; count it | Functional | 1 | Hub 04-12 00:03: found on B-204; folded while group 7 waits on PS group 5 |
+| >> | 7 | (doc, advisor) | The @review-T96 @skip reason on s-account.feature ("every S-Account's Initial OFA in DART") is out of date for S20114 once OFA-F-317 merges; correct it | Functional | 0.5 | Hub 04-12 00:05: from ps F-317 |
 | | 7 | ADVISOR-DASHBOARD-F-192 | F-191: switch paper-holder matching from name to PersonKey once the ps2 read carries it | Functional | 0.5 | Hub 03-12 22:42: after the ps2 PersonKey item merges |
 
 ## Portfolio Services 2 (pointer: group 4 merged 03-12 (3c8ff5230, UAT 17); group 5 building (F-316 done c5195eacc, F-312 rework, F-314 next))
@@ -108,3 +109,4 @@ Groups 1 and 2 ("Complii into DART") merged 2026-12-02. OFA-F-281 closed 02-12 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Muhammed 03-12; after the :4230 stack and Stage 8 |
+| | 3 | (test, compliance) | M30 runs on the built app again: drop the "runs on the artboards only" line in arrangements.feature (~l.658) once OFA-F-317 is on main | Functional | 0.5 | Hub 04-12 00:05: wakes when PS group 5 merges |
