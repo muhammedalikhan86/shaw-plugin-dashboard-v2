@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 13:17
+Updated: 2026-12-04 15:39
 
 ## Hub
 
@@ -21,7 +21,7 @@ Stacks: the hub's full test run is using the hub stack; workers start their own,
 
 ## Designer rows (not yet back)
 
-Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees on Portfolio Services; old copies in 9c29b17b2, 13c6f20e4, d3763efeb); plus the O71 Import dialog headings, O97's Needs attention figure named by its number alone (build: "156 Renewal notices not fully signed"), M91, M92, O98, O99, T99.
+Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, T99, the O71 Import dialog headings, and O97's Needs attention figure name.
 
 ## Runbook notes (Muhammed 03-12; open points only, for the runbook session; anything now an item lives in its queue row)
 
