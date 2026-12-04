@@ -73,8 +73,7 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-328 | UAT 19: test-site seed: expired unconfirmed, expiring in the next days, adviser-marked waiting, confirmed off with a file, open Back Office requests (Luke, exp-data.png; Muhammed 04-12); must show expired unconfirmed rows on the PS Expired report and in an adviser's Renewal tracker (Luke, missing-cases.png) | Functional | 8 | Building; one group with F-330; affected tests only |
-| >> | 1 | OFA-F-330 | UAT 19: test-site seed: client closures in every band + overdue, one marked fee-off, declined, partly signed (2 signatories), fully signed, put back from the cull (Muhammed 04-12) | Functional | 5 | Building; may be cut if it runs long |
+| >> | 1 | (job) | UAT runbooks: add "after a refresh, e.g. S99760xx" to the You need lines of the steps the F-328/F-330 cases serve (ofa-team 3, 9, 11, 12, 19; adviser 10, 14, 15; compliance-officer 3, 8); rebuild the docx | Docs | 1 | Hub 04-12: go; compliance-officer.md waits until COMPLIANCE-DASHBOARD-B-186 merges |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
