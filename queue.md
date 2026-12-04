@@ -66,11 +66,13 @@ Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks); corrections show Done once OFA-F-333 lands | Functional | 8 | Building |
 | | 2 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | ?? | Building, folded into the F-195 merge (advisor builds compliance code); T96 row-test fit follows after the merge (must not hold UAT 19) |
+| | X | (wishlist) | Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: expiry test data)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (seed) | UAT 19: open Adviser corrections in the test-site seed (S9976013, Hannah Ilves), ofa-team 19 You need line; ready d8581f5b3 | Functional | 0.5 | Ready; merge waits for shell to park F-335 (both edit ofa-team.md) |
 | >> | 2 | (design fits) | Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Hub 04-12: go; affected tests |
 | | 3 | OFA-F-337 | Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | ?? | Next after the design fits; affected tests; UAT 20 (Muhammed) |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
