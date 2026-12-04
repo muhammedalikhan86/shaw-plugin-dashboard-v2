@@ -53,12 +53,11 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 |---|---|---|---|---|---|---|
 | >> | 1 | COMPLIANCE-DASHBOARD-B-184 (by shell) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (PS History skipped: cycle events are not per account) | Cosmetic | 1 | Built c0b07b2f1; plural fix (1 row / 2 rows) going |
 
-## Portfolio Services (pointer: F-323 post-merge check)
+## Portfolio Services (pointer: compact Overview counters)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-323 follow-up | Merged; post-merge check of the migration and start-up classes (SchemaMigration, TestRegisterReset, LoadTestSeedCleanup, CompatibilityLevel120, ...) | Functional | 0 | Hub 04-12: run those classes only |
-| | 2 | (new, ps) | UAT 19: Overview counter cards collapsed show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | ?? | Hub 04-12: go after the F-323 check; affected tests only |
+| >> | 2 | (new, ps) | UAT 19: Overview counter cards collapsed show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | ?? | Hub 04-12: go after the F-323 check; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
