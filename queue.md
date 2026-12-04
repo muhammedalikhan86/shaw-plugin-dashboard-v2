@@ -51,7 +51,7 @@ Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Building, uncommitted in the hub checkout; parks (patch, reverse-applied) before the UAT 19 release; commits after it |
+| >> | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Built; parked 15:30 (patch in shell's scratchpad, f335-park.patch); re-applies, reviews and commits after the UAT 19 release on the hub's go |
 
 ## Portfolio Services (pointer: close a correction)
 
@@ -72,7 +72,6 @@ Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (seed) | UAT 19: open Adviser corrections in the test-site seed (S9976013, Hannah Ilves), ofa-team 19 You need line; ready d8581f5b3 | Functional | 0.5 | Ready; merge waits for shell to park F-335 (both edit ofa-team.md) |
 | >> | 2 | (design fits) | Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Hub 04-12: go; affected tests |
 | | 3 | OFA-F-337 | Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | ?? | Next after the design fits; affected tests; UAT 20 (Muhammed) |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
