@@ -57,7 +57,6 @@ Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (seed) | UAT 19: test-site day-one seed carries one open Adviser correction (Request a correction) so ofa-team 19.7 and the @review-O98 scenario have one to close after a refresh; add it to the UAT 19 case table | Functional | 0.5 | Hub 04-12: go (ps); affected tests; blocks the UAT 19 release |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 
