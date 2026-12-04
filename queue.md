@@ -60,15 +60,11 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: B-209 group)
+## Advisor (pointer: My requests)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-B-212 | UAT 19: questionnaire's missing-entity-type line points the adviser to their own Request a correction (row menu), not "Ask the OFA Team to have Back Office add it" (Muhammed 04-12; corrects the B-210 follow-up) | Cosmetic | 0.5 | Built, in the B-209 group |
-| >> | 1 | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Hub 04-12: go (OFA-F-331 merged); one group |
-| >> | 1 | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Hub 04-12: go, with B-209 |
-| >> | 1 | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Hub 04-12: go, with B-209 |
-| | 2 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks); corrections show Done once OFA-F-333 lands | Functional | 8 | Next after the B-209 group merges |
+| >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks); corrections show Done once OFA-F-333 lands | Functional | 8 | Building |
 
 ## Portfolio Services 2 (pointer: expiry test data)
 
