@@ -47,16 +47,17 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: free)
+## Shell (pointer: CycleFeesRefreshed wording)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new, shell, compliance code) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (and PS History if missing) | Cosmetic | ?? | Hub 04-12: go; wording specs only |
 
-## Portfolio Services (pointer: group 1, Sync fees back for UAT 19)
+## Portfolio Services (pointer: F-323 post-merge check)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-323 | UAT 19: Sync fees back on the Exceptions report (Luke): restore the board's button (undo O21) and its progress dialog, and a sync endpoint; endpoint → PS-database procedure → starts the GridPay SQL Agent job; the month rebuilds after (Muhammed 04-12) | Functional | 5 | Developer since 11:22; affected tests only |
+| >> | 1 | OFA-F-323 follow-up | Merged; post-merge check of the migration and start-up classes (SchemaMigration, TestRegisterReset, LoadTestSeedCleanup, CompatibilityLevel120, ...) | Functional | 0 | Hub 04-12: run those classes only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
