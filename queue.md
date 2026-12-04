@@ -21,7 +21,7 @@ Stacks: the hub's full test run is using the hub stack; workers start their own,
 
 ## Designer rows (not yet back)
 
-Owed for the next designer round (all built; the boards catch up): M90, T96, O85-O92. Not yet raised (built today without a design round): SHELL-F-223 refresh button and dialogs, OFA-F-327 add-to-master fields, ADVISOR-DASHBOARD-F-193 fee-off attachments.
+Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review-portfolio-services.md): B183, M90, T96, T97, O85-O92, O95-O97.
 
 ## Runbook notes (Muhammed 03-12; open points only, for the runbook session; anything now an item lives in its queue row)
 
@@ -51,13 +51,13 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, per component) | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; affected tests only |
+| >> | 1 | (new, per component) | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12); plus the @skip review scenario for B183 (SHELL-F-223) | Functional | ?? | Building; affected tests only |
 
 ## Portfolio Services (pointer: compact Overview counters)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-325 | UAT 19: Overview counter cards collapsed (Client closures card too) show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | 3 | Hub 04-12: go after the F-323 check; affected tests only |
+| >> | 2 | OFA-F-325 | UAT 19: Overview counter cards collapsed (Client closures card too) show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | 3 | Building; with the @skip review scenario for O97; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
@@ -67,7 +67,7 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-329 | UAT 19: Anniversary List (step 1): drop the left minus icons; row action menu on the right with Move to cull list; selection boxes on the left; bulk Move to cull list as a glyph icon beside Add an account (Muhammed 04-12, uat19-anniversary-minus.png); design row O95 (board drew the minus column; step 2 pattern reused) | Functional | 2 | Building; affected tests only |
+| >> | 1 | OFA-F-329 | UAT 19: Anniversary List (step 1): drop the left minus icons; row action menu on the right with Move to cull list; selection boxes on the left; bulk Move to cull list as a glyph icon beside Add an account (Muhammed 04-12, uat19-anniversary-minus.png); design row O95 (board drew the minus column; step 2 pattern reused) | Functional | 2 | Building; with the @skip review scenarios for O96 (OFA-F-327) and T97 (F-193); affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
