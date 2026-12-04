@@ -21,7 +21,7 @@ Stacks: the hub's full test run is using the hub stack; workers start their own,
 
 ## Designer rows (not yet back)
 
-Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
+Owed for the next designer round (all built; the boards catch up): M90, T96, O85-O92. Not yet raised (built today without a design round): SHELL-F-223 refresh button and dialogs, OFA-F-327 add-to-master fields, ADVISOR-DASHBOARD-F-193 fee-off attachments.
 
 ## Runbook notes (Muhammed 03-12; open points only, for the runbook session; anything now an item lives in its queue row)
 
