@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-05 03:03
+Updated: 2026-12-05 03:05
 
 ## Hub
 
@@ -98,7 +98,7 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | | 2 | (design fits) | UAT 20: Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Ready, inside d6e68226f (see OFA-F-337); merges right after the UAT 19 release |
 | | 3 | OFA-F-337 | UAT 20: Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | 3 | Ready d6e68226f (with the design fits, the tracker dropping "Filed in DART", O85 artboards-only, ofa-team 16.3 line; main merged in); merges right after the UAT 19 release |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
-| | 1 | OFA-B-469 to OFA-B-505 (odd) | UAT 20: PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Wave 2 ready d6e68226f (B-503, B-485, B-501; 0300-0302; with the design fits and OFA-F-337); merges after the UAT 19 release, full run after; wave 3 next |
+| | 1 | OFA-B-469 to OFA-B-505 (odd) | UAT 20: PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Wave 2 ready d6e68226f (B-503, B-485, B-501; 0300-0302; with the design fits and OFA-F-337); merges after the UAT 19 release, full run after; wave 3 (B-469, B-473, B-487, B-489, B-491, B-497, B-499, B-505, 15 pts) in design, migrations 0303, 0304, 0306-0309, 0315, 0316, affected tests, merges after UAT 19 |
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
 ## Compliance (pointer: Muhammed's test stack)
