@@ -72,7 +72,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | (new, ps2) | UAT 17: OFA History is empty on every account (PS record and Compliance) because the day-one seed brings in no OFA periods (dbo.OfaPeriod has 0 rows on the test site); DayOneSeed brings in pre-go-live Complii periods through usp_OfaPeriod_BringIn, as RegisterSeed.SeedOfaPeriodsAsync does | Functional | 2 | Hub 04-12 11:02: compliance's diagnosis; ships with UAT 18 |
+| >> | 10 | OFA-B-545 | UAT 17: OFA History is empty on every account (PS record and Compliance) because the day-one seed brings in no OFA periods (dbo.OfaPeriod has 0 rows on the test site); DayOneSeed brings in pre-go-live Complii periods through usp_OfaPeriod_BringIn, as RegisterSeed.SeedOfaPeriodsAsync does | Functional | 2 | Hub 04-12 11:02: compliance's diagnosis; ships with UAT 18 |
 | | X | (new, ps2) | Product gap: nothing writes OFA periods after go-live: (i) the go-live Complii period bring-in; (ii) a period recorded when the tool's own renewal is accepted or issued (new Source value, migration) | Functional | ?? | Waits on Muhammed: take in now or after UAT 18 |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
