@@ -21,7 +21,7 @@ Stacks: the hub's full test run is using the hub stack; workers start their own,
 
 ## Designer rows (not yet back)
 
-Round of 04-12 built by the designer (board v337); sync and validation running (hub helper).
+Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees on Portfolio Services; old copies in 9c29b17b2, 13c6f20e4, d3763efeb); plus the O71 Import dialog headings, M91, M92, O98, O99, T99.
 
 ## Runbook notes (Muhammed 03-12; open points only, for the runbook session; anything now an item lives in its queue row)
 
@@ -51,8 +51,8 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-186 | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png); design row M91 | Functional | 2 | Edits lost to the hub's merge --abort at 14:56; shell rebuilding the files, rerunning affected tests and scenarios; no hub merges in this checkout until it sends ready |
-| | 2 | (new, PS) | UAT 19: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Next after COMPLIANCE-DASHBOARD-B-186; affected tests only |
+| >> | 2 | OFA-F-335 | UAT 19: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Next after COMPLIANCE-DASHBOARD-B-186; affected tests only |
+| >> | 1 | (design) | Before OFA-F-335: mark M90 Done in review-compliance-dashboard.md; @skip the two Shell test-clock board scenarios awaiting B184 | Docs | 0.5 | Hub 04-12: go after B-186 |
 
 ## Portfolio Services (pointer: close a correction)
 
@@ -67,7 +67,7 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks); corrections show Done once OFA-F-333 lands | Functional | 8 | Building |
-| | 2 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | ?? | Building, folded into the F-195 merge (advisor builds compliance code) |
+| | 2 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | ?? | Building, folded into the F-195 merge (advisor builds compliance code); T96 row-test fit folded in too |
 
 ## Portfolio Services 2 (pointer: expiry test data)
 
@@ -76,6 +76,7 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 | >> | 1 | OFA-F-328 | UAT 19: test-site seed: expired unconfirmed, expiring in the next days, adviser-marked waiting, confirmed off with a file, open Back Office requests; expired unconfirmed rows on the PS Expired report and in an adviser's Renewal tracker (Luke) | Functional | 8 | Main merged in (ca1cf03bc), runbook hints a36f0a034 (ofa-team, adviser); re-running affected tests (Hub 04-12: go); merges after shell's B-186 |
 | >> | 1 | OFA-F-330 | UAT 19: test-site seed: client closures in every band + overdue, one marked fee-off, declined, partly signed, fully signed, put back from the cull | Functional | 5 | Same run as OFA-F-328 |
 | >> | 1 | OFA-B-555 | Local dev notices use the real Shaw letterhead (appsettings.Development.json LetterheadPath as UAT/Production); unit tests keep the fictional fixture (Muhammed 04-12, renewal-not.png) | Functional | 0.5 | Folded into the F-328/F-330 group; affected tests |
+| | 2 | (design fits) | Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | After the F-328 group merges; affected tests |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
