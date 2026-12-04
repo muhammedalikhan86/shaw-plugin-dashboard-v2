@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 16:05
+Updated: 2026-12-04 16:07
 
 ## Hub
 
@@ -39,7 +39,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 6. PS SQL sweep 3b wave 2 (ps2).
 7. OFA-F-341 No OFA answer: move to the cull list with master status Terminated (date + evidence file) or No OFA (shell, queued).
 8. OFA-B-557 wording Preview open to everyone who can load a version (ps, queued).
-9. OFA-B-559 a loaded wording with a per-item field outside a table row is refused at load (or its list layout repeats per item) (ps, queued).
+9. OFA-B-559 a loaded wording with a per-item field outside a table row is refused at load, naming where (ps, queued).
 
 **Wishlist** (no release): Adviser Dashboard "All" page size.
 
@@ -78,7 +78,7 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 370f9d86e; merges after the UAT 19 release, after ps2's (both took PMBook v413: re-merge and bump then) |
 | >> | 2 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Developer since 16:00 (~60 min); PMBook row and T100 commit with the code; affected tests |
-| | 3 | OFA-B-559 | UAT 20: Renewal notice preview on UAT (S19630) fails: "%SERVICE_NAME% is written once per item, but is not inside a table row" after a new renewal-notice wording was loaded 04-12. (1) The load dialog showed every field "Will be filled" and took it: the load check must run the same per-item rule the notice maker runs and refuse with that reason. (2) Read the loaded wording (read-only): if the business's layout lists services as paragraphs or list items, the notice maker repeats that block per item instead of refusing (Luke via Muhammed 04-12, uat20-prev-issue2.png) | Functional | 2 | Ahead of OFA-B-557, same group; tier: affected; PMBook row with the code |
+| | 3 | OFA-B-559 | UAT 20: Renewal notice preview on UAT (S19630) fails: "%SERVICE_NAME% is written once per item, but is not inside a table row" after a new renewal-notice wording was loaded 04-12. (1) The load dialog showed every field "Will be filled" and took it: the load check must run the same per-item rule the notice maker runs and refuse with that reason. The loaded document (Renewal notice v5) has "Dear %SERVICE_NAME%" and "Account Number: %SETTING_FDS_SALUTATIONS%": two fields swapped in the header, an authoring slip, so no layout change; the refusal names the field and the words around it so the author can find it (Luke via Muhammed 04-12, uat20-prev-issue2.png) | Functional | 2 | Ahead of OFA-B-557, same group; tier: affected; PMBook row with the code |
 | | 3 | OFA-B-557 | UAT 20: Compliance › Wording › Load a new approved version: Preview refuses anyone outside the Compliance Team ("Only the Compliance Team can preview a wording.", PS POST /notices/preview) while the same person can load the version; open the preview to everyone the Wording page lets in (it is read-only, SAMPLE data) (Luke via Muhammed 04-12, uat20-prev-issue.png) | Functional | 1 | After F-197; groups with B-551's re-merge; tier: affected; PMBook row with the code |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
