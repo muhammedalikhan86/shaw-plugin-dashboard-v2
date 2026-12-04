@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 09:42
+Updated: 2026-12-04 11:14
 
 ## Hub
 
 Stacks: the hub's full test run is using the hub stack; workers start their own, at most 3 at once.
 
-0. UAT 17 (shell, Portfolio Services, Advisor, Compliance): every planned group is merged. Next: the hub's full test run finishes; then, after Muhammed's go, the UAT 17 release and the test-site refresh with the day-one seed (OFA-F-320).
+0. UAT 18 (shell, Landing Page, Portfolio Services): every fix merged, SHELL-B-269 included. Next: Muhammed pushes main; the hub releases to UAT, refreshes the test site with the day-one seed, publishes test site update 16.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b waves 2-3 (Portfolio Services 2) follow UAT 17.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -47,11 +47,9 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 1, UAT 17 no-cache headers)
+## Shell (pointer: free)
 
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| >> | 1 | SHELL-B-269 | UAT 17: deploy/Web.config sends no-cache for index.html and remoteEntry*.json, so a release reaches every open browser on its next load (Muhammed's tab ran the UAT 16 front end after the UAT 17 release) | Functional | ?? | Hub 04-12 09:42: go, affected tests (scripts/test-ship-scripts.ps1); edit the file only, never run anything under deploy/ |
+Nothing queued.
 
 ## Portfolio Services (pointer: free for the next UAT 17 bug)
 
