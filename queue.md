@@ -47,11 +47,10 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: CycleFeesRefreshed wording)
+## Shell (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-184 (by shell) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (PS History skipped: cycle events are not per account) | Cosmetic | 1 | Built c0b07b2f1; plural fix (1 row / 2 rows) going |
 
 ## Portfolio Services (pointer: compact Overview counters)
 
