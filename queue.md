@@ -52,6 +52,7 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | COMPLIANCE-DASHBOARD-B-186 | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png); design row M91 | Functional | 2 | Hub 04-12: go (shell worker, compliance code; compliance checkout serves Muhammed's stack); affected tests only |
+| | 2 | (new, PS) | UAT 19: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Next after COMPLIANCE-DASHBOARD-B-186; affected tests only |
 
 ## Portfolio Services (pointer: close a correction)
 
