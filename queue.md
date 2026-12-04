@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 16:21
+Updated: 2026-12-04 18:22
 
 ## Hub
 
@@ -65,7 +65,7 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: usage limit, F-335 parked)
+## Shell (pointer: holding until the UAT 19 release)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks) | Functional | 8 | Built and tested with 0298; merges with B-187 |
-| >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 2 | Parked 16:35 at usage limit, uncommitted: code done, one new spec red (the "—" case), docs left; F-195 committed 9772a488e; resumes when the limit resets |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 2 | Resumed 18:20 after the usage limit: code done, one spec red, docs left; ready with F-195 (9772a488e) next; T96 row-test fit after the merge |
 | | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: sweep 3b wave 2)
