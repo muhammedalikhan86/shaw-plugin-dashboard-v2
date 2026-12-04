@@ -66,7 +66,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-327 (by advisor) | UAT 19: Exceptions report › Add to the master also takes Reference Date, Payment frequency and initial OFA commencement date (Luke, ref-date-exc.png); optional, applies to every ticked account; migration 0306 | Functional | 3 | Hub 04-12: go; affected tests only |
+| >> | 1 | OFA-F-327 (by advisor) | UAT 19: Exceptions report › Add to the master also takes Reference Date, Payment frequency and initial OFA commencement date (Luke, ref-date-exc.png); optional, applies to every ticked account; no migration (usp_Arrangement_Add already takes them); shares exceptions files with ps's F-323 in separate hunks | Functional | 3 | Hub 04-12: defaults approved; affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
