@@ -3,18 +3,18 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:47
+Updated: 2026-12-04 15:48
 
 ## Hub
 
 Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at most 3 at once.
 
 0. UAT 19 release: waits only on advisor's group (ADVISOR-DASHBOARD-F-195 built; COMPLIANCE-DASHBOARD-B-187 building). Then: full run after the merge (manifest's sixth OFA child, migration 0298), every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" (runbook steps) and "Test cases to try" (S-Accounts per case), record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's design fits (ee87af750) and give shell the go to re-apply OFA-F-335. Month-end and build-on-the-first jobs stay off until the OFA Team publishes December.
-1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b waves 2-3 (Portfolio Services 2) after UAT 19.
+1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b wave 2 is building (Portfolio Services 2); wave 3 follows.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
 4. Parity findings of 03-12 (all five components): each owning worker runs Findings Intake after the UAT load test.
-5. Claude Improvements (improv session): hub skill changes sent 04-12 (no merge --abort, probe + overlap before every merge, in-hub park for releases, Release plan section, queue_check stale-wait/state/plan checks, status_release --from default); awaiting its commit and version.
+5. Claude Improvements (improv session): hub skill changes sent 04-12 (no merge --abort, probe + overlap before every merge, in-hub park for releases, Release plan section, queue_check stale-wait/state/plan checks, status_release --from default) plus the core fix: every queue update is a reconcile pass against live state, with a reconcile script that blocks publishing while anything is stale; awaiting its commit and version.
 
 ### Waiting on others
 
