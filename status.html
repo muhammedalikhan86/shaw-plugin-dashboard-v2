@@ -255,7 +255,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
         ["Range",f(ov.optimistic)+" – "+f(ov.pessimistic)]])) +
       later.map(function(p){
         var st=p.status||"Planned",col=/progress/i.test(st)?"var(--done)":/^done/i.test(st)?"var(--ok)":"var(--idle)";
-        if(p.segments&&p.segments.length)return phase(p,st,col,p.segments.map(function(g,i){return [i?"Then":"Dates",(g.start===g.end?f(g.start):f(g.start)+" – "+f(g.end))+tag(p)];}));
+        if(p.segments&&p.segments.length)return phase(p,st,col,p.segments.map(function(g,i){return [i?"Then":"Dates",(g.start===g.end?f(g.start):f(g.start)+" – "+f(g.end))+tag(g.isForecast!==undefined?g:p)];}));
         return phase(p,st,col,[["Start",p.start?f(p.start)+tag(p):"Not planned yet"],["End",p.end?f(p.end)+tag(p):"Not planned yet"]]);
       }).join("");
 
@@ -481,7 +481,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
         // A phase with segments draws one bar per stretch, with a gap between them.
         (P.segments&&P.segments.length?P.segments:[{start:P.start,end:P.end}]).forEach(function(g){
           var gs=d(g.start),ge=d(g.end||g.start)+DAY;
-          if(P.isForecast||gs>asOf)bar(gs,ge,yy,tip,true);
+          if((g.isForecast!==undefined?g.isForecast:P.isForecast)||gs>asOf)bar(gs,ge,yy,tip,true);
           else{bar(gs,Math.min(ge,todayEnd),yy,tip);if(ge>todayEnd)bar(Math.max(gs,todayEnd),ge,yy,tip,true);}
         });
       }else if(r.k==="build"&&buildDone){

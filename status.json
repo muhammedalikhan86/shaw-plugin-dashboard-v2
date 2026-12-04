@@ -35,9 +35,9 @@
    "name": "Acceptance testing (Luke)",
    "status": "In progress",
    "start": "2026-11-25",
-   "end": "2026-12-04",
+   "end": "2026-12-09",
    "isForecast": false,
-   "note": "A fixed window with no points; feedback after 2026-12-04 waits until after the office closure"
+   "note": "A fixed window with no points; extended on 2026-12-04 from 2026-12-04 to 2026-12-09 (Muhammed); feedback after 2026-12-09 waits until after the office closure"
   },
   {
    "name": "Production: deploy, test (load test included), go live",
@@ -48,14 +48,15 @@
    "segments": [
     {
      "start": "2026-12-01",
-     "end": "2026-12-01"
+     "end": "2026-12-01",
+     "isForecast": false
     },
     {
-     "start": "2026-12-07",
+     "start": "2026-12-11",
      "end": "2026-12-11"
     }
    ],
-   "note": "Two stretches: 01-12-2026, then 07-12-2026 to 11-12-2026; ends at the code freeze on 2026-12-11",
+   "note": "Two stretches: 01-12-2026 (done), then from 11-12-2026, after acceptance testing (moved 2026-12-04, Muhammed); ends at the code freeze on 2026-12-11",
    "work": [
     "leftovers:Prod site"
    ]
@@ -443,7 +444,7 @@
   },
   {
    "name": "Luke's acceptance testing closes",
-   "date": "2026-12-04",
+   "date": "2026-12-09",
    "kind": "planned"
   },
   {
@@ -485,7 +486,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-04T12:54:07+11:00",
+ "updatedAt": "2026-12-04T12:57:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6146,6 +6147,11 @@
   {
    "at": "2026-12-04T12:54:07+11:00",
    "change": "auto: hub main 3a4c8f357",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-04T12:57:23+11:00",
+   "change": "auto: hub main fb9f95c22",
    "pointsDone": 0.0
   }
  ],
