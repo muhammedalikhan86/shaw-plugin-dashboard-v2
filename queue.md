@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:49
+Updated: 2026-12-04 15:51
 
 ## Hub
 
@@ -34,8 +34,8 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 **UAT 20** (planned)
 1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 2. OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default (ready).
-3. OFA-B-551 Issuance shows the Adviser (S18977, S19602, S20278).
-4. Adviser questionnaire: editable salutation, starting from the joint greeting (advisor; ID at raise).
+3. OFA-B-551 Issuance shows the Adviser for entries added after the build (ready).
+4. Adviser questionnaire: editable salutation, starting from the joint greeting (ps building; ID at raise).
 5. Design round 04-12 test fits and screen-title tweaks; the tracker drops "Filed in DART" (ps2, ready b7697e17d).
 6. PS SQL sweep 3b wave 2 (ps2).
 
@@ -68,11 +68,12 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Built; parked 15:30 (patch in shell's scratchpad, f335-park.patch); re-applies, reviews and commits after the UAT 19 release on the hub's go |
 
-## Portfolio Services (pointer: Issuance adviser)
+## Portfolio Services (pointer: editable salutation)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-551 | Issuance: S18977, S19602, S20278 show no Adviser on the Issuance screen though the account record has one, and their renewal notice lacks the Adviser (Muhammed 03-12 runbook note); find the cause and fix | Functional | ?? | Hub 04-12: go (ps); affected tests; UAT 20 |
+| >> | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 370f9d86e; merges after the UAT 19 release, after ps2's (both took PMBook v413: re-merge and bump then) |
+| >> | 2 | (new) | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) (Muhammed 04-12); Advisor Dashboard code, built by ps (free); design row T100 | Functional | ?? | Hub 04-12: go (ps); raise the ADVISOR-DASHBOARD ID; affected tests |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
 
@@ -82,7 +83,6 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks) | Functional | 8 | Built and tested with 0298; merges with B-187 |
 | >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 1 | Building, one merge with F-195 (advisor builds compliance code); T96 row-test fit follows after the merge (must not hold UAT 19) |
-| | 2 | (new) | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) (Muhammed 04-12, runbook note 03-12); design row at raise | Functional | ?? | After the F-195 group merges; raise the ID |
 | | X | (wishlist) | Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: Last fee charged)
