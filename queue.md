@@ -9,7 +9,7 @@ Updated: 2026-12-04 11:14
 
 Stacks: the hub's full test run is using the hub stack; workers start their own, at most 3 at once.
 
-0. UAT 18 handed to Luke: data refreshed again 12:10 (S110438 Preview, formatted renewal notice); test site update 16 published with the known issues. Month-end and build-on-the-first jobs stay off until the OFA Team publishes December. Next: UAT 19 once F-323, F-193, F-324, B-547 and B-210 are in.
+0. UAT 18 handed to Luke: data refreshed again 12:10 (S110438 Preview, formatted renewal notice); test site update 16 published with the known issues. Month-end and build-on-the-first jobs stay off until the OFA Team publishes December. Next: UAT 19 (parts: shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard) once F-323 and the Exceptions add-to-master fields are in; F-193, F-324, B-547, B-210, SHELL-F-223 and OFA-F-326 merged.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b waves 2-3 (Portfolio Services 2) follow UAT 17.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -71,11 +71,10 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
 
-## Portfolio Services 2 (pointer: test-data refresh endpoint)
+## Portfolio Services 2 (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-326 | UAT 19: test site only, PS API runs the day-one data refresh (stand-ins, register reset and migrate in-process, seed, jobs off) with a progress read; UAT testers and developers only; refused outside UAT; no self-restart (Muhammed 04-12); the UAT release copies TestData to <ApiFolder>	estdata (deploy script edit only, ship-script tests) | Functional | 8 | Hub 04-12: both defaults approved; affected tests only |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
