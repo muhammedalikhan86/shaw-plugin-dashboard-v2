@@ -51,7 +51,7 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-186 | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png); design row M91 | Functional | 2 | Hub 04-12: go (shell worker, compliance code; compliance checkout serves Muhammed's stack); affected tests only |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-186 | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png); design row M91 | Functional | 2 | Edits lost to the hub's merge --abort at 14:56; shell rebuilding the files, rerunning affected tests and scenarios; no hub merges in this checkout until it sends ready |
 | | 2 | (new, PS) | UAT 19: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Next after COMPLIANCE-DASHBOARD-B-186; affected tests only |
 
 ## Portfolio Services (pointer: close a correction)
