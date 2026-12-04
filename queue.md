@@ -76,7 +76,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-324 | UAT 19: Record a termination the adviser ended, and every OFA Team fee-off confirmation, take mandatory files (the approval email, the platform's fee-off evidence), shown on the termination's History entry (Luke, ps-termination.png); board first, reusing the attach pattern | Functional | 6 | Building since 11:29; the History lookup of advisor's fee-off note waits on F-193's merge (0305); no PS migration |
+| >> | 1 | OFA-F-324 follow-up | Business tests: expiry-report.feature and portal-search.feature attach a file on confirm fee off / adviser ended; one refused-without-a-file check (F-324 merged bad61ea68) | Functional | 0.5 | Hub 04-12: go, only those features on ps2's stack |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
