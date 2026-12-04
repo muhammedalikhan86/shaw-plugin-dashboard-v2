@@ -9,7 +9,7 @@ Updated: 2026-12-04 11:14
 
 Stacks: the hub's full test run is using the hub stack; workers start their own, at most 3 at once.
 
-0. UAT 18 released 11:34 (shell, Landing Page, Portfolio Services from 1e5e204c9). Data refreshed 11:40; Muhammed is testing. At hand-over: a second refresh (now also brings in S110438 for Preview, COMPLIANCE-DASHBOARD-F-060, merged), then test site update 16 is published.
+0. UAT 18 released 11:34 (shell, Landing Page, Portfolio Services from 1e5e204c9). Data refreshed 11:40; Muhammed is testing. At hand-over: a second refresh (now also brings in S110438 for Preview, COMPLIANCE-DASHBOARD-F-060, merged), then test site update 16 is published. The second refresh also brings in OFA-B-549's formatted renewal notice wording (seed only).
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b waves 2-3 (Portfolio Services 2) follow UAT 17.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -47,11 +47,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: UAT 18 renewal notice formatting)
+## Shell (pointer: SHELL-B-269 docs)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-549 (by shell) | UAT 18: the issued renewal notice loses the Word wording's formatting (headings, bold, spacing), values present; check the $123,412,342,134 fee (uat18-renewal-notice-format.png) | Functional | ?? | Hub 04-12: go, outside roots; affected tests only; never run deploy/ |
+| >> | 1 | SHELL-B-269 docs | Changelog, handoff, revision, runbook and test cases after the UAT 18 release (docs/shell only) | Docs | 0 | Hub 04-12: docs go |
 
 ## Portfolio Services (pointer: group 1, Sync fees back for UAT 19)
 
@@ -81,9 +81,8 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
-## Compliance (pointer: red issuance export test)
+## Compliance (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-547 follow-up (by compliance) | Red on main: IssuanceEndpointTests.TheExport_IsTheTabsRows_InEveryColumn (PARTLY SIGNED vs GOES OUT, from OFA-B-533); fix the test or the export (B-547 merged f6fb96093) | Functional | 0.5 | Hub 04-12: go; that test class only |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
