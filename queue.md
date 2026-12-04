@@ -55,7 +55,7 @@ Nothing queued.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, ps) | UAT 19: Sync fees back on the Exceptions report (Luke): restore the board's button (undo O21) and its progress dialog, and a sync endpoint; hub default: start the GridPay SQL Agent job, never run gridpay.SyncFee directly | Functional | ?? | Hub 04-12: go; raise the ID; affected tests only |
+| >> | 1 | (new, ps) | UAT 19: Sync fees back on the Exceptions report (Luke): restore the board's button (undo O21) and its progress dialog, and a sync endpoint; endpoint → PS-database procedure → DataWarehouse gridpay.SyncFee (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; raise the ID; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
