@@ -60,7 +60,7 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | >> | 1 | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Hub 04-12: go, one group with the event counts |
-| >> | 1 | OFA-F-331 | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209; migration 0297 | Cosmetic | 1 | Building with OFA-B-539 |
+| >> | 1 | OFA-F-331 | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209; migration 0297 | Cosmetic | 1 | Ready 8942b9559 with OFA-B-539; merges after the shell notes-focus commit |
 
 ## Advisor (pointer: Anniversary List row actions)
 
