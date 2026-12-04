@@ -51,7 +51,7 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-184 (by shell) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (PS History skipped: cycle events are not per account) | Cosmetic | 1 | Hub 04-12: go; wording specs only |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-184 (by shell) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (PS History skipped: cycle events are not per account) | Cosmetic | 1 | Built c0b07b2f1; plural fix (1 row / 2 rows) going |
 
 ## Portfolio Services (pointer: F-323 post-merge check)
 
@@ -77,7 +77,8 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-328 | UAT 19: test-site seed puts accounts in each expiry state, plus a few about to expire, plus fee confirmed off, adviser-marked-off waiting, open Back Office requests, client closures (every band + overdue, one marked fee-off), declined, partly and fully signed notices, put back from the cull (Muhammed 04-12); menu picked (Luke, exp-data.png) | Functional | 8 | Hub 04-12: menu first, then build the picked set; affected tests only |
+| >> | 1 | OFA-F-328 | UAT 19: test-site seed: expired unconfirmed, expiring in the next days, adviser-marked waiting, confirmed off with a file, open Back Office requests (Luke, exp-data.png; Muhammed 04-12) | Functional | 8 | Building; one group with F-330; affected tests only |
+| >> | 1 | OFA-F-330 | UAT 19: test-site seed: client closures in every band + overdue, one marked fee-off, declined, partly signed (2 signatories), fully signed, put back from the cull (Muhammed 04-12) | Functional | 5 | Building; may be cut if it runs long |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
