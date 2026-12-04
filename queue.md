@@ -83,5 +83,5 @@ Nothing queued.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, Adviser Dashboard, by compliance) | UAT 18: questionnaire Submit says S9974003 is missing an answer though Q1-Q6 are answered; name the missing field or fix the check (uat18-missing-answer.png) | Functional | ?? | Hub 04-12: go, outside roots; no migration; affected tests only |
+| >> | 1 | (new, Adviser Dashboard, by compliance) | UAT 18: questionnaire Submit says only "Missing an answer" when the missing key is the entity type (S9974003, put back from the NoEntityType cull) or a signatory; the dialog names it (client only) | Functional | 1 | Hub 04-12: go, outside roots; no migration; affected tests only |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
