@@ -47,10 +47,11 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: free)
+## Shell (pointer: notes field focus)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new, per component) | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; affected tests only |
 
 ## Portfolio Services (pointer: compact Overview counters)
 
