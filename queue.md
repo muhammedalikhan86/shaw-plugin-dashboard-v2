@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 16:17
+Updated: 2026-12-04 16:21
 
 ## Hub
 
@@ -27,8 +27,8 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 1. On main: OFA-F-323 Sync fees on the Exceptions report; OFA-F-324 fee-off and adviser-ended terminations need a file; OFA-F-325 folded Overview cards show their figures; OFA-F-326 test-data refresh from the portal (SHELL-F-223 button); OFA-F-327 Add to the master takes Reference Date, payment frequency, initial OFA date; OFA-F-329 Anniversary List row actions and bulk move to cull; OFA-F-331 entered-answers counts; OFA-B-539 September seed advisers; OFA-B-547 a repeated issue closes quietly; OFA-B-553, ADVISOR-DASHBOARD-B-211, COMPLIANCE-DASHBOARD-B-185 a dialog's one required note takes focus.
 2. On main: ADVISOR-DASHBOARD-F-193 fee-off files mandatory; F-194 Submit the ready ones; B-209 history counts; B-210 questionnaire names the missing detail; B-212 entity-type line points to Request a correction.
 3. On main: COMPLIANCE-DASHBOARD-F-060 S110438 previews; B-184 History wording; B-186 Expired lists lapsed expiries only.
-4. On main: OFA-F-333 the OFA Team closes an adviser's correction (migration 0298); OFA-F-328, OFA-F-330 new test-site cases (S9976001-023, S9976013 open correction); OFA-B-555 local notices on the real letterhead.
-5. Still to merge: ADVISOR-DASHBOARD-F-195 My requests page; COMPLIANCE-DASHBOARD-B-187 answers dialog shows past ASF and forecast; OFA-F-339 quarantined accounts in the closed months' test data (if it lands first).
+4. On main: OFA-F-333 the OFA Team closes an adviser's correction (migration 0298); OFA-F-328, OFA-F-330 new test-site cases (S9976001-023, S9976013 open correction); OFA-B-555 local notices on the real letterhead. OFA-F-339 quarantined accounts in the closed months' test data (S9971019-S9971025).
+5. Still to merge: ADVISOR-DASHBOARD-F-195 My requests page; COMPLIANCE-DASHBOARD-B-187 answers dialog shows past ASF and forecast.
 
 **UAT 20** (planned)
 1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
@@ -65,11 +65,10 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: closed-month quarantine data)
+## Shell (pointer: usage limit, F-335 parked)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-339 | UAT 19: test-site seed puts 2-3 accounts on each issued month's Quarantine list (Sep, Oct, Nov) through the real quarantine path, so Compliance › Closed months shows them (Luke via Muhammed 04-12, uat19-closed-month.png) | Functional | ?? | Reviewer since 16:16; seed tests 24/24; Sep 2, Oct 4 (2 + 2 carried), Nov 0 until November's month end runs (hub: leave it); joins UAT 19 if ready before advisor's group; PMBook row with the code |
 | | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Built; parked 15:30 (C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch); re-applies, reviews and commits after the UAT 19 release on the hub's go; PMBook row with the code |
 | | 3 | OFA-F-341 | UAT 20: Adviser review: when the adviser answers No OFA, the OFA Team's move to the cull list also sets the master status: Terminated (termination date and a required evidence file that fees are off, as OFA-F-324's termination dialog) or No OFA (Luke via Muhammed 04-12, uat19-noofa-status-cull.png); design row O102 | Functional | ?? | Next after OFA-F-339; artboard O102 first or build to the F-324 dialog and fit later; PMBook row with the code |
 | | 4 | OFA-B-561 | UAT 20: a quarantined entry carried into the next month loses its reason note, so September's moved account shows on October's Closed months list without its note (found by shell building OFA-F-339) | Functional | ?? | After OFA-F-341; PMBook row with the code |
@@ -91,7 +90,7 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks) | Functional | 8 | Built and tested with 0298; merges with B-187 |
-| >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 2 | Developer since 16:12 (restarted after a stalled first run); ready with F-195 ~16:50; T96 row-test fit follows after the merge |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 2 | Parked 16:35 at usage limit, uncommitted: code done, one new spec red (the "—" case), docs left; F-195 committed 9772a488e; resumes when the limit resets |
 | | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: sweep 3b wave 2)
