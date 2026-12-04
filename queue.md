@@ -73,7 +73,7 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 370f9d86e; merges after the UAT 19 release, after ps2's (both took PMBook v413: re-merge and bump then) |
-| >> | 2 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Building since 15:58; affected tests |
+| >> | 2 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Developer since 16:00 (~60 min); PMBook row and T100 commit with the code; affected tests |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
 
