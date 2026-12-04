@@ -51,7 +51,7 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, per component) | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12); plus the @skip review scenario for B183 (SHELL-F-223) | Functional | ?? | Building; affected tests only |
+| >> | 1 | ADVISOR-DASHBOARD-B-211, COMPLIANCE-DASHBOARD-B-185, OFA-B-553 | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12); plus the @skip review scenario for B183 (SHELL-F-223) | Functional | ?? | Building; affected tests only |
 
 ## Portfolio Services (pointer: event counts + september seed)
 
