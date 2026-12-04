@@ -52,7 +52,6 @@ Round of 04-12 synced (8d9d06890), all 15 rows Done. Next prompt carries: B184 (
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-335 | UAT 19: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Next after COMPLIANCE-DASHBOARD-B-186; affected tests only |
-| >> | 1 | (design) | Before OFA-F-335: mark M90 Done in review-compliance-dashboard.md; @skip the two Shell test-clock board scenarios awaiting B184 | Docs | 0.5 | Hub 04-12: go after B-186 |
 
 ## Portfolio Services (pointer: close a correction)
 
