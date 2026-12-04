@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:52
+Updated: 2026-12-04 15:55
 
 ## Hub
 
@@ -29,7 +29,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 2. On main: ADVISOR-DASHBOARD-F-193 fee-off files mandatory; F-194 Submit the ready ones; B-209 history counts; B-210 questionnaire names the missing detail; B-212 entity-type line points to Request a correction.
 3. On main: COMPLIANCE-DASHBOARD-F-060 S110438 previews; B-184 History wording; B-186 Expired lists lapsed expiries only.
 4. On main: OFA-F-333 the OFA Team closes an adviser's correction (migration 0298); OFA-F-328, OFA-F-330 new test-site cases (S9976001-023, S9976013 open correction); OFA-B-555 local notices on the real letterhead.
-5. Still to merge: ADVISOR-DASHBOARD-F-195 My requests page; COMPLIANCE-DASHBOARD-B-187 answers dialog shows past ASF and forecast.
+5. Still to merge: ADVISOR-DASHBOARD-F-195 My requests page; COMPLIANCE-DASHBOARD-B-187 answers dialog shows past ASF and forecast; OFA-F-339 quarantined accounts in the closed months' test data (if it lands first).
 
 **UAT 20** (planned)
 1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
@@ -90,9 +90,10 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | (design fits) | Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Ready, inside b7697e17d (see OFA-F-337); merges right after the UAT 19 release |
+| >> | 1 | OFA-F-339 | UAT 19 (else 20): test-site seed puts 2-3 accounts on each issued month's Quarantine list (Sep, Oct, Nov) through the real quarantine path, so Compliance › Closed months shows them (Luke via Muhammed 04-12, uat19-closed-month.png) | Functional | ?? | Hub 04-12: go, ahead of wave 2; built on main, merges alone |
 | >> | 3 | OFA-F-337 | Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | 3 | Ready b7697e17d (with the design fits, the tracker dropping "Filed in DART", O85 artboards-only, ofa-team 16.3 line; main merged in); merges right after the UAT 19 release |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
-| >> | 4 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Wave 2 building since 15:52: OFA-B-485 (S9), B-501 (S17), B-503 (S18), 7 pts; merges after the UAT 19 release; wave 3 next |
+| >> | 4 | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Paused for OFA-F-339; wave 2 building since 15:52: OFA-B-485 (S9), B-501 (S17), B-503 (S18), 7 pts; merges after the UAT 19 release; wave 3 next |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
 ## Compliance (pointer: Muhammed's test stack)
