@@ -65,7 +65,7 @@ Nothing queued.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-193 | UAT 19: Closures and Renewal tracker › Fee turned off at the platform take mandatory attachments (approval email, fee-off evidence), shown on the closure's History on both sides (Luke, adv-term.png); with ps2's OFA-F-324; migration 0305 (both fee-off procedures take a note with files) | Functional | 5 | Building since 11:58; merges before OFA-F-324; affected tests only |
+| >> | 1 | ADVISOR-DASHBOARD-F-193 | UAT 19: Closures and Renewal tracker › Fee turned off at the platform take mandatory attachments (approval email, fee-off evidence), shown on the closure's History on both sides (Luke, adv-term.png); with ps2's OFA-F-324; migration 0305 (both fee-off procedures take a note with files); also fills B-210's PMBook row (merged, built by compliance) | Functional | 5 | Building since 11:58; merges before OFA-F-324; affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
@@ -79,9 +79,8 @@ Nothing queued.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
-## Compliance (pointer: UAT 18 questionnaire missing-answer bug)
+## Compliance (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, Adviser Dashboard, by compliance) | UAT 18: questionnaire Submit says only "Missing an answer" when the missing key is the entity type (S9974003, put back from the NoEntityType cull) or a signatory; the dialog names it (client only) | Functional | 1 | Hub 04-12: go, outside roots; no migration; affected tests only |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
