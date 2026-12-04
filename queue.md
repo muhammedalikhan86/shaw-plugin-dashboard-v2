@@ -14,6 +14,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
 4. Parity findings of 03-12 (all five components): each owning worker runs Findings Intake after the UAT load test.
+5. Claude Improvements (improv session): hub skill changes sent 04-12 (no merge --abort, probe + overlap before every merge, in-hub park for releases, Release plan section, queue_check stale-wait/state/plan checks, status_release --from default); awaiting its commit and version.
 
 ### Waiting on others
 
