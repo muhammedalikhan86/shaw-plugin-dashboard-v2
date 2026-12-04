@@ -58,6 +58,7 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-323 follow-up | Merged; post-merge check of the migration and start-up classes (SchemaMigration, TestRegisterReset, LoadTestSeedCleanup, CompatibilityLevel120, ...) | Functional | 0 | Hub 04-12: run those classes only |
+| | 2 | (new, ps) | UAT 19: Overview counter cards collapsed show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | ?? | Hub 04-12: go after the F-323 check; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
@@ -76,7 +77,7 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-328 | UAT 19: test-site seed puts accounts in each expiry state, plus a few about to expire, plus fee confirmed off and adviser-marked-off waiting; menu of other starting states to Muhammed first (Luke, exp-data.png) | Functional | 5 | Hub 04-12: menu first, then build the picked set; affected tests only |
+| >> | 1 | OFA-F-328 | UAT 19: test-site seed puts accounts in each expiry state, plus a few about to expire, plus fee confirmed off, adviser-marked-off waiting, and open Back Office requests (Muhammed 04-12); menu of other starting states to Muhammed first (Luke, exp-data.png) | Functional | 5 | Hub 04-12: menu first, then build the picked set; affected tests only |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
