@@ -51,7 +51,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, shell) | UAT 19: test site only, topbar "Refresh test data" for UAT testers and developers: confirm, then a screen-blocking modal with a progress bar; URL and groups from UAT config; with ps2's endpoint (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; affected tests only |
+| >> | 1 | SHELL-F-223 | UAT 19: test site only, topbar "Refresh test data" for UAT testers and developers: confirm, then a screen-blocking modal with a progress bar; URL and groups from UAT config; with ps2's endpoint (Muhammed 04-12); identity/me carries testDataRefresh.startUrl when allowed | Functional | 5 | Hub 04-12: go; affected tests only |
 
 ## Portfolio Services (pointer: group 1, Sync fees back for UAT 19)
 
