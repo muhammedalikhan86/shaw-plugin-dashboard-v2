@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:40
+Updated: 2026-12-04 15:41
 
 ## Hub
 
@@ -23,11 +23,9 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 
 Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, T99, the O71 Import dialog headings, and O97's Needs attention figure name.
 
-## Runbook notes (Muhammed 03-12; open points only; ps checking each against main 04-12)
+## Runbook notes (Muhammed 03-12; open points only)
 
-1. Issuance: S18977, S19602, S20278 show no adviser on the Issuance screen, while the account record shows one; the renewal notice also lacks the adviser.
-2. Adviser questionnaire: the salutation is not editable; keep today's value as the starting value and make it editable (confirmed 03-12 local).
-3. To check in the runbook: a quarantined account the adviser answers (S9971023, now in October's quarantine; S20172) shows "Quarantined · answered" on the OFA side, stays on the Quarantine list and is sent on its own (OFA-B-511).
+1. Adviser questionnaire: the salutation editable, starting from today's value. Waits on Muhammed's ruling (may clash with the T44 joint-greeting ruling of 03-12); then advisor.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -52,11 +50,11 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Built; parked 15:30 (patch in shell's scratchpad, f335-park.patch); re-applies, reviews and commits after the UAT 19 release on the hub's go |
 
-## Portfolio Services (pointer: runbook notes check)
+## Portfolio Services (pointer: Issuance adviser)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 0 | (check) | Read-only: check the three runbook notes of 03-12 against main (Issuance adviser on S18977, S19602, S20278; editable salutation; Quarantined · answered sent on its own) and report fixed, item or open | Docs | 0 | Hub 04-12: go |
+| >> | 1 | OFA-B-551 | Issuance: S18977, S19602, S20278 show no Adviser on the Issuance screen though the account record has one, and their renewal notice lacks the Adviser (Muhammed 03-12 runbook note); find the cause and fix | Functional | ?? | Hub 04-12: go (ps); affected tests; UAT 20 |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
 
