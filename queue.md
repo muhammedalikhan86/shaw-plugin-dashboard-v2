@@ -63,11 +63,10 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
-## Advisor (pointer: group 1, UAT 19 fee-off attachments)
+## Advisor (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-193 | UAT 19: Closures and Renewal tracker › Fee turned off at the platform take mandatory attachments (approval email, fee-off evidence), shown on the closure's History on both sides (Luke, adv-term.png); with ps2's OFA-F-324; migration 0305 (both fee-off procedures take a note with files); also fills B-210's PMBook row (merged, built by compliance) | Functional | 5 | Building since 11:58; merges before OFA-F-324; affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
