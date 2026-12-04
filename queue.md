@@ -82,6 +82,5 @@ Round of 04-12 built by the designer (board v337); sync and validation running (
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 0 | (diag) | Read-only: why Closed months shows "No PDF of this notice as sent is kept." on the day-one data (Muhammed 04-12); cause + refresh or code | Docs | 0 | Hub 04-12: go, no data or code change |
 | >> | 0 | (job) | Muhammed's local test stack: main merged in, day-one data, make up on :4230; kept up; refreshed from main on the hub's word. No build work while it serves (Muhammed 04-12) | Docs | 0 | Hub 04-12: go |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
