@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 18:25
+Updated: 2026-12-04 18:48
 
 ## Hub
 
 Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at most 3 at once.
 
-0. UAT 19 release: everything is on main (advisor merged 76ad9d19a). Full run after the merge running since 18:25 (make test && npm run test:business). Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's b7697e17d, then ps's 370f9d86e (after it re-merges and bumps), give shell the go (F-335 re-apply, then OFA-F-341), advisor's T96 stack run.
+0. UAT 19 release: everything is on main (advisor merged 76ad9d19a). Full run after the merge: .NET all green, Jest red in advisor-dashboard only (2: UI contract guard, questionnaire stylesheet budget, both from ADVISOR-DASHBOARD-F-195), business tests not reached; advisor fixing since 18:47; then merge, re-run Jest advisor-dashboard and the business tests. Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's b7697e17d, then ps's 370f9d86e (after it re-merges and bumps), give shell the go (F-335 re-apply, then OFA-F-341), advisor's T96 stack run.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b wave 2 is building (Portfolio Services 2); wave 3 follows.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -85,10 +85,11 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: T96 after the release)
+## Advisor (pointer: red after merge, UAT 19)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (red after merge) | UAT 19: ADVISOR-DASHBOARD-F-195 follow-up, fix the two Jest reds on main: native button at questionnaire-view.html:416 (UI contract guard) and questionnaire stylesheet 4213 bytes over its 4 kB budget | Functional | 0 | Building since 18:47; tier: component; UAT 19 waits on it |
 | | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: sweep 3b wave 2)
