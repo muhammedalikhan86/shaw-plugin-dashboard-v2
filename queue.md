@@ -47,10 +47,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: free)
+## Shell (pointer: test-data refresh button)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new, shell) | UAT 19: test site only, topbar "Refresh test data" for UAT testers and developers: confirm, then a screen-blocking modal with a progress bar; URL and groups from UAT config; with ps2's endpoint (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; affected tests only |
 
 ## Portfolio Services (pointer: group 1, Sync fees back for UAT 19)
 
@@ -71,10 +72,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
 
-## Portfolio Services 2 (pointer: free)
+## Portfolio Services 2 (pointer: test-data refresh endpoint)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (new, ps2) | UAT 19: test site only, PS API runs the day-one data refresh (stand-ins, register reset and migrate in-process, seed, jobs off) with a progress read; UAT testers and developers only; refused outside UAT; no self-restart (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; affected tests only |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
