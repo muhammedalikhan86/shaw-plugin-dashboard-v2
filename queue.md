@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 16:16
+Updated: 2026-12-04 16:17
 
 ## Hub
 
@@ -40,6 +40,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 7. OFA-F-341 No OFA answer: move to the cull list with master status Terminated (date + evidence file) or No OFA (shell, queued).
 8. OFA-B-557 wording Preview open to everyone who can load a version (ps, queued).
 9. OFA-B-559 a loaded wording with a per-item field outside a table row is refused at load, naming where (ps, queued).
+10. OFA-B-561 a carried quarantine entry keeps its reason note (shell, queued).
 
 **Wishlist** (no release): Adviser Dashboard "All" page size.
 
@@ -68,9 +69,11 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-339 | UAT 19: test-site seed puts 2-3 accounts on each issued month's Quarantine list (Sep, Oct, Nov) through the real quarantine path, so Compliance › Closed months shows them (Luke via Muhammed 04-12, uat19-closed-month.png) | Functional | ?? | Developer since 15:58 (moved from ps2 04-12, ps2 cannot branch); on main, no migration expected, PMBook v413; joins UAT 19 if ready before advisor's group, else UAT 20; PMBook row with the code |
+| >> | 1 | OFA-F-339 | UAT 19: test-site seed puts 2-3 accounts on each issued month's Quarantine list (Sep, Oct, Nov) through the real quarantine path, so Compliance › Closed months shows them (Luke via Muhammed 04-12, uat19-closed-month.png) | Functional | ?? | Reviewer since 16:16; seed tests 24/24; Sep 2, Oct 4 (2 + 2 carried), Nov 0 until November's month end runs (hub: leave it); joins UAT 19 if ready before advisor's group; PMBook row with the code |
 | | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329) (Muhammed 04-12, uat19-waiting-bulk.png); design row O99 | Functional | ?? | Built; parked 15:30 (C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch); re-applies, reviews and commits after the UAT 19 release on the hub's go; PMBook row with the code |
 | | 3 | OFA-F-341 | UAT 20: Adviser review: when the adviser answers No OFA, the OFA Team's move to the cull list also sets the master status: Terminated (termination date and a required evidence file that fees are off, as OFA-F-324's termination dialog) or No OFA (Luke via Muhammed 04-12, uat19-noofa-status-cull.png); design row O102 | Functional | ?? | Next after OFA-F-339; artboard O102 first or build to the F-324 dialog and fit later; PMBook row with the code |
+| | 4 | OFA-B-561 | UAT 20: a quarantined entry carried into the next month loses its reason note, so September's moved account shows on October's Closed months list without its note (found by shell building OFA-F-339) | Functional | ?? | After OFA-F-341; PMBook row with the code |
+| | X | OFA-F-343 | Later: test-site seed's OFA Team quarantines carry their own month's date, not the seed's run date (needs a time parameter on dbo.usp_CycleEntry_MoveToQuarantineByOfaTeam, a migration) | Functional | ?? | Not planned; PMBook row with the code |
 
 ## Portfolio Services (pointer: editable salutation)
 
