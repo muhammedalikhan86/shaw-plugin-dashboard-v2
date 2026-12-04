@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:41
+Updated: 2026-12-04 15:43
 
 ## Hub
 
@@ -19,13 +19,29 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 
 1. Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
 
+## Release plan
+
+**UAT 18** (released 04-12 11:34; shell, landing page, Portfolio Services): see docs/releases.md.
+
+**UAT 19** (next; parts: shell, shell API, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each)
+1. On main: OFA-F-323 Sync fees on the Exceptions report; OFA-F-324 fee-off and adviser-ended terminations need a file; OFA-F-325 folded Overview cards show their figures; OFA-F-326 test-data refresh from the portal (SHELL-F-223 button); OFA-F-327 Add to the master takes Reference Date, payment frequency, initial OFA date; OFA-F-329 Anniversary List row actions and bulk move to cull; OFA-F-331 entered-answers counts; OFA-B-539 September seed advisers; OFA-B-547 a repeated issue closes quietly; OFA-B-553, ADVISOR-DASHBOARD-B-211, COMPLIANCE-DASHBOARD-B-185 a dialog's one required note takes focus.
+2. On main: ADVISOR-DASHBOARD-F-193 fee-off files mandatory; F-194 Submit the ready ones; B-209 history counts; B-210 questionnaire names the missing detail; B-212 entity-type line points to Request a correction.
+3. On main: COMPLIANCE-DASHBOARD-F-060 S110438 previews; B-184 History wording; B-186 Expired lists lapsed expiries only.
+4. On main: OFA-F-333 the OFA Team closes an adviser's correction (migration 0298); OFA-F-328, OFA-F-330 new test-site cases (S9976001-023, S9976013 open correction); OFA-B-555 local notices on the real letterhead.
+5. Still to merge: ADVISOR-DASHBOARD-F-195 My requests page; COMPLIANCE-DASHBOARD-B-187 answers dialog shows past ASF and forecast.
+
+**UAT 20** (planned)
+1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
+2. OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default.
+3. OFA-B-551 Issuance shows the Adviser (S18977, S19602, S20278).
+4. Adviser questionnaire: editable salutation, starting from the joint greeting (advisor; ID at raise).
+5. Design round 04-12 test fits and screen-title tweaks (ps2, ready ee87af750).
+
+**Wishlist** (no release): Adviser Dashboard "All" page size.
+
 ## Designer rows (not yet back)
 
 Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, T99, the O71 Import dialog headings, and O97's Needs attention figure name.
-
-## Runbook notes (Muhammed 03-12; open points only)
-
-1. Adviser questionnaire: the salutation editable, starting from today's value. Waits on Muhammed's ruling (may clash with the T44 joint-greeting ruling of 03-12); then advisor.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -64,6 +80,7 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 |---|---|---|---|---|---|---|
 | >> | 1 | ADVISOR-DASHBOARD-F-195 | UAT 19: "My requests" page in the Adviser Dashboard: every Back Office request the adviser raised (S-Account, detail, raised on, Open or Done, Back Office's answer), across months; the questionnaire's CHANGE REQUEST RAISED chip shows Open or Done and opens it (Muhammed 04-12); design row T99; lists both request kinds (corrections and missing-detail asks) | Functional | 8 | Built and tested with 0298; merges with B-187 |
 | >> | 1 | COMPLIANCE-DASHBOARD-B-187 | UAT 19: Compliance Closed months, The answers dialog: the figure labelled "past 12 months" is the adviser's forecast; relabel it "forecast next 12 months" (and its tip) and add the real past-12-months ASF (compliance.MasterList AsfExclGst/AsfUnavailable) beside it, as the Adviser tools show both (Muhammed 04-12, uat19-forecast-missing.png); design row M92 | Functional | 1 | Building, one merge with F-195 (advisor builds compliance code); T96 row-test fit follows after the merge (must not hold UAT 19) |
+| | 2 | (new) | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) (Muhammed 04-12, runbook note 03-12); design row at raise | Functional | ?? | After the F-195 group merges; raise the ID |
 | | X | (wishlist) | Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: Last fee charged)
