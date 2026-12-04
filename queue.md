@@ -56,7 +56,7 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-333 | UAT 19: the OFA Team closes an adviser's Request a correction by hand with a note, on its Back Office requests page (append-only closure row + history row, as 0159); the read gives Open/Done and the note, for ADVISOR-DASHBOARD-F-195 (Muhammed 04-12) | Functional | ?? | Hub 04-12: go; migration from 0298; affected tests only |
+| >> | 1 | OFA-F-333 | UAT 19: the OFA Team closes an adviser's Request a correction by hand with a note, on its Back Office requests page (append-only closure row + history row, as 0159); the read gives Open/Done and the note, for ADVISOR-DASHBOARD-F-195; plus advisor.usp_BackOfficeMissingDetails_List; design row O98 (Muhammed 04-12) | Functional | 5 | Building; migration 0298; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
 
