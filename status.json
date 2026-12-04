@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "workingDays": {
   "rule": "Mon-Fri",
   "holidays": [],
@@ -352,6 +352,11 @@
     "date": "2026-12-04",
     "pointsDone": 3103.5,
     "pointsDoneThatDay": 214.0
+   },
+   {
+    "date": "2026-12-05",
+    "pointsDone": 3103.5,
+    "pointsDoneThatDay": 0.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -486,7 +491,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-04T20:01:50+11:00",
+ "updatedAt": "2026-12-05T01:26:12+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6730,6 +6735,11 @@
   {
    "at": "2026-12-04T20:01:50+11:00",
    "change": "auto: hub main c5590188d",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-05T01:26:12+11:00",
+   "change": "auto: hub main 9268ea714",
    "pointsDone": 0.0
   }
  ],
