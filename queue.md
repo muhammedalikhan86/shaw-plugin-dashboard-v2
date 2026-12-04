@@ -47,11 +47,10 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: test-data refresh button)
+## Shell (pointer: free)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-223 | UAT 19: test site only, topbar "Refresh test data" for UAT testers and developers: confirm, then a screen-blocking modal with a progress bar; URL and groups from UAT config; with ps2's endpoint (Muhammed 04-12); identity/me carries testDataRefresh.startUrl when allowed; UAT-only service-writer allow-list for the two PS job switches | Functional | 6 | Hub 04-12: go; affected tests only |
 
 ## Portfolio Services (pointer: group 1, Sync fees back for UAT 19)
 
