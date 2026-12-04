@@ -51,7 +51,7 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, compliance) | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png) | Functional | ?? | Hub 04-12: go (shell worker, compliance code; compliance checkout serves Muhammed's stack); affected tests only |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-186 | UAT 19: Compliance Signing and expiry: Expired (and Confirmed off) list only arrangements whose Expiry Date lapsed; client-initiated closures (terminations) leave these tabs; the Why it's here tooltip drops Client initiated (Luke via Muhammed 04-12, uat19-pend-exp.png); design row M91 | Functional | 2 | Hub 04-12: go (shell worker, compliance code; compliance checkout serves Muhammed's stack); affected tests only |
 
 ## Portfolio Services (pointer: close a correction)
 
