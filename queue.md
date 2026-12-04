@@ -65,7 +65,7 @@ Nothing queued.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, advisor) | UAT 19: Closures › Fee turned off at the platform takes mandatory attachments (approval email, fee-off evidence), shown on the closure's History on both sides (Luke, adv-term.png); with ps2's OFA-F-324; PS migrations 0305-0309 if needed | Functional | ?? | Hub 04-12: go; raise the ID; affected tests only |
+| >> | 1 | ADVISOR-DASHBOARD-F-193 | UAT 19: Closures › Fee turned off at the platform takes mandatory attachments (approval email, fee-off evidence), shown on the closure's History on both sides (Luke, adv-term.png); with ps2's OFA-F-324; PS migrations 0305-0309 if needed | Functional | 3 | Shape agreed with ps2 since 11:44; affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
