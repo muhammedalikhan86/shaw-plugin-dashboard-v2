@@ -1,0 +1,182 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.pill { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.seen { font-weight: 500; }
+.why { margin: 0; color: var(--fg); }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 04-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">This note lists what has changed on the Shaw Portal test site since the test release of 04-12-2026 morning. Every item below was reported on the test site that day. Each one says whether it came from the test site's data or from the portal, how serious it is, and what has been done about it. Severity runs Critical, High, Medium, Low, Cosmetic.</p>
+</header>
+
+<section class="part" id="reported">
+  <div class="part-head"><h2>Reported on the test site</h2><span class="tag">04-12-2026</span></div>
+
+  <h3>The portal</h3>
+  <ol>
+    <li>
+      <div class="seen">The Home page showed "Home could not be loaded".</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Fixed</span></div>
+      <p class="why">The Home page was not updated together with the rest of the portal in the morning's release. It is now updated.</p>
+    </li>
+    <li>
+      <div class="seen">After the release, a screen still behaved as it did before the release.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The browser kept showing the screen it had loaded before the release. The portal now tells the browser to fetch the newest screens after every release, so no manual refresh is needed.</p>
+    </li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>
+      <div class="seen">Issue the month was still offered for November, which was already issued.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The same cause as the previous item: the browser was showing the November screen from before the release. With the newest screens, an issued month shows Issue the month greyed out as "Issued", with the date of issue. Nothing was issued twice.</p>
+    </li>
+    <li>
+      <div class="seen">Issuing November again gave a message saying the entry was not saved and to try again.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Low</span><span class="pill">Fixed</span></div>
+      <p class="why">When a step is refused because of a business rule, the message now states only the rule, for example "November is already issued", and the screen updates to show the month as issued.</p>
+    </li>
+    <li>
+      <div class="seen">After issue, every account on the Issuance screen still read "Goes Out".</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">Once a month is issued, each account now shows where its renewal notice is: Sent, Queued, Held back or Signed.</p>
+    </li>
+    <li>
+      <div class="seen">The monthly cycle opened on Adviser review, though November had reached Issuance.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The monthly cycle now opens on the month's current stage: Issuance once the month is issued, Adviser review once it is published, and the Anniversary List before that.</p>
+    </li>
+    <li>
+      <div class="seen">After November was issued, December stayed unopened until Publish was pressed.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Changed</span></div>
+      <p class="why">On the test site, issuing a month now opens the next month and builds its Anniversary List straight away, without sending anything to Advisers. The OFA Team reviews the list, then uses Publish and send to advisers. In production the month is still built on the 1st, once that morning's GridPay data has arrived.</p>
+    </li>
+    <li>
+      <div class="seen">On Move to cull list, the hint under Termination date ran into the Reason field below.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Cosmetic</span><span class="pill">Fixed</span></div>
+      <p class="why">The hint now has its own space and the dialog grows to fit. The same fix applies to Accept: No OFA obligations and to the termination dialog on an account's record.</p>
+    </li>
+    <li>
+      <div class="seen">OFA History was empty on every account, on Portfolio Services and on the Compliance Dashboard.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The test site's data carried no earlier OFA periods. It now carries up to three earlier years for each account that has a Reference Date, so OFA History shows them.</p>
+    </li>
+    <li>
+      <div class="seen">The renewal notice for S9971016 was a one-page placeholder, not the renewal notice.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The test site's data marks September to November as already issued, and the notices for those months were made as placeholders. The test site's data now carries the real renewal notice for every issued account. A notice issued on the test site itself was never affected.</p>
+    </li>
+    <li>
+      <div class="seen">No email went out for the four renewal notices in November's Issuance.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Low</span><span class="pill">As intended</span></div>
+      <p class="why">Renewal notices go to clients as signing requests, not as plain emails. November was already issued in the test site's data, so no signing request was due. The test site does not send signing requests, so a notice issued there stays "Queued". That is expected on the test site only.</p>
+    </li>
+    <li>
+      <div class="seen">How to close November.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Low</span><span class="pill">As intended</span></div>
+      <p class="why">November is already closed in the test site's data. The quarantined account answered on 04-12-2026 (S9971019) went out on its own and counts in December. The next step for the OFA Team is to review December's Anniversary List and publish it.</p>
+    </li>
+    <li>
+      <div class="seen">The renewal notice preview showed the right values but lost the notice's formatting.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The test site's starter wording for the renewal notice was stored without its formatting. It is now stored with the formatting of the approved Word document.</p>
+    </li>
+    <li>
+      <div class="seen">No account on the test site had a DART document to preview.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Changed</span></div>
+      <p class="why">On the test site, only the DART test account can be previewed. S110438 is now in the test site's data and linked to its real DART document, so Preview opens a real document.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="part" id="known">
+  <div class="part-head"><h2>Known issues on the test site</h2><span class="tag">04-12-2026</span></div>
+  <p class="lede">These were found on the test site after the morning's release. They are not fixed on the test site yet. Each one says what to do in the meantime.</p>
+
+  <h3>The portal</h3>
+  <ol>
+    <li>
+      <div class="seen">A screen still looks as it did before the release.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Low</span><span class="pill">Known</span></div>
+      <p class="why">A browser that loaded the portal before this release may keep the old screens one last time. Press Ctrl+F5 once. After that, the browser always fetches the newest screens.</p>
+    </li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>
+      <div class="seen">After Issue the month, the dialog showed an error note, though the month was issued.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Low</span><span class="pill">Known</span></div>
+      <p class="why">The month is issued correctly and nothing is issued twice. Close the dialog; the screen shows the month as issued.</p>
+    </li>
+    <li>
+      <div class="seen">The Forecast accepts any amount, however large.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Low</span><span class="pill">Known</span></div>
+      <p class="why">There is no upper limit on the amount. Check the amount before saving.</p>
+    </li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>
+      <div class="seen">Submit on the OFA questionnaire said "Missing an answer" for an account whose six answers were all given.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Known</span></div>
+      <p class="why">The account (S9974003) has no entity type. An account needs an entity type before the Adviser can submit it, except for No OFA. The message does not yet say that the entity type is what is missing. The OFA Team asks Back Office to add the entity type, then the Adviser submits again.</p>
+    </li>
+  </ol>
+</section>
+
+<aside class="off" id="data" style="break-inside: avoid">
+  <h2>Test site data</h2>
+  <p>The test site's data was refreshed at 12:10 on 04-12-2026, so it carries the real renewal notices, their formatting and the DART test account. Work done on the test site before then has been reset. The months up to November 2026 are issued. December 2026 is open with its Anniversary List built, ready for the OFA Team to review and publish.</p>
+</aside>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>Portfolio Services: the test site does not send signing requests to clients.</li>
+    <li>Portfolio Services: the automatic month-end steps and the automatic build of the month on the 1st stay switched off on the test site until the OFA Team opens December.</li>
+  </ul>
+</aside>
+</div>
+</html>
