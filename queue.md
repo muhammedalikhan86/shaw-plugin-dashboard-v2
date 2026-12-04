@@ -67,7 +67,7 @@ Owed for the next designer round (all built; the boards catch up): M90, T96, O85
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, PS) | UAT 19: Anniversary List: drop the left minus icons; row action menu on the right with Move to cull list; selection boxes on the left; bulk Move to cull list as a glyph icon beside Add an account (Muhammed 04-12, uat19-anniversary-minus.png); check the O-board first | Functional | ?? | Hub 04-12 13:17: go; raise the PS ID; affected tests only |
+| >> | 1 | OFA-F-329 | UAT 19: Anniversary List (step 1): drop the left minus icons; row action menu on the right with Move to cull list; selection boxes on the left; bulk Move to cull list as a glyph icon beside Add an account (Muhammed 04-12, uat19-anniversary-minus.png); design row O95 (board drew the minus column; step 2 pattern reused) | Functional | 2 | Building; affected tests only |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
