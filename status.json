@@ -155,9 +155,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 800.5,
-   "pointsRemaining": 31.5,
-   "pointsTotal": 832.0,
-   "itemsRemaining": 15,
+   "pointsRemaining": 36.5,
+   "pointsTotal": 837.0,
+   "itemsRemaining": 16,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-034"
@@ -401,8 +401,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 224.74,
-   "pointsRemaining": 31.5,
-   "itemsRemaining": 15
+   "pointsRemaining": 36.5,
+   "itemsRemaining": 16
   }
  },
  "milestones": [
@@ -485,7 +485,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-04T12:28:25+11:00",
+ "updatedAt": "2026-12-04T12:37:02+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6085,6 +6085,11 @@
    "at": "2026-12-04T12:28:25+11:00",
    "change": "auto: hub main e64a1a302",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-04T12:37:02+11:00",
+   "change": "auto: hub main 12cc34ad7",
+   "pointsRaised": 5.0
   }
  ],
  "foundDuringBuild": {
@@ -6097,6 +6102,14 @@
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
  "deploymentBacklog": [
+  {
+   "id": "Shell & Landing Page",
+   "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
+   "size": 5,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 1 item"
+  },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
