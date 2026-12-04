@@ -139,10 +139,10 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 52.0,
+    "pointsDone": 55.0,
     "pointsRemaining": 0.0,
-    "pointsTotal": 52.0,
-    "itemsDone": 28,
+    "pointsTotal": 55.0,
+    "itemsDone": 29,
     "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-23"
@@ -485,7 +485,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-04T11:39:17+11:00",
+ "updatedAt": "2026-12-04T11:42:02+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -5928,13 +5928,23 @@
    "at": "2026-12-04T11:39:17+11:00",
    "change": "auto: hub main e5b60dd04",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-04T11:41:45+11:00",
+   "change": "auto: hub main f80dcfbc9",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-04T11:42:02+11:00",
+   "change": "auto: hub main 7c7cdbf49",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 342.0,
+  "pointsDone": 345.0,
   "pointsRemaining": 0.0,
-  "pointsTotal": 342.0,
-  "itemsDone": 168,
+  "pointsTotal": 345.0,
+  "itemsDone": 169,
   "itemsRemaining": 0
  },
  "buildCompletedOn": "2026-11-23",
