@@ -53,10 +53,11 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-B-269 | UAT 17: deploy/Web.config sends no-cache for index.html and remoteEntry*.json, so a release reaches every open browser on its next load (Muhammed's tab ran the UAT 16 front end after the UAT 17 release) | Functional | ?? | Hub 04-12 09:42: go, affected tests (scripts/test-ship-scripts.ps1); edit the file only, never run anything under deploy/ |
 
-## Portfolio Services (pointer: free for the next UAT 17 bug)
+## Portfolio Services (pointer: group 4, raise the two OFA period items)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 4 | (new, ps) | Raise in the PS PMBook, sized, not built: (i) the go-live Complii OFA period bring-in (each arrangement's pre-go-live periods, once, at go-live; ties to REL-017/REL-036 loads); (ii) a period recorded when the tool's own renewal is accepted or issued (new Source value, migration; what it carries: accepted on/by, issued on, the PDF); both read by OFA History on the PS record and Compliance | Functional | ?? | Hub 04-12 11:06: Muhammed: raise now, build after UAT 18 |
 | | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
 | | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
 
@@ -73,7 +74,6 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 10 | OFA-B-545 | UAT 17: OFA History is empty on every account (PS record and Compliance) because the day-one seed brings in no OFA periods (dbo.OfaPeriod has 0 rows on the test site); DayOneSeed brings in pre-go-live Complii periods through usp_OfaPeriod_BringIn, as RegisterSeed.SeedOfaPeriodsAsync does | Functional | 2 | Hub 04-12 11:02: compliance's diagnosis; ships with UAT 18 |
-| | X | (new, ps2) | Product gap: nothing writes OFA periods after go-live: (i) the go-live Complii period bring-in; (ii) a period recorded when the tool's own renewal is accepted or issued (new Source value, migration) | Functional | ?? | Waits on Muhammed: take in now or after UAT 18 |
 | | X | OFA-F-308 | Owed after UAT 16: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
