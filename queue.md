@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 18:53
+Updated: 2026-12-04 19:04
 
 ## Hub
 
 Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at most 3 at once.
 
-0. UAT 19 release: everything is on main (advisor 76ad9d19a, red-after-merge fix 3cd4eddb8). Full run: .NET all green, Jest green but for the 2 advisor reds now fixed; re-run of advisor-dashboard Jest and the business tests running since 18:53. Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's b7697e17d, then ps's 370f9d86e (after it re-merges and bumps), give shell the go (F-335 re-apply, then OFA-F-341), advisor's T96 stack run.
+0. UAT 19 release: everything is on main (advisor 76ad9d19a, red-after-merge fix 3cd4eddb8). Full run: .NET all green, Jest green but for the 2 advisor reds now fixed; re-run of advisor-dashboard Jest and the business tests running since 18:53. Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's b7697e17d, then ps's 4f5ed2394 (OFA-B-551 + ADVISOR-DASHBOARD-F-197; full run after), give shell the go (F-335 re-apply, then OFA-F-341), advisor's T96 stack run.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b wave 2 is building (Portfolio Services 2); wave 3 follows.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -33,8 +33,8 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 **UAT 20** (planned)
 1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 2. OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default (ready).
-3. OFA-B-551 Issuance shows the Adviser for entries added after the build (ready).
-4. ADVISOR-DASHBOARD-F-197 editable salutation, starting from the joint greeting (ps building).
+3. OFA-B-551 Issuance shows the Adviser for entries added after the build (ready 4f5ed2394).
+4. ADVISOR-DASHBOARD-F-197 editable salutation, starting from the joint greeting (ready 4f5ed2394).
 5. Design round 04-12 test fits and screen-title tweaks; the tracker drops "Filed in DART" (ps2, ready b7697e17d).
 6. PS SQL sweep 3b wave 2 (ps2).
 7. OFA-F-341 No OFA answer: move to the cull list with master status Terminated (date + evidence file) or No OFA (shell, queued).
@@ -78,8 +78,8 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 370f9d86e; merges after the UAT 19 release, after ps2's (both took PMBook v413: re-merge and bump then) |
-| >> | 2 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Developer since 16:00 (~60 min); PMBook row and T100 commit with the code; affected tests |
+| | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 4f5ed2394 (with ADVISOR-DASHBOARD-F-197; PMBook v414); merges after the UAT 19 release |
+| | 1 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Ready 4f5ed2394 (migration 0299); merges after the UAT 19 release, full run after the merge |
 | | 3 | OFA-B-559 | UAT 20: Renewal notice preview on UAT (S19630) fails: "%SERVICE_NAME% is written once per item, but is not inside a table row" after a new renewal-notice wording was loaded 04-12. (1) The load dialog showed every field "Will be filled" and took it: the load check must run the same per-item rule the notice maker runs and refuse with that reason. The loaded document (Renewal notice v5) has "Dear %SERVICE_NAME%" and "Account Number: %SETTING_FDS_SALUTATIONS%": two fields swapped in the header, an authoring slip, so no layout change; the refusal names the field and the words around it so the author can find it (Luke via Muhammed 04-12, uat20-prev-issue2.png) | Functional | 2 | Ahead of OFA-B-557, same group; tier: affected; PMBook row with the code |
 | | 3 | OFA-B-557 | UAT 20: Compliance › Wording › Load a new approved version: Preview refuses anyone outside the Compliance Team ("Only the Compliance Team can preview a wording.", PS POST /notices/preview) while the same person can load the version; open the preview to everyone the Wording page lets in (it is read-only, SAMPLE data) (Luke via Muhammed 04-12, uat20-prev-issue.png) | Functional | 1 | After F-197; groups with B-551's re-merge; tier: affected; PMBook row with the code |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
