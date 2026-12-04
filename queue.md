@@ -77,9 +77,9 @@ Nothing queued.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
-## Compliance (pointer: UAT 18 DART preview check)
+## Compliance (pointer: group 1, UAT 19 Preview on the test site)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (check, compliance) | Read-only: why S18984 shows no preview eye on UAT (Luke, doc-prev.png), and which test-site accounts have a DART document that previews | Functional | 0.5 | Hub 04-12: go, read only, no tests |
+| >> | 1 | (new, compliance) | UAT 19: the day-one seed adds S110438 with an arrangement and its real DART document (ImportId 24249187), so Preview opens a real file on the test site (the guard admits only S110438) | Functional | ?? | Hub 04-12: go; raise the ID; affected tests only |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
