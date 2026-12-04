@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-05 01:26
+Updated: 2026-12-05 03:03
 
 ## Hub
 
 Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at most 3 at once.
 
-0. UAT 19 release: everything is on main (advisor 76ad9d19a, red-after-merge fix 3cd4eddb8). Full run: .NET all green, Jest green but for the 2 advisor reds now fixed; re-run of advisor-dashboard Jest and the business tests running since 18:53. Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's b7697e17d, then ps's 6829a87ab (OFA-B-551, ADVISOR-DASHBOARD-F-197, OFA-B-557, COMPLIANCE-DASHBOARD-B-188, OFA-B-561, OFA-F-341; migrations 0310, 0311; full run after), give shell the go (F-335 re-apply), advisor's T96 stack run.
+0. UAT 19 release: everything is on main (advisor 76ad9d19a, red-after-merge fix 3cd4eddb8). Full run: .NET all green, Jest green but for the 2 advisor reds now fixed; re-run of advisor-dashboard Jest and the business tests running since 18:53. Then: every stack down (ask Muhammed before stopping :4230), Muhammed pushes, release (shell, shell-api, portfolio-services, portfolio-services-api, advisor-dashboard, advisor-dashboard-api, compliance-dashboard, compliance-dashboard-api), test-site data refresh, test site update 17 with "What to re-test" and "Test cases to try", record in docs/releases.md, remind Muhammed to send Luke the rebuilt runbooks (docs/uat-runbook/generated/*.docx). Right after: merge ps2's d6e68226f (design fits, OFA-F-337, sweep 3b wave 2, migrations 0300-0302), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and its new sha (OFA-B-551, ADVISOR-DASHBOARD-F-197, OFA-B-557, COMPLIANCE-DASHBOARD-B-188, OFA-B-561, OFA-F-341; migrations 0310, 0311; full run after), give shell the go (F-335 re-apply), advisor's T96 stack run.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b wave 2 is building (Portfolio Services 2); wave 3 follows.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
@@ -35,8 +35,8 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 2. OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default (ready).
 3. OFA-B-551 Issuance shows the Adviser for entries added after the build (ready 6829a87ab).
 4. ADVISOR-DASHBOARD-F-197 editable salutation, starting from the joint greeting (ready 6829a87ab).
-5. Design round 04-12 test fits and screen-title tweaks; the tracker drops "Filed in DART" (ps2, ready b7697e17d).
-6. PS SQL sweep 3b wave 2 (ps2).
+5. Design round 04-12 test fits and screen-title tweaks; the tracker drops "Filed in DART" (ps2, ready d6e68226f).
+6. PS SQL sweep 3b wave 2: OFA-B-485, B-501, B-503 (ready d6e68226f).
 7. OFA-F-341 No OFA answer: move to the cull list with master status Terminated (date + evidence file) or No OFA (ready 6829a87ab).
 8. OFA-B-557 wording Preview open to everyone who can load a version (ready 6829a87ab).
 9. COMPLIANCE-DASHBOARD-B-188 (was OFA-B-559) a loaded wording with a per-item field outside a table row is refused at load, naming where (ready 6829a87ab).
@@ -91,14 +91,14 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 |---|---|---|---|---|---|---|
 | | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
-## Portfolio Services 2 (pointer: sweep 3b wave 2)
+## Portfolio Services 2 (pointer: wave 2 ready, wave 3 next)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 2 | (design fits) | UAT 20: Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Ready, inside b7697e17d (see OFA-F-337); merges right after the UAT 19 release |
-| | 3 | OFA-F-337 | UAT 20: Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | 3 | Ready b7697e17d (with the design fits, the tracker dropping "Filed in DART", O85 artboards-only, ofa-team 16.3 line; main merged in); merges right after the UAT 19 release |
+| | 2 | (design fits) | UAT 20: Design round 04-12 test fits: O87, O88, O90, O95, O97 row tests on; stale build-and-cull and follows-the-board move-column scenarios; @skip B166 and Sync fees scenarios awaiting O100 | Functional | 1 | Ready, inside d6e68226f (see OFA-F-337); merges right after the UAT 19 release |
+| | 3 | OFA-F-337 | UAT 20: Overview master list (All OFA Arrangements): a "Last fee charged" column, same value and MM-YYYY form as the Anniversary List's Last fee charged (LastFeeMonth), sortable, hidden by default (shown from the column picker), in the download (Luke via Muhammed 04-12, uat19-fee-charged-date.png); design row O101 | Functional | 3 | Ready d6e68226f (with the design fits, the tracker dropping "Filed in DART", O85 artboards-only, ofa-team 16.3 line; main merged in); merges right after the UAT 19 release |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
-| >> | 1 | OFA-B-469 to OFA-B-505 (odd) | UAT 20: PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Wave 2 building (resumed 01:25 05-12 after a usage limit): B-503 (0300) and B-485 (0301) drafted, B-501 (0302) next; ready on top of b7697e17d ~04:30; merges after the UAT 19 release; wave 3 next |
+| | 1 | OFA-B-469 to OFA-B-505 (odd) | UAT 20: PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | Wave 2 ready d6e68226f (B-503, B-485, B-501; 0300-0302; with the design fits and OFA-F-337); merges after the UAT 19 release, full run after; wave 3 next |
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
 ## Compliance (pointer: Muhammed's test stack)
@@ -107,4 +107,5 @@ Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock o
 |---|---|---|---|---|---|---|
 | >> | 0 | (job) | Later: Muhammed's local test stack: main merged in, day-one data, make up on :4230; kept up; refreshed from main on the hub's word. No build work while it serves (Muhammed 04-12) | Docs | 0 | Up; reset from main 3b007b97c with day-one data at 15:38 |
 | | 1 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, O100, M91, M92, O98, O99, O101, O102, T99, T100, O71 headings, O97 figure name (Muhammed 04-12) | Docs | 0 | Waits on the designer; prompt being written 04-12 |
+| | X | COMPLIANCE-DASHBOARD-B-189 | Later: speed round 2: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month through its EXISTS over compliance.CycleEntry by CycleMonth, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2) | Functional | ?? | After UAT 20; PMBook row with the code |
 | | 2 | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
