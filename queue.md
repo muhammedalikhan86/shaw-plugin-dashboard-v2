@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 16:13
+Updated: 2026-12-04 16:16
 
 ## Hub
 
@@ -45,7 +45,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 
 ## Designer rows (not yet back)
 
-Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, O102 (OFA-F-341 cull-with-status choice on a No OFA answer), T99, T100, the O71 Import dialog headings, and O97's Needs attention figure name.
+Next prompt, being written 04-12, not yet sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, O102 (OFA-F-341 cull-with-status choice on a No OFA answer), T99, T100, the O71 Import dialog headings, and O97's Needs attention figure name.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -106,4 +106,5 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 0 | (job) | Later: Muhammed's local test stack: main merged in, day-one data, make up on :4230; kept up; refreshed from main on the hub's word. No build work while it serves (Muhammed 04-12) | Docs | 0 | Up; reset from main 3b007b97c with day-one data at 15:38 |
+| | 1 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, O100, M91, M92, O98, O99, O101, O102, T99, T100, O71 headings, O97 figure name (Muhammed 04-12) | Docs | 0 | Waits on the designer; prompt being written 04-12 |
 | | 2 | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
