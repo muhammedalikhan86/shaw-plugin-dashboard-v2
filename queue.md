@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-04 15:51
+Updated: 2026-12-04 15:52
 
 ## Hub
 
@@ -35,7 +35,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 1. OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 2. OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default (ready).
 3. OFA-B-551 Issuance shows the Adviser for entries added after the build (ready).
-4. Adviser questionnaire: editable salutation, starting from the joint greeting (ps building; ID at raise).
+4. ADVISOR-DASHBOARD-F-197 editable salutation, starting from the joint greeting (ps building).
 5. Design round 04-12 test fits and screen-title tweaks; the tracker drops "Filed in DART" (ps2, ready b7697e17d).
 6. PS SQL sweep 3b wave 2 (ps2).
 
@@ -43,7 +43,7 @@ Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at 
 
 ## Designer rows (not yet back)
 
-Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, T99, the O71 Import dialog headings, and O97's Needs attention figure name.
+Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, T99, T100, the O71 Import dialog headings, and O97's Needs attention figure name.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -73,7 +73,7 @@ Next prompt, not yet written or sent: B184 (redraw B182's test clock on Shell-Ac
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 370f9d86e; merges after the UAT 19 release, after ps2's (both took PMBook v413: re-merge and bump then) |
-| >> | 2 | (new) | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) (Muhammed 04-12); Advisor Dashboard code, built by ps (free); design row T100 | Functional | ?? | Hub 04-12: go (ps); raise the ADVISOR-DASHBOARD ID; affected tests |
+| >> | 2 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices (Muhammed 04-12); Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Building since 15:58; affected tests |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 19 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 19, after F-319; the ambiguities go to Muhammed at build |
 
