@@ -51,7 +51,7 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (new, shell, compliance code) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (and PS History if missing) | Cosmetic | ?? | Hub 04-12: go; wording specs only |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-184 (by shell) | UAT 19: trail wording for OFA-F-323's CycleFeesRefreshed event on the Compliance Dashboard (PS History skipped: cycle events are not per account) | Cosmetic | 1 | Hub 04-12: go; wording specs only |
 
 ## Portfolio Services (pointer: F-323 post-merge check)
 
