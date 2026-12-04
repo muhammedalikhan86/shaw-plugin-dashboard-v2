@@ -81,9 +81,9 @@ Owed for the next designer round: M90, T96, O86-O88, O90, O92, G21.
 | | X | OFA-B-469 to OFA-B-505 (odd) | PS SQL sweep 3b, open items B-469, B-473, B-485, B-487, B-489, B-491, B-497, B-499, B-501, B-503, B-505: wave 2 compliance S9, S17, S18; wave 3 register writes S1, S3, S10-S12, S15, S16 + usp_Signatories_Save (B-505) | Functional | 22 | After UAT 17; one wave per run |
 | | X | OFA-B-525 | Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code (+16.5k pages); keep only if the one-code and 13-code reads both improve or hold | Functional | 0.5 | Parked after UAT 17 for a cached-plan measurement or OPTIMIZE FOR UNKNOWN |
 
-## Compliance (pointer: UAT 18 Issue dialog bug)
+## Compliance (pointer: red issuance export test)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-547 (by compliance) | UAT 18: Issue the month leaves its dialog open with "December 2026 is already issued." after a successful issue; plus the empty quarantine clause (uat18-issue-error.png) | Functional | ?? | Hub 04-12: go, outside roots; no migration; affected tests only |
+| >> | 1 | OFA-B-547 follow-up (by compliance) | Red on main: IssuanceEndpointTests.TheExport_IsTheTabsRows_InEveryColumn (PARTLY SIGNED vs GOES OUT, from OFA-B-533); fix the test or the export (B-547 merged f6fb96093) | Functional | 0.5 | Hub 04-12: go; that test class only |
 | | 2 | REL-032 (time-travel flows) | UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch (month to month, quarantine, follow-ups, signing and expiry, month end and next start, ...); flow list to the hub first, then written | Docs | 5 | Waits on Muhammed's A/B; after the :4230 stack and Stage 8 |
