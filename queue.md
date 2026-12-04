@@ -53,22 +53,21 @@ Round of 04-12 written, not yet sent (prompt in docs/design/artboards/ofa/review
 |---|---|---|---|---|---|---|
 | >> | 1 | (new, per component) | UAT 19: every dialog whose only notes field is mandatory opens with the cursor in that field (cdkFocusInitial), across all five components; raise one ID per touched component (Muhammed 04-12); plus the @skip review scenario for B183 (SHELL-F-223) | Functional | ?? | Building; affected tests only |
 
-## Portfolio Services (pointer: compact Overview counters)
+## Portfolio Services (pointer: event counts + september seed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-325 | UAT 19: Overview counter cards collapsed (Client closures card too) show their figures: Needs attention as "12 | 0", Days to Expiry a figure per band plus Expired; all clickable as expanded (Muhammed, uat18-needs-attn-compact.png) | Functional | 3 | Building; with the @skip review scenario for O97; affected tests only |
 | | X | OFA-F-319 | Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | After UAT 18 |
 | | X | OFA-F-321 | The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | After UAT 18, after F-319; the ambiguities go to Muhammed at build |
-| | X | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Parked after UAT 17 |
-| | X | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Parked after UAT 17; raise when ps is next free |
+| >> | 1 | OFA-B-539 | The --seed september seed draws real notices: give its by-hand September entries (S19780, S9970005-06, S9970014-18, S9970024-30) an adviser name, then switch it to the real renderer (follow-up of OFA-B-537) | Functional | 0.5 | Hub 04-12: go, one group with the event counts |
+| >> | 1 | (new, ps) | AnswersEnteredByOfaTeam event detail gains questionsEntered, questionsAsked, forecastEntered (usp_Answers_Enter and its send-alone branch) for Advisor B-209 | Cosmetic | 1 | Hub 04-12: go, one group with OFA-B-539; raise the ID |
 
 ## Advisor (pointer: Anniversary List row actions)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-329 | UAT 19: Anniversary List (step 1): drop the left minus icons; row action menu on the right with Move to cull list; selection boxes on the left; bulk Move to cull list as a glyph icon beside Add an account (Muhammed 04-12, uat19-anniversary-minus.png); design row O95 (board drew the minus column; step 2 pattern reused) | Functional | 2 | Building; with the @skip review scenarios for O96 (OFA-F-327) and T97 (F-193); affected tests only |
-| >> | 1 | ADVISOR-DASHBOARD-F-194 | UAT 19: questionnaire Submit (selected), "Nothing was sent" dialog: add a filled "Submit the 65 ready" button (count live) beside Close that sends only the complete accounts; the ones still missing an answer stay as they are (Muhammed 04-12, uat19-submit-adv.png); design row T98; leads into the existing confirmation; also on Submit all with nothing ticked (Muhammed 04-12; Due accounts no longer have to go together); after the refusal, each selected row still missing an answer shows in the orange (warning) row tint until fixed or unticked (Muhammed 04-12) | Functional | 3 | Building with OFA-F-329, one merge |
+| >> | 1 | ADVISOR-DASHBOARD-F-194 | UAT 19: questionnaire Submit (selected), "Nothing was sent" dialog: add a filled "Submit the 65 ready" button (count live) beside Close that sends only the complete accounts; the ones still missing an answer stay as they are (Muhammed 04-12, uat19-submit-adv.png); design row T98; leads into the existing confirmation; also on Submit all with nothing ticked (Muhammed 04-12; Due accounts no longer have to go together); after the refusal, each selected row still missing an answer shows in the orange (warning) row tint until fixed or unticked (Muhammed 04-12) | Functional | 5 | Building with OFA-F-329, one merge |
 | | X | ADVISOR-DASHBOARD-B-209 | History line suffix "· 6 of 6 questions and the forecast" (T74), once the PS event carries the counts | Cosmetic | 0.5 | Parked after UAT 17; depends on the PS counts item |
 | | X | (test, advisor) | Rename the business scenario "An accepted row is not shown to the advisor" (ofa-questionnaire.feature): its title is stale after B-204; the check (S20185 not under Submitted) stays | Cosmetic | 0.5 | Parked after UAT 17, with B-209 |
 | | X | (test, advisor) | De-flake OfaDataAccessCommandTimeoutSettingTests.A_scope_wide_timeout_not_above_zero_stops_the_host("-5"): failed once in the full Advisor .NET run on main (c8fafaeda), passes alone twice | Functional | 0.5 | Parked after UAT 17, with B-209 |
