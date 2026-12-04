@@ -9,7 +9,7 @@ Updated: 2026-12-04 11:14
 
 Stacks: the hub's full test run is using the hub stack; workers start their own, at most 3 at once.
 
-0. UAT 18 (shell, Landing Page, Portfolio Services): every fix merged, SHELL-B-269 included. Next: Muhammed pushes main; the hub releases to UAT, refreshes the test site with the day-one seed, publishes test site update 16.
+0. UAT 18 released 11:34 (shell, Landing Page, Portfolio Services from 1e5e204c9). Test-site data refresh running; then Muhammed tests, a second refresh, and test site update 16 is published at hand-over to Luke.
 1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s; report dist/load-test/ofa-f-274/2026-12-03-rerun); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md (add each run's timings). Sweep 3b waves 2-3 (Portfolio Services 2) follow UAT 17.
 2. Telemetry collector (Muhammed, 02-12): traces of every flow with spans, stored in our own database, developer view in the portal; plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first (viewer: own plugin or off the shelf), then overnight runs on Muhammed's account, Shell worker; not before the load-test re-run.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017 pilot load, REL-018, REL-035): chosen advisers plus Luke and the OFA Team, Exceptions check and basic functions; Adviser Dashboard on for pilot members; not waiting on the load test. Needs the pilot go-live load with the adviser select modal (OFA-F-297, built, merges after the load test). Luke names the advisers.
