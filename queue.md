@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 08:45
+Updated: 2026-12-07 08:47
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-07 08:45
 
 Stacks: none running. Workers start their own, at most 3 at once, once the hold lifts.
 
-0. UAT 19 stabilisation: watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
+0. UAT 19 stabilisation: the Refresh test data button fix (shell, building) goes out as a shell-web release as soon as it is ready, then the handover to Luke; watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
 1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): 26 points; 16 already covered (fixed in UAT 18 or 19, or an existing item); the other 15 are rows tagged (UAT18 ...) in the Portfolio Services (14) and Compliance (1) tables, each with what Luke pointed out and the proposed fix or open question; waiting on Muhammed's read. Full analysis: C:/Users/MUHAMM~1.KHA/AppData/Local/Temp/claude/s/238098804589/scratchpad/uat18-feedback-analysis.md
 2. UAT 20 merges, on Muhammed's go, in this order: ps2 0b93a0aba first (full run after; 0306 adds dbo.Notice columns Compliance may read), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and sends a new sha (full run after), then shell re-applies OFA-F-335, then advisor's T96 stack run.
 
@@ -31,6 +31,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 **UAT 19** (released 07-12 08:31; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 20** (next)
+0. Still to merge, ships ahead as a shell-web fix: the Refresh test data button readable on the top bar (shell, building).
 1. Still to merge: ps2 0b93a0aba: design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"); OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default; PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505).
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
@@ -60,10 +61,11 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle, holding)
+## Shell (pointer: UAT 19 fix, Refresh button colour)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 0 | (refresh button colour) | UAT 20: UAT 19 fix, ships ahead as a shell-web release: the top bar's Refresh test data button is black on black on the test site, seen only when clicked (Muhammed 07-12, refresh.png); match board B183; shell raises the SHELL-B row | Functional | ?? | Building (briefed 2026-12-07); tier: affected; hub releases shell web on ready |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; re-applies, reviews and commits on Muhammed's go; PMBook row with the code |
 | | X | OFA-F-343 | Later: test-site seed's OFA Team quarantines carry their own month's date, not the seed's run date (needs a time parameter on dbo.usp_CycleEntry_MoveToQuarantineByOfaTeam, a migration) | Functional | ?? | Not planned; PMBook row with the code |
 
