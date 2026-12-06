@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 08:47
+Updated: 2026-12-07 08:48
 
 ## Hub
 
@@ -35,14 +35,14 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 1. Still to merge: ps2 0b93a0aba: design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"); OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default; PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505).
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
-4. Planned: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), prompt written, not yet sent; compliance syncs it when the designer is done.
+4. Planned: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), sent 2026-12-07; compliance syncs it when the designer is done.
 5. Planned, waiting on Muhammed's read: the 15 UAT 18 feedback points not yet covered (rows tagged (UAT18 ...) in the Portfolio Services and Compliance tables), with their open questions.
 
 **Wishlist** (no release): Adviser Dashboard "All" page size.
 
-## Designer rows (next prompt, written, not yet sent)
+## Designer rows (out with the designer)
 
-Nothing is out with the designer: the 04-12 round (version 337) is back and synced. The 2026-12-07 prompt is written, waiting for Muhammed to send it (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07 — not yet sent"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
+The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -118,7 +118,7 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102 | Docs | 0 | Waits on the designer; the prompt is written, not yet sent |
+| | 1 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102 | Docs | 0 | Waits on the designer (prompt sent 2026-12-07) |
 | | X | (UAT18 D1-02b) | UAT 20: Luke: "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | Waiting on Muhammed's read; rank MED |
 | | X | COMPLIANCE-DASHBOARD-B-189 | Later: speed round 2: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2) | Functional | ?? | On hold, with speed round 2; PMBook row with the code |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
