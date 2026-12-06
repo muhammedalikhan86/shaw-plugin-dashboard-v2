@@ -113,6 +113,7 @@ function cellText(c){return c?c.textContent.trim():''}
 function buildMap(){
   const lanes=[];
   out.querySelectorAll('h2').forEach(h=>{
+    if(h.dataset.backlog)return;
     let t=h.nextElementSibling;while(t&&t.tagName!=='TABLE'&&t.tagName!=='H2')t=t.nextElementSibling;
     if(!t||t.tagName!=='TABLE')return;
     const iG=col(t,'Grp'),iId=col(t,'ID'),iItem=col(t,'Item'),iSize=col(t,'Size'),iSt=col(t,'Status'),iNow=nowCol(t);
@@ -198,6 +199,19 @@ function shapeSections(){
   out.querySelectorAll('h2').forEach(h=>{if(/^now\b/i.test(h.textContent.trim()))sectionOf(h).forEach(e=>e.remove())});
   const hub=[...out.querySelectorAll('h2')].find(h=>/^hub\b/i.test(h.textContent.trim())),first=out.querySelector('h2');
   if(hub&&hub!==first)sectionOf(hub).forEach(e=>out.insertBefore(e,first));
+  // Release plan is not shown (Muhammed, 2026-12-07); it stays in queue.md for the checker.
+  out.querySelectorAll('h2').forEach(h=>{if(/^release plan\b/i.test(h.textContent.trim()))sectionOf(h).forEach(e=>e.remove())});
+  // Each section's "### Backlog (unscheduled)" block is gathered into one Backlog section at the end, one sub-heading per owner;
+  // Go-live comes second last.
+  const moved=[];
+  [...out.querySelectorAll('h3')].filter(h=>/^backlog\b/i.test(h.textContent.trim())).forEach(h3=>{
+    let h2=h3.previousElementSibling;while(h2&&h2.tagName!=='H2')h2=h2.previousElementSibling;
+    const els=[h3];let n=h3.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)){els.push(n);n=n.nextElementSibling}
+    h3.textContent=h2?h2.textContent.replace(/\s*\(.*$/,'').trim():'Backlog';moved.push(...els)});
+  moved.forEach(e=>e.remove());
+  const go=[...out.querySelectorAll('h2')].find(h=>/^go-live\b/i.test(h.textContent.trim()));
+  if(go)sectionOf(go).forEach(e=>out.appendChild(e));
+  if(moved.length){const bl=document.createElement('h2');bl.textContent='Backlog (unscheduled)';bl.dataset.backlog='1';out.appendChild(bl);moved.forEach(e=>out.appendChild(e))}
 }
 // The run stamp (publish-status.py, queue-data.js), shown the same way on every page; it replaces the queue's own "Updated:" line.
 function stamp(iso){return new Date(iso).toLocaleString("en-AU",{timeZone:"Australia/Sydney",day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}
@@ -261,7 +275,7 @@ function buildProposal(){
   const parts=[];
   out.querySelectorAll('table').forEach(t=>{const body=t.tBodies[0];if(!body||!body.querySelector('td.grip'))return;
     const rows=[...body.rows];if(rows.every((tr,i)=>String(i)===tr.dataset.orig))return;
-    let h=t.closest('.scroll').previousElementSibling;while(h&&h.tagName!=='H2')h=h.previousElementSibling;
+    let h=t.closest('.scroll').previousElementSibling;while(h&&!/^H[23]$/.test(h.tagName))h=h.previousElementSibling;
     const worker=h?h.textContent.replace(/\s*\(.*$/,'').trim():'(unnamed table)';
     const iId=col(t,'ID'),iItem=col(t,'Item');
     parts.push('Proposed order for '+worker+': '+rows.map((tr,i)=>(i+1)+'. '+tr.cells[iId].textContent.trim()+' '+tr.cells[iItem].textContent.trim()).join(', '));
