@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:40
+Updated: 2026-12-07 09:45
 
 ## Hub
 
@@ -38,10 +38,12 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 5. Synced and on main (fff2b9ab1): the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102); open for Muhammed: T99 chip colours, Sync fees buttons.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) Add by hand asks only what the master status needs, (UAT18 D1-01b) Review the answers did nothing (both advisor); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20.
-7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 redirect and outbox (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging (shell). The plan's other items are raised and wait until after UAT 20.
+7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging (shell). The plan's other items are raised and wait until after UAT 20.
 
 
 ## Designer rows (out with the designer)
+
+Next round: O103 (OFA-F-353 Outbox: the selected email in a bottom section, To and CC editable, bulk To/CC change).
 
 Later rounds: B186 (SHELL-F-236 developer landing page) and B187 (SHELL-F-240 Pathway to Production page), new screens, drawn only when those items are planned.
 
@@ -111,7 +113,7 @@ Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-
 | | X | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| ready | 2 | OFA-F-353 | UAT 20: plan items 12 + 13 + 34: email redirect during the pilot with control over which go through; Outbox filters, controls and a confirm before Send all; never sent twice; every approval logged; a gap over OFA-F-173, F-255 and F-225. Ambiguous: which emails the redirect lets through | Functional | 8 | UAT 20 wave A (Muhammed 07-12); starts after this worker's earlier groups merge |
+| ready | 2 | OFA-F-353 | UAT 20: plan items 13 + 34, rewritten by Muhammed 07-12: the Outbox screen enhanced: filters (type, status, recipient, date); bulk approve and bulk Don't send; the selected email opens in a bottom section where To and CC can be changed; bulk change of To and CC; never sent twice; Send all shows how many and to whom; every approval and To/CC change logged. No redirect, no allow-lists (plan item 12 dropped): the hold plus this control is the safeguard | Functional | 8 | UAT 20 wave A; PMBook row rewritten (a65016057); bulk approve and Don't send already exist (OFA-F-173); design row O103 for the bottom section, built functionally meanwhile; starts after ps's group 1 merges |
 | ready | 2 | OFA-F-355 | UAT 20: plan item 35: email wall: the toggle, a confirmation box, a 5 to 15 minute grace period before anything goes out. Ambiguous: Monday's extra criteria (type SEND, countdown with Cancel, alerts, hold the long-overdue, batches, roles and logging) | Functional | 8 | UAT 20 wave A (Muhammed 07-12); starts after this worker's earlier groups merge |
 | | X | (UAT18 D2-09) | UAT 20: Luke: *Download to print and sign* on Separate Initial OFAs did nothing the first time and worked the second time. He also asks: (1) the Fixed/Estimate question should be the Adviser's, not the OFA Team's; (2) the tool should know whether the Adviser nominated a Reference Date; (3) the Adviser shouldn't be forced to give one, and the Initial OFA should carry the date wording only when one is given. Open question: when did it fail, so the test site's log can be read; default: re-test on UAT 19 and ask Luke to note the time of the next failure. Asks (1) to (3) need Luke and Muhammed to agree the design before sizing | Functional | ?? | UAT 20, HIGH, but asks (1)-(3) need Luke and Muhammed to agree the design first; the first-click failure is re-tested on UAT 19 |
 | | X | (UAT18 D2-06) | Later: Luke (UAT 18 feedback): the Exceptions report has no *Select all*. Proposed: a select-all tick box in the table's header that ticks only the rows the current filter shows, as the Anniversary List's does. Confirmed: the header has no tick box today | Functional | 2 | After UAT 20 (Muhammed 07-12: HIGH only now); rank MED |
