@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:29
+Updated: 2026-12-07 09:35
 
 ## Hub
 
@@ -39,10 +39,12 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 4. Building: COMPLIANCE-DASHBOARD-B-189 Closed months read made cheaper (compliance). Both pulled in 07-12.
 5. Syncing: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), back from the designer 07-12; advisor syncs it.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) Add by hand asks only what the master status needs, (UAT18 D1-01b) Review the answers did nothing (both advisor); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20.
-7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 redirect and outbox (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); shell's pilot access, feature switch audit, test tools out of production and Shaw Central tagging (IDs land when shell raises them). The plan's other items are raised and wait until after UAT 20.
+7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 redirect and outbox (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging (shell). The plan's other items are raised and wait until after UAT 20.
 
 
 ## Designer rows (out with the designer)
+
+Later rounds: B186 (SHELL-F-236 developer landing page) and B187 (SHELL-F-240 Pathway to Production page), new screens, drawn only when those items are planned.
 
 For the next round: B185 (shell, B184's test clock board uses the build's three lines word for word), raised by advisor at the 2026-12-07 sync.
 
@@ -74,11 +76,27 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: plan rows; re-applies OFA-F-335 after ps merges)
+## Shell (pointer: wave A group 2 on main; re-applies OFA-F-335 after ps merges)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | (job) | UAT 20: plan items 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40: raise PMBook rows only | Docs | 0 | Raising |
+| >> | 2 | SHELL-F-227 | UAT 20: plan item 9: separate tech review: no test tool (test clock, data reset, probes) can reach Production, each pinned by a test | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| ready | 2 | SHELL-F-228 | UAT 20: plan item 10: feature switch audit of the features built since the 2026-11-30 audit (SHELL-F-200) | Functional | 2 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| ready | 2 | SHELL-F-229 | UAT 20: plan items 11 + 33: pilot access acceptance test: role without the group and group without the role blocked, on the server and the API, typed addresses blocked, removal takes effect at once, pilot-off behaviour. Ambiguous: the 30-second pilot list cache (default: clear it on removal) | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| ready | 2 | SHELL-F-230 | UAT 20: plan item 18: Shaw Central entries tagged by environment; Production never runs a test-site job; audit logs add-only; access denied if the hierarchy can't be read. Ambiguous: which Shaw Central tables the test site writes (its job store is webJob in Misc) | Functional | ?? | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| | X | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-226 | Later: plan item 3: one make command each for the test-site refresh and the UAT release; hand-run commands added; team walk-through | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-232 | Later: plan item 22: decision and ADR: where logs live | Functional | 1 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-233 | Later: plan items 25 + 36: one health check per API that PRTG polls and the developer page reads | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-234 | Later: plan item 25: business alerts, a daily summary email and a support guide | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-235 | Later: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-236 | Later: plan item 36: developer landing page; design row B186 first | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-238 | Later: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | SHELL-F-240 | Later: plan item 40: Pathway to Production page; design row B187 first. Ambiguous: where its checklist is stored (the shell keeps no plugin data) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; go 09:04: re-applies, reviews and commits after ps merges; PMBook row with the code |
 
 ## Portfolio Services (pointer: waits on ps2's merge, then re-merge main and re-send)
@@ -128,7 +146,7 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 | ready | 1 | OFA-F-337 | UAT 20: Overview master list (All OFA Arrangements): a "Last fee charged" column (MM-YYYY, sortable, hidden by default, in the download); design row O101 | Functional | 3 | Ready 0b93a0aba |
 | ready | 1 | OFA-B-469 to OFA-B-505 (odd) | UAT 20: PS SQL sweep 3b waves 2 and 3: OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505 (migrations 0300-0304, 0306-0309, 0316) | Functional | 21 | Ready 0b93a0aba |
 | | X | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | Raised 07-12 by ps for ps2; after UAT 20 (Muhammed 07-12: wave A only) |
-| ready | 2 | OFA-F-351 | UAT 20: plan item 8: the test date everywhere, stored procedures included, through one database "now"; audit keeps the real time; a gap over OFA-F-002 and SHELL-F-222. Ambiguous: does UAT get the time setter | Functional | ?? | UAT 20 wave A (Muhammed 07-12); built by ps2 with OFA-F-359; starts after ps2's group 1 merges |
+| ready | 2 | OFA-F-351 | UAT 20: plan item 8: the test date everywhere, stored procedures included, through one database "now"; audit keeps the real time; a gap over OFA-F-002 and SHELL-F-222. Ambiguous: does UAT get the time setter | Functional | ?? | UAT 20 wave A (Muhammed 07-12); built by ps2, first in its group 2 (Muhammed 07-12: important for testing), then OFA-F-359; starts after ps2's group 1 merges |
 | ready | 2 | OFA-F-359 | UAT 20: plan item 17: an automated check that scans the stored procedures for writes to other databases (Shaw Central, the warehouse stay read-only) | Functional | 3 | UAT 20 wave A (Muhammed 07-12), built by ps2; starts after ps2's group 1 merges |
 | | X | OFA-F-361 | Later: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2; after UAT 20 (Muhammed 07-12: wave A only) |
 | ready | 3 | (UAT18 D2-01) | UAT 20: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake |
