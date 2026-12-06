@@ -156,11 +156,12 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 971.5,
-   "pointsRemaining": 70.0,
-   "pointsTotal": 1041.5,
-   "itemsRemaining": 32,
+   "pointsRemaining": 71.0,
+   "pointsTotal": 1042.5,
+   "itemsRemaining": 33,
    "itemsRemainingUnsized": [
     "REL-024",
+    "REL-047",
     "REL-034",
     "REL-038",
     "REL-039",
@@ -173,7 +174,6 @@
     "SHELL-F-231",
     "SHELL-F-236",
     "SHELL-F-238",
-    "SHELL-F-240",
     "ADVISOR-DASHBOARD-F-196",
     "COMPLIANCE-DASHBOARD-F-061"
    ],
@@ -426,8 +426,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 239.12,
-   "pointsRemaining": 70.0,
-   "itemsRemaining": 32
+   "pointsRemaining": 71.0,
+   "itemsRemaining": 33
   }
  },
  "milestones": [
@@ -510,7 +510,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-07T10:12:45+11:00",
+ "updatedAt": "2026-12-07T10:20:32+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6990,6 +6990,11 @@
    "at": "2026-12-07T10:12:45+11:00",
    "change": "auto: hub main 5af800554",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-07T10:20:32+11:00",
+   "change": "auto: hub main 15aa96310",
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
@@ -7008,7 +7013,7 @@
    "size": 32,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 17 items (4 not sized yet)"
+   "status": "Open, 16 items (3 not sized yet)"
   },
   {
    "id": "Portfolio Services",
@@ -7075,6 +7080,14 @@
    "status": "Open"
   },
   {
+   "id": "REL-048",
+   "item": "Check the fee sync on the live site once it is released",
+   "size": 1,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
    "id": "REL-017",
    "item": "Pilot load: the pilot advisers' accounts from the master spreadsheet",
    "size": 2,
@@ -7120,6 +7133,14 @@
    "size": null,
    "phase": "Prod site",
    "owner": "Muhammed, with Luke",
+   "status": "Open"
+  },
+  {
+   "id": "REL-047",
+   "item": "A Pathway to Production summary on this page: everything still to be done or fixed before the live release, with who owns it",
+   "size": null,
+   "phase": "Housekeeping",
+   "owner": "Development team",
    "status": "Open"
   },
   {

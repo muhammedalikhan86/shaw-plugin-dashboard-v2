@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 10:12
+Updated: 2026-12-07 10:20
 
 ## Hub
 
@@ -47,7 +47,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 Next round: O103 (OFA-F-353 Outbox: the selected email in a bottom section, To and CC editable, bulk To/CC change).
 
-Later rounds: B186 (SHELL-F-236 developer landing page) and B187 (SHELL-F-240 Pathway to Production page), new screens, drawn only when those items are planned.
+Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn only when that item is planned.
 
 For the next round: B185 (shell, B184's test clock board uses the build's three lines word for word), raised by advisor at the 2026-12-07 sync.
 
@@ -76,6 +76,8 @@ Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-
 | | X | REL-044 | Later: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | REL-045 | Later: plan item 31: bug capture from the testers' Teams chat through a read-only Microsoft 365 connector. Ambiguous: adopt it or not (Monday review) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | REL-046 | Later: plan item 32: UAT exit criteria: all UAT 20 test cases pass, no open critical or high bugs, a sign-off period with Nick's and Luke's sign-off. Ambiguous: the period's length | Functional | 0 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
+| | X | REL-047 | Later: Pathway to Production section on the hub status page: every open critical, high and medium item blocking the production release, plus the go-live activities, each with owner and status (replaces SHELL-F-240). Ambiguous: how each PMBook marks critical, high and medium | Functional | ?? | Raised 07-12; hub-owned; severity source first |
+| | X | REL-048 | Later: go-live check: Sync fees tested on production once deployed (UAT refuses the job, OFA-F-323) | Functional | 1 | Raised 07-12; after REL-016; Muhammed |
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
@@ -101,7 +103,6 @@ Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-
 | | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-238 | Later: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| | X | SHELL-F-240 | Later: plan item 40: Pathway to Production page; design row B187 first. Ambiguous: where its checklist is stored (the shell keeps no plugin data) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; go 09:04: re-applies, reviews and commits after ps merges; PMBook row with the code |
 
 ## Portfolio Services (pointer: parked 07-12 (weekly limit); on resume: re-merge main, re-send group 1 with the OFA-F-355 resize to 5)
