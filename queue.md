@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 10:28
+Updated: 2026-12-07 10:34
 
 ## Hub
 
@@ -47,13 +47,14 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 ## Designer rows (out with the designer)
 
-Next round: O103 (OFA-F-353 Outbox: the selected email in a bottom section, To and CC editable, bulk To/CC change).
+Next round (not yet sent):
+1. O103: OFA-F-353 Outbox: the selected email opens in a bottom section with To and CC editable; bulk To/CC change.
+2. B185: B184's test clock board uses the build's three lines word for word (raised by advisor at the 2026-12-07 sync).
+3. O104 (to raise with OFA-F-355): the send confirmation box and the grace-period countdown with Cancel.
+
+Waiting on Muhammed, from the 2026-12-07 round (synced, fff2b9ab1): T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
 Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn only when that item is planned.
-
-For the next round: B185 (shell, B184's test clock board uses the build's three lines word for word), raised by advisor at the 2026-12-07 sync.
-
-Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-services.md "Sync findings, 2026-12-07". Waiting on Muhammed: T99 chips (board colours or the build's grey) and Sync fees done/failed buttons (board's Close or the build's). The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
