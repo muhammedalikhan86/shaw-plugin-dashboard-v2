@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:35
+Updated: 2026-12-07 09:38
 
 ## Hub
 
@@ -32,11 +32,10 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 **UAT 19** (released 07-12 08:31; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 20** (next)
-0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134); OFA-F-343 the test-site seed's OFA Team quarantines carry their own month's date (8c35be96e, migration 0317).
+0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134); OFA-F-343 the test-site seed's OFA Team quarantines carry their own month's date (8c35be96e, migration 0317); COMPLIANCE-DASHBOARD-B-189 the Closed months read does about an eighth of the work (385277507).
 1. Still to merge: ps2 0b93a0aba: design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"); OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default; PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505).
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
-4. Building: COMPLIANCE-DASHBOARD-B-189 Closed months read made cheaper (compliance). Both pulled in 07-12.
 5. Syncing: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), back from the designer 07-12; advisor syncs it.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) Add by hand asks only what the master status needs, (UAT18 D1-01b) Review the answers did nothing (both advisor); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20.
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 redirect and outbox (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging (shell). The plan's other items are raised and wait until after UAT 20.
@@ -83,7 +82,7 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 | >> | 2 | SHELL-F-227 | UAT 20: plan item 9: separate tech review: no test tool (test clock, data reset, probes) can reach Production, each pinned by a test | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
 | ready | 2 | SHELL-F-228 | UAT 20: plan item 10: feature switch audit of the features built since the 2026-11-30 audit (SHELL-F-200) | Functional | 2 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
 | ready | 2 | SHELL-F-229 | UAT 20: plan items 11 + 33: pilot access acceptance test: role without the group and group without the role blocked, on the server and the API, typed addresses blocked, removal takes effect at once, pilot-off behaviour. Ambiguous: the 30-second pilot list cache (default: clear it on removal) | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
-| ready | 2 | SHELL-F-230 | UAT 20: plan item 18: Shaw Central entries tagged by environment; Production never runs a test-site job; audit logs add-only; access denied if the hierarchy can't be read. Ambiguous: which Shaw Central tables the test site writes (its job store is webJob in Misc) | Functional | ?? | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| ready | 2 | SHELL-F-230 | UAT 20: plan item 18: Shaw Central entries tagged by environment; Production never runs a test-site job; audit logs add-only; access denied if the hierarchy can't be read. Found: the test site writes no Shaw Central table (UAT connections all name Misc, guarded at start-up); scope agreed: no tag column, the finding recorded, tests pin UAT = Misc and Production = ShawCentral, directory readers fail closed | Functional | 2 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
 | | X | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-226 | Later: plan item 3: one make command each for the test-site refresh and the UAT release; hand-run commands added; team walk-through | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
@@ -155,12 +154,11 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Compliance (pointer: COMPLIANCE-DASHBOARD-B-189)
+## Compliance (pointer: idle; next waits on Muhammed (the spreadsheet and reset group))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | COMPLIANCE-DASHBOARD-F-061 | Later: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Raised 07-12 (likely 8, to split); after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | COMPLIANCE-DASHBOARD-F-062 | Later: plan item 23 (UAT 20 plan): research: what Australian privacy law requires of us, including how long data is kept. Ambiguous: who at Shaw gives the authoritative answer; whether a Shaw retention policy already exists | Functional | 3 | Raised 07-12; waits on Muhammed's priority |
-| >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | 2 | Reviewer PASS, verified by the hub (7,330 to 887 reads, same rows; no migration); Integration (affected) since 09:41 |
 | | X | (UAT18 D1-02b) | Later: Luke (UAT 18 feedback): "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | After UAT 20 (Muhammed 07-12: HIGH only now); rank MED |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
