@@ -158,10 +158,18 @@
    "pointsDone": 945.5,
    "pointsRemaining": 50.0,
    "pointsTotal": 995.5,
-   "itemsRemaining": 25,
+   "itemsRemaining": 26,
    "itemsRemainingUnsized": [
     "REL-024",
-    "REL-034"
+    "REL-034",
+    "REL-038",
+    "REL-039",
+    "REL-040",
+    "REL-041",
+    "REL-042",
+    "REL-043",
+    "REL-044",
+    "REL-045"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -413,7 +421,7 @@
    "rateLast10": 113.0,
    "rateWhole": 236.74,
    "pointsRemaining": 50.0,
-   "itemsRemaining": 25
+   "itemsRemaining": 26
   }
  },
  "milestones": [
@@ -496,7 +504,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-07T09:16:58+11:00",
+ "updatedAt": "2026-12-07T09:24:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6863,6 +6871,11 @@
    "at": "2026-12-07T09:16:58+11:00",
    "change": "auto: hub main e6b851961",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-07T09:24:23+11:00",
+   "change": "auto: hub main 2efd089f7",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -7026,6 +7039,78 @@
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Done"
+  },
+  {
+   "id": "REL-038",
+   "item": "A dress rehearsal on the test site with real data, behind the test site's safeguards",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-039",
+   "item": "Check the portal's figures against the source system for a few real accounts",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-040",
+   "item": "Test a database restore once and prepare the scheduled jobs for the standby server",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-041",
+   "item": "Security review, starting with database passwords",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-042",
+   "item": "Check how closely the test site matches the live site",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-043",
+   "item": "A second test site closer to the live site",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-044",
+   "item": "New test scripts from UAT 19 and 20, run by Muhammed first, then the testers",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-045",
+   "item": "Collect reported bugs from the testers' Teams chat",
+   "size": null,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-046",
+   "item": "Agree the exit criteria for leaving testing, with sign-off from Nick and Luke",
+   "size": 0,
+   "phase": "UAT 20 plan",
+   "owner": "Muhammed, with Nick and Luke",
+   "status": "Open"
   }
  ],
  "waitingOnOthers": 6,
