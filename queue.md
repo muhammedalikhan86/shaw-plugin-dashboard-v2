@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:06
+Updated: 2026-12-07 09:08
 
 ## Hub
 
@@ -118,7 +118,7 @@ The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | ?? | Pulled in by Muhammed 07-12; PMBook row with the code; size it at intake |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | 2 | Building since 09:09: MonthsSql rewritten in the Compliance API, measured old vs new at peak size; no migration unless the measurement needs one (0318 reserved) |
 | | 2 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102 | Docs | 0 | Waits on the designer (prompt sent 2026-12-07) |
 | | X | (UAT18 D1-02b) | UAT 20: Luke: "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | Waiting on Muhammed's read; rank MED |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
