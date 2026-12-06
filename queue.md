@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:24
+Updated: 2026-12-07 09:25
 
 ## Hub
 
@@ -43,6 +43,8 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 
 ## Designer rows (out with the designer)
+
+For the next round: B185 (shell, B184's test clock board uses the build's three lines word for word), raised by advisor at the 2026-12-07 sync.
 
 Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syncs). The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
 
@@ -141,6 +143,6 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 |---|---|---|---|---|---|---|
 | | X | COMPLIANCE-DASHBOARD-F-061 | UAT 20: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Raised 07-12 (likely 8, to split); waits on Muhammed's priority |
 | | X | COMPLIANCE-DASHBOARD-F-062 | Later: plan item 23 (UAT 20 plan): research: what Australian privacy law requires of us, including how long data is kept. Ambiguous: who at Shaw gives the authoritative answer; whether a Shaw retention policy already exists | Functional | 3 | Raised 07-12; waits on Muhammed's priority |
-| >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | 2 | Building since 09:09: MonthsSql rewritten in the Compliance API, measured old vs new at peak size; no migration unless the measurement needs one (0318 reserved) |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | 2 | Reviewer PASS, verified by the hub (7,330 to 887 reads, same rows; no migration); Integration (affected) since 09:41 |
 | | X | (UAT18 D1-02b) | UAT 20: Luke: "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | Waiting on Muhammed's read; rank MED |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
