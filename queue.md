@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:08
+Updated: 2026-12-07 09:13
 
 ## Hub
 
@@ -31,11 +31,11 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 **UAT 19** (released 07-12 08:31; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 20** (next)
-0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134).
+0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134); OFA-F-343 the test-site seed's OFA Team quarantines carry their own month's date (8c35be96e, migration 0317).
 1. Still to merge: ps2 0b93a0aba: design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"); OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default; PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505).
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
-4. Building: OFA-F-343 seed quarantines dated in their own month (shell, on main, migration 0317); COMPLIANCE-DASHBOARD-B-189 Closed months read made cheaper (compliance). Both pulled in 07-12.
+4. Building: COMPLIANCE-DASHBOARD-B-189 Closed months read made cheaper (compliance). Both pulled in 07-12.
 5. Planned: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), sent 2026-12-07; compliance syncs it when the designer is done.
 6. Planned, waiting on Muhammed's read: the 15 UAT 18 feedback points not yet covered (rows tagged (UAT18 ...) in the Portfolio Services and Compliance tables), with their open questions.
 
@@ -62,12 +62,11 @@ The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: OFA-F-343, then re-applies OFA-F-335 after ps merges)
+## Shell (pointer: re-applies OFA-F-335 after ps merges)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-343 | UAT 20: test-site seed's OFA Team quarantines carry their own month's date, not the seed's run date (a time parameter on dbo.usp_CycleEntry_MoveToQuarantineByOfaTeam; migration 0317, reserved by the hub) | Functional | ?? | Pulled in by Muhammed 07-12; built on main by shell (idle worker first); PMBook row with the code; size it at intake; commit by path before ps2 and ps merge |
-| ready | 2 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; go 09:04: re-applies, reviews and commits after ps merges; PMBook row with the code |
+| ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; go 09:04: re-applies, reviews and commits after ps merges; PMBook row with the code |
 
 ## Portfolio Services (pointer: waits on ps2's merge, then re-merge main and re-send)
 
