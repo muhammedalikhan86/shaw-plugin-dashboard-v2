@@ -3,9 +3,11 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-05 05:47
+Updated: 2026-12-07 08:17
 
 ## Hub
+
+**HOLD (2026-12-07 08:17, Muhammed):** everything but the UAT 19 release and its stabilisation is on hold until Muhammed lays out the critical path. No UAT 20 merges, no speed round, no telemetry, no findings intake.
 
 Stacks: :4230 is Muhammed's (compliance serves it); workers start their own, at most 3 at once.
 
