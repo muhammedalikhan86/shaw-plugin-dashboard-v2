@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 10:40
+Updated: 2026-12-07 10:41
 
 ## Hub
 
@@ -43,7 +43,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-226 make commands kept current (built by advisor). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20, shell wave A's HIGH bug: SHELL-B-271 a failed Act As lookup runs the request as the real caller (all four APIs); next for shell on Muhammed's go.
 9. UAT 20, Luke (UAT 18 D1-02b): COMPLIANCE-DASHBOARD-B-191 "Fees as at" shows the last GridPay load (compliance, with the same fix for the Adviser Dashboard).
-10. UAT 20, shell group (Muhammed 07-12): SHELL-B-272 live server environment pinned, SHELL-B-273 uat-refresh refuses live targets, SHELL-B-274 test host guard, SHELL-B-275 remaining guard tests, SHELL-B-276 directory fallbacks.
+10. UAT 20, shell group (Muhammed 07-12): SHELL-B-272 live server environment pinned, SHELL-B-273 uat-refresh refuses live targets, SHELL-B-274 test host guard, SHELL-B-275 remaining guard tests, SHELL-B-276 directory fallbacks, OFA-B-563 the load-test route and seed-instant parameters kept off Production.
 
 
 ## Designer rows (out with the designer)
@@ -90,7 +90,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: building SHELL-B-272 to B-276 as one group (Muhammed 07-12); next SHELL-B-271 (HIGH) on Muhammed's go)
+## Shell (pointer: building SHELL-B-272 to B-276 plus OFA-B-563 as one group (Muhammed 07-12); next SHELL-B-271 (HIGH) on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -99,6 +99,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 1 | SHELL-B-274 | UAT 20: business tests and the shell's e2e have no host guard; BT_BASE_URL and BASE_URL may name the live site | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
 | >> | 1 | SHELL-B-275 | UAT 20: guard tests still missing after SHELL-F-227 (Compliance OpenAPI on Production, the shell's demo build left out, PS signing stub on Production) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
 | >> | 1 | SHELL-B-276 | UAT 20: two directory fallbacks found by SHELL-F-230's fail-closed review (defence in depth) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
+| >> | 1 | OFA-B-563 | UAT 20: two test tools reach the live database or site: the load-test route is mapped in Production; the seed-instant parameters have no guard test | Functional | 1 | Shell group (Muhammed 07-12): folded in with SHELL-B-272 to B-276 |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
 | >> | 2 | SHELL-F-226 | UAT 20: plan item 3: make commands kept current (test-site refresh, UAT release, every target matching its script), each with the exact hand-run command beside it; no team walk-through (Muhammed 07-12) | Functional | 3 | advisor builds it now (Muhammed 07-12) |
 
@@ -135,7 +136,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-B-563 | Later: two test tools reach the live database or site: the load-test route is mapped in Production; the seed-instant parameters have no guard test | Functional | 1 | Raised 07-12 by SHELL-F-227 |
 | | X | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
