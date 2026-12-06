@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:58
+Updated: 2026-12-07 10:00
 
 ## Hub
 
@@ -15,6 +15,8 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): 26 points; 16 already covered (fixed in UAT 18 or 19, or an existing item); the other 15 are rows tagged (UAT18 ...) in the Portfolio Services (14) and Compliance (1) tables, each with what Luke pointed out and the proposed fix or open question; waiting on Muhammed's read. Full analysis: C:/Users/MUHAMM~1.KHA/AppData/Local/Temp/claude/s/238098804589/scratchpad/uat18-feedback-analysis.md
 2. UAT 20 merges (go 09:04), in this order: ps2 merged (a121e3306; 0306 adds dbo.Notice columns Compliance may read), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and sends a new sha (full run after), then shell re-applies OFA-F-335, then advisor's T96 stack run.
 3. UAT 20 plan, wave A only plus Luke's HIGH items (Muhammed 07-12); Monday check-first pages (items 17, 18, 35, 40) being written to docs/hub/2026-12-07-monday-check-first.md. Raising (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
+4. Parked for the weekly limit (07-12): ps 0af1553b4, ps2 42c0a1b74 (merged), advisor 82d3f7454, compliance 02ca54769, nothing half-done. Shell resumed alone (10:00, Muhammed) to finish and commit its wave A (SHELL-F-227, F-228, F-229, F-230); its park backup is in C:/Users/muhammedali.khan/hub-park/2026-12-07/. Resume order for the rest: ps re-merges main and re-sends group 1 (with the OFA-F-355 resize to 5), ps2 G2, then advisor T96.
+5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
 
 ### On hold
 
