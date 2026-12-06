@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 10:54
+Updated: 2026-12-07 10:57
 
 ## Hub
 
@@ -43,7 +43,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-226 make commands kept current (built by advisor). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20, shell wave A's HIGH bug: SHELL-B-271 a failed Act As lookup runs the request as the real caller (all four APIs); next for shell on Muhammed's go.
 9. UAT 20, Luke (UAT 18 D1-02b): COMPLIANCE-DASHBOARD-B-191 "Fees as at" shows the last GridPay load (compliance, with the same fix for the Adviser Dashboard).
-10. UAT 20, shell group (Muhammed 07-12): SHELL-B-276 directory fallbacks (part 1 on main in 943c93a26; part 2 environment checks open), OFA-B-563 the load-test route and seed-instant parameters kept off Production.
+10. UAT 20, shell group (Muhammed 07-12): SHELL-B-276 directory fallbacks (part 1 on main in 943c93a26; part 2 environment checks open), OFA-B-563 (part 1, the load-test route UAT-only, on main in 30fad37cb; part 2, the seed-instant guard test, open).
 
 
 ## Designer rows (out with the designer)
@@ -90,7 +90,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: SHELL-B-272 to B-275 on main 07-12; building OFA-B-563, then SHELL-B-276 part 2; park at 11:21 for the account switch; next SHELL-B-271 (HIGH) on Muhammed's go)
+## Shell (pointer: parked 07-12 for the account switch, tree clean; on resume: OFA-B-563 part 2 and SHELL-B-276 part 2 as one run; next SHELL-B-271 (HIGH) on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
