@@ -1,0 +1,215 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update 17</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.pill { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.seen { font-weight: 500; }
+.why { margin: 0; color: var(--fg); }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 07-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">A new test release reached the Shaw Portal test site on 07-12-2026, between 08:20 and 08:31. The portal itself, Portfolio Services, the Adviser Dashboard and the Compliance Dashboard have changed; the Landing Page is unchanged. Afterwards, the test site's data was refreshed with the day-one data, so all earlier test work has been reset and testing starts from fresh data. Severity runs Critical, High, Medium, Low, Cosmetic.</p>
+</header>
+
+<nav>
+  <a href="#reported">Reported on the test site</a>
+  <a href="#new">Also new</a>
+  <a href="#retest">What to re-test</a>
+  <a href="#cases">Test cases to try</a>
+  <a href="#data">Test site data</a>
+</nav>
+
+<section class="part" id="reported">
+  <div class="part-head"><h2>Reported on the test site</h2><span class="tag">04-12-2026</span></div>
+  <p class="lede">These were reported by the OFA Team on the test site. Each one says whether it came from the test site's data or from the portal, how serious it is, and what has changed.</p>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>
+      <div class="seen">Issue the month was refused as "already issued", no emails went out, and the next month could not be started.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Critical</span><span class="pill">Fixed</span></div>
+      <p class="why">When the same person's issue reaches the portal twice, the second is now taken as done and no refusal shows. On the test site, issuing a month opens and builds the next month. A renewal notice issued on the test site reads "Queued", because the test site sends no signing requests and every email waits for the OFA Team's approval in the Outbox.</p>
+    </li>
+    <li>
+      <div class="seen">A termination or a fee-off confirmation could be saved without any evidence.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Fixed</span></div>
+      <p class="why">Confirm fee turned off, on the Expired report and on an account's record, and Record a termination the adviser ended now need at least one file before they can be saved. The file shows on the account's History. On the Adviser Dashboard, Fee turned off at the platform needs files too, on Closures and on the Renewal tracker.</p>
+    </li>
+    <li>
+      <div class="seen">Add to the master on the Exceptions report put an Active account on the master with no dates.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Fixed</span></div>
+      <p class="why">Add to the master now also takes the Reference Date, the payment frequency and the initial OFA date. All three are required when the status chosen is Active, and optional for No OFA and Terminated.</p>
+    </li>
+    <li>
+      <div class="seen">The Exceptions report had no way to sync the fees by hand.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">Sync fees is back on the Exceptions report. It starts the GridPay fee sync, follows it to the end, checks the fees again, and updates the open month's Anniversary List if that month is not yet published. Its last line says what changed.</p>
+    </li>
+    <li>
+      <div class="seen">There were no sample expired accounts to try both fee-off confirmations.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The test site's data now carries accounts S9976001 to S9976023, covering expired, expiring, marked off by the Adviser, confirmed off, client closures and renewals in each signing state.</p>
+    </li>
+    <li>
+      <div class="seen">Testers could not refresh the test site's data themselves.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">The test site's top bar now has a Refresh test data button for the test site's testers. It is described under "Also new in this release".</p>
+    </li>
+    <li>
+      <div class="seen">OFA History was empty on test accounts, for example S9971003.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">This was already fixed in the test site's data of 04-12-2026; the report came from a session before that refresh. The data refreshed today carries up to three earlier OFA years for each account with a Reference Date.</p>
+    </li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>
+      <div class="seen">Submit on the OFA questionnaire said "Missing an answer" for S9974003, though the real gap was the entity type.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">Nothing was sent now names the missing detail. For a missing entity type it reads "Missing the entity type. Use Request a correction in the row's menu". The Adviser follows the request on the new My requests page, and the OFA Team closes it with a note on the Back Office requests page.</p>
+    </li>
+  </ol>
+
+  <h3>Compliance Dashboard</h3>
+  <ol>
+    <li>
+      <div class="seen">The Expired tab on Signing and expiry listed client-initiated terminations.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Fixed</span></div>
+      <p class="why">A client-initiated closure is a termination, not an expiry. Expired and Confirmed off now list only accounts whose Expiry Date has lapsed; their counts, export and explanations follow.</p>
+    </li>
+    <li>
+      <div class="seen">The answers on Closed months showed no forecast fee.</div>
+      <div class="meta"><span class="pill">Portal</span><span class="pill">Severity: High</span><span class="pill">Fixed</span></div>
+      <p class="why">The figure shown was the Adviser's forecast, labelled as the past 12 months' ASF. The answers dialog now shows both: the past 12 months' ASF, then the forecast for the next 12 months, each with its own label.</p>
+    </li>
+    <li>
+      <div class="seen">A document on an account's record, for example S18984, could not be previewed.</div>
+      <div class="meta"><span class="pill">Test site data</span><span class="pill">Severity: Medium</span><span class="pill">Fixed</span></div>
+      <p class="why">On the test site, only S110438 can be previewed, because it is the one test account linked to a real DART document. That document is an Initial OFA.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="part" id="new">
+  <div class="part-head"><h2>Also new in this release</h2><span class="tag">07-12-2026</span></div>
+
+  <h3>The portal</h3>
+  <ol>
+    <li>On the test site only, the top bar has a Refresh test data button for the test site's testers. It resets all test work on the test site, for everyone. It asks first, then shows the progress of the refresh step by step, and reloads the portal once the refresh is done.</li>
+  </ol>
+
+  <h3>Portfolio Services</h3>
+  <ol>
+    <li>On the monthly cycle's Anniversary List, each row has an Actions menu with Move to cull list, and rows can be ticked. A Move to cull list button beside Add an account to this month moves every ticked row.</li>
+    <li>The Back Office requests page lists the corrections Advisers have asked for beside the open asks. The OFA Team closes a correction with a note, and the Adviser sees it as Done.</li>
+    <li>On the Overview, the folded cards show their figures, and each figure works as it does on the unfolded card.</li>
+    <li>A dialog with a single required note opens with the cursor in the note. The same applies on the Adviser Dashboard and the Compliance Dashboard.</li>
+  </ol>
+
+  <h3>Adviser Dashboard</h3>
+  <ol>
+    <li>A new My requests page, under OFA Dashboard, lists every Back Office request the Adviser has raised, across all months, with its state (Open or Done) and Back Office's note. The questionnaire's CHANGE REQUEST RAISED chip says Open or Done and opens My requests on that account.</li>
+    <li>When Submit finds accounts still missing an answer, Nothing was sent also offers Submit the ready ones. The complete accounts go; the rest stay Due, tinted, with what they lack.</li>
+    <li>On an account's History, the line for answers the OFA Team entered says how many questions were answered and whether the forecast was given.</li>
+  </ol>
+
+  <h3>Compliance Dashboard</h3>
+  <ol>
+    <li>History reads "Fees synced from GridPay" when a fee sync updated the open month's list, with how many rows were updated and added.</li>
+  </ol>
+
+  <h3>Test site data</h3>
+  <ol>
+    <li>New test accounts S9976001 to S9976023: expired, not confirmed (S9976001 to S9976003; S9976001 has three platform accounts); expiring around today (S9976004 to S9976008); marked off by the Adviser, waiting for the OFA Team (S9976009, S9976010); confirmed off with a file (S9976011, S9976012); Back Office correction requests waiting (S9976013 to S9976015); client closures in each band and overdue (S9976016 to S9976019); a closure marked fee off (S9976020); a declined renewal (S9976021); a partly signed joint renewal (S9976022); and a fully signed renewal (S9976023).</li>
+    <li>Each issued month's Quarantine list now holds accounts: September S9971019 and S9971021, October S9971022 and S9971023, November S9971024 and S9971025. One in each month was moved there by the OFA Team with a reason; S9971023 was answered while still in quarantine. Each month's held accounts are carried into the next month's list.</li>
+  </ol>
+</section>
+
+<section class="part" id="retest">
+  <div class="part-head"><h2>What to re-test</h2><span class="tag">07-12-2026</span></div>
+  <ol>
+    <li>Issue the month: no refusal after a successful issue, and the next month opens with its Anniversary List built.</li>
+    <li>Confirm fee turned off and Record a termination the adviser ended: a file is required and shows on History.</li>
+    <li>Add to the master on the Exceptions report, for an Active account: the three dates are required.</li>
+    <li>Sync fees on the Exceptions report.</li>
+    <li>The Expired tab on the Compliance Dashboard lists lapsed Expiry Dates only.</li>
+    <li>The answers dialog on Closed months shows the past 12 months' ASF and the forecast.</li>
+    <li>A missing entity type on the OFA questionnaire, through Request a correction, My requests and the OFA Team closing the correction.</li>
+    <li>OFA History on S9971003, and Preview on S110438.</li>
+    <li>Refresh test data from the top bar.</li>
+    <li>The Anniversary List's row menu and the bulk Move to cull list.</li>
+    <li>Submit the ready ones on the OFA questionnaire.</li>
+  </ol>
+</section>
+
+<section class="part" id="cases">
+  <div class="part-head"><h2>Test cases to try</h2><span class="tag">07-12-2026</span></div>
+  <ol>
+    <li>Portfolio Services, Expired report: on S9976001, open Confirm fee turned off. The button stays disabled until a file is attached. Save with a file, then open the account's record: History shows the file.</li>
+    <li>Portfolio Services, Expired report: on S9976009, which the Adviser has marked off, confirm the fee is off with a file. Then check on the Compliance Dashboard that it moves to Confirmed off, beside S9976011 and S9976012.</li>
+    <li>Adviser Dashboard, acting as the Adviser of S9976016: on Closures, choose Fee turned off at the platform. Record stays disabled until a file is attached.</li>
+    <li>Portfolio Services, Exceptions report: on a No Record: Retail row, choose Add to the master with the status Active. The add waits until the Reference Date, the payment frequency and the initial OFA date are all given. Then press Sync fees and read its last line.</li>
+    <li>Portfolio Services, Back Office requests: close the open correction on S9976013 with a note. Then, acting as its Adviser on the Adviser Dashboard, open My requests: the request reads Done, with the note.</li>
+    <li>Adviser Dashboard, OFA questionnaire: tick several accounts, including one with an answer missing, and press Submit. Nothing was sent names what is missing; press Submit the ready ones. Only the complete accounts are sent; the other stays Due and tinted.</li>
+    <li>Portfolio Services, monthly cycle: on December's Anniversary List, use a row's Actions menu to move one account to the cull list, then tick two rows and use the bulk Move to cull list.</li>
+    <li>Compliance Dashboard, Closed months: open October's Quarantine list. S9971022 shows with the OFA Team's reason, S9971023 shows with its answers complete, and September's S9971019 and S9971021 are carried in. Open the answers of an accepted account, for example S9971001: the past 12 months' ASF and the forecast show with their own labels.</li>
+    <li>Compliance Dashboard, Signing and expiry: Expired lists S9976001 to S9976003 and no client-initiated closure.</li>
+    <li>Top bar: press Refresh test data, read the warning, confirm, and watch the progress until the portal reloads. Agree a time with the other testers first, as it resets everyone's work.</li>
+  </ol>
+</section>
+
+<aside class="off" id="data" style="break-inside: avoid">
+  <h2>Test site data</h2>
+  <p>The test site's data was refreshed with the day-one data on 07-12-2026, after the release. Work done on the test site before then has been reset. The months up to November 2026 are issued. December 2026 is open with its Anniversary List built, ready for the OFA Team to review and publish. The accounts S9976001 to S9976023 count their dates from the day of the refresh, so their states move on by a day each day.</p>
+</aside>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>Portfolio Services: e-signing is off on the test site, so it does not send signing requests to clients.</li>
+    <li>Every email waits for the OFA Team's approval in the Outbox, so no emails go out from the test site.</li>
+    <li>Portfolio Services: the automatic month-end steps and the automatic build of the month on the 1st stay switched off on the test site.</li>
+  </ul>
+</aside>
+</div>
+</html>
