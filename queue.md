@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 08:34
+Updated: 2026-12-07 08:37
 
 ## Hub
 
@@ -41,7 +41,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 ## Designer rows (next prompt, not yet sent)
 
-Nothing is out with the designer: the 04-12 round (version 337) is back and synced. Next prompt, not yet written or sent (Muhammed ruled 04-12 16:14 these rows go next): B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, O102 (OFA-F-341 cull-with-status choice on a No OFA answer), T99, T100, the O71 Import dialog headings, and O97's Needs attention figure name.
+Nothing is out with the designer: the 04-12 round (version 337) is back and synced. Next prompt, being written 2026-12-07, not yet sent (Muhammed ruled 04-12 16:14 these rows go next): B184 (redraw B182's test clock on Shell-ActAs), O100 (redraw B166 "Add attachments *" and OFA-F-323's Sync fees; old copies in 9c29b17b2, 13c6f20e4, d3763efeb), M91, M92, O98, O99, O101, O102 (OFA-F-341 cull-with-status choice on a No OFA answer), T99, T100, the O71 Import dialog headings, and O97's Needs attention figure name.
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -60,10 +60,11 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle, holding)
+## Shell (pointer: UAT 18 feedback rows)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 0 | (job) | UAT 20: draft queue rows for every UAT 18 feedback point not yet fixed (what Luke pointed out, the proposed fix or the open question), read only, to the hub | Docs | 0 | Building (briefed 2026-12-07) |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; re-applies, reviews and commits on Muhammed's go; PMBook row with the code |
 | | X | OFA-F-343 | Later: test-site seed's OFA Team quarantines carry their own month's date, not the seed's run date (needs a time parameter on dbo.usp_CycleEntry_MoveToQuarantineByOfaTeam, a migration) | Functional | ?? | Not planned; PMBook row with the code |
 
