@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 10:38
+Updated: 2026-12-07 10:40
 
 ## Hub
 
@@ -43,6 +43,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-226 make commands kept current (built by advisor). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20, shell wave A's HIGH bug: SHELL-B-271 a failed Act As lookup runs the request as the real caller (all four APIs); next for shell on Muhammed's go.
 9. UAT 20, Luke (UAT 18 D1-02b): COMPLIANCE-DASHBOARD-B-191 "Fees as at" shows the last GridPay load (compliance, with the same fix for the Adviser Dashboard).
+10. UAT 20, shell group (Muhammed 07-12): SHELL-B-272 live server environment pinned, SHELL-B-273 uat-refresh refuses live targets, SHELL-B-274 test host guard, SHELL-B-275 remaining guard tests, SHELL-B-276 directory fallbacks.
 
 
 ## Designer rows (out with the designer)
@@ -89,10 +90,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: OFA-B-585 on main (0ca2d88cc); holding; next SHELL-B-271 (HIGH) on Muhammed's go)
+## Shell (pointer: building SHELL-B-272 to B-276 as one group (Muhammed 07-12); next SHELL-B-271 (HIGH) on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL-B-272 | UAT 20: the live server is Production only because nothing sets ASPNETCORE_ENVIRONMENT; no shipped web.config names it | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
+| >> | 1 | SHELL-B-273 | UAT 20: scripts/uat/uat-refresh.ps1 accepts live targets (-ApiFolder, -ConfigurationUrl, -ShellApiUrl) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
+| >> | 1 | SHELL-B-274 | UAT 20: business tests and the shell's e2e have no host guard; BT_BASE_URL and BASE_URL may name the live site | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
+| >> | 1 | SHELL-B-275 | UAT 20: guard tests still missing after SHELL-F-227 (Compliance OpenAPI on Production, the shell's demo build left out, PS signing stub on Production) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
+| >> | 1 | SHELL-B-276 | UAT 20: two directory fallbacks found by SHELL-F-230's fail-closed review (defence in depth) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
 | >> | 2 | SHELL-F-226 | UAT 20: plan item 3: make commands kept current (test-site refresh, UAT release, every target matching its script), each with the exact hand-run command beside it; no team walk-through (Muhammed 07-12) | Functional | 3 | advisor builds it now (Muhammed 07-12) |
 
@@ -100,11 +106,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-B-272 | Later: the live server is Production only because nothing sets ASPNETCORE_ENVIRONMENT; no shipped web.config names it | Functional | 1 | Raised 07-12 by SHELL-F-227 |
-| | X | SHELL-B-273 | Later: scripts/uat/uat-refresh.ps1 accepts live targets (-ApiFolder, -ConfigurationUrl, -ShellApiUrl) | Functional | 1 | Raised 07-12 by SHELL-F-227 |
-| | X | SHELL-B-274 | Later: business tests and the shell's e2e have no host guard; BT_BASE_URL and BASE_URL may name the live site | Functional | 1 | Raised 07-12 by SHELL-F-227 |
-| | X | SHELL-B-275 | Later: guard tests still missing after SHELL-F-227 (Compliance OpenAPI on Production, the shell's demo build left out, PS signing stub on Production) | Functional | 1 | Raised 07-12 by SHELL-F-227 |
-| | X | SHELL-B-276 | Later: two directory fallbacks found by SHELL-F-230's fail-closed review (defence in depth) | Functional | 1 | Raised 07-12 by SHELL-F-230; low |
 | | X | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
