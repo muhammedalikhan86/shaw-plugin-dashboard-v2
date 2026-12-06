@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 08:37
+Updated: 2026-12-07 08:40
 
 ## Hub
 
@@ -12,7 +12,7 @@ Updated: 2026-12-07 08:37
 Stacks: none running. Workers start their own, at most 3 at once, once the hold lifts.
 
 0. UAT 19 stabilisation: watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
-1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): listed and ranked by shell (26 points; 11 fixed in UAT 19 or 18); waiting on Muhammed's picks for UAT 20 and his word on the 5 open questions' defaults.
+1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): 26 points; 16 already covered (fixed in UAT 18 or 19, or an existing item); the other 15 are rows tagged (UAT18 ...) in the Portfolio Services (14) and Compliance (1) tables, each with what Luke pointed out and the proposed fix or open question; waiting on Muhammed's read. Full analysis: C:/Users/MUHAMM~1.KHA/AppData/Local/Temp/claude/s/238098804589/scratchpad/uat18-feedback-analysis.md
 2. UAT 20 merges, on Muhammed's go, in this order: ps2 0b93a0aba first (full run after; 0306 adds dbo.Notice columns Compliance may read), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and sends a new sha (full run after), then shell re-applies OFA-F-335, then advisor's T96 stack run.
 
 ### On hold
@@ -35,7 +35,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 4. Planned: the next designer round, prompt not yet sent (B184, O100, M91, M92, O98, O99, O101, O102, T99, T100, O71 headings, O97 figure name), synced by compliance when the designer is done.
-5. Planned: whatever Muhammed folds in from the UAT 18 feedback list.
+5. Planned, waiting on Muhammed's read: the 15 UAT 18 feedback points not yet covered (rows tagged (UAT18 ...) in the Portfolio Services and Compliance tables), with their open questions.
 
 **Wishlist** (no release): Adviser Dashboard "All" page size.
 
@@ -60,11 +60,10 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: UAT 18 feedback rows)
+## Shell (pointer: idle, holding)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 0 | (job) | UAT 20: draft queue rows for every UAT 18 feedback point not yet fixed (what Luke pointed out, the proposed fix or the open question), read only, to the hub | Docs | 0 | Building (briefed 2026-12-07) |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; re-applies, reviews and commits on Muhammed's go; PMBook row with the code |
 | | X | OFA-F-343 | Later: test-site seed's OFA Team quarantines carry their own month's date, not the seed's run date (needs a time parameter on dbo.usp_CycleEntry_MoveToQuarantineByOfaTeam, a migration) | Functional | ?? | Not planned; PMBook row with the code |
 
@@ -78,6 +77,20 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | ready | 1 | OFA-B-557 | UAT 20: Compliance › Wording › Load a new approved version: Preview open to everyone the Wording page lets in (read-only, SAMPLE data) | Functional | 1 | Ready 6829a87ab |
 | ready | 1 | OFA-B-561 | UAT 20: a quarantined entry carried into the next month keeps its reason note on the Closed months list | Functional | ?? | Ready 6829a87ab (migration 0310) |
 | ready | 1 | OFA-F-341 | UAT 20: Adviser review: when the adviser answers No OFA, the OFA Team's move to the cull list also sets the master status: Terminated (date and a required evidence file) or No OFA; design row O102 | Functional | ?? | Ready 6829a87ab (migration 0311) |
+| | X | (UAT18 D2-01) | UAT 20: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | Waiting on Muhammed's read; rank HIGH |
+| | X | (UAT18 D2-04a) | UAT 20: Luke: *Add an arrangement by hand* asks a Terminated (or No OFA) arrangement for a Reference Date and an Initial OFA commencement date it doesn't have. Proposed: ask the master status first, then only what it needs: Active, the Reference Date and commencement date; No OFA, neither; Terminated, the termination date only. This is the rule already ruled for *Add to the master* (OFA-F-327). Confirmed in the screen: both dates are required whatever the status | Functional | 3 | Waiting on Muhammed's read; rank HIGH |
+| | X | (UAT18 D2-09) | UAT 20: Luke: *Download to print and sign* on Separate Initial OFAs did nothing the first time and worked the second time. He also asks: (1) the Fixed/Estimate question should be the Adviser's, not the OFA Team's; (2) the tool should know whether the Adviser nominated a Reference Date; (3) the Adviser shouldn't be forced to give one, and the Initial OFA should carry the date wording only when one is given. Open question: when did it fail, so the test site's log can be read; default: re-test on UAT 19 and ask Luke to note the time of the next failure. Asks (1) to (3) need Luke and Muhammed to agree the design before sizing | Functional | ?? | Waiting on Muhammed's read; rank HIGH |
+| | X | (UAT18 D1-01b) | UAT 20: Luke: *Review the answers* on an issued month's row did nothing when clicked. Open question: which tab and which S-Account; default: re-test on UAT 19 and raise a bug if it repeats. Likely cause, from the code: the button quietly does nothing when the month's answers hold none for that row | Functional | 2 | Waiting on Muhammed's read; rank HIGH |
+| | X | (UAT18 D2-02) | UAT 20: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | Waiting on Muhammed's read; rank HIGH |
+| | X | (UAT18 D2-06) | UAT 20: Luke: the Exceptions report has no *Select all*. Proposed: a select-all tick box in the table's header that ticks only the rows the current filter shows, as the Anniversary List's does. Confirmed: the header has no tick box today | Functional | 2 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-05) | UAT 20: Luke: Initial OFAs' *Waiting to be let in* is empty on the test site, so it can't be tested. Proposed: the test site's day-one data puts a few accounts in *Waiting to be let in* (no UAT 19 test-data item adds any) | Functional | 2 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-08) | UAT 20: Luke: none of the Exceptions report's accounts let the OFA Team see an Initial OFA request from the Adviser's side (Act As found no Adviser for them). Proposed: the test site's day-one data carries an Exceptions account whose Adviser a tester can act as, with an Initial OFA request already sent to that Adviser; do it with D2-05 | Functional | 2 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-03) | UAT 20: Luke: when an Adviser is given an OFA questionnaire to complete, the tool should email them with a link to log in, as it does for the monthly questionnaire. Open question: is this the Initial OFA request sent from the Exceptions report, or an Adviser added to a month already published; default: an Adviser added to a published month gets the same email the publish sends | Functional | 3 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-04c) | UAT 20: Luke: a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-04b) | UAT 20: Luke: *Add an arrangement by hand* needs an "Other" platform for one not on file, and the OFA Team should be able to add, remove or change the platform list. Proposed: an "Other" choice with a typed platform name, and a platform list kept on the Settings page. Unchecked: whether the tool already accepts a typed platform not on the list | Functional | 5 | Waiting on Muhammed's read; rank MED |
+| | X | (UAT18 D2-07) | UAT 20: Luke: the Exceptions row menu has both *Add the arrangement* and *Add to the master*, which seem to do the same thing. They differ: *Add the arrangement* lets a paper-signed SOA found at the check straight in, with no status or dates; *Add to the master* sets the master status and, for Active, the dates. Open question: drop *Add the arrangement*, or rename it; default: rename it "Add the arrangement from the paper SOA" | Cosmetic | 1 | Waiting on Muhammed's read; rank LOW |
+| | X | (UAT18 D2-10) | UAT 20: Luke: sending an Initial OFA for electronic signing showed an error, so he couldn't test it. Proposed: no change, e-signing is switched off on the test site by ruling, so no signing request can be sent there; confirm with Luke. If the error doesn't say so, it should read "Electronic signing is off on the test site." | Cosmetic | 1 | Waiting on Muhammed's read; rank LOW |
+| | X | (UAT18 D2-04d) | UAT 20: Luke: Product on *Add an arrangement by hand* should be typed, not picked, so a product can be pasted in. Proposed: no change, the field already takes typed or pasted text and only suggests products; confirm with Luke, and check the tool saves a product not on the list | Functional | 1 | Waiting on Muhammed's read; rank LOW |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
@@ -86,7 +99,7 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 1 | (job) | UAT 20: the T96 row test (Preview document by its accessible name, ADVISOR-DASHBOARD-F-195) is @skip until a stack run; run it on a stack from main and switch it on | Docs | 0 | Starts on Muhammed's go, after the UAT 20 merges |
-| | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
+| | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12; UAT 18 feedback D1-13 adds his fallback, a 50 or 100 rows default, far cheaper than "All"). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: idle, group 1 ready 0b93a0aba)
 
@@ -104,5 +117,6 @@ Nothing is out with the designer: the 04-12 round (version 337) is back and sync
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, O100, M91, M92, O98, O99, O101, O102, T99, T100, O71 headings, O97 figure name | Docs | 0 | Waits on the designer; the prompt is not yet written or sent |
+| | X | (UAT18 D1-02b) | UAT 20: Luke: "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | Waiting on Muhammed's read; rank MED |
 | | X | COMPLIANCE-DASHBOARD-B-189 | Later: speed round 2: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2) | Functional | ?? | On hold, with speed round 2; PMBook row with the code |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
