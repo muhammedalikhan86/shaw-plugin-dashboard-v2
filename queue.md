@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:13
+Updated: 2026-12-07 09:16
 
 ## Hub
 
@@ -14,6 +14,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 0. UAT 19 stabilisation: the handover to Luke; watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
 1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): 26 points; 16 already covered (fixed in UAT 18 or 19, or an existing item); the other 15 are rows tagged (UAT18 ...) in the Portfolio Services (14) and Compliance (1) tables, each with what Luke pointed out and the proposed fix or open question; waiting on Muhammed's read. Full analysis: C:/Users/MUHAMM~1.KHA/AppData/Local/Temp/claude/s/238098804589/scratchpad/uat18-feedback-analysis.md
 2. UAT 20 merges (go 09:04), in this order: ps2 first (0b93a0aba conflicts with main in the PS PMBook; ps2 merges main in and re-sends) (full run after; 0306 adds dbo.Notice columns Compliance may read), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and sends a new sha (full run after), then shell re-applies OFA-F-335, then advisor's T96 stack run.
+3. UAT 20 plan (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
 
 ### On hold
 
@@ -36,14 +37,14 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
 4. Building: COMPLIANCE-DASHBOARD-B-189 Closed months read made cheaper (compliance). Both pulled in 07-12.
-5. Planned: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), sent 2026-12-07; compliance syncs it when the designer is done.
+5. Syncing: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), back from the designer 07-12; advisor syncs it.
 6. Planned, waiting on Muhammed's read: the 15 UAT 18 feedback points not yet covered (rows tagged (UAT18 ...) in the Portfolio Services and Compliance tables), with their open questions.
 
 **Wishlist** (no release): Adviser Dashboard "All" page size.
 
 ## Designer rows (out with the designer)
 
-The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
+Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syncs). The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -62,16 +63,18 @@ The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: re-applies OFA-F-335 after ps merges)
+## Shell (pointer: plan rows; re-applies OFA-F-335 after ps merges)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (job) | UAT 20: plan items 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40: raise PMBook rows only | Docs | 0 | Raising |
 | ready | 1 | OFA-F-335 | UAT 20: Adviser review (step 2) Anniversary List, Waiting rows: tick boxes (select-all when the track is on Waiting) and bulk Move to cull list / Move to quarantine glyph buttons, as step 1's bulk move (OFA-F-329); design row O99 | Functional | ?? | Parked C:/Users/muhammedali.khan/AppData/Local/Temp/claude/9963bec79fa11d0f/ad9bfec7-46ca-4904-b656-175072fbace9/scratchpad/f335-park.patch; go 09:04: re-applies, reviews and commits after ps merges; PMBook row with the code |
 
 ## Portfolio Services (pointer: waits on ps2's merge, then re-merge main and re-send)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | (job) | UAT 20: plan items 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35: raise PMBook rows only (PS PMBook; ps raises ps2's too) | Docs | 0 | Raising while it holds for ps2's merge |
 | ready | 1 | OFA-B-551 | UAT 20: Issuance names the Adviser for entries added after the build (quarantine carried by month end, Add an account, late accounts): S19602, S20278 | Functional | ?? | Ready 6829a87ab; go 09:04: after ps2 merges, re-merge main (0310 keeps 0302's RootEntryId write in usp_Cycle_MonthEnd) and re-send; full run after |
 | ready | 1 | ADVISOR-DASHBOARD-F-197 | UAT 20: Adviser questionnaire: the adviser can edit the salutation; it starts from the joint greeting (T44) and is kept per S-Account for later notices; Advisor Dashboard code, built by ps; migration 0299; design row T100 | Functional | ?? | Ready 6829a87ab |
 | ready | 1 | COMPLIANCE-DASHBOARD-B-188 | UAT 20: a loaded wording with a per-item field outside a table row is refused at load, naming the field and the words around it (was OFA-B-559; Compliance code, built by ps) | Functional | 2 | Ready 6829a87ab |
@@ -95,11 +98,13 @@ The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: idle, T96 stack run on the go)
+## Advisor (pointer: design sync, plan rows; then T96 after the merges)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 1 | (job) | UAT 20: the T96 row test (Preview document by its accessible name, ADVISOR-DASHBOARD-F-195) is @skip until a stack run; run it on a stack from main and switch it on | Docs | 0 | Go 09:04: starts after the UAT 20 merges |
+| >> | 1 | (design sync) | UAT 20: sync the designer's 2026-12-07 round (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102, notes O85 and T97 | Docs | 0 | Designer done 07-12; given to advisor (idle worker first) |
+| >> | 1 | (job) | UAT 20: plan items 4 and 5: raise PMBook rows only (Adviser transfers, Show all page size) | Docs | 0 | Raising |
 | | X | (wishlist) | Wishlist: Adviser Dashboard tables: an "All" page size (Luke via Muhammed 04-12; UAT 18 feedback D1-13 adds his fallback, a 50 or 100 rows default, far cheaper than "All"). Performance cost; built last, only to test it breaks nothing; needs a test data set far larger than the 71 test accounts | Functional | ?? | Wishlist; not before go-live work |
 
 ## Portfolio Services 2 (pointer: merge main in, resolve, re-send group 1)
@@ -117,7 +122,7 @@ The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | 2 | (job) | UAT 20: plan items 21+39, 23: raise PMBook rows only (audit log, privacy law) | Docs | 0 | After B-189 or at a safe pause |
 | >> | 1 | COMPLIANCE-DASHBOARD-B-189 | UAT 20: the Closed months issuer read (SqlClosedMonthStore MonthsSql) scans PK_CycleEntry per month, 4,204 of the read's 6,178 reads (found by ps2, sweep 3b wave 2); an index or a migration on the PS database uses 0318, reserved by the hub | Functional | 2 | Building since 09:09: MonthsSql rewritten in the Compliance API, measured old vs new at peak size; no migration unless the measurement needs one (0318 reserved) |
-| | 2 | (design sync) | UAT 20: sync the designer's round when Muhammed says the designer is done (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102 | Docs | 0 | Waits on the designer (prompt sent 2026-12-07) |
 | | X | (UAT18 D1-02b) | UAT 20: Luke: "Fees as at" should show when the fees were last synced and stay put until the next sync. Proposed: "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*), not the last exceptions check. Today it moves every morning, because the check runs daily at 08:00. The time is read through a Portfolio Services view, so the change is a Portfolio Services migration | Functional | 2 | Waiting on Muhammed's read; rank MED |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
