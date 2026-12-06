@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 09:38
+Updated: 2026-12-07 09:40
 
 ## Hub
 
@@ -36,7 +36,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 1. Still to merge: ps2 0b93a0aba: design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"); OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default; PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505).
 2. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 3. Still to merge (shell, parked): OFA-F-335 Waiting rows: bulk move to cull or quarantine (built, parked).
-5. Syncing: the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102), back from the designer 07-12; advisor syncs it.
+5. Synced and on main (fff2b9ab1): the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102); open for Muhammed: T99 chip colours, Sync fees buttons.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) Add by hand asks only what the master status needs, (UAT18 D1-01b) Review the answers did nothing (both advisor); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20.
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 redirect and outbox (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging (shell). The plan's other items are raised and wait until after UAT 20.
 
@@ -47,7 +47,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page) and B187 (SHELL-F-240 Pa
 
 For the next round: B185 (shell, B184's test clock board uses the build's three lines word for word), raised by advisor at the 2026-12-07 sync.
 
-Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syncs). The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
+Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-services.md "Sync findings, 2026-12-07". Waiting on Muhammed: T99 chips (board colours or the build's grey) and Sync fees done/failed buttons (board's Close or the build's). The 2026-12-07 prompt went to the designer 2026-12-07 (docs/design/artboards/ofa/review-portfolio-services.md, "Prompt for the designer 2026-12-07"): 13 rows: B184 (test clock on Shell-ActAs; order Refresh test data, clock, Act As), M91, M92, T98, T99, T100, O71 (no lorem ipsum left on the Import dialog), O97 (collapsed Needs attention figure names), O98, O99, O100 (B166 "Add attachments *" and Sync fees redrawn), O101, O102; plus the designer's two unchecked notes from version 337 (O85 Filter dialog, T97 Renewal tracker dialog).
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -126,12 +126,11 @@ Back from the designer 2026-12-07 (all 13 rows and both notes built; advisor syn
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: design sync; then T96 after the merges)
+## Advisor (pointer: holding for T96 after the merges)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 1 | (job) | UAT 20: the T96 row test (Preview document by its accessible name, ADVISOR-DASHBOARD-F-195) is @skip until a stack run; run it on a stack from main and switch it on | Docs | 0 | Go 09:04: starts after the UAT 20 merges |
-| >> | 1 | (design sync) | UAT 20: sync the designer's 2026-12-07 round (sync-artboards, full mode), findings back to the hub; rows B184, M91, M92, T98, T99, T100, O71, O97, O98-O102, notes O85 and T97 | Docs | 0 | Designer done 07-12; given to advisor (idle worker first) |
 | ready | 2 | (UAT18 D2-04a) | UAT 20: Luke: *Add an arrangement by hand* asks a Terminated (or No OFA) arrangement for a Reference Date and an Initial OFA commencement date it doesn't have. Proposed: ask the master status first, then only what it needs: Active, the Reference Date and commencement date; No OFA, neither; Terminated, the termination date only. This is the rule already ruled for *Add to the master* (OFA-F-327). Confirmed in the screen: both dates are required whatever the status | Functional | 3 | UAT 20 (Muhammed 07-12: HIGH items now); built by advisor; PMBook row with the code; size at intake |
 | ready | 2 | (UAT18 D1-01b) | UAT 20: Luke: *Review the answers* on an issued month's row did nothing when clicked. Open question: which tab and which S-Account; default: re-test on UAT 19 and raise a bug if it repeats. Likely cause, from the code: the button quietly does nothing when the month's answers hold none for that row | Functional | 2 | UAT 20 (Muhammed 07-12: HIGH items now); built by advisor; PMBook row with the code; size at intake |
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |

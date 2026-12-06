@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 947.5,
-   "pointsRemaining": 81.0,
-   "pointsTotal": 1028.5,
-   "itemsRemaining": 35,
+   "pointsRemaining": 86.0,
+   "pointsTotal": 1033.5,
+   "itemsRemaining": 36,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-034",
@@ -175,6 +175,7 @@
     "SHELL-F-236",
     "SHELL-F-238",
     "SHELL-F-240",
+    "ADVISOR-DASHBOARD-F-196",
     "COMPLIANCE-DASHBOARD-F-061"
    ],
    "foundDuringBuild": {
@@ -426,8 +427,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 236.89,
-   "pointsRemaining": 81.0,
-   "itemsRemaining": 35
+   "pointsRemaining": 86.0,
+   "itemsRemaining": 36
   }
  },
  "milestones": [
@@ -510,7 +511,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-07T09:39:02+11:00",
+ "updatedAt": "2026-12-07T09:40:51+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -6913,6 +6914,16 @@
    "at": "2026-12-07T09:39:02+11:00",
    "change": "auto: hub main cc5cc8616",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-07T09:40:09+11:00",
+   "change": "auto: hub main fff2b9ab1",
+   "pointsRaised": 5.0
+  },
+  {
+   "at": "2026-12-07T09:40:51+11:00",
+   "change": "auto: hub main 39aaaabef",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -6940,6 +6951,14 @@
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 15 items"
+  },
+  {
+   "id": "Adviser",
+   "item": "Adviser: bug fixes, discoveries and changes raised after the build",
+   "size": 5,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 2 items (1 not sized yet)"
   },
   {
    "id": "Compliance",
