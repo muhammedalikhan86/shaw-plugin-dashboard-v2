@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-07 10:00
+Updated: 2026-12-07 10:06
 
 ## Hub
 
@@ -82,7 +82,7 @@ Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | SHELL-F-227 | UAT 20: plan item 9: separate tech review: no test tool (test clock, data reset, probes) can reach Production, each pinned by a test | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
+| >> | 2 | SHELL-F-227 | UAT 20: plan item 9: separate tech review: no test tool (test clock, data reset, probes) can reach Production, each pinned by a test | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell's audit is done (it raises the 8 gaps); compliance builds the 8 switch fixes (Muhammed 07-12) |
 | ready | 2 | SHELL-F-228 | UAT 20: plan item 10: feature switch audit of the features built since the 2026-11-30 audit (SHELL-F-200) | Functional | 2 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
 | ready | 2 | SHELL-F-229 | UAT 20: plan items 11 + 33: pilot access acceptance test: role without the group and group without the role blocked, on the server and the API, typed addresses blocked, removal takes effect at once, pilot-off behaviour. Ambiguous: the 30-second pilot list cache (default: clear it on removal) | Functional | 3 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
 | ready | 2 | SHELL-F-230 | UAT 20: plan item 18: Shaw Central entries tagged by environment; Production never runs a test-site job; audit logs add-only; access denied if the hierarchy can't be read. Found: the test site writes no Shaw Central table (UAT connections all name Misc, guarded at start-up); scope agreed: no tag column, the finding recorded, tests pin UAT = Misc and Production = ShawCentral, directory readers fail closed | Functional | 2 | UAT 20 wave A (Muhammed 07-12); shell builds it now on main, before OFA-F-335 is re-applied |
@@ -153,7 +153,7 @@ Synced 2026-12-07 (advisor, merged fff2b9ab1); findings in ofa/review-portfolio-
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Compliance (pointer: idle; next waits on Muhammed (the spreadsheet and reset group))
+## Compliance (pointer: building SHELL-F-228's 8 switch fixes, in Portfolio Services and Adviser code (Muhammed 07-12); then waits on Muhammed (the spreadsheet and reset group))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
