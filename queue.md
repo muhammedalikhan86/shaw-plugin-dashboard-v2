@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:26
+Updated: 2026-12-07 11:27
 
 ## Hub
 
@@ -96,7 +96,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 1 | SHELL-B-276 | UAT 20: two directory fallbacks found by SHELL-F-230's fail-closed review (defence in depth) | Functional | 1 | Shell group (Muhammed 07-12): B-272 to B-276 in one run |
 | >> | 1 | OFA-B-563 | UAT 20: two test tools reach the live database or site: the load-test route is mapped in Production; the seed-instant parameters have no guard test | Functional | 1 | Shell group (Muhammed 07-12): folded in with SHELL-B-272 to B-276 |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
-| >> | 2 | SHELL-F-226 | UAT 20: plan item 3: make commands kept current (test-site refresh, UAT release, every target matching its script), each with the exact hand-run command beside it; no team walk-through (Muhammed 07-12) | Functional | 3 | advisor builds it now (Muhammed 07-12) |
 
 ### Backlog (unscheduled)
 
@@ -145,6 +144,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL-F-226 | UAT 20: plan item 3: make commands kept current (test-site refresh, UAT release, every target matching its script), each with the exact hand-run command beside it; no team walk-through (Muhammed 07-12) | Functional | 3 | Advisor building it (Muhammed 07-12); stopping for the switch |
 | ready | 1 | (job) | UAT 20: the T96 row test (Preview document by its accessible name, ADVISOR-DASHBOARD-F-195) is @skip until a stack run; run it on a stack from main and switch it on | Docs | 0 | Go 09:04: starts after the UAT 20 merges |
 | ready | 2 | (UAT18 D2-04a) | UAT 20: Luke: *Add an arrangement by hand* asks a Terminated (or No OFA) arrangement for a Reference Date and an Initial OFA commencement date it doesn't have. Proposed: ask the master status first, then only what it needs: Active, the Reference Date and commencement date; No OFA, neither; Terminated, the termination date only. This is the rule already ruled for *Add to the master* (OFA-F-327). Confirmed in the screen: both dates are required whatever the status | Functional | 3 | UAT 20 (Muhammed 07-12: HIGH items now); built by advisor; PMBook row with the code; size at intake |
 | ready | 2 | (UAT18 D1-01b) | UAT 20: Luke: *Review the answers* on an issued month's row did nothing when clicked. Open question: which tab and which S-Account; default: re-test on UAT 19 and raise a bug if it repeats. Likely cause, from the code: the button quietly does nothing when the month's answers hold none for that row | Functional | 2 | UAT 20 (Muhammed 07-12: HIGH items now); built by advisor; PMBook row with the code; size at intake |
@@ -160,7 +160,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-351 | UAT 20: plan item 8: the test date everywhere, stored procedures included, through one database "now"; audit keeps the real time; a gap over OFA-F-002 and SHELL-F-222. Ambiguous: does UAT get the time setter | Functional | ?? | UAT 20 wave A (Muhammed 07-12); built by ps2, first in its group 2 (Muhammed 07-12: important for testing), then OFA-F-359; in progress |
+| ready | 2 | OFA-F-351 | UAT 20: plan item 8: the test date everywhere, stored procedures included, through one database "now"; audit keeps the real time; a gap over OFA-F-002 and SHELL-F-222. Ambiguous: does UAT get the time setter | Functional | ?? | UAT 20 wave A (Muhammed 07-12); built by ps2, first in its group 2 (Muhammed 07-12: important for testing), then OFA-F-359; in progress |
 | ready | 2 | OFA-F-359 | UAT 20: plan item 17: an automated check that scans the stored procedures for writes to other databases (Shaw Central, the warehouse stay read-only) | Functional | 3 | UAT 20 wave A (Muhammed 07-12), built by ps2; after OFA-F-351 |
 | ready | 3 | (UAT18 D2-01) | UAT 20: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake |
 | ready | 3 | (UAT18 D2-02) | UAT 20: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake |
