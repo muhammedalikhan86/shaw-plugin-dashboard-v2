@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:54
+Updated: 2026-12-07 14:55
 
 ## Hub
 
@@ -22,6 +22,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 4. Resumed on Muhammed's account 07-12 12:16; all five workers relaunched. Tonight after 18:00 (Muhammed 07-12): one full test run on main, `make down`, then `make test && npm run test:business` (manifests, 0318, 0322, seed data).
 5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
 6. UAT 20 scope frozen 2026-12-07; changelog and deploy notes drafted, release after ps group 2 and ps2 G4 merge and one full run on main
+7. Full run on main for UAT 20 (make down, make test, npm run test:business), started 14:55
 
 ### On hold
 
