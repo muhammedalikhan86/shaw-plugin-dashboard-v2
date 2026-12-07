@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 11:48
+Updated: 2026-12-07 11:54
 
 ## Hub
 
@@ -98,13 +98,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | ready | 1 | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Shell group after the resume (Muhammed 07-12) |
 | ready | 1 | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Shell group after the resume (Muhammed 07-12) |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
+| ready | 1 | SHELL-F-232 | Later: plan item 22: write the ADR for where logs live, as decided (Muhammed 07-12): audit in each plugin's own database (add-only), system and job logs in Shaw Central (Misc on UAT), debug deleted after 14 days; keep times for audit and system logs wait on item 23 | Functional | 1 | Queued after the resume, with SHELL-F-224 and F-225 (Muhammed 07-12) |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| | X | SHELL-F-232 | Later: plan item 22: write the ADR for where logs live, as decided (Muhammed 07-12): audit in each plugin's own database (add-only), system and job logs in Shaw Central (Misc on UAT), debug deleted after 14 days; keep times for audit and system logs wait on item 23 | Functional | 1 | Decided 07-12; shell writes the ADR when scheduled |
 | | X | SHELL-F-233 | Later: plan items 25 + 36: one health check per API that PRTG polls and the developer page reads | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-234 | Later: plan item 25: business alerts, a daily summary email and a support guide | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-235 | Later: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
@@ -169,12 +169,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | ready | 3 | (UAT18 D2-05) | UAT 20: Luke (UAT 18 feedback): Initial OFAs' *Waiting to be let in* is empty on the test site, so it can't be tested. Proposed: the test site's day-one data puts a few accounts in *Waiting to be let in* (no UAT 19 test-data item adds any) | Functional | 2 | UAT 20 (Muhammed 07-12): still empty on UAT 19; the UAT 20 deploy's day-one data must carry it |
 | ready | 3 | (UAT18 D2-03) | UAT 20: Luke (UAT 18 feedback): the Initial OFA request sends the Adviser an email with a plain link to the site, as the monthly questionnaire's emails do: the UAT site from UAT, the live site from Production. Today UAT's appsettings.UAT.json has no FollowUps:OfaDashboardLink, so UAT emails carry an empty link; set it to https://intranet.shawandpartners.com.au/ShawPortalUAT/plugin/advisor-dashboard (Muhammed 07-12) | Functional | 3 | Queued for ps2 group 3 |
 | ready | 3 | (UAT18 D2-10b) | UAT 20: Luke (UAT 18 feedback, 06.12.26 copy 1): the OFA Team can preview the Initial OFA before *Prepare and send electronically* sends it, as *Download to print and sign* shows the document (Muhammed 07-12) | Functional | 3 | Queued for ps2 group 3 |
+| ready | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | Queued after the resume, after G3 (Muhammed 07-12) |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | Raised 07-12 by ps for ps2; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-B-497 | Later: PERF: the month-wide lock held through the issue; the 0315 fix was dropped (slower, more reads, untested lock order; ruling 05-12 05:29) | Functional | 1 | On hold, with speed round 2 |
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
@@ -184,11 +184,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | COMPLIANCE-DASHBOARD-F-061 | Later: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Queued after the resume (Muhammed 07-12); where logs live is settled (SHELL-F-232); retention waits on item 23 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-F-061 | Later: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Raised 07-12 (likely 8, to split); after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | COMPLIANCE-DASHBOARD-F-062 | Later: plan item 23 (UAT 20 plan): research: what Australian privacy law requires of us, including how long data is kept. Ambiguous: who at Shaw gives the authoritative answer; whether a Shaw retention policy already exists | Functional | 3 | Raised 07-12; waits on Muhammed's priority |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
