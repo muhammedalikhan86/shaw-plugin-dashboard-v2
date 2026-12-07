@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:41
+Updated: 2026-12-07 11:44
 
 ## Hub
 
@@ -88,18 +88,18 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group done 07-12 (d2b263e65), idle; next SHELL-B-271 (HIGH) on Muhammed's go)
+## Shell (pointer: group done 07-12 (d2b263e65), idle; after the resume: SHELL-F-224 and SHELL-F-225 (table-tools drag to reorder and to freeze) as one group (Muhammed 07-12); SHELL-B-271 (HIGH) on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Shell group after the resume (Muhammed 07-12) |
+| ready | 1 | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Shell group after the resume (Muhammed 07-12) |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| | X | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-232 | Later: plan item 22: write the ADR for where logs live, as decided (Muhammed 07-12): audit in each plugin's own database (add-only), system and job logs in Shaw Central (Misc on UAT), debug deleted after 14 days; keep times for audit and system logs wait on item 23 | Functional | 1 | Decided 07-12; shell writes the ADR when scheduled |
 | | X | SHELL-F-233 | Later: plan items 25 + 36: one health check per API that PRTG polls and the developer page reads | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
