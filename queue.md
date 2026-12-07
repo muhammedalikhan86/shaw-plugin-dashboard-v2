@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 12:50
+Updated: 2026-12-07 12:55
 
 ## Hub
 
@@ -130,7 +130,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 | After UAT 20 (Muhammed 07-12: HIGH only now); rank MED |
-| | X | (UAT18 D2-10) | Later: Luke (UAT 18 feedback): sending an Initial OFA for electronic signing showed an error, so he couldn't test it. Proposed: no change, e-signing is switched off on the test site by ruling, so no signing request can be sent there; confirm with Luke. If the error doesn't say so, it should read "Electronic signing is off on the test site." | Cosmetic | 1 | After UAT 20 (Muhammed 07-12: HIGH only now); rank LOW |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
