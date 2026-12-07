@@ -175,6 +175,7 @@
     "SHELL-F-236",
     "SHELL-F-238",
     "SHELL-F-241",
+    "SHELL-F-249",
     "OFA-F-351",
     "ADVISOR-DASHBOARD-F-196"
    ],
@@ -511,7 +512,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-07T13:51:11+11:00",
+ "updatedAt": "2026-12-07T13:56:25+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -7308,6 +7309,11 @@
    "change": "auto: hub main bee3bbdf1",
    "pointsDone": 9.0,
    "pointsRaised": 9.0
+  },
+  {
+   "at": "2026-12-07T13:56:25+11:00",
+   "change": "auto: hub main 54030baec",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -7326,7 +7332,7 @@
    "size": 19,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 9 items (4 not sized yet)"
+   "status": "Open, 10 items (5 not sized yet)"
   },
   {
    "id": "Portfolio Services",

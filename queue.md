@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 13:50
+Updated: 2026-12-07 13:56
 
 ## Hub
 
@@ -84,7 +84,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: doc-only (Muhammed 07-12): no stack; the hub routes doc updates)
+## Shell (pointer: doc-only, idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -101,6 +101,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | Raised 07-12, held for intake |
+| | X | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | Backlog (Muhammed 07-12): toolkit status track opens folded; not built |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
 ## Portfolio Services (pointer: group 2 building; group 3 held (Muhammed); group 4: D2-09, D2-10b, F-357)
@@ -123,6 +124,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 | After UAT 20 (Muhammed 07-12: HIGH only now); rank MED |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
+| | X | OFA-F-383 | Later: OFA dashboard > Overview, folded view: bars only, no numbers (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with its next commit |
+| | X | OFA-F-385 | Later: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, shown on Compliance's wording page; first wording drafted by us (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row (PMBook row with the code); prerequisite for ADVISOR-DASHBOARD-F-202 |
 
 ## Portfolio Services 2 (pointer: G2 in Integration; then G3: D2-01 + D2-02)
 
@@ -147,8 +150,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 4 | ADVISOR-DASHBOARD-F-200 | Later: the Adviser Dashboard writes its own reads and changes into the audit store OFA-F-365 and sets ofa.real_person | Functional | 3 | go given (hub 07-12), advisor group 4; tier: affected |
-| ready | 4 | SHELL-F-247 | UAT 20: runbook flow 3, Adviser flows | Functional | 8 | go given (hub 07-12), advisor group 4; tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-F-200 | Later: the Adviser Dashboard writes its own reads and changes into the audit store OFA-F-365 and sets ofa.real_person | Functional | 3 | advisor / development since 13:52 (F-200; SHELL-F-247 runs after compliance group A lands); tier: affected |
+| ready | 4 | SHELL-F-247 | UAT 20: runbook flow 3, Adviser flows | Functional | 8 | advisor group 4: runs after compliance group A lands; tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -157,6 +160,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | Backlog (Muhammed 07-12): not scheduled; trial behind a switch when built |
+| | X | ADVISOR-DASHBOARD-F-202 | Later: "My requests" renamed "Back Office Requests" as Portfolio Services calls it, with PS's options Close by hand and Send reminder email | Functional | ?? | Backlog (Muhammed 07-12); not built |
 
 ## Compliance (pointer: group A (23 pts): REL-044, SHELL-F-235, F-245, F-248; then group B (8): SHELL-F-246)
 
