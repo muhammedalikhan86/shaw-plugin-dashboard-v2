@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:03
+Updated: 2026-12-07 14:06
 
 ## Hub
 
@@ -84,7 +84,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: doc-only, idle)
+## Shell (pointer: doc-only, idle; shell doc work HELD (usage short, after UAT 20); parked at db7e8c978)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | Backlog (Muhammed 07-12): toolkit status track opens folded; not built |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: group 2 building; group 3 held (Muhammed); group 4: D2-09, D2-10b, F-357, B-601)
+## Portfolio Services (pointer: group 2 building; group 3 held (Muhammed); group 4 HELD (usage short, after UAT 20): D2-09, D2-10b, F-357, B-601)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -113,10 +113,10 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | held | 3 | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; all ambiguities settled 07-12 (rulings), ready on his go; tier: affected, no stack (.NET tests on LocalDB) |
 | held | 3 | OFA-F-345 | Later: master spreadsheet upload, as at go-live: day 1 the master; in the pilot only the selected accounts; later uploads add accounts new to the master; when the pilot is cleared the master again, and for every account already in the tool a choice: override the tool's data with the master, or keep the tool's data (new UI, design row O106). Tests: database tests, no stack | Functional | 5 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; reworked by Muhammed 07-12 (rulings): ps rewrites the PMBook row and resizes; O106 to the designer; ready on his go |
 | held | 3 | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; all ambiguities settled 07-12 (rulings), ready on his go |
-| >> | 4 | (UAT18 D2-09) | UAT 20: Luke: *Download to print and sign* on Separate Initial OFAs did nothing the first time and worked the second time. He also asks: (1) the Fixed/Estimate question should be the Adviser's, not the OFA Team's; (2) the tool should know whether the Adviser nominated a Reference Date; (3) the Adviser shouldn't be forced to give one, and the Initial OFA should carry the date wording only when one is given. Open question: when did it fail, so the test site's log can be read; default: re-test on UAT 19 and ask Luke to note the time of the next failure. Asks (1) to (3) need Luke and Muhammed to agree the design before sizing | Functional | ?? | will be OFA-F-379; go given (hub 07-12), ps group 4 after group 2; tier: affected |
-| >> | 4 | (UAT18 D2-10b) | UAT 20: Luke (UAT 18 feedback, 06.12.26 copy 1): the OFA Team can preview the Initial OFA before *Prepare and send electronically* sends it, as *Download to print and sign* shows the document (Muhammed 07-12) | Functional | 3 | will be OFA-F-381; go given (hub 07-12), ps group 4 after group 2; tier: affected |
-| >> | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | go given (hub 07-12), ps group 4 after group 2; tier: affected |
-| | 4 | OFA-B-601 | UAT 20: OFA dashboard Overview cards misaligned: lead figures, bar rows and legends don't line up across Days to expiry, Client closures, Needs attention (Muhammed 07-12; screenshot docs/design/screenshots/psdash-closure-alignment.png) | Functional | ?? | go given (hub 07-12), ps group 4; PMBook row with the code |
+| held | 4 | (UAT18 D2-09) | UAT 20: Luke: *Download to print and sign* on Separate Initial OFAs did nothing the first time and worked the second time. He also asks: (1) the Fixed/Estimate question should be the Adviser's, not the OFA Team's; (2) the tool should know whether the Adviser nominated a Reference Date; (3) the Adviser shouldn't be forced to give one, and the Initial OFA should carry the date wording only when one is given. Open question: when did it fail, so the test site's log can be read; default: re-test on UAT 19 and ask Luke to note the time of the next failure. Asks (1) to (3) need Luke and Muhammed to agree the design before sizing | Functional | ?? | will be OFA-F-379; go given (hub 07-12), ps group 4 after group 2; tier: affected; HELD (usage short, after UAT 20) |
+| held | 4 | (UAT18 D2-10b) | UAT 20: Luke (UAT 18 feedback, 06.12.26 copy 1): the OFA Team can preview the Initial OFA before *Prepare and send electronically* sends it, as *Download to print and sign* shows the document (Muhammed 07-12) | Functional | 3 | will be OFA-F-381; go given (hub 07-12), ps group 4 after group 2; tier: affected; HELD (usage short, after UAT 20) |
+| held | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | go given (hub 07-12), ps group 4 after group 2; tier: affected; HELD (usage short, after UAT 20) |
+| held | 4 | OFA-B-601 | UAT 20: OFA dashboard Overview cards misaligned: lead figures, bar rows and legends don't line up across Days to expiry, Client closures, Needs attention (Muhammed 07-12; screenshot docs/design/screenshots/psdash-closure-alignment.png) | Functional | ?? | go given (hub 07-12), ps group 4; PMBook row with the code; HELD (usage short, after UAT 20) |
 
 ### Backlog (unscheduled)
 
@@ -130,15 +130,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-387 | Later: OFA Dashboard > Wording: a wording page for every non-client email (adviser, OFA Team, back office, reminders); Compliance keeps only client wordings (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with group 2 (PMBook row with the code); pairs with the Compliance row |
 | | X | OFA-B-603 | Later: seeded issued notices fall back to the "[Test data] Renewal notice" stub when Chrome or the letterhead is missing; seed through the real renderer or fail loudly (Muhammed 07-12) | Functional | ?? | Backlog; PMBook row with the code; pairs with COMPLIANCE-DASHBOARD-F-065 |
 
-## Portfolio Services 2 (pointer: G2 in Integration; then G3: D2-01 + D2-02)
+## Portfolio Services 2 (pointer: G2 in Integration; G3 HELD (usage short, after UAT 20): D2-01 + D2-02)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-351 | UAT 20: plan item 8: the test date everywhere, stored procedures included, through one database "now"; audit keeps the real time; a gap over OFA-F-002 and SHELL-F-222. Ambiguous: does UAT get the time setter | Functional | 3 | ps2 / Integration since 13:23 (affected, ~25 min): 0321 re-based on main's latest usp_Answers_Save, usp_Cycle_MonthEnd and usp_Answers_AcceptNoOfa; allow-lists 0322's audit objects and 0299's usp_AccountGreeting_Set |
 | >> | 2 | OFA-F-363 | UAT 20: plan item 8 part B: every business-date "now" in PS procedures goes through the database clock; audit stamps keep the real time | Functional | 5 | ps2 / Integration since 13:23 (G2 run, affected, ~25 min) |
 | >> | 2 | OFA-F-359 | UAT 20: plan item 17: an automated check that scans the stored procedures for writes to other databases (Shaw Central, the warehouse stay read-only) | Functional | 3 | ps2 / Integration since 13:23 (G2 run, affected, ~25 min) |
-| ready | 3 | (UAT18 D2-01) | UAT 20: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | will be OFA-F-375; UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake |
-| ready | 3 | (UAT18 D2-02) | UAT 20: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | will be OFA-F-377; UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake |
+| held | 3 | (UAT18 D2-01) | UAT 20: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | will be OFA-F-375; UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake; HELD (usage short, after UAT 20) |
+| held | 3 | (UAT18 D2-02) | UAT 20: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | will be OFA-F-377; UAT 20 (Muhammed 07-12: HIGH items now); built by ps2; PMBook row with the code; size at intake; HELD (usage short, after UAT 20) |
 
 ### Backlog (unscheduled)
 
@@ -149,7 +149,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group 4: F-200 + SHELL-F-247 (Adviser runbook flows))
+## Advisor (pointer: group 4: F-200 in flight; SHELL-F-247 in flight)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -165,7 +165,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | Backlog (Muhammed 07-12): not scheduled; trial behind a switch when built |
 | | X | ADVISOR-DASHBOARD-F-202 | Later: "My requests" renamed "Back Office Requests" as Portfolio Services calls it, with PS's options Close by hand and Send reminder email | Functional | ?? | Backlog (Muhammed 07-12); not built |
 
-## Compliance (pointer: group A (23 pts): REL-044, SHELL-F-235, F-245, F-248; then group B (8): SHELL-F-246)
+## Compliance (pointer: group A (23 pts): REL-044, SHELL-F-235, F-245, F-248; group B (8): SHELL-F-246 HELD (usage short, after UAT 20))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -173,7 +173,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | A | SHELL-F-235 | UAT 20: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
 | >> | A | SHELL-F-245 | UAT 20: runbook flow 1, the month cycle, in Playwright | Functional | 8 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
 | >> | A | SHELL-F-248 | UAT 20: runbook flow 4, Compliance flows + read-only tours | Functional | 5 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
-| ready | B | SHELL-F-246 | UAT 20: runbook flow 2, OFA Team flows | Functional | 8 | queued (hub 07-12), compliance group B after group A |
+| held | B | SHELL-F-246 | UAT 20: runbook flow 2, OFA Team flows | Functional | 8 | queued (hub 07-12), compliance group B after group A; HELD (usage short, after UAT 20) |
 
 ### Backlog (unscheduled)
 
