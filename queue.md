@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 09:21
+Updated: 2026-12-08 09:22
 
 ## Hub
 
@@ -137,11 +137,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 7: OFA-F-399 in review since 09:50)
+## Portfolio Services 2 (pointer: group 7: OFA-F-399 Integration since 09:21 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-F-399 | Later: Test data for SHELL-F-248 runbook steps 11.4 and 6.8 | Functional | 2 | ps2 / in review since 09:50; tier: affected; cross-root test files ruled in; automation.md wording applied by hub after merge |
+| >> | 7 | OFA-F-399 | Later: Test data for SHELL-F-248 runbook steps 11.4 and 6.8 | Functional | 2 | ps2 / Integration since 09:21 (affected); affected .NET, then the touched business tests on a free stack slot |
 | | 8 | OFA-F-405 | Later: October Reference Dates in the September story so November has rows (SHELL-F-252 1.2, 8.5) | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
