@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 08:57
+Updated: 2026-12-08 08:59
 
 ## Hub
 
@@ -99,11 +99,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: ready: group G2 (SHELL-F-252))
+## Shell (pointer: group G2: SHELL-F-252 in review since 09:12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | G2 | SHELL-F-252 | Later: runbook harness: test clock after 8 Oct, OpenNextMonthOnIssue for runbook runs; after G1 | Functional | 2 | shell / released from hold (hub 08-12): G1 merged; in shell G2 |
+| >> | G2 | SHELL-F-252 | Later: runbook harness: test clock after 8 Oct, OpenNextMonthOnIssue for runbook runs; after G1 | Functional | 2 | shell / in review since 09:12; stack re-run with SHELL-B-280 |
 | | G3 | SHELL-B-280 | Later: Month-cycle runbook settle steps leave one row To settle, so Issue the month stays disabled (stage 6 and F-252 scenarios) | Functional | 2 | raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
@@ -117,11 +117,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: group 5: OFA-F-377 go given (hub 08-12))
+## Portfolio Services (pointer: group 5: OFA-F-377 building since 08:36)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / go given (hub 08-12); tier: affected |
+| >> | 5 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / building since 08:36; tier: affected |
 | | 7 | OFA-F-403 | Later: RegisterSeed.SeedAttachmentFolder finds the repo without searching upward (CallerFilePath or env var), so tests run from any artifacts path | Functional | 1 | ps / raised; PMBook row with the code |
 | | 5 | OFA-B-613 | Later: In-place tests 0105/0144/0153/0159 red on main: 0330 and 0331 run in the held-back state (hold them back or expect them) | Functional | 1 | raised; PMBook row with the code |
 
@@ -148,11 +148,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group 4: SHELL-F-247, ADVISOR-DASHBOARD-B-217, ADVISOR-DASHBOARD-F-203 built, waiting merge db22c41b1; next: group B2)
+## Advisor (pointer: group 4: SHELL-F-247, ADVISOR-DASHBOARD-B-217, ADVISOR-DASHBOARD-F-203 Integration since 08:50 (affected); next: group B2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | SHELL-F-247 | UAT 21: runbook flow 3, Adviser flows | Functional | 8 | advisor / built, waiting merge db22c41b1; tier: affected; code on main; doc commit to redo on main; browser run owed |
+| >> | 4 | SHELL-F-247 | UAT 21: runbook flow 3, Adviser flows | Functional | 8 | advisor / Integration since 08:50 (affected); browser run retry 2; doc commit on v204 waits |
 | >> | 4 | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | advisor / built, waiting merge db22c41b1; tier: affected; code on main; doc commit to redo on main; browser run owed |
 | >> | 4 | ADVISOR-DASHBOARD-F-203 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 1 | advisor / built, waiting merge db22c41b1; tier: affected; code on main; doc commit to redo on main; browser run owed |
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / held (hub 07-12): built 5e44c3c59, awaiting Muhammed's review; switch advisor-dashboard.alwaysoneditors |
@@ -169,9 +169,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / go given (hub 08-12); tier: affected |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / go given (hub 08-12); tier: affected |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / go given (hub 08-12); tier: affected |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 08:25 (affected) |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 08:25 (affected) |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 08:25 (affected) |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 
