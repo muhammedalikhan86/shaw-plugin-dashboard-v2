@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:24
+Updated: 2026-12-07 11:26
 
 ## Hub
 
@@ -17,7 +17,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26, Luke's copy 1 of 06.12 with screenshots): read by Muhammed 07-12. In UAT 20: D2-01, D2-02, D2-04a, D2-09, D1-01b, D2-06, D2-05, D2-03, D2-10b (ps2 group 3) and D1-02b (on main, 90e649fd3). Withdrawn by Luke: D2-08, D2-04b, D2-04d. The rest are Later rows in the Portfolio Services backlog.
 2. UAT 20 merges (go 09:04): on main so far: ps2 group 1 (a121e3306), shell wave A (875aebe89), OFA-F-335 (d34bd8403), OFA-B-585 (0ca2d88cc), shell SHELL-B-272 to B-275 and OFA-B-563 part 1 (943c93a26, 30fad37cb), compliance's group (90e649fd3, migration 0318). Still to come: ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and re-sends group 1; advisor's SHELL-F-226; one full test run after the switch (manifests, 0318, seed data).
 3. UAT 20 plan, wave A only plus Luke's HIGH items (Muhammed 07-12); Monday check-first pages (items 17, 18, 35, 40) being written to docs/hub/2026-12-07-monday-check-first.md. Raising (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
-4. Account switch (07-12 11:21, weekly use 93%): every worker stopped, Muhammed takes over. shell: clean on main, next OFA-B-563 part 2 and SHELL-B-276 part 2 as one run. compliance: clean, merged (90e649fd3), next the F-345/347/349 group on Muhammed's go. advisor: stopping on SHELL-F-226 (commit awaited). ps 0af1553b4 and ps2 42c0a1b74: stopped since the morning. Resume order: the full test run on main, advisor's SHELL-F-226 merge, ps re-merges main and re-sends group 1 (OFA-F-355 resized to 5), ps2 G2 then G3, advisor T96 then group 2.
+4. Account switch (07-12 11:21, weekly use 93%): every worker stopped, Muhammed takes over. shell: running again (Muhammed 07-12), finishing OFA-B-563 part 2 and SHELL-B-276 part 2. compliance: clean, merged (90e649fd3), next the F-345/347/349 group on Muhammed's go. advisor: stopping on SHELL-F-226 (commit awaited). ps 0af1553b4 and ps2 42c0a1b74: stopped since the morning. Resume order: the full test run on main, advisor's SHELL-F-226 merge, ps re-merges main and re-sends group 1 (OFA-F-355 resized to 5), ps2 G2 then G3, advisor T96 then group 2.
 5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
 
 ### On hold
@@ -89,7 +89,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: parked 07-12 for the account switch, tree clean; on resume: OFA-B-563 part 2 and SHELL-B-276 part 2 as one run; next SHELL-B-271 (HIGH) on Muhammed's go)
+## Shell (pointer: building OFA-B-563 part 2 and SHELL-B-276 part 2 as one run (Muhammed 07-12, after the switch call); next SHELL-B-271 (HIGH) on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
