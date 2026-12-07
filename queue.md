@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 10:48
+Updated: 2026-12-08 10:49
 
 ## Hub
 
@@ -31,6 +31,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 18. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 19. design rows T102, O111, O112 into the next designer prompt (helper)
 20. shell parks G4 docs; hub merges advisor 446eb5826, ps2 a226eb843, ps 4a15eeedb; shell re-applies
+21. design row O113 (Outbox preview card fixed 40% height, OFA-B-617) into the next designer prompt
 
 ### On hold
 
@@ -125,6 +126,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | PMBook row with the code |
 | | 9 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 2 | ps / PMBook row with the code |
+| | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
