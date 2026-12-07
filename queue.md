@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:00
+Updated: 2026-12-07 11:02
 
 ## Hub
 
@@ -36,13 +36,12 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 **UAT 19** (released 07-12 08:31; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 20** (next)
-0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134); OFA-F-343 the test-site seed's OFA Team quarantines carry their own month's date (8c35be96e, migration 0317); COMPLIANCE-DASHBOARD-B-189 the Closed months read does about an eighth of the work (385277507); ps2 group 1 (a121e3306): design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"), OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default, PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505); shell wave A (875aebe89): SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging.; OFA-F-335 Waiting rows: bulk move to cull or quarantine (d34bd8403); OFA-B-585 email tables with every outline (0ca2d88cc); SHELL-B-272 live web.configs name Production, SHELL-B-273 uat-refresh refuses live targets, SHELL-B-274 test host guard, SHELL-B-275 remaining guard tests (943c93a26).
+0. On main: SHELL-B-270 the Refresh test data button reads white on the top bar (09f32d134); OFA-F-343 the test-site seed's OFA Team quarantines carry their own month's date (8c35be96e, migration 0317); COMPLIANCE-DASHBOARD-B-189 the Closed months read does about an eighth of the work (385277507); ps2 group 1 (a121e3306): design round 04-12 test fits and screen-title tweaks (the tracker drops "Filed in DART"), OFA-F-337 Last fee charged column on All OFA Arrangements, hidden by default, PS SQL sweep 3b waves 2 and 3 (OFA-B-469, B-473, B-485, B-487, B-489, B-491, B-499, B-501, B-503, B-505); shell wave A (875aebe89): SHELL-F-227 test tools out of production, SHELL-F-228 feature switch audit, SHELL-F-229 pilot access test, SHELL-F-230 Shaw Central tagging.; OFA-F-335 Waiting rows: bulk move to cull or quarantine (d34bd8403); OFA-B-585 email tables with every outline (0ca2d88cc); SHELL-B-272 live web.configs name Production, SHELL-B-273 uat-refresh refuses live targets, SHELL-B-274 test host guard, SHELL-B-275 remaining guard tests (943c93a26); SHELL-F-228 switch fixes OFA-B-569, 571, 575, 577, 579, 581 and ADVISOR-DASHBOARD-B-215; COMPLIANCE-DASHBOARD-B-191 "Fees as at" from the GridPay load with OFA-B-583, 587, 589 and ADVISOR-DASHBOARD-B-216 (90e649fd3, migration 0318).
 1. Still to merge: ps 6829a87ab: OFA-B-551 Issuance shows the Adviser for entries added after the build; ADVISOR-DASHBOARD-F-197 editable salutation; OFA-B-557 wording Preview open to everyone who can load a version; COMPLIANCE-DASHBOARD-B-188 a loaded wording with a per-item field outside a table row is refused at load; OFA-B-561 a carried quarantine entry keeps its reason note; OFA-F-341 No OFA answer moves to the cull list with master status Terminated (date + evidence file) or No OFA.
 5. Synced and on main (fff2b9ab1): the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102); open for Muhammed: T99 chip colours, Sync fees buttons.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) Add by hand asks only what the master status needs, (UAT18 D1-01b) Review the answers did nothing (both advisor); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20; added (Muhammed 07-12): (UAT18 D2-09) Download to print and sign fails on the first click, (UAT18 D2-06) Exceptions select-all, (UAT18 D2-05) Waiting to be let in carries test data from the UAT 20 deploy, (UAT18 D2-08) an Exceptions account whose Adviser can be acted as, with an Initial OFA request sent (same data update). (UAT18 D2-03) the Initial OFA request emails the Adviser a link to the site, per environment.
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere (ps2); SHELL-F-226 make commands kept current (built by advisor). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20, shell wave A's HIGH bug: SHELL-B-271 a failed Act As lookup runs the request as the real caller (all four APIs); next for shell on Muhammed's go.
-9. UAT 20, Luke (UAT 18 D1-02b): COMPLIANCE-DASHBOARD-B-191 "Fees as at" shows the last GridPay load (compliance, with the same fix for the Adviser Dashboard).
 10. UAT 20, shell group (Muhammed 07-12): SHELL-B-276 directory fallbacks (part 1 on main in 943c93a26; part 2 environment checks open), OFA-B-563 (part 1, the load-test route UAT-only, on main in 30fad37cb; part 2, the seed-instant guard test, open).
 
 
@@ -132,6 +131,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-B-573 | Later: account details captured at intake have no feature switch; ruled not switchable (hub 07-12, SHELL-F-228): about 20 SQL objects. Close it as not switchable on Muhammed's word | Functional | 1 | Unscheduled |
 | | X | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
@@ -182,11 +182,10 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Compliance (pointer: group built and reviewed (40bd479a5 switches, bbd8ee1c2 Fees as at); merging main in to clear a PS PMBook conflict, then re-send for merge; park at 11:21 for the account switch)
+## Compliance (pointer: group merged 07-12 (90e649fd3); idle; one full test run owed after the switch; next: the F-345/347/349 group on Muhammed's go)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-191 | UAT 20: Luke (UAT 18 D1-02b): "Fees as at" shows the last successful GridPay sync (scheduled or *Sync fees*) and stays put until the next one, not the daily 08:00 exceptions check; a Portfolio Services migration plus the label source | Functional | 2 | UAT 20 (Muhammed 07-12); folded into compliance's current group; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
