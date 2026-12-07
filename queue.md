@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 02:07
+Updated: 2026-12-08 02:08
 
 ## Hub
 
@@ -96,13 +96,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group G1: SHELL-F-233, SHELL-F-236, SHELL-B-277 go given (hub 07-12))
+## Shell (pointer: group G1: SHELL-F-233, SHELL-F-236, SHELL-B-277 Integration since 02:07 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | G1 | SHELL-F-233 | UAT 21: plan items 25 + 36: one health check per API that PRTG polls and the developer page reads | Functional | 3 | shell / go given (hub 07-12); tier: affected |
-| >> | G1 | SHELL-F-236 | UAT 21: plan item 36: developer landing page; design row B186 first | Functional | ?? | shell / go given (hub 07-12); tier: affected |
-| >> | G1 | SHELL-B-277 | UAT 21: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 1 | shell / building since 20:55; tier: affected |
+| >> | G1 | SHELL-F-233 | UAT 21: plan items 25 + 36: one health check per API that PRTG polls and the developer page reads | Functional | 3 | shell / Integration since 02:07 (affected) |
+| >> | G1 | SHELL-F-236 | UAT 21: plan item 36: developer landing page; design row B186 first | Functional | ?? | shell / Integration since 02:07 (affected) |
+| >> | G1 | SHELL-B-277 | UAT 21: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 1 | shell / Integration since 02:07 (affected) |
 | | G1 | PLUGIN0-F-019 | Later: Plugin0 API answers the platform health check | Functional | ?? | PMBook row with the code |
 
 ### Backlog (unscheduled)
