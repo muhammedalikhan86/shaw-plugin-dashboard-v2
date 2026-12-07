@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 11:56
+Updated: 2026-12-07 11:58
 
 ## Hub
 
@@ -98,7 +98,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | ready | 1 | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Shell group after the resume (Muhammed 07-12) |
 | ready | 1 | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Shell group after the resume (Muhammed 07-12) |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
-| ready | 1 | SHELL-F-232 | Later: plan item 22: write the ADR for where logs live, as decided (Muhammed 07-12): audit in each plugin's own database (add-only), system and job logs in Shaw Central (Misc on UAT), debug deleted after 14 days; keep times for audit and system logs wait on item 23 | Functional | 1 | Queued after the resume, with SHELL-F-224 and F-225 (Muhammed 07-12) |
+| ready | 1 | SHELL-F-232 | Later: plan item 22: write the ADR for where logs live, as decided (Muhammed 07-12): audit in each plugin's own database (add-only), system and job logs in Shaw Central (Misc on UAT), debug deleted after 14 days; audit and system logs kept for a configurable period, 1 year by default (Muhammed 07-12), so item 23 can settle it later | Functional | 1 | Queued after the resume, with SHELL-F-224 and F-225 (Muhammed 07-12) |
 
 ### Backlog (unscheduled)
 
@@ -184,11 +184,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 1 | COMPLIANCE-DASHBOARD-F-061 | Later: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Queued after the resume (Muhammed 07-12); where logs live is settled (SHELL-F-232); retention waits on item 23 |
+| ready | 1 | COMPLIANCE-DASHBOARD-F-061 | Later: plan items 21 + 39: audit log coverage and review: who viewed or changed client data, the real person and real time, add-only, searchable by compliance; spans every plugin and the shell. Ambiguous: where logs live (plan item 22), which actions are blocked when logging fails, retention (F-062) | Functional | ?? | Queued after the resume (Muhammed 07-12); where logs live is settled (SHELL-F-232); kept for a configurable period, 1 year by default (SHELL-F-232) |
+| ready | 2 | COMPLIANCE-DASHBOARD-F-062 | Later: plan item 23 (UAT 20 plan): research: what Australian privacy law requires of us, including how long data is kept. Ambiguous: who at Shaw gives the authoritative answer; whether a Shaw retention policy already exists | Functional | 3 | Queued after the resume, after F-061 (Muhammed 07-12); its answer sets the log keep period, 1 year until then |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-F-062 | Later: plan item 23 (UAT 20 plan): research: what Australian privacy law requires of us, including how long data is kept. Ambiguous: who at Shaw gives the authoritative answer; whether a Shaw retention policy already exists | Functional | 3 | Raised 07-12; waits on Muhammed's priority |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
