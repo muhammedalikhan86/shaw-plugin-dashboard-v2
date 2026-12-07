@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 19:44
+Updated: 2026-12-07 19:48
 
 ## Hub
 
@@ -137,12 +137,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 5/6: OFA-F-375, OFA-F-385, OFA-F-397, OFA-F-369, OFA-F-391 Integration since 19:45 (affected); next: group 7)
+## Portfolio Services 2 (pointer: group 5/6: OFA-F-375, OFA-F-385, OFA-F-397, OFA-F-369, OFA-F-391 Integration since 19:48 (affected); next: group 7)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | OFA-F-375 | UAT 21: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | ps2 / Integration since 19:45 (affected) |
-| >> | 5 | OFA-F-385 | UAT 21: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | ps2 / Integration since 19:45 (affected) |
+| >> | 5 | OFA-F-375 | UAT 21: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | ps2 / Integration since 19:48 (affected) |
+| >> | 5 | OFA-F-385 | UAT 21: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | ps2 / Integration since 19:48 (affected) |
 | >> | 6 | OFA-F-397 | Later: Terminated renewals send no notice or reminder | Functional | 2 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-369 | Later: The test date reaches the email and send procedures too | Functional | 3 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-391 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | ps2 / go given (hub 07-12); tier: affected |
@@ -163,8 +163,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 5 | ADVISOR-DASHBOARD-F-203 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 1 | advisor / go given (hub 07-12); tier: affected |
-| >> | 4 | SHELL-F-247 | UAT 21: runbook flow 3, Adviser flows | Functional | 8 | advisor / go given (hub 07-12); tier: affected |
-| >> | 4 | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | advisor / go given (hub 07-12); tier: affected |
+| >> | 4 | SHELL-F-247 | UAT 21: runbook flow 3, Adviser flows | Functional | 8 | advisor / building since 19:40; tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | advisor / building since 19:40; tier: affected |
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / held (hub 07-12): built 5e44c3c59, awaiting Muhammed's review; switch advisor-dashboard.alwaysoneditors |
 
 ### Backlog (unscheduled)
@@ -179,9 +179,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / built, waiting merge 05b61c727; tier: affected; on main, switched off; PMBook row reads Built |
-| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
-| >> | C | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
-| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
+| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / Integration since 19:48 (affected) |
+| >> | C | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | compliance / Integration since 19:48 (affected) |
+| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / Integration since 19:48 (affected) |
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
 | ready | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / ready, group B (hub 07-12); tier: affected |
 
