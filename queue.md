@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:00
+Updated: 2026-12-07 14:03
 
 ## Hub
 
@@ -104,7 +104,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | Backlog (Muhammed 07-12): toolkit status track opens folded; not built |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: group 2 building; group 3 held (Muhammed); group 4: D2-09, D2-10b, F-357)
+## Portfolio Services (pointer: group 2 building; group 3 held (Muhammed); group 4: D2-09, D2-10b, F-357, B-601)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -116,6 +116,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 4 | (UAT18 D2-09) | UAT 20: Luke: *Download to print and sign* on Separate Initial OFAs did nothing the first time and worked the second time. He also asks: (1) the Fixed/Estimate question should be the Adviser's, not the OFA Team's; (2) the tool should know whether the Adviser nominated a Reference Date; (3) the Adviser shouldn't be forced to give one, and the Initial OFA should carry the date wording only when one is given. Open question: when did it fail, so the test site's log can be read; default: re-test on UAT 19 and ask Luke to note the time of the next failure. Asks (1) to (3) need Luke and Muhammed to agree the design before sizing | Functional | ?? | will be OFA-F-379; go given (hub 07-12), ps group 4 after group 2; tier: affected |
 | >> | 4 | (UAT18 D2-10b) | UAT 20: Luke (UAT 18 feedback, 06.12.26 copy 1): the OFA Team can preview the Initial OFA before *Prepare and send electronically* sends it, as *Download to print and sign* shows the document (Muhammed 07-12) | Functional | 3 | will be OFA-F-381; go given (hub 07-12), ps group 4 after group 2; tier: affected |
 | >> | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | go given (hub 07-12), ps group 4 after group 2; tier: affected |
+| | 4 | OFA-B-601 | UAT 20: OFA dashboard Overview cards misaligned: lead figures, bar rows and legends don't line up across Days to expiry, Client closures, Needs attention (Muhammed 07-12; screenshot docs/design/screenshots/psdash-closure-alignment.png) | Functional | ?? | go given (hub 07-12), ps group 4; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -127,6 +128,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-383 | Later: OFA dashboard > Overview, folded view: bars only, no numbers (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with its next commit |
 | | X | OFA-F-385 | Later: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row (PMBook row with the code); prerequisite for ADVISOR-DASHBOARD-F-202 |
 | | X | OFA-F-387 | Later: OFA Dashboard > Wording: a wording page for every non-client email (adviser, OFA Team, back office, reminders); Compliance keeps only client wordings (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with group 2 (PMBook row with the code); pairs with the Compliance row |
+| | X | OFA-B-603 | Later: seeded issued notices fall back to the "[Test data] Renewal notice" stub when Chrome or the letterhead is missing; seed through the real renderer or fail loudly (Muhammed 07-12) | Functional | ?? | Backlog; PMBook row with the code; pairs with COMPLIANCE-DASHBOARD-F-065 |
 
 ## Portfolio Services 2 (pointer: G2 in Integration; then G3: D2-01 + D2-02)
 
@@ -180,3 +182,4 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | Held until design row C166 is Done |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
 | | X | COMPLIANCE-DASHBOARD-F-064 | Later: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | Backlog (Muhammed 07-12); PMBook row with the code; ships with OFA-F-387 |
+| | X | COMPLIANCE-DASHBOARD-F-065 | Later: Closed month "Renewal notice as sent" PDFs are seeded placeholders ("[Test data] Renewal notice ..."); seed them through the real RenewalNotice wording and assembler (Muhammed 07-12; screenshot docs/design/screenshots/renewal-as-sent.png) | Functional | 2 | Backlog; tracking only; closes when OFA-B-603 lands |
