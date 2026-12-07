@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update 18</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.pill { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.seen { font-weight: 500; }
+.why { margin: 0; color: var(--fg); }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 07-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">A new test release is on the Shaw Portal test site. The portal itself, Portfolio Services, the Adviser Dashboard and the Compliance Dashboard have changed; the Landing Page is unchanged. Afterwards, the test site's data is refreshed with the day-one data, so earlier test work is reset and testing starts from fresh data.</p>
+</header>
+
+<nav>
+  <a href="#portal">The portal</a>
+  <a href="#ps">Portfolio Services</a>
+  <a href="#adviser">Adviser Dashboard</a>
+  <a href="#compliance">Compliance Dashboard</a>
+  <a href="#retest">What to re-test</a>
+  <a href="#data">Test site data</a>
+</nav>
+
+<section class="part" id="portal">
+  <div class="part-head"><h2>The portal</h2><span class="tag">Shell</span></div>
+  <ol>
+    <li>The Refresh test data button on the top bar is readable again: its words were white on the bar.</li>
+    <li>On the test site only, the top bar has a control to set the test date. Every screen, report and rule in all four tools then reads that date as today, so month-end and expiry situations can be tried without waiting. It is never on the live site.</li>
+    <li>On every table, columns can be dragged to a new order, and dragged to freeze them so they stay in view while the rest scrolls.</li>
+    <li>Acting as another person now refuses, with a clear message, when the portal cannot look that person up, instead of carrying on as yourself.</li>
+    <li>The test tools (Refresh test data, the test date, the test-data routes) are never offered on the live site.</li>
+  </ol>
+</section>
+
+<section class="part" id="ps">
+  <div class="part-head"><h2>Portfolio Services (OFA tool)</h2><span class="tag">OFA Team</span></div>
+  <h3>Fixed</h3>
+  <ol>
+    <li>An Adviser who was not on the list when the month was built now shows on Issuance and on the renewal notice.</li>
+    <li>Preview of a wording opens for everyone who can open the Wording page.</li>
+    <li>An account held in Quarantine and carried into the next month keeps the OFA Team's reason note.</li>
+    <li>Email tables now draw every line.</li>
+    <li>Add by hand asks only for the dates the chosen master status needs: for No OFA and Terminated the Reference Date, payment frequency and initial OFA date are no longer demanded.</li>
+    <li>Review the answers opens on a month that has already been issued.</li>
+    <li>The Exceptions report's Add to the master now shows on the row menu as the one add action; the separate Add the arrangement is gone.</li>
+    <li>"Waiting to be let in" has day-one test data, and the day-one Initial OFA requests are shown as already signed.</li>
+    <li>Several slow screens are faster: the Compliance lists, Submit, saving signatories, the import, the switched-off checks and the cull.</li>
+  </ol>
+  <h3>New</h3>
+  <ol>
+    <li>All OFA Arrangements has a Last fee charged column, hidden by default.</li>
+    <li>The monthly tracker no longer says "Filed in DART".</li>
+    <li>On the Exceptions report, a tick box in the table header selects every row the current filter shows.</li>
+    <li>Waiting rows can be ticked and moved in bulk to the cull list or to Quarantine.</li>
+    <li>Answering No OFA for an account whose platform account is Terminated needs a file showing the fees are off, and the account moves to the cull list with the master status Terminated (or No OFA).</li>
+    <li>The Initial OFA request's email to the Adviser carries a link to the Adviser Dashboard on the test site. The link shows once a wording version that includes the link is loaded.</li>
+    <li>Every screen takes its date from the test date, so a pinned test date reaches every rule.</li>
+    <li>Design round 04-12-2026 and 07-12-2026: screen titles, spacing and chips follow the boards.</li>
+    <li>The Outbox screen has filters (email type, status, recipient, date), approve and Don't send in bulk, and a pane at the bottom that opens the selected email, where To and Cc can be changed one by one or for all selected emails. Every change is logged.</li>
+    <li>The email wall asks for confirmation before any held email goes out, whether the hold is turned off or Approve or Approve selected is pressed, then waits a few minutes with a Cancel button before sending.</li>
+    <li>On Separate Initial OFAs, Download to print and sign works on the first click.</li>
+    <li>The send dialog for an Initial OFA has a Preview that shows the document exactly as it would be sent. Nothing is sent or recorded.</li>
+    <li>Overview cards line up: the big figures, bars and colour keys sit at the same height across Days to expiry, Client closures and Needs attention.</li>
+  </ol>
+</section>
+
+<section class="part" id="adviser">
+  <div class="part-head"><h2>Adviser Dashboard</h2><span class="tag">Advisers</span></div>
+  <ol>
+    <li>The Adviser can edit an account's greeting, and the renewal notice greets with it.</li>
+    <li>The Documents preview opens the right document for the account.</li>
+    <li>Each change, export and download an Adviser makes is recorded in the audit log. If the log cannot be written, the change, export or download is refused rather than done unrecorded.</li>
+    <li>Design round 07-12-2026: the Adviser screens follow the boards.</li>
+  </ol>
+</section>
+
+<section class="part" id="compliance">
+  <div class="part-head"><h2>Compliance Dashboard</h2><span class="tag">Compliance</span></div>
+  <ol>
+    <li>"Fees as at" on the screens now shows when the fees were last loaded, not the morning check.</li>
+    <li>Closed months opens much faster.</li>
+    <li>Every view and change of client data is recorded in an add-only audit log, kept for a set period. Exports, downloads and changes are refused if the log cannot be written.</li>
+    <li>A wording that has a per-item field outside a table row is now refused when it is loaded, with the reason.</li>
+    <li>A privacy and retention note describes what the audit log keeps and for how long.</li>
+  </ol>
+</section>
+
+<section class="part" id="retest">
+  <div class="part-head"><h2>What to re-test</h2><span class="tag">This release</span></div>
+  <ol>
+    <li>Set the test date from the top bar and check month-end screens follow it.</li>
+    <li>Drag a column to reorder it and to freeze it on any table.</li>
+    <li>Exceptions report: select all, then Add to the master from the row menu.</li>
+    <li>Waiting rows: tick several and move them to the cull list, then to Quarantine.</li>
+    <li>Add by hand for a No OFA account; Review the answers on an issued month.</li>
+    <li>Last fee charged on All OFA Arrangements.</li>
+    <li>Compliance Dashboard: Fees as at, and Closed months.</li>
+    <li>The Outbox: filters, bulk approve, and changing To and Cc. Then the email wall's confirmation and Cancel.</li>
+    <li>Separate Initial OFAs: Download to print and sign on the first click, and the Preview.</li>
+  </ol>
+</section>
+
+<aside class="off" id="data" style="break-inside: avoid">
+  <h2>Test site data</h2>
+  <p>The test site's data is refreshed with the day-one data after the release, so work done before then is reset. The Fees as at date on the day-one data reads 06-10-2026 15:10 by design, until the fees are loaded again.</p>
+</aside>
+
+<aside class="off" id="off" style="break-inside: avoid">
+  <h2>Switched off or deferred</h2>
+  <ul>
+    <li>E-signing is off on the test site, so no signing requests go to clients.</li>
+    <li>Every email waits for the OFA Team's approval in the Outbox, so no emails go out from the test site.</li>
+    <li>Terminating an OFA voiding its open signing request, and cancelling or correcting a signing request, are not in this release.</li>
+  </ul>
+</aside>
+</div>
+</html>
