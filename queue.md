@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 09:10
+Updated: 2026-12-08 09:11
 
 ## Hub
 
@@ -122,7 +122,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / building since 08:36; tier: affected |
+| >> | 5 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / building since 08:36; tier: affected; plus OFA-F-395 no-grant runbook fix and local denied-permission check |
 | | 7 | OFA-F-403 | Later: RegisterSeed.SeedAttachmentFolder finds the repo without searching upward (CallerFilePath or env var), so tests run from any artifacts path | Functional | 1 | ps / raised; PMBook row with the code |
 | | 5 | OFA-B-613 | Later: In-place tests 0105/0144/0153/0159 red on main: 0330 and 0331 run in the held-back state (hold them back or expect them) | Functional | 1 | raised; PMBook row with the code |
 
