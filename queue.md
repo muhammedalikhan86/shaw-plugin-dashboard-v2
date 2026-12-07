@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 10:49
+Updated: 2026-12-08 10:51
 
 ## Hub
 
@@ -110,6 +110,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | G4 | SHELL-F-234 | Later: plan item 25: business alerts, a daily summary email and a support guide | Functional | 5 | shell / go given (hub 08-12); tier: affected |
 | >> | G4 | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | shell / go given (hub 08-12); tier: affected |
 | | G4 | SHELL-B-283 | Later: stale business-test support steps found by the F-247 run | Functional | 2 | PMBook row with the code |
+| | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | PMBook row with the code |
+| | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -135,7 +137,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
-| | X | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | held: Muhammed's answer on fee correction; PMBook row with the code |
+| | X | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / held: Muhammed's answer on fee correction; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: idle)
 
