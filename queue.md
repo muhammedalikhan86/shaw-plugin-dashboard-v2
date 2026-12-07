@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 12:55
+Updated: 2026-12-07 12:58
 
 ## Hub
 
@@ -43,6 +43,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) OFA-B-593 Add by hand asks only what the master status needs, (UAT18 D1-01b) OFA-B-595 Review the answers did nothing (both built by advisor as OFA rows); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20; added (Muhammed 07-12): (UAT18 D2-09) Download to print and sign fails on the first click, (UAT18 D2-06) Exceptions select-all, (UAT18 D2-05) Waiting to be let in carries test data from the UAT 20 deploy, (UAT18 D2-03) the Initial OFA request emails the Adviser a link to the site, per environment. (UAT18 D2-10b) a preview of the Initial OFA before it is sent for e-signing. Added (Muhammed 07-12): (UAT18 D2-07) one Add to the master action on the Exceptions row menu (ps2 group 3).
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere, part A one database clock, and OFA-F-363 part B every business-date now through the database clock (ps2); SHELL-F-242 test-clock control on the test site (shell group 2). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20, shell wave A's HIGH bug: SHELL-B-271 a failed Act As lookup runs the request as the real caller (all four APIs); next for shell on Muhammed's go.
+9. UAT 20 deploy order (compliance 07-12): once OFA-F-365 and COMPLIANCE-DASHBOARD-F-061 are on main, the Portfolio Services API (it runs migration 0322) ships first or in the same release as the Compliance API; without 0322 Compliance exports, downloads and changes answer 503. After the deploy, re-run uat-warehouse-load so Fees as at binds.
 
 
 ## Designer rows (out with the designer)
