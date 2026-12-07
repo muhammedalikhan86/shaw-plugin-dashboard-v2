@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:13
+Updated: 2026-12-07 14:14
 
 ## Hub
 
@@ -163,14 +163,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | Backlog (Muhammed 07-12): not scheduled; trial behind a switch when built |
 | | X | ADVISOR-DASHBOARD-F-202 | Later: "My requests" renamed "Back Office Requests" as Portfolio Services calls it, with PS's options Close by hand and Send reminder email | Functional | ?? | Backlog (Muhammed 07-12); not built |
 
-## Compliance (pointer: group A (23 pts): REL-044, SHELL-F-235, F-245, F-248; group B (8): SHELL-F-246 HELD (usage short, after UAT 20))
+## Compliance (pointer: held: REL-044, SHELL-F-235, SHELL-F-245, SHELL-F-248, SHELL-F-246)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | A | REL-044 | UAT 20: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | 5 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
-| >> | A | SHELL-F-235 | UAT 20: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
-| >> | A | SHELL-F-245 | UAT 20: runbook flow 1, the month cycle, in Playwright | Functional | 8 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
-| >> | A | SHELL-F-248 | UAT 20: runbook flow 4, Compliance flows + read-only tours | Functional | 5 | compliance / building, group A (Phase 0 approved 13:28); tier: affected |
+| held | A | REL-044 | UAT 20: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | 5 | compliance / held (hub 07-12): paused by Muhammed, not UAT 20 |
+| held | A | SHELL-F-235 | UAT 20: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | compliance / held (hub 07-12): paused by Muhammed, not UAT 20 |
+| held | A | SHELL-F-245 | UAT 20: runbook flow 1, the month cycle, in Playwright | Functional | 8 | compliance / held (hub 07-12): paused by Muhammed, not UAT 20 |
+| held | A | SHELL-F-248 | UAT 20: runbook flow 4, Compliance flows + read-only tours | Functional | 5 | compliance / held (hub 07-12): paused by Muhammed, not UAT 20 |
 | held | B | SHELL-F-246 | UAT 20: runbook flow 2, OFA Team flows | Functional | 8 | queued (hub 07-12), compliance group B after group A; HELD (usage short, after UAT 20) |
 
 ### Backlog (unscheduled)
