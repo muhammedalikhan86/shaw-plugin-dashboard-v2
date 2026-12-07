@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 11:47
+Updated: 2026-12-07 11:48
 
 ## Hub
 
@@ -48,7 +48,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 ## Designer rows (out with the designer)
 
-Out with the designer (round 2, sent 07-12):
+Back from the designer (round 2, done 07-12, logged under 07-12-2026 (2)); sync after the switch (shell, job row):
 1. O103: OFA-F-353 Outbox: the selected email opens in a bottom section with To and CC editable; bulk To/CC change.
 2. B185: B184's test clock board uses the build's three lines word for word (raised by advisor at the 2026-12-07 sync).
 3. O104 (OFA-F-355, raised 07-12, 3c4102db4): the send confirmation box and the grace-period countdown with Cancel.
@@ -94,6 +94,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | (job) | UAT 20: designer round 2 sync (B185, O103, O104; Muhammed 07-12: sync after the switch): run sync-artboards, check the three rows against the change log, switch on @review-B185 and @review-O104, add @review-O103's scenario | Functional | 1 | First after the resume, before SHELL-F-224 and F-225 |
 | ready | 1 | SHELL-F-224 | Later: plan item 1: table-tools: reorder columns by dragging their headings | Functional | 5 | Shell group after the resume (Muhammed 07-12) |
 | ready | 1 | SHELL-F-225 | Later: plan item 1: table-tools: choose frozen columns by dragging into or out of the frozen area | Functional | 3 | Shell group after the resume (Muhammed 07-12) |
 | ready | 3 | SHELL-B-271 | UAT 20: when the Act As lookup fails, the request runs as the real caller, in all four APIs (Shell, Portfolio Services, Compliance, Adviser Dashboard) | Functional | 2 | ready, HIGH; next for shell |
