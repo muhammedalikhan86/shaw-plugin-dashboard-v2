@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 20:08
+Updated: 2026-12-07 20:14
 
 ## Hub
 
@@ -26,8 +26,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
 14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
-15. Design row owed: page position of the new BackOfficeRequestReminder wording slot (OFA-F-385), after it merges
-16. Design rows owed after ps2 group 5 merges (OFA-F-375): Adviser Renewal tracker and Compliance pending list stop showing terminated renewals (review-advisor-dashboard.md, review-compliance-dashboard.md)
 
 ### On hold
 
@@ -58,6 +56,12 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 Waiting on Muhammed, from the 2026-12-07 round (synced, fff2b9ab1): T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
 Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn only when that item is planned.
+
+| Row | Item | For | Status |
+|---|---|---|---|
+| O108 | Adviser Renewal tracker draws no terminated renewals (OFA-F-375) | advisor | Open |
+| M93 | Compliance Pending list draws no terminated renewals (OFA-F-375) | compliance | Open |
+| O109 | OFA Dashboard Wording page: Back Office request reminder slot (OFA-F-385); the Wording page itself may need drawing | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
