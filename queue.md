@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 13:12
+Updated: 2026-12-07 13:14
 
 ## Hub
 
@@ -134,23 +134,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: group 3 building: Luke's D2-06, D2-07, D2-05, D2-03 (moved from ps2))
-
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| >> | 3 | (UAT18 D2-06) | UAT 20: Luke (UAT 18 feedback): the Exceptions report has no *Select all*. Proposed: a select-all tick box in the table's header that ticks only the rows the current filter shows, as the Anniversary List's does. Confirmed: the header has no tick box today | Functional | 2 | will be OFA-F-371; advisor group 3 (hub 07-12); tier: affected |
-| >> | 3 | (UAT18 D2-07) | UAT 20: Luke (UAT 18 feedback): the Exceptions row menu's *Add the arrangement* and *Add to the master* become one action, *Add to the master*, which sets the master status and what that status needs (OFA-F-327's rule); a paper-signed SOA found at the check goes in through it. Design row O105 | Functional | 2 | will be OFA-F-373; design row O105 |
-| >> | 3 | (UAT18 D2-05) | UAT 20: Luke (UAT 18 feedback): Initial OFAs' *Waiting to be let in* is empty on the test site, so it can't be tested. Proposed: the test site's day-one data puts a few accounts in *Waiting to be let in* (no UAT 19 test-data item adds any) | Functional | 2 | will be OFA-B-597 |
-| >> | 3 | (UAT18 D2-03) | UAT 20: Luke (UAT 18 feedback): the Initial OFA request sends the Adviser an email with a plain link to the site, as the monthly questionnaire's emails do: the UAT site from UAT, the live site from Production. Today UAT's appsettings.UAT.json has no FollowUps:OfaDashboardLink, so UAT emails carry an empty link; set it to https://intranet.shawandpartners.com.au/ShawPortalUAT/plugin/advisor-dashboard (Muhammed 07-12) | Functional | 3 | will be OFA-B-599 |
-
-### Backlog (unscheduled)
-
-| # | Grp | ID | Item | Category | Size | Status |
-|---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-F-200 | Later: the Adviser Dashboard writes its own reads and changes into the audit store OFA-F-365 and sets ofa.real_person | Functional | 3 | Held; after OFA-F-365 merges (hub 07-12) |
-| | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
-| | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-
 ## Portfolio Services 2 (pointer: G2 building: OFA-F-351 in review, OFA-F-363 next, then OFA-F-359; then G3 (D2-01, D2-02, D2-09, D2-10b))
 
 | # | Grp | ID | Item | Category | Size | Status |
@@ -172,6 +155,23 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-497 | Later: PERF: the month-wide lock held through the issue; the 0315 fix was dropped (slower, more reads, untested lock order; ruling 05-12 05:29) | Functional | 1 | On hold, with speed round 2 |
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
+
+## Advisor (pointer: group 3 building: Luke's D2-06, D2-07, D2-05, D2-03 (moved from ps2))
+
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| >> | 3 | (UAT18 D2-06) | UAT 20: Luke (UAT 18 feedback): the Exceptions report has no *Select all*. Proposed: a select-all tick box in the table's header that ticks only the rows the current filter shows, as the Anniversary List's does. Confirmed: the header has no tick box today | Functional | 2 | will be OFA-F-371; advisor group 3 (hub 07-12); tier: affected |
+| >> | 3 | (UAT18 D2-07) | UAT 20: Luke (UAT 18 feedback): the Exceptions row menu's *Add the arrangement* and *Add to the master* become one action, *Add to the master*, which sets the master status and what that status needs (OFA-F-327's rule); a paper-signed SOA found at the check goes in through it. Design row O105 | Functional | 2 | will be OFA-F-373; design row O105 |
+| >> | 3 | (UAT18 D2-05) | UAT 20: Luke (UAT 18 feedback): Initial OFAs' *Waiting to be let in* is empty on the test site, so it can't be tested. Proposed: the test site's day-one data puts a few accounts in *Waiting to be let in* (no UAT 19 test-data item adds any) | Functional | 2 | will be OFA-B-597 |
+| >> | 3 | (UAT18 D2-03) | UAT 20: Luke (UAT 18 feedback): the Initial OFA request sends the Adviser an email with a plain link to the site, as the monthly questionnaire's emails do: the UAT site from UAT, the live site from Production. Today UAT's appsettings.UAT.json has no FollowUps:OfaDashboardLink, so UAT emails carry an empty link; set it to https://intranet.shawandpartners.com.au/ShawPortalUAT/plugin/advisor-dashboard (Muhammed 07-12) | Functional | 3 | will be OFA-B-599 |
+
+### Backlog (unscheduled)
+
+| # | Grp | ID | Item | Category | Size | Status |
+|---|---|---|---|---|---|---|
+| | X | ADVISOR-DASHBOARD-F-200 | Later: the Adviser Dashboard writes its own reads and changes into the audit store OFA-F-365 and sets ofa.real_person | Functional | 3 | Held; after OFA-F-365 merges (hub 07-12) |
+| | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
+| | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 
 ## Compliance (pointer: group 1 building: OFA-F-365 audit store, then COMPLIANCE-DASHBOARD-F-061; then F-062)
 
