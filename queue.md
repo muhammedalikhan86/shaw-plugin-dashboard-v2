@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 08:44
+Updated: 2026-12-08 08:46
 
 ## Hub
 
@@ -64,6 +64,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | O109 | OFA Dashboard Wording page: Back Office request reminder slot (OFA-F-385); the Wording page itself may need drawing | ps2 | Open |
 | O110 | Accept tip names a signatory waiting on the Back Office (OFA-B-609) | ps | Open |
 | B186 | SHELL-F-236 | shell | Open |
+| T101 | ADVISOR-DASHBOARD-F-202 | advisor | Open |
+| M94 | COMPLIANCE-DASHBOARD-F-064 | compliance | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -103,6 +105,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | ready | G2 | SHELL-F-252 | Later: runbook harness: test clock after 8 Oct, OpenNextMonthOnIssue for runbook runs; after G1 | Functional | 2 | shell / released from hold (hub 08-12): G1 merged; in shell G2 |
 | | G2 | SHELL-F-254 | Later: make up warns when the OFA register holds the day-one seed (ofa-test-data-common.ps1, dev-up.ps1) | Functional | 1 | raised; PMBook row with the code |
+| | G3 | SHELL-B-279 | Later: BT_TAGS runbook runs reuse stale generated specs (bddgen without --project=runbooks); README + config test | Functional | 1 | raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
