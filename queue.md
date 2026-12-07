@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 09:45
+Updated: 2026-12-08 09:46
 
 ## Hub
 
@@ -30,6 +30,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 16. Full test run owed after shell G1 (689b9e3b5): Shell.Hosting and Shell.TestKit are shared
 17. design round 08-12 back (13 rows): sync-artboards full, helper
 18. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
+19. shell: one business-test scenario per component on its stack (G3 fixture proof), then make down for ps2's slot
 
 ### On hold
 
