@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:08
+Updated: 2026-12-07 14:09
 
 ## Hub
 
@@ -149,12 +149,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group 4: F-200 in flight; SHELL-F-247 in flight)
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-200 development since 13:52 (F-200)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-F-200 | Later: the Adviser Dashboard writes its own reads and changes into the audit store OFA-F-365 and sets ofa.real_person | Functional | 3 | advisor / development since 13:52 (F-200; SHELL-F-247 runs after compliance group A lands); tier: affected |
-| ready | 4 | SHELL-F-247 | UAT 20: runbook flow 3, Adviser flows | Functional | 8 | advisor group 4: runs after compliance group A lands; tier: affected |
+| held | 4 | SHELL-F-247 | UAT 20: runbook flow 3, Adviser flows | Functional | 8 | advisor / held (hub 07-12): paused by Muhammed, after UAT 20 |
 
 ### Backlog (unscheduled)
 
