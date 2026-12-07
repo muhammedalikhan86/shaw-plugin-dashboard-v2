@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 20:14
+Updated: 2026-12-07 20:20
 
 ## Hub
 
@@ -62,6 +62,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | O108 | Adviser Renewal tracker draws no terminated renewals (OFA-F-375) | advisor | Open |
 | M93 | Compliance Pending list draws no terminated renewals (OFA-F-375) | compliance | Open |
 | O109 | OFA Dashboard Wording page: Back Office request reminder slot (OFA-F-385); the Wording page itself may need drawing | ps2 | Open |
+| O110 | Accept tip names a signatory waiting on the Back Office (OFA-B-609) | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -129,6 +130,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | ready | 3 | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | ps / ready, group 3 (hub 07-12); tier: affected |
 | ready | 3 | OFA-F-345 | Later: master spreadsheet upload, as at go-live: day 1 the master; in the pilot only the selected accounts; later uploads add accounts new to the master; when the pilot is cleared the master again, and for every account already in the tool a choice: override the tool's data with the master, or keep the tool's data (new UI, design row O106). Tests: database tests, no stack | Functional | 8 | ps / ready, group 3 (hub 07-12); tier: affected |
 | ready | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | ps / ready, group 4 (hub 07-12); tier: affected |
+| | 7 | OFA-B-609 | Later: Accept tip names a signatory waiting on the Back Office instead of 'Every answer must be given first' (from OFA-B-605; design row O110) | Functional | 1 | ps / group 7 (hub 07-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
