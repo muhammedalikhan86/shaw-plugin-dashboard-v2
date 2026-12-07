@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 10:46
+Updated: 2026-12-08 10:48
 
 ## Hub
 
@@ -123,6 +123,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | PMBook row with the code |
+| | 9 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 2 | ps / PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -131,13 +133,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
+| | X | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | held: Muhammed's answer on fee correction; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 8 | OFA-F-405 | Later: October Reference Dates in the September story so November has rows (SHELL-F-252 1.2, 8.5) | Functional | 2 | PMBook row with the code |
-| | 9 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
