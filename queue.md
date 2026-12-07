@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 13:25
+Updated: 2026-12-07 13:29
 
 ## Hub
 
@@ -42,7 +42,7 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 5. Synced and on main (fff2b9ab1): the 2026-12-07 designer round (13 rows: B184, M91, M92, T98, T99, T100, O71, O97, O98-O102); open for Muhammed: T99 chip colours, Sync fees buttons.
 6. UAT 20, Luke's HIGH feedback items (Muhammed 07-12): (UAT18 D2-01) termination voids the open signing request and drops off the tracker and Pending lists, (UAT18 D2-02) cancel or correct and resend a signing request (both ps2); (UAT18 D2-04a) and (UAT18 D1-01b) are on main (see On main); (UAT18 D2-09) needs Luke's and Muhammed's design agreement first. The MED and LOW items wait until after UAT 20; added (Muhammed 07-12): (UAT18 D2-09) Download to print and sign fails on the first click, (UAT18 D2-06) Exceptions select-all, (UAT18 D2-05) Waiting to be let in carries test data from the UAT 20 deploy, (UAT18 D2-03) the Initial OFA request emails the Adviser a link to the site, per environment. (UAT18 D2-10b) a preview of the Initial OFA before it is sent for e-signing. Added (Muhammed 07-12): (UAT18 D2-07) one Add to the master action on the Exceptions row menu (ps2 group 3).
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): OFA-F-355 email wall, OFA-F-353 Outbox screen enhanced (ps); OFA-F-359 read-only stored procedure scanner, OFA-F-351 test date everywhere, part A one database clock, and OFA-F-363 part B every business-date now through the database clock (ps2); SHELL-F-242 test-clock control on the test site (shell group 2). The plan's other items are raised and wait until after UAT 20.
-8. UAT 20 compliance group 2 (hub 07-12): REL-044 new test runbooks from UAT 19 and UAT 20, and SHELL-F-235 those runbooks run automatically in Playwright.
+8. UAT 20 compliance group 2 (hub 07-12), in two groups: group A: REL-044 new test runbooks from UAT 19 and UAT 20, SHELL-F-235 the Playwright runbook harness, SHELL-F-245 flow 1 the month cycle, SHELL-F-248 flow 4 Compliance flows and read-only tours; group B: SHELL-F-246 flow 2 OFA Team flows, SHELL-F-247 flow 3 Adviser flows.
 9. UAT 20 deploy order (compliance 07-12): the Portfolio Services API (it runs migration 0322) ships first or in the same release as the Compliance API; without 0322 Compliance exports, downloads and changes answer 503. After the deploy, re-run uat-warehouse-load so Fees as at binds.
 
 
@@ -166,12 +166,16 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 
-## Compliance (pointer: group 2: REL-044 + SHELL-F-235 (runbooks and Playwright))
+## Compliance (pointer: group A (23 pts): REL-044, SHELL-F-235, F-245, F-248; then group B (16))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | REL-044 | UAT 20: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | ?? | go given (hub 07-12), compliance; Phase 0; tier: affected |
-| >> | 2 | SHELL-F-235 | UAT 20: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | go given (hub 07-12), compliance; Phase 0; tier: affected |
+| >> | A | REL-044 | UAT 20: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | 5 | go given (hub 07-12), compliance group A; tier: affected |
+| >> | A | SHELL-F-235 | UAT 20: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | go given (hub 07-12), compliance group A; tier: affected |
+| >> | A | SHELL-F-245 | UAT 20: runbook flow 1, the month cycle, in Playwright | Functional | 8 | go given (hub 07-12), compliance group A; tier: affected |
+| >> | A | SHELL-F-248 | UAT 20: runbook flow 4, Compliance flows + read-only tours | Functional | 5 | go given (hub 07-12), compliance group A; tier: affected |
+| ready | B | SHELL-F-246 | UAT 20: runbook flow 2, OFA Team flows | Functional | 8 | queued (hub 07-12), compliance group B |
+| ready | B | SHELL-F-247 | UAT 20: runbook flow 3, Adviser flows | Functional | 8 | queued (hub 07-12), compliance group B |
 
 ### Backlog (unscheduled)
 
