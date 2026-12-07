@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:27
+Updated: 2026-12-07 11:31
 
 ## Hub
 
@@ -47,10 +47,10 @@ Stacks: none running. Workers start their own, at most 3 at once, once the hold 
 
 ## Designer rows (out with the designer)
 
-Next round (not yet sent):
+Next round (prompt written 07-12, with Muhammed to send):
 1. O103: OFA-F-353 Outbox: the selected email opens in a bottom section with To and CC editable; bulk To/CC change.
 2. B185: B184's test clock board uses the build's three lines word for word (raised by advisor at the 2026-12-07 sync).
-3. O104 (to raise with OFA-F-355): the send confirmation box and the grace-period countdown with Cancel.
+3. O104 (OFA-F-355, raised 07-12, 3c4102db4): the send confirmation box and the grace-period countdown with Cancel.
 
 Waiting on Muhammed, from the 2026-12-07 round (synced, fff2b9ab1): T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
