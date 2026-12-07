@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 12:58
+Updated: 2026-12-07 12:59
 
 ## Hub
 
@@ -122,14 +122,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-353 | UAT 20: plan items 13 + 34, rewritten by Muhammed 07-12: the Outbox screen enhanced: filters (type, status, recipient, date); bulk approve and bulk Don't send; the selected email opens in a bottom section where To and CC can be changed; bulk change of To and CC; never sent twice; Send all shows how many and to whom; every approval and To/CC change logged. No redirect, no allow-lists (plan item 12 dropped): the hold plus this control is the safeguard | Functional | 8 | building (go 07-12); tier: affected |
 | ready | 2 | OFA-F-355 | UAT 20: plan item 35: email wall, cut down by Muhammed (07-12): a confirmation box before a send, then a grace period (5 to 15 minutes) with Cancel before anything goes out. Not built: type SEND, alerts, holding the long-overdue, batches, roles; the Outbox (OFA-F-353) gives the fine control; ps rescopes and resizes the PMBook row to 5 | Functional | 5 | UAT 20 wave A (Muhammed 07-12); starts after this worker's earlier groups merge |
+| held | 3 | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; ambiguities being settled; tier: affected, no stack (.NET tests on LocalDB) |
+| held | 3 | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; ambiguities being settled |
+| held | 3 | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; ambiguities being settled |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
-| | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 | After UAT 20 (Muhammed 07-12: HIGH only now); rank MED |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
