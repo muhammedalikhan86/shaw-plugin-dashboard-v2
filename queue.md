@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 18:27
+Updated: 2026-12-07 18:30
 
 ## Hub
 
@@ -24,9 +24,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 6. UAT 20 scope frozen 2026-12-07; changelog and deploy notes drafted, release after ps group 2 and ps2 G4 merge and one full run on main
 7. Full run on main for UAT 20 (make down, make test, npm run test:business), started 14:55
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
-9. Red after merge (UAT 20 full run): ps2 fixes 5 PS .NET tests
 10. Red after merge: compliance fixes COMPLIANCE-DASHBOARD-B-192 (2 pts)
-11. ps next group: UAT 20 bug, Review the answer: Accept blocked unless No OFA obligations ticked (ID pending)
+11. ps next group: OFA-B-605 (No OFA obligations blocks Accept), OFA-B-607 (correction on an Initial OFA refused; from ADVISOR-DASHBOARD-B-217)
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
 
 ### On hold
