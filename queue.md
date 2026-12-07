@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:46
+Updated: 2026-12-07 14:47
 
 ## Hub
 
@@ -45,6 +45,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 7. UAT 20 wave A from Muhammed's plan (07-12, wave A only): (ps); part A one database clock (ps2). The plan's other items are raised and wait until after UAT 20.
 8. UAT 20 runbooks (hub 07-12): compliance group A: REL-044 new test runbooks from UAT 19 and UAT 20, SHELL-F-235 the Playwright runbook harness, SHELL-F-245 flow 1 the month cycle, SHELL-F-248 flow 4 Compliance flows and read-only tours; then compliance group B: SHELL-F-246 flow 2 OFA Team flows; advisor group 4: SHELL-F-247 flow 3 Adviser flows.
 9. UAT 20 deploy order (compliance 07-12): the Portfolio Services API (it runs migration 0322) ships first or in the same release as the Compliance API; without 0322 Compliance exports, downloads and changes answer 503. After the deploy, re-run uat-warehouse-load so Fees as at binds.
+10. ps (hub 07-12): OFA-B-601 OFA dashboard Overview cards misaligned
 
 
 ## Designer rows (out with the designer)
@@ -109,7 +110,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | OFA-B-601 | Later: OFA dashboard Overview cards misaligned: lead figures, bar rows and legends don't line up across Days to expiry, Client closures, Needs attention (Muhammed 07-12; screenshot docs/design/screenshots/psdash-closure-alignment.png) | Functional | ?? | ps / go given (hub 07-12); tier: affected |
+| >> | 5 | OFA-B-601 | UAT 20: OFA dashboard Overview cards misaligned: lead figures, bar rows and legends don't line up across Days to expiry, Client closures, Needs attention (Muhammed 07-12; screenshot docs/design/screenshots/psdash-closure-alignment.png) | Functional | ?? | ps / go given (hub 07-12); tier: affected |
 | held | 3 | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; all ambiguities settled 07-12 (rulings), ready on his go; tier: affected, no stack (.NET tests on LocalDB) |
 | held | 3 | OFA-F-345 | Later: master spreadsheet upload, as at go-live: day 1 the master; in the pilot only the selected accounts; later uploads add accounts new to the master; when the pilot is cleared the master again, and for every account already in the tool a choice: override the tool's data with the master, or keep the tool's data (new UI, design row O106). Tests: database tests, no stack | Functional | 8 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; reworked by Muhammed 07-12 (rulings): ps rewrites the PMBook row and resizes; O106 to the designer; ready on his go |
 | held | 3 | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Group 3, one run: F-347 files first, then F-349, then F-345 (Muhammed 07-12: linked); held until his go; all ambiguities settled 07-12 (rulings), ready on his go |
