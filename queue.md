@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 20:42
+Updated: 2026-12-07 20:44
 
 ## Hub
 
@@ -26,6 +26,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
 14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
+15. Full test run owed after compliance group C (c7dd2d080) once Muhammed allows full runs
 
 ### On hold
 
@@ -44,9 +45,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 **UAT 20** (released 07-12 15:23; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 21**
-0. On main: OFA-F-379 Luke: Download to print and sign on Separate Initial OFAs (7bfab628a); OFA-F-381 Luke (UAT 18 feedback, 06.12.26 copy 1) (7bfab628a); OFA-F-355 (ba113f173); COMPLIANCE-DASHBOARD-B-192 (67c7a3fd2); ADVISOR-DASHBOARD-F-202 "My requests" renamed "Back Office Requests" as Portfolio (55a9fdd95); COMPLIANCE-DASHBOARD-F-065 Closed month "Renewal notice as sent" PDFs are seeded; ADVISOR-DASHBOARD-B-218 Closures: Termination wording dialog shows the placeholder (86b2de3d0); REL-044 plan item 29: new test runbooks from UAT 19 and UAT 20 (e5f15a8b3); SHELL-F-235 plan item 30: test runbooks run automatically in Playwright (e5f15a8b3); SHELL-F-245 runbook flow 1, the month cycle, in Playwright (e5f15a8b3); SHELL-F-248 runbook flow 4, Compliance flows + read-only tours (e5f15a8b3); OFA-F-383 OFA dashboard > Overview, folded view (f7fb2058b); OFA-F-393 Raised by the hub 2026-12-07; PMBook row with the code (f7fb2058b); OFA-F-387 OFA Dashboard > Wording (f7fb2058b); OFA-B-603 seeded issued notices fall back to the "[Test data] Renewal (d49122fcc); OFA-F-375 Luke: terminating an OFA leaves its signing request open (e285cd942); OFA-F-385 Back Office Requests (e285cd942); SHELL-F-249 every table with the coloured chip (filter) bar shows it.
+0. On main: OFA-F-379 Luke: Download to print and sign on Separate Initial OFAs (7bfab628a); OFA-F-381 Luke (UAT 18 feedback, 06.12.26 copy 1) (7bfab628a); OFA-F-355 (ba113f173); COMPLIANCE-DASHBOARD-B-192 (67c7a3fd2); ADVISOR-DASHBOARD-F-202 "My requests" renamed "Back Office Requests" as Portfolio (55a9fdd95); COMPLIANCE-DASHBOARD-F-065 Closed month "Renewal notice as sent" PDFs are seeded; ADVISOR-DASHBOARD-B-218 Closures: Termination wording dialog shows the placeholder (86b2de3d0); REL-044 plan item 29: new test runbooks from UAT 19 and UAT 20 (e5f15a8b3); SHELL-F-235 plan item 30: test runbooks run automatically in Playwright (e5f15a8b3); SHELL-F-245 runbook flow 1, the month cycle, in Playwright (e5f15a8b3); SHELL-F-248 runbook flow 4, Compliance flows + read-only tours (e5f15a8b3); OFA-F-383 OFA dashboard > Overview, folded view (f7fb2058b); OFA-F-393 Raised by the hub 2026-12-07; PMBook row with the code (f7fb2058b); OFA-F-387 OFA Dashboard > Wording (f7fb2058b); OFA-B-603 seeded issued notices fall back to the "[Test data] Renewal (d49122fcc); OFA-F-375 Luke: terminating an OFA leaves its signing request open (e285cd942); OFA-F-385 Back Office Requests (e285cd942); SHELL-F-249 every table with the coloured chip (filter) bar shows it; SHELL-F-241 table-tools: save column choices per user between visits (c7dd2d080); SHELL-F-251 Shaw Portal browser-tab icon from the Shaw and Partners (c7dd2d080); COMPLIANCE-DASHBOARD-F-064 Compliance wording page shows client wordings only (11.
 4. shell (hub 07-12): SHELL-F-233 plan items 25 + 36: one health check per API that, SHELL-F-236 plan item 36: developer landing page, SHELL-B-277 Raised by the hub 2026-12-07
-6. compliance (hub 07-12): COMPLIANCE-DASHBOARD-F-064 Compliance wording page shows client wordings,
 7. advisor (hub 07-12): SHELL-F-247 runbook flow 3, Adviser flows
 12. compliance (hub 07-12): SHELL-F-246 runbook flow 2, OFA Team flows
 
@@ -177,17 +177,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | held | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / held (hub 07-12): held by Muhammed 07-12; label leaning 200 |
 
-## Compliance (pointer: group B2/C/D: COMPLIANCE-DASHBOARD-F-064, SHELL-F-241, SHELL-F-249, SHELL-F-251, COMPLIANCE-DASHBOARD-F-066 built, waiting merge 05b61c727; next: group B; merge blocked: DIRTY OVERLAP (docs/shell/architecture.md, Shell.WebAPI Program.cs (shell's uncommitted F-233/F-236); shell asked to park))
+## Compliance (pointer: group D/B: COMPLIANCE-DASHBOARD-F-066, SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253 go given (hub 07-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / built, waiting merge 05b61c727; tier: affected; on main, switched off; PMBook row reads Built |
-| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / built, waiting merge 0d029a0bb |
-| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / built, waiting merge 0d029a0bb |
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| ready | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / ready, group B (hub 07-12); tier: affected |
-| ready | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / ready, group B (hub 07-12); tier: affected |
-| | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / group B (hub 07-12); PMBook row with the code |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / go given (hub 07-12); tier: affected |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / go given (hub 07-12); tier: affected |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / go given (hub 07-12); tier: affected |
 
 ### Backlog (unscheduled)
 
