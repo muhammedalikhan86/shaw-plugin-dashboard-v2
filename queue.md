@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 10:57
+Updated: 2026-12-07 11:00
 
 ## Hub
 
@@ -182,7 +182,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Compliance (pointer: building SHELL-F-228's 8 switch fixes in Portfolio Services and Adviser code (Muhammed 07-12): OFA-B-569 F-323, OFA-B-571 F-141, OFA-B-573 F-305 (reports first), OFA-B-575 F-265, OFA-B-577 F-269, OFA-B-579 F-285, OFA-B-581 F-306, ADVISOR-DASHBOARD-B-215 F-184; with COMPLIANCE-DASHBOARD-B-191, ADVISOR-DASHBOARD-B-216, OFA-B-583, OFA-B-587 (PS sources) and OFA-B-589 (data set dw_lastmodified) for Fees as at; then waits on Muhammed (the spreadsheet and reset group))
+## Compliance (pointer: group built and reviewed (40bd479a5 switches, bbd8ee1c2 Fees as at); merging main in to clear a PS PMBook conflict, then re-send for merge; park at 11:21 for the account switch)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
