@@ -5,7 +5,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 
 
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
-Updated: 2026-12-07 11:21
+Updated: 2026-12-07 11:24
 
 ## Hub
 
@@ -14,10 +14,10 @@ Updated: 2026-12-07 11:21
 Stacks: none running. Workers start their own, at most 3 at once, once the hold lifts.
 
 0. UAT 19 stabilisation: the handover to Luke; watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
-1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26): 26 points; 16 already covered (fixed in UAT 18 or 19, or an existing item); the other 15 are rows tagged (UAT18 ...) in the Portfolio Services (14) and Compliance (1) tables, each with what Luke pointed out and the proposed fix or open question; waiting on Muhammed's read. Full analysis: C:/Users/MUHAMM~1.KHA/AppData/Local/Temp/claude/s/238098804589/scratchpad/uat18-feedback-analysis.md
-2. UAT 20 merges (go 09:04), in this order: ps2 merged (a121e3306; 0306 adds dbo.Notice columns Compliance may read), then ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and sends a new sha (full run after), shell brings in OFA-F-335 now (Muhammed 07-12), with ps absorbing it when it re-merges main; then advisor's T96 stack run.
+1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26, Luke's copy 1 of 06.12 with screenshots): read by Muhammed 07-12. In UAT 20: D2-01, D2-02, D2-04a, D2-09, D1-01b, D2-06, D2-05, D2-03, D2-10b (ps2 group 3) and D1-02b (on main, 90e649fd3). Withdrawn by Luke: D2-08, D2-04b, D2-04d. The rest are Later rows in the Portfolio Services backlog.
+2. UAT 20 merges (go 09:04): on main so far: ps2 group 1 (a121e3306), shell wave A (875aebe89), OFA-F-335 (d34bd8403), OFA-B-585 (0ca2d88cc), shell SHELL-B-272 to B-275 and OFA-B-563 part 1 (943c93a26, 30fad37cb), compliance's group (90e649fd3, migration 0318). Still to come: ps re-merges main (its 0310 must keep 0302's RootEntryId write in usp_Cycle_MonthEnd) and re-sends group 1; advisor's SHELL-F-226; one full test run after the switch (manifests, 0318, seed data).
 3. UAT 20 plan, wave A only plus Luke's HIGH items (Muhammed 07-12); Monday check-first pages (items 17, 18, 35, 40) being written to docs/hub/2026-12-07-monday-check-first.md. Raising (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
-4. Parked for the weekly limit (07-12): ps 0af1553b4, ps2 42c0a1b74 (merged), advisor 82d3f7454, compliance 02ca54769, nothing half-done. Running again (Muhammed 07-12): shell (wave A on main, holding for its next item), compliance (SHELL-F-228's switch fixes), advisor (SHELL-F-226). Resume order for the rest: ps re-merges main and re-sends group 1 (with the OFA-F-355 resize to 5), ps2 G2, then advisor T96.
+4. Account switch (07-12 11:21, weekly use 93%): every worker stopped, Muhammed takes over. shell: clean on main, next OFA-B-563 part 2 and SHELL-B-276 part 2 as one run. compliance: clean, merged (90e649fd3), next the F-345/347/349 group on Muhammed's go. advisor: stopping on SHELL-F-226 (commit awaited). ps 0af1553b4 and ps2 42c0a1b74: stopped since the morning. Resume order: the full test run on main, advisor's SHELL-F-226 merge, ps re-merges main and re-sends group 1 (OFA-F-355 resized to 5), ps2 G2 then G3, advisor T96 then group 2.
 5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
 
 ### On hold
@@ -141,7 +141,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Advisor (pointer: building SHELL-F-226 (make commands) on its branch (Muhammed 07-12); then T96 after the merges, then group 2)
+## Advisor (pointer: stopping for the account switch 07-12, committing SHELL-F-226 so far; on resume: finish and send SHELL-F-226, then T96 after the merges, then group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
