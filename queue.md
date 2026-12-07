@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 02:05
+Updated: 2026-12-08 02:07
 
 ## Hub
 
@@ -168,7 +168,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 4 | SHELL-F-247 | UAT 21: runbook flow 3, Adviser flows | Functional | 8 | advisor / building since 19:40; tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | advisor / building since 19:40; tier: affected |
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / held (hub 07-12): built 5e44c3c59, awaiting Muhammed's review; switch advisor-dashboard.alwaysoneditors |
-| | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | advisor / group 4 (hub 07-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -182,9 +181,10 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / go given (hub 07-12); tier: affected |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / go given (hub 08-12); tier: affected |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / go given (hub 08-12); tier: affected |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / go given (hub 08-12); tier: affected |
+| | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
