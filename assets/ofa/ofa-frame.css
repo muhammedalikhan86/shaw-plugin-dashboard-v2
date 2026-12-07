@@ -890,8 +890,11 @@ mat-dialog:is(.hbl,[classname~="hbl"]){display:grid!important;grid-template-colu
 mat-dialog:is(.hbl,[classname~="hbl"])>:is(span,div):not(mat-dialog-content){grid-column:1 / -1}
 mat-dialog:is(.hbl,[classname~="hbl"])>mat-dialog-content{display:contents!important}
 mat-dialog:is(.hbl,[classname~="hbl"])>mat-dialog-content>*{grid-column:1 / -1;min-width:0;box-sizing:border-box;margin:0 24px}
-mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="sa"]{grid-row:3;grid-column:1;margin:16px 8px 16px 24px}
-mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="soa"]{grid-row:3;grid-column:2 / -1;margin:16px 24px 16px 8px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="sa"]{grid-row:3;grid-column:2 / -1;margin:16px 104px 16px 8px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="ms0"]{grid-row:3;grid-column:1;margin:16px 8px 16px 24px} /* O105 (3): the master status first */
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="soa"]{grid-row:3;grid-column:2 / -1;justify-self:end;margin:16px 24px 16px 8px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det1c"]{grid-row:4;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;padding:16px 16px 12px;margin-bottom:16px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det23"]{grid-row:5;grid-column:1 / -1;margin:0 24px 16px;padding:4px 16px 16px;border:1px solid var(--mat-sys-outline-variant);border-top:0;border-radius:0 0 6px 6px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det0"]{grid-row:4;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;padding:16px;margin-bottom:16px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det1"]{grid-row:4;border:1px solid var(--mat-sys-outline-variant);border-bottom:0;border-radius:6px 6px 0 0;padding:16px 16px 12px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det2"]{grid-row:5;grid-column:1;margin:0 0 16px 24px;padding:4px 8px 16px 16px;border:1px solid var(--mat-sys-outline-variant);border-top:0;border-right:0;border-radius:0 0 0 6px;display:block!important}
@@ -1306,3 +1309,18 @@ mat-dialog:is(.field-library-dialog,[classname~="field-library-dialog"]) .l3scro
 /* O69: the quarantine change dialog's note box and the review's whole-record Note, at the app's heights */
 .app-layer mat-form-field:is(.mof,[classname~="mof"]) textarea:is(.moft,[classname~="moft"])[data-h="72"]{height:72px!important;min-height:72px!important}
 .app-layer mat-form-field:is(.mof,[classname~="mof"]) textarea:is(.moft,[classname~="moft"])[data-h="54"]{height:54px!important;min-height:54px!important}
+
+/* O97 (OFA-F-325): a collapsed Overview card shows its figures on its one line; hidden while the card is expanded. Type and colours are the board's own */
+mat-card:is(.trk,[classname~="trk"]) .trcf{display:none}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"] .trcf{display:flex;order:1;flex:none;margin-left:auto;align-items:center;gap:6px;white-space:nowrap}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"]:has(.trcf) .trh>:is(.tl,[classname~="tl"]){flex:0 1 auto!important;min-width:0;overflow:hidden;text-overflow:ellipsis;display:block!important} /* where the line is too narrow for every figure, the title is cut, never a figure; its full name is its tooltip */
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"]:has(.trcf) .trw{display:none!important} /* the figures take the bar's place on the one line */
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"]:has(.trcf){gap:8px}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"]:has(.trcf) .trh>:is(mat-icon.ic16,mat-icon[classname~="ic16"]){display:none} /* room for the figures: the card's ⓘ shows again when it is expanded */
+.trcf .trcfi{all:unset;box-sizing:border-box;display:inline-flex;align-items:baseline;gap:4px;padding:2px;border-radius:4px;cursor:pointer;font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.trcf .trcfi:hover{background:rgba(0,0,0,.04)}
+.trcf .trcfi[data-on="true"]{box-shadow:inset 0 0 0 1px var(--mat-sys-on-surface)}
+.trcf .trcfn{font:500 13px/18px var(--f)}
+.trcf .trcfd{font:400 13px/18px var(--f);color:var(--mat-sys-outline)}
+/* O85: in the Quarantine list's Held for column (136px) the QUARANTINED · ANSWERED chip takes two lines rather than spill out of its column */
+.app-layer table.ot td[mat-cell]:is(.qaw,[classname~="qaw"]):not([data-free]) .stk>mat-chip,.app-layer table.ot[data-p66] td[mat-cell]:is(.qaw,[classname~="qaw"]):not([data-free]) .stk>mat-chip{white-space:normal!important;height:auto!important;min-height:24px;max-width:136px!important;box-sizing:border-box;padding-top:2px!important;padding-bottom:2px!important}

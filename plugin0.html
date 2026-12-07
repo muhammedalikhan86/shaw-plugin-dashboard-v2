@@ -334,6 +334,7 @@ mat-chip[data-oc][data-tone="grey"]{background:#404040!important;border:1px soli
       <mat-menu class="am" role="menu" aria-label="Account menu" style="position:absolute;left:{{ acctLeft }};bottom:8px;z-index:41;min-width:224px">
         <button mat-menu-item role="menuitem" onClick="{{ goPrefs }}"><mat-icon>manage_accounts</mat-icon>Profile &amp; Preferences</button>
         <sc-if value="{{ isDev }}" hint-placeholder-val="{{ true }}">
+          <button mat-menu-item role="menuitem" onClick="{{ goDeveloper }}"><mat-icon>monitor_heart</mat-icon>Developer page</button><!-- B186 (SHELL-F-236): developers only, above Feature switches -->
           <button mat-menu-item role="menuitem" onClick="{{ goSwitches }}"><mat-icon>toggle_on</mat-icon>Feature switches</button>
           <button mat-menu-item role="menuitem" onClick="{{ goPilots }}"><mat-icon>science</mat-icon>Pilots</button><!-- B161 (SHELL-F-214): developers only -->
         </sc-if>
@@ -1194,7 +1195,7 @@ class Component extends DCLogic {
       toggleBell: () => this.setState({ bell: !bellOpen }), closeBell: () => this.setState({ bell: false }), bellOn: bellOpen,
       notesEmpty: nMode === "Empty", markAllOff: nMode === "Two unread" ? null : "true", markAllRead: () => this.setState({ readAll: true }), bellBadge: nMode === "Two unread" ? "2" : null, /* K8: Mark all as read sets both items to regular weight, clears the badge, then is disabled */
       acctOn: acctOpen, acctAe: acctOpen ? "true" : "false", toggleAcct: () => this.setState({ acct: !acctOpen }), closeAcct: () => this.setState({ acct: false }), isDev: this.props.developer !== false, acctLeft: (open ? 284 : 88) + "px",
-      goPrefs: () => { window.location.href = "Shell-Preferences.dc.html"; }, goSwitches: () => { window.location.href = "Shell-FeatureSwitches.dc.html"; }, goPilots: () => { window.location.href = "Shell-Pilots.dc.html"; }, /* K5: the account menu, as Shell-FeatureSwitches draws it */
+      goPrefs: () => { window.location.href = "Shell-Preferences.dc.html"; }, goSwitches: () => { window.location.href = "Shell-FeatureSwitches.dc.html"; }, goDeveloper: () => { window.location.href = "Shell-Developer.dc.html"; }, /* B186 */ goPilots: () => { window.location.href = "Shell-Pilots.dc.html"; }, /* K5: the account menu, as Shell-FeatureSwitches draws it */
       openProfile: () => { window.location.href = "Shell-Preferences.dc.html"; },
 
       groupTitle: g.title, groupBlurb: g.blurb,
