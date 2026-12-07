@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 18:53
+Updated: 2026-12-07 18:56
 
 ## Hub
 
@@ -26,7 +26,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 11. ps next group: OFA-B-605 (No OFA obligations blocks Accept), OFA-B-607 (correction on an Initial OFA refused; from ADVISOR-DASHBOARD-B-217)
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
-13. ps2 next after OFA-F-385: terminated renewals send no notice or reminder (ID pending, likely OFA-F-397)
+13. ps2 next after OFA-F-385: OFA-F-397 terminated renewals send no notice or reminder (2 pts; row uncommitted in ps2)
+14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
 
 ### On hold
 
@@ -34,6 +35,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 2. Telemetry collector (Muhammed, 02-12): plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017, REL-018, REL-035); needs OFA-F-297's adviser select modal (built, merges after the load test); Luke names the advisers.
 4. Parity findings of 03-12 (all five components): each owning worker runs Findings Intake.
+5. Held: OFA-F-399 (ps2, test data for SHELL-F-248 runbook 11.4/6.8), SHELL-F-252 (shell, runbook harness clock + OpenNextMonthOnIssue, after G1), compliance sample-file item for runbook 12.14 (ID pending)
 
 ### Waiting on others
 
