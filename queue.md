@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 09:51
+Updated: 2026-12-08 09:53
 
 ## Hub
 
@@ -107,6 +107,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | >> | G4 | SHELL-F-234 | Later: plan item 25: business alerts, a daily summary email and a support guide | Functional | 5 | shell / go given (hub 08-12); tier: affected |
 | >> | G4 | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | shell / go given (hub 08-12); tier: affected |
+| | G4 | SHELL-B-283 | Later: stale business-test support steps found by the F-247 run | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -157,6 +158,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 4 | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | advisor / built, waiting merge db22c41b1; tier: affected; code on main; doc commit to redo on main; browser run owed |
 | >> | 4 | ADVISOR-DASHBOARD-F-203 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 1 | advisor / built, waiting merge db22c41b1; tier: affected; code on main; doc commit to redo on main; browser run owed |
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / held (hub 07-12): built 5e44c3c59, awaiting Muhammed's review; switch advisor-dashboard.alwaysoneditors |
+| | 5 | ADVISOR-DASHBOARD-B-220 | Later: acted-as Adviser's Portfolio layout is never saved | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
