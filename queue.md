@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 08:20
+Updated: 2026-12-08 08:23
 
 ## Hub
 
@@ -115,10 +115,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: ready: group 7 (OFA-F-377))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 7 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / ready, group 7 (hub 07-12); tier: affected |
+| | 7 | OFA-F-403 | Later: RegisterSeed.SeedAttachmentFolder finds the repo without searching upward (CallerFilePath or env var), so tests run from any artifacts path | Functional | 1 | ps / raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -128,7 +130,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 6/6b: OFA-F-397, OFA-F-369, OFA-F-391, OFA-F-395, OFA-B-611 go given (hub 07-12); next: group 7)
+## Portfolio Services 2 (pointer: group 6/6b: OFA-F-397, OFA-F-369, OFA-F-391, OFA-F-395, OFA-B-611 go given (hub 07-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -136,9 +138,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 6 | OFA-F-369 | Later: The test date reaches the email and send procedures too | Functional | 3 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-391 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-395 | Later: PS health check | Functional | 2 | ps2 / go given (hub 08-12); tier: affected |
-| ready | 7 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps2 / ready, group 7 (hub 07-12); tier: affected |
 | >> | 6b | OFA-B-611 | Later: Queued renewal notice with envelope or send started not closed at termination; voided if it turns Sent | Functional | 1 | ps2 / building since 08:19; adding the switch (Muhammed) |
-| | 7 | OFA-F-403 | Later: RegisterSeed.SeedAttachmentFolder finds the repo without searching upward (CallerFilePath or env var), so tests run from any artifacts path | Functional | 1 | raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
