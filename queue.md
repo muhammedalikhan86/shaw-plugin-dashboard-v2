@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 08:23
+Updated: 2026-12-08 08:25
 
 ## Hub
 
@@ -103,6 +103,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | ready | G2 | SHELL-F-252 | Later: runbook harness: test clock after 8 Oct, OpenNextMonthOnIssue for runbook runs; after G1 | Functional | 2 | shell / released from hold (hub 08-12): G1 merged; in shell G2 |
 | | G2 | SHELL-F-254 | Later: make up warns when the OFA register holds the day-one seed (ofa-test-data-common.ps1, dev-up.ps1) | Functional | 1 | raised; PMBook row with the code |
+| | G3 | SHELL-F-255 | Later: make install sets git core.longpaths true (long PS migration file names fail on Windows) | Functional | 1 | raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -115,11 +116,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: ready: group 7 (OFA-F-377))
+## Portfolio Services (pointer: group 5: OFA-F-377 go given (hub 08-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 7 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / ready, group 7 (hub 07-12); tier: affected |
+| >> | 5 | OFA-F-377 | Later: Luke: the OFA Team can't cancel a signing request, or send it again with corrected details (say a different fee), without terminating the OFA. Proposed: *Cancel the request* (voids it, recorded in History) and *Correct and send again* (re-made with the corrected details, replacing the old one). Today only a resend to another email address exists. Open question: which documents does it cover; default: renewal notices and Initial OFAs both. Can't be tested on the test site while e-signing is off | Functional | 8 | ps / go given (hub 08-12); tier: affected |
 | | 7 | OFA-F-403 | Later: RegisterSeed.SeedAttachmentFolder finds the repo without searching upward (CallerFilePath or env var), so tests run from any artifacts path | Functional | 1 | ps / raised; PMBook row with the code |
 
 ### Backlog (unscheduled)
