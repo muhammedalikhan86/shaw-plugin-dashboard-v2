@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 15:40
+Updated: 2026-12-07 18:26
 
 ## Hub
 
@@ -26,6 +26,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 9. Red after merge (UAT 20 full run): ps2 fixes 5 PS .NET tests
 10. Red after merge: compliance fixes COMPLIANCE-DASHBOARD-B-192 (2 pts)
+11. ps next group: UAT 20 bug, Review the answer: Accept blocked unless No OFA obligations ticked (ID pending)
+12. advisor next group, before F-201: UAT 20 bugs: correction 'no such S-Account'; Closures termination wording placeholder (IDs pending)
 
 ### On hold
 
@@ -159,6 +161,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-369 | Later: The test date reaches the email and send procedures too | Functional | 3 | ps2 / Raised 07-12 |
 | | X | OFA-F-391 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | ps2 / Raised 07-12 |
+| | X | OFA-F-395 | Later: PS health check; waits on SHELL-F-233 | Functional | 2 | PMBook row with the code |
 
 ## Advisor (pointer: group 5: ADVISOR-DASHBOARD-F-202 go given (hub 07-12); next: group 6)
 
