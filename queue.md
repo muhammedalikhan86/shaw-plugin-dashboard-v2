@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 09:18
+Updated: 2026-12-08 09:20
 
 ## Hub
 
@@ -28,6 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
 15. Full test run owed after compliance group C (c7dd2d080) once Muhammed allows full runs
 16. Full test run owed after shell G1 (689b9e3b5): Shell.Hosting and Shell.TestKit are shared
+17. design round 08-12 back (13 rows): sync-artboards full, helper
 
 ### On hold
 
@@ -140,6 +141,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-399 | Later: Test data for SHELL-F-248 runbook steps 11.4 and 6.8 | Functional | 2 | ps2 / in review since 09:50; tier: affected; cross-root test files ruled in; automation.md wording applied by hub after merge |
+| | 8 | OFA-F-405 | Later: October Reference Dates in the September story so November has rows (SHELL-F-252 1.2, 8.5) | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
