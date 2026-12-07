@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 14:48
+Updated: 2026-12-07 14:52
 
 ## Hub
 
@@ -128,7 +128,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-367 | Later: PS writes its own reads and changes into the audit store, naming the real person | Functional | 3 | ps / Raised 07-12 |
 | | X | OFA-F-389 | Later: a test-only way for business scenarios to skip the send countdown | Functional | 1 | ps / Raised 07-12 |
 
-## Portfolio Services 2 (pointer: group 4: (UAT18 D2-09), (UAT18 D2-10b) go given (hub 07-12); next: group 3)
+## Portfolio Services 2 (pointer: group 4: (UAT18 D2-09), (UAT18 D2-10b) go given (hub 07-12); next: group 3; merge blocked: CONFLICT (docs/portfolio-services/history/project-management-history.md))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
