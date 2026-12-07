@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 18:59
+Updated: 2026-12-07 19:03
 
 ## Hub
 
@@ -116,10 +116,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-239 | Later: plan item 38: change alerts: feature switch, pilot group, email wall, Send all | Functional | 3 | Raised 07-12 |
-| | X | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | Raised 07-12, held for intake |
-| | X | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | Backlog (Muhammed 07-12): toolkit status track opens folded; not built |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
-| | X | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | PMBook row with the code |
+| | X | SHELL-F-252 | Later: runbook harness: test clock after 8 Oct, OpenNextMonthOnIssue for runbook runs; after G1 | Functional | 2 | shell / Raised 07-12 |
 
 ## Portfolio Services (pointer: group 6: OFA-F-383, OFA-F-393, OFA-F-387 go given (hub 07-12); next: group 3)
 
@@ -179,12 +177,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-203 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 1 | advisor / Raised 07-12 |
 | | X | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | open, routed to OFA-B-607 (ps) |
 
-## Compliance (pointer: group B2: COMPLIANCE-DASHBOARD-F-064, OFA-B-603 go given (hub 07-12); next: group A)
+## Compliance (pointer: group B2/C: COMPLIANCE-DASHBOARD-F-064, OFA-B-603, SHELL-F-241, SHELL-F-249, SHELL-F-251 go given (hub 07-12); next: group A)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / go given (hub 07-12); tier: affected |
 | >> | B2 | OFA-B-603 | UAT 21: seeded issued notices fall back to the "[Test data] Renewal notice" stub when Chrome or the letterhead is missing; seed through the real renderer or fail loudly (Muhammed 07-12) | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
+| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
+| >> | C | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
+| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
 | ready | A | REL-044 | UAT 21: plan item 29: new test runbooks from UAT 19 and UAT 20; Muhammed runs them first, then the testers (builds on REL-032) | Functional | 5 | compliance / released from hold (hub 07-12): user overnight order: held items after the queue |
 | ready | A | SHELL-F-235 | UAT 21: plan item 30: test runbooks run automatically in Playwright; depends on REL-044 | Functional | 5 | compliance / released from hold (hub 07-12): user overnight order: held items after the queue |
 | ready | A | SHELL-F-245 | UAT 21: runbook flow 1, the month cycle, in Playwright | Functional | 8 | compliance / released from hold (hub 07-12): user overnight order: held items after the queue |
