@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 20:35
+Updated: 2026-12-07 20:42
 
 ## Hub
 
@@ -44,7 +44,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 **UAT 20** (released 07-12 15:23; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 21**
-0. On main: OFA-F-379 Luke: Download to print and sign on Separate Initial OFAs (7bfab628a); OFA-F-381 Luke (UAT 18 feedback, 06.12.26 copy 1) (7bfab628a); OFA-F-355 (ba113f173); COMPLIANCE-DASHBOARD-B-192 (67c7a3fd2); ADVISOR-DASHBOARD-F-202 "My requests" renamed "Back Office Requests" as Portfolio (55a9fdd95); COMPLIANCE-DASHBOARD-F-065 Closed month "Renewal notice as sent" PDFs are seeded; ADVISOR-DASHBOARD-B-218 Closures: Termination wording dialog shows the placeholder (86b2de3d0); REL-044 plan item 29: new test runbooks from UAT 19 and UAT 20 (e5f15a8b3); SHELL-F-235 plan item 30: test runbooks run automatically in Playwright (e5f15a8b3); SHELL-F-245 runbook flow 1, the month cycle, in Playwright (e5f15a8b3); SHELL-F-248 runbook flow 4, Compliance flows + read-only tours (e5f15a8b3); OFA-F-383 OFA dashboard > Overview, folded view (f7fb2058b); OFA-F-393 Raised by the hub 2026-12-07; PMBook row with the code (f7fb2058b); OFA-F-387 OFA Dashboard > Wording (f7fb2058b); OFA-B-603 seeded issued notices fall back to the "[Test data] Renewal (d49122fcc); OFA-F-375 Luke: terminating an OFA leaves its signing request open (e285cd942); OFA-F-385 Back Office Requests (e285cd942).
+0. On main: OFA-F-379 Luke: Download to print and sign on Separate Initial OFAs (7bfab628a); OFA-F-381 Luke (UAT 18 feedback, 06.12.26 copy 1) (7bfab628a); OFA-F-355 (ba113f173); COMPLIANCE-DASHBOARD-B-192 (67c7a3fd2); ADVISOR-DASHBOARD-F-202 "My requests" renamed "Back Office Requests" as Portfolio (55a9fdd95); COMPLIANCE-DASHBOARD-F-065 Closed month "Renewal notice as sent" PDFs are seeded; ADVISOR-DASHBOARD-B-218 Closures: Termination wording dialog shows the placeholder (86b2de3d0); REL-044 plan item 29: new test runbooks from UAT 19 and UAT 20 (e5f15a8b3); SHELL-F-235 plan item 30: test runbooks run automatically in Playwright (e5f15a8b3); SHELL-F-245 runbook flow 1, the month cycle, in Playwright (e5f15a8b3); SHELL-F-248 runbook flow 4, Compliance flows + read-only tours (e5f15a8b3); OFA-F-383 OFA dashboard > Overview, folded view (f7fb2058b); OFA-F-393 Raised by the hub 2026-12-07; PMBook row with the code (f7fb2058b); OFA-F-387 OFA Dashboard > Wording (f7fb2058b); OFA-B-603 seeded issued notices fall back to the "[Test data] Renewal (d49122fcc); OFA-F-375 Luke: terminating an OFA leaves its signing request open (e285cd942); OFA-F-385 Back Office Requests (e285cd942); SHELL-F-249 every table with the coloured chip (filter) bar shows it.
 4. shell (hub 07-12): SHELL-F-233 plan items 25 + 36: one health check per API that, SHELL-F-236 plan item 36: developer landing page, SHELL-B-277 Raised by the hub 2026-12-07
 6. compliance (hub 07-12): COMPLIANCE-DASHBOARD-F-064 Compliance wording page shows client wordings,
 7. advisor (hub 07-12): SHELL-F-247 runbook flow 3, Adviser flows
@@ -130,7 +130,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | ready | 3 | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | ps / ready, group 3 (hub 07-12); tier: affected |
 | ready | 3 | OFA-F-345 | Later: master spreadsheet upload, as at go-live: day 1 the master; in the pilot only the selected accounts; later uploads add accounts new to the master; when the pilot is cleared the master again, and for every account already in the tool a choice: override the tool's data with the master, or keep the tool's data (new UI, design row O106). Tests: database tests, no stack | Functional | 8 | ps / ready, group 3 (hub 07-12); tier: affected |
 | ready | 4 | OFA-F-357 | Later: plan item 16: safe database scripts: versioned, safe to run twice, checked in review; on UAT run twice, run pending in order against a production schema copy, backup and transaction for data changes, compare schemas before go-live | Functional | 3 | ps / ready, group 4 (hub 07-12); tier: affected |
-| | 7 | OFA-B-609 | Later: Accept tip names a signatory waiting on the Back Office instead of 'Every answer must be given first' (from OFA-B-605; design row O110) | Functional | 1 | ps / group 7 (hub 07-12); PMBook row with the code |
+| | 7 | OFA-B-609 | Later: Accept tip names a signatory waiting on the Back Office instead of 'Every answer must be given first' (from OFA-B-605; design row O110) | Functional | 2 | ps / group 7 (hub 07-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -177,14 +177,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | held | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / held (hub 07-12): held by Muhammed 07-12; label leaning 200 |
 
-## Compliance (pointer: group B2/C/D: COMPLIANCE-DASHBOARD-F-064, SHELL-F-241, SHELL-F-249, SHELL-F-251, COMPLIANCE-DASHBOARD-F-066 built, waiting merge 05b61c727; next: group B)
+## Compliance (pointer: group B2/C/D: COMPLIANCE-DASHBOARD-F-064, SHELL-F-241, SHELL-F-249, SHELL-F-251, COMPLIANCE-DASHBOARD-F-066 built, waiting merge 05b61c727; next: group B; merge blocked: DIRTY OVERLAP (docs/shell/architecture.md, Shell.WebAPI Program.cs (shell's uncommitted F-233/F-236); shell asked to park))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / built, waiting merge 05b61c727; tier: affected; on main, switched off; PMBook row reads Built |
-| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / Integration since 19:48 (affected) |
-| >> | C | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | compliance / Integration since 19:48 (affected) |
-| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / Integration since 19:48 (affected) |
+| >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / built, waiting merge 0d029a0bb |
+| >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / built, waiting merge 0d029a0bb |
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; waits on SHELL-F-233; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
 | ready | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / ready, group B (hub 07-12); tier: affected |
 | ready | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / ready, group B (hub 07-12); tier: affected |
