@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 11:54
+Updated: 2026-12-07 11:56
 
 ## Hub
 
@@ -130,7 +130,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-B-573 | Later: account details captured at intake have no feature switch; ruled not switchable (hub 07-12, SHELL-F-228): about 20 SQL objects. Close it as not switchable on Muhammed's word | Functional | 1 | Unscheduled |
+| | X | OFA-B-573 | Later: account details captured at intake (OFA-F-305) have no feature switch; closed as not switchable (Muhammed 07-12): about 20 SQL objects | Functional | 1 | ps marks it Won't fix in its PMBook at the resume |
 | | X | OFA-F-345 | Later: plan item 2: master spreadsheet upload tests: first upload, the same file again, a changed file, failures; a gap over OFA-F-011, F-293 and F-297. Ambiguous: what makes an account unique; can a re-upload update a row | Functional | 5 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-347 | Later: plan item 6: a fake, redacted UAT master spreadsheet made by script from the UAT accounts, in 4 versions (baseline, same, changed, bad rows) | Functional | 3 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
 | | X | OFA-F-349 | Later: plan item 7: reset modes on UAT only: reset to empty then load a snapshot spreadsheet, and reset to December; a gap over OFA-F-326. Ambiguous: which snapshots; does Reset to December replace OFA-F-326's seed | Functional | 8 | Raised 07-12; after UAT 20 (Muhammed 07-12: wave A only) |
