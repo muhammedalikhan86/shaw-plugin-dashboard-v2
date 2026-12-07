@@ -134,9 +134,9 @@
    "counted": [
     "compliance-dashboard"
    ],
-   "pointsDone": 299.0,
+   "pointsDone": 301.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 299.0,
+   "pointsTotal": 301.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -155,10 +155,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1028.5,
-   "pointsRemaining": 140.0,
-   "pointsTotal": 1168.5,
-   "itemsRemaining": 50,
+   "pointsDone": 1035.5,
+   "pointsRemaining": 144.0,
+   "pointsTotal": 1179.5,
+   "itemsRemaining": 54,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -190,7 +190,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 245.49,
+  "pointsPerWorkingDayWholePeriod": 246.18,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -375,8 +375,8 @@
    },
    {
     "date": "2026-12-07",
-    "pointsDone": 3220.5,
-    "pointsDoneThatDay": 117.0
+    "pointsDone": 3229.5,
+    "pointsDoneThatDay": 126.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -410,25 +410,25 @@
     "likely": "2026-12-08",
     "pessimistic": "2026-12-08",
     "rateLast10": 20.38,
-    "rateWhole": 22.69
+    "rateWhole": 22.84
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-09",
+    "optimistic": "2026-12-10",
     "likely": "2026-12-11",
     "pessimistic": "2026-12-16",
     "rateLast10": 21.5,
-    "rateWhole": 71.26
+    "rateWhole": 71.8
    }
   },
   "overall": {
-   "optimistic": "2026-12-09",
+   "optimistic": "2026-12-10",
    "likely": "2026-12-11",
    "pessimistic": "2026-12-16",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 245.49,
-   "pointsRemaining": 140.0,
-   "itemsRemaining": 50
+   "rateWhole": 246.18,
+   "pointsRemaining": 144.0,
+   "itemsRemaining": 54
   }
  },
  "milestones": [
@@ -511,7 +511,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-07T18:30:38+11:00",
+ "updatedAt": "2026-12-07T18:43:13+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -7468,6 +7468,12 @@
    "at": "2026-12-07T18:30:38+11:00",
    "change": "auto: hub main 0a9fcd307",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-07T18:43:13+11:00",
+   "change": "auto: hub main 19728dd7d",
+   "pointsDone": 9.0,
+   "pointsRaised": 13.0
   }
  ],
  "foundDuringBuild": {
@@ -7499,18 +7505,18 @@
   {
    "id": "Adviser",
    "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 15,
+   "size": 14,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 4 items (1 not sized yet)"
+   "status": "Open, 6 items (1 not sized yet)"
   },
   {
    "id": "Compliance",
    "item": "Compliance: bug fixes, discoveries and changes raised after the build",
-   "size": 3,
+   "size": 8,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 1 item"
+   "status": "Open, 3 items"
   },
   {
    "id": "REL-022",
