@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 19:35
+Updated: 2026-12-07 19:37
 
 ## Hub
 
@@ -26,6 +26,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
 14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
+15. Design row owed: page position of the new BackOfficeRequestReminder wording slot (OFA-F-385), after it merges
 
 ### On hold
 
@@ -144,7 +145,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 5 | OFA-F-375 | UAT 21: Luke: terminating an OFA leaves its signing request open, so the Adviser and client keep getting follow-ups, and the account stays on the Renewal tracker and the Pending and Expired lists. Proposed: a termination voids the open signing request and records it in History; a terminated arrangement drops off the Renewal tracker (Adviser Dashboard) and Signing and expiry's Pending (Compliance Dashboard). Checked: today a request is cancelled only at its close date, on a resend or on a paper copy; the tracker and Pending half is unchecked. The void half can't be tested on the test site while e-signing is off there | Functional | 5 | ps2 / go given (hub 07-12); tier: affected |
-| >> | 5 | OFA-F-385 | UAT 21: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | ps2 / go given (hub 07-12); tier: affected |
+| >> | 5 | OFA-F-385 | UAT 21: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | ps2 / in review since 19:37; tier: affected |
 | >> | 6 | OFA-F-397 | Later: Terminated renewals send no notice or reminder | Functional | 2 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-369 | Later: The test date reaches the email and send procedures too | Functional | 3 | ps2 / go given (hub 07-12); tier: affected |
 | >> | 6 | OFA-F-391 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | ps2 / go given (hub 07-12); tier: affected |
@@ -176,12 +177,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | held | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / held (hub 07-12): held by Muhammed 07-12; label leaning 200 |
 | | X | ADVISOR-DASHBOARD-B-217 | Later: Initial OFAs: Request a correction (Adviser code) refused with no such S-Account (UAT 20) | Functional | 2 | open, routed to OFA-B-607 (ps) |
 
-## Compliance (pointer: group B2/C/D: COMPLIANCE-DASHBOARD-F-064, OFA-B-603, SHELL-F-241, SHELL-F-249, SHELL-F-251, COMPLIANCE-DASHBOARD-F-066 go given (hub 07-12); next: group B)
+## Compliance (pointer: group B2/C/D: COMPLIANCE-DASHBOARD-F-064, OFA-B-603, SHELL-F-241, SHELL-F-249, SHELL-F-251, COMPLIANCE-DASHBOARD-F-066 built, waiting merge 05b61c727; next: group B)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / go given (hub 07-12); tier: affected |
-| >> | B2 | OFA-B-603 | UAT 21: seeded issued notices fall back to the "[Test data] Renewal notice" stub when Chrome or the letterhead is missing; seed through the real renderer or fail loudly (Muhammed 07-12) | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
+| >> | B2 | COMPLIANCE-DASHBOARD-F-064 | UAT 21: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | compliance / built, waiting merge 05b61c727; tier: affected; on main, switched off; PMBook row reads Built |
+| >> | B2 | OFA-B-603 | UAT 21: seeded issued notices fall back to the "[Test data] Renewal notice" stub when Chrome or the letterhead is missing; seed through the real renderer or fail loudly (Muhammed 07-12) | Functional | ?? | compliance / built, waiting merge d49122fcc; tier: affected; on main; ps fixes its PMBook row's column shift in group 7 |
 | >> | C | SHELL-F-241 | Later: table-tools: save column choices per user between visits | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
 | >> | C | SHELL-F-249 | Later: every table with the coloured chip (filter) bar shows it compact to begin with (Muhammed 07-12) | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
 | >> | C | SHELL-F-251 | Later: Shaw Portal browser-tab icon from the Shaw and Partners site logo, rounded corners | Functional | ?? | compliance / go given (hub 07-12); tier: affected |
