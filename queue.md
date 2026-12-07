@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-07 13:56
+Updated: 2026-12-07 14:00
 
 ## Hub
 
@@ -125,7 +125,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-F-383 | Later: OFA dashboard > Overview, folded view: bars only, no numbers (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with its next commit |
-| | X | OFA-F-385 | Later: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, shown on Compliance's wording page; first wording drafted by us (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row (PMBook row with the code); prerequisite for ADVISOR-DASHBOARD-F-202 |
+| | X | OFA-F-385 | Later: Back Office Requests: Send reminder option beside Close by hand; the email is a fixed template in a new wording slot, on the OFA Dashboard Wording page (OFA-F-387); first wording drafted by us (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row (PMBook row with the code); prerequisite for ADVISOR-DASHBOARD-F-202 |
+| | X | OFA-F-387 | Later: OFA Dashboard > Wording: a wording page for every non-client email (adviser, OFA Team, back office, reminders); Compliance keeps only client wordings (Muhammed 07-12) | Functional | ?? | Backlog; ps raises the PMBook row with group 2 (PMBook row with the code); pairs with the Compliance row |
 
 ## Portfolio Services 2 (pointer: G2 in Integration; then G3: D2-01 + D2-02)
 
@@ -178,3 +179,4 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | X | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | Held until design row C166 is Done |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
+| | X | COMPLIANCE-DASHBOARD-F-064 | Later: Compliance wording page shows client wordings only (11 slots); the rest moves to OFA-F-387 | Functional | 3 | Backlog (Muhammed 07-12); PMBook row with the code; ships with OFA-F-387 |
