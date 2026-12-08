@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 20:36
+Updated: 2026-12-08 20:37
 
 ## Hub
 
@@ -133,6 +133,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | >> | perf-2 | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | ps2 / go given (hub 08-12); tier: affected |
 | >> | perf-2 | OFA-B-643 | Later: a register mark older than StaleAfter is swept when a new mark is made, so a long runbook scenario can lose its own put-back | Functional | 1 | ps2 / go given (hub 08-12); tier: affected |
+| | perf-2 | OFA-B-649 | Later: Outbox pane strips email table borders (sanitizer drops inline style); show the email in a sandboxed iframe like the preview | Functional | 1 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
