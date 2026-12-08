@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 15:21
+Updated: 2026-12-08 15:24
 
 ## Hub
 
@@ -108,15 +108,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 | >> | X | SHELL-F-259 | Later: read-only audit search on Shell.WebAPI over dbo.ShellAuditEntry (S-Account, person, from/to, action, top) for Compliance F-063 | Functional | 2 | shell / building since 15:20; G9 go (hub 08-12), tier affected; PMBook row with the code |
 
-## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 13:29)
+## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 Integration since 15:23 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
-| >> | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
-| >> | 6 | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
-| >> | 6 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
-| >> | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
+| >> | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | ps / Integration since 15:23 (affected); main merged (e3fe99878); Integration since 15:24 (affected, ~35 min); B-198 waits on it |
+| >> | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | ps / Integration since 15:23 (affected); main merged (e3fe99878); Integration since 15:24 (affected, ~35 min); B-198 waits on it |
+| >> | 6 | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / Integration since 15:23 (affected); main merged (e3fe99878); Integration since 15:24 (affected, ~35 min); B-198 waits on it |
+| >> | 6 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / Integration since 15:23 (affected); main merged (e3fe99878); Integration since 15:24 (affected, ~35 min); B-198 waits on it |
+| >> | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | ps / Integration since 15:23 (affected); main merged (e3fe99878); Integration since 15:24 (affected, ~35 min); B-198 waits on it |
 
 ### Backlog (unscheduled)
 
