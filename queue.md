@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:49
+Updated: 2026-12-08 14:51
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: compliance stack coming down (memory); 4220 hold released by Muhammed, advisor may use it
+32. Stack slots: compliance @SHELL-F-246 re-run (offset 30, ~11 min); advisor 4220 (hold released)
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
 34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 
@@ -176,13 +176,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | X | ADVISOR-DASHBOARD-F-205 | Later: Advisor API adopts the action ID (UseShellActionId and the shaw.action_id session key) | Functional | 1 | advisor / building since 14:37; G8 (load balance, Muhammed); tier affected; PMBook row with the code |
 | >> | X | SHELL-B-288 | Later: table-fit: a change to a few body cells that still fit skips the whole-table fit (No OFA obligations save freeze, F-201) | Functional | 2 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
 
-## Compliance (pointer: group B/D: SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253, COMPLIANCE-DASHBOARD-F-066, COMPLIANCE-DASHBOARD-F-063 Integration since 14:19 (affected))
+## Compliance (pointer: group B/D: SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253, COMPLIANCE-DASHBOARD-F-066, COMPLIANCE-DASHBOARD-F-063 Integration since 14:50 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 14:19 (affected); main merged in (1229dbee1); live re-check on the stack slot since 15:46 (~15 min), then re-send |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 14:19 (affected); main merged in (1229dbee1); live re-check on the stack slot since 15:46 (~15 min), then re-send |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 14:19 (affected); main merged in (1229dbee1); live re-check on the stack slot since 15:46 (~15 min), then re-send |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 14:50 (affected); main merged (4e559fedc); @SHELL-F-246 re-run on the stack slot since 16:22, then re-send |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 14:50 (affected); main merged (4e559fedc); @SHELL-F-246 re-run on the stack slot since 16:22, then re-send |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 14:50 (affected); main merged (4e559fedc); @SHELL-F-246 re-run on the stack slot since 16:22, then re-send |
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / building since 14:37; tier: affected; G8 (load balance, Muhammed); tier affected; PMBook row with the code |
 | >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / go given (hub 08-12); tier: affected |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
