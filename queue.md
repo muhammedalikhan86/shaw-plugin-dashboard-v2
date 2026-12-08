@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:30
+Updated: 2026-12-08 13:33
 
 ## Hub
 
@@ -28,6 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
+32. Stack slots: shell G5 (4200, done ~13:45) then compliance F-246 proof (offset 30, ~30 min); advisor 4220 held for Muhammed's F-201 recheck
 
 ### On hold
 
@@ -153,6 +154,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | 10 | OFA-B-629 | Later: Overview Needs attention labels: Pending Renewals, Open requests (one line each) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-631 | Later: Test data: accepted October rows S20185, S20278 get full answers, forecast and signatories | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-633 | Later: Add an account to this month icon: plus in a circle (add_circle_outline) | Functional | 1 | PMBook row with the code |
+| | 10 | OFA-B-635 | Later: OFA Team Renewal tracker still shows a terminated notice (OFA-F-375 gap) | Functional | 1 | PMBook row with the code |
+| | 10 | OFA-B-637 | Later: Test-register put-back after runbook flow 12 leaves a ClientClosure, History events and a queued email | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -163,12 +166,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: held: ADVISOR-DASHBOARD-F-201)
+## Advisor (pointer: group B2: SHELL-B-286 built, waiting merge ea445ddd2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / building since 13:21; fixing jerky scroll/hover on focus of date picker and text fields (Muhammed's review) |
-| | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | PMBook row with the code |
+| >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / built, waiting merge ea445ddd2; own commit on advisor's branch; waits on Muhammed's F-201 recheck |
 
 ### Backlog (unscheduled)
 
