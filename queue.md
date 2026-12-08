@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:17
+Updated: 2026-12-08 13:20
 
 ## Hub
 
@@ -26,7 +26,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 18. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 26. Next designer prompt: rows O113 to O117 and B190 (Designer rows table), plus the O111 answer (board follows build; waiting on Muhammed)
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
-29. Migrations: 0346 reserved for OFA-B-627 (ps), 0345 for OFA-B-619 (ps2, if needed); 0343 retired unused; next free 0347
+29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
 
 ### On hold
@@ -115,6 +115,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
+| | X | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | PMBook row with the code |
 
 ## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 12:20)
 
@@ -134,12 +135,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 building since 13:06)
+## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 in review since 13:19)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / building since 13:06; tier: affected; PMBook row with the code |
-| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / building since 13:06; tier: affected; PMBook row with the code |
+| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / in review since 13:19; tier: affected; 0345 used; PMBook row with the code |
+| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / in review since 13:19; tier: affected; 0345 used; PMBook row with the code |
 | >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / in review since 13:09; tier: affected; no migration; PMBook row with the code |
 | | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | PMBook row with the code |
 | | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | PMBook row with the code |
