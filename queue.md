@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 15:00
+Updated: 2026-12-08 15:01
 
 ## Hub
 
@@ -152,13 +152,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-643 | Later: a register mark older than StaleAfter is swept when a new mark is made, so a long runbook scenario can lose its own put-back | Functional | 1 | next ps2 group; PMBook row with the code |
 
-## Advisor (pointer: group B2: SHELL-B-286, SHELL-B-287 building since 14:46; next: group B3)
+## Advisor (pointer: group B2: SHELL-B-286, SHELL-B-287 gate passed; next: group B3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / in review since 13:52; Muhammed's recheck (freeze and date height fixed, 4c173e443); off main until he signs off |
-| >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
-| >> | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
+| >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / gate passed; F-201 date and B-288 built; 4220 up for Muhammed recheck |
+| >> | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | advisor / gate passed; F-201 date and B-288 built; 4220 up for Muhammed recheck |
 | ready | B3 | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / ready, group B3 (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
@@ -166,7 +166,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
-| >> | X | SHELL-B-288 | Later: table-fit: a change to a few body cells that still fit skips the whole-table fit (No OFA obligations save freeze, F-201) | Functional | 2 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
+| >> | X | SHELL-B-288 | Later: table-fit: a change to a few body cells that still fit skips the whole-table fit (No OFA obligations save freeze, F-201) | Functional | 2 | advisor / gate passed; F-201 date and B-288 built; 4220 up for Muhammed recheck |
 
 ## Compliance (pointer: group B/D: SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253, COMPLIANCE-DASHBOARD-F-063 Integration since 14:50 (affected))
 
@@ -188,3 +188,4 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
+| | X | COMPLIANCE-DASHBOARD-B-199 | Later: compliance docs still say /health is role-checked after F-066 (test-cases 7/10/11, test-runbook, handoff, revision, Version History) | Functional | 1 | with F-063; PMBook row with the code |
