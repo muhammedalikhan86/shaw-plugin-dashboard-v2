@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:33
+Updated: 2026-12-08 13:34
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: shell G5 (4200, done ~13:45) then compliance F-246 proof (offset 30, ~30 min); advisor 4220 held for Muhammed's F-201 recheck
+32. Stack slots: compliance F-246 proof (offset 30, ~30 min, from 13:40); advisor 4220 held for Muhammed's F-201 recheck
 
 ### On hold
 
@@ -102,13 +102,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group G5: REL-049, SHELL-F-256, SHELL-B-284 Integration since 12:39 (affected))
+## Shell (pointer: group G5: REL-049, SHELL-F-256, SHELL-B-284 gate passed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | shell / Integration since 12:39 (affected); packet C stack proof |
-| >> | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | shell / Integration since 12:39 (affected); packet C stack proof |
-| >> | G5 | SHELL-B-284 | Later: find.ts matches a drop-down name with or without a trailing * | Functional | 1 | shell / Integration since 12:39 (affected); packet C stack proof |
+| >> | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | shell / gate passed; finalizing; live proof owed (B-196, OFA-B-639) |
+| >> | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | shell / gate passed; finalizing; live proof owed (B-196, OFA-B-639) |
+| >> | G5 | SHELL-B-284 | Later: find.ts matches a drop-down name with or without a trailing * | Functional | 1 | shell / gate passed; finalizing; live proof owed (B-196, OFA-B-639) |
 | | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | PMBook row with the code |
 | | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | PMBook row with the code |
 
@@ -156,6 +156,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | 10 | OFA-B-633 | Later: Add an account to this month icon: plus in a circle (add_circle_outline) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-635 | Later: OFA Team Renewal tracker still shows a terminated notice (OFA-F-375 gap) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-637 | Later: Test-register put-back after runbook flow 12 leaves a ClientClosure, History events and a queued email | Functional | 1 | PMBook row with the code |
+| | 10 | OFA-B-639 | Later: Month-cycle runbook: S9973003 no longer in the Adviser review's With us list (quarantine step fails) | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
