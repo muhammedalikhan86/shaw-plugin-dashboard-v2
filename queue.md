@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 22:16
+Updated: 2026-12-08 22:53
 
 ## Hub
 
@@ -122,6 +122,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | next | OFA-F-423 | Later: service-question wording slots edited on the OFA Wording page (moved from Compliance) | Functional | 3 | go given 08-12; PMBook row with the code |
 | | next | OFA-B-653 | Later: signing request covering email not seen when the month is issued; with e-signing off, still send it with a placeholder Annature link | Functional | 2 | go given 08-12; PMBook row with the code |
 | | next | OFA-B-655 | Later: Settings > Wording: the two cards hang mid-page; make them fill the full height | Functional | 1 | go given 08-12; PMBook row with the code |
+| | next | OFA-F-427 | Later: [engineering] Development-only POST /test-clock/jobs/notice-sender/run (like month-end) so the @OFA-B-653 scenario runs locally; unskip it | Functional | 2 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
