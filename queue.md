@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:26
+Updated: 2026-12-08 13:29
 
 ## Hub
 
@@ -28,6 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
+31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
 
 ### On hold
 
@@ -67,6 +68,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | B190 | No OFA obligations and Next Reference Date reason dialogs open with the reason focused (ADVISOR-DASHBOARD-B-221) | advisor | Open |
 | O118 | OFA Dashboard Overview Needs attention: labels Pending Renewals and Open requests, one line each (OFA-B-629; with O111) | ps2 | Open |
 | O119 | Review the answers: Add an account to this month icon is a plus in a circle, like its neighbours (OFA-B-633) | ps2 | Open |
+| B191 | Sidebar: Plugin0 reads Component Library (PLUGIN0-F-020) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -107,6 +109,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | shell / Integration since 12:39 (affected); packet C stack proof |
 | >> | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | shell / Integration since 12:39 (affected); packet C stack proof |
 | >> | G5 | SHELL-B-284 | Later: find.ts matches a drop-down name with or without a trailing * | Functional | 1 | shell / Integration since 12:39 (affected); packet C stack proof |
+| | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | PMBook row with the code |
+| | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
