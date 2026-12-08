@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 20:16
+Updated: 2026-12-08 20:18
 
 ## Hub
 
@@ -65,7 +65,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|
 | O115 | OFA-F-413 | ps2 | Open |
 | O121 | OFA-F-419 | ps | Open |
-| B193 | ADVISOR-DASHBOARD-F-206 | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -103,6 +102,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | reds | SHELL-B-290 | Later: business test red: shell notifications on LandingPagePlugin (@review-B141) | Functional | 1 | go given 08-12; PMBook row with the code |
+| | reds | SHELL-B-291 | Later: business test red: sidebar Component Library (@review-B191) | Functional | 1 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -157,6 +158,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | e2e | COMPLIANCE-DASHBOARD-F-070 | Later: REL-032 time-travel journeys J1-J3 | Functional | 5 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
