@@ -140,10 +140,10 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 55.0,
+    "pointsDone": 60.0,
     "pointsRemaining": 0.0,
-    "pointsTotal": 55.0,
-    "itemsDone": 29,
+    "pointsTotal": 60.0,
+    "itemsDone": 30,
     "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-23"
@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1218.5,
-   "pointsRemaining": 63.0,
-   "pointsTotal": 1281.5,
-   "itemsRemaining": 33,
+   "pointsRemaining": 66.0,
+   "pointsTotal": 1284.5,
+   "itemsRemaining": 35,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -415,7 +415,7 @@
    "Maintenance and Fixes": {
     "optimistic": "2026-12-09",
     "likely": "2026-12-10",
-    "pessimistic": "2026-12-11",
+    "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
     "rateWhole": 85.86
    }
@@ -423,12 +423,12 @@
   "overall": {
    "optimistic": "2026-12-09",
    "likely": "2026-12-10",
-   "pessimistic": "2026-12-11",
+   "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 257.94,
-   "pointsRemaining": 63.0,
-   "itemsRemaining": 33
+   "pointsRemaining": 66.0,
+   "itemsRemaining": 35
   }
  },
  "milestones": [
@@ -511,7 +511,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-08T21:15:33+11:00",
+ "updatedAt": "2026-12-08T21:23:21+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -8622,13 +8622,18 @@
    "at": "2026-12-08T21:15:33+11:00",
    "change": "auto: hub main 56de9a38f",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-08T21:23:21+11:00",
+   "change": "auto: hub main 56a69e962",
+   "pointsRaised": 3.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 390.0,
+  "pointsDone": 395.0,
   "pointsRemaining": 0.0,
-  "pointsTotal": 390.0,
-  "itemsDone": 178,
+  "pointsTotal": 395.0,
+  "itemsDone": 179,
   "itemsRemaining": 0
  },
  "buildCompletedOn": "2026-11-23",
@@ -8657,6 +8662,14 @@
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 1 item"
+  },
+  {
+   "id": "Compliance",
+   "item": "Compliance: bug fixes, discoveries and changes raised after the build",
+   "size": 3,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 2 items"
   },
   {
    "id": "REL-022",
