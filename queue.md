@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:29
+Updated: 2026-12-08 13:30
 
 ## Hub
 
@@ -27,7 +27,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 26. Designer round 08-12 (4): rows O113 to O118, B190 and the O111 answer (board follows build); helper writing the rows and prompt
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
-30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
 
 ### On hold
@@ -122,15 +121,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 | | X | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | PMBook row with the code |
 
-## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 12:20)
+## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 13:29)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
-| >> | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
-| >> | 6 | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
-| >> | 6 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
-| >> | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
+| >> | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
+| >> | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
+| >> | 6 | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
+| >> | 6 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
+| >> | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | ps / building since 13:29; tier: affected; resumed 13:29 (hub) |
 
 ### Backlog (unscheduled)
 
@@ -183,9 +182,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
