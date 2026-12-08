@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:46
+Updated: 2026-12-08 13:49
 
 ## Hub
 
@@ -37,7 +37,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 2. Telemetry collector (Muhammed, 02-12): plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first.
 3. Production pilot (Luke, 02-12) = the first go-live (REL-016, REL-017, REL-018, REL-035); needs OFA-F-297's adviser select modal (built, merges after the load test); Luke names the advisers.
 4. Parity findings of 03-12 (all five components): each owning worker runs Findings Intake.
-5. Held: OFA-F-399 (ps2, test data for SHELL-F-248 runbook 11.4/6.8; in ps2's backlog), SHELL-F-252 (shell, runbook harness clock + OpenNextMonthOnIssue, after G1)
 
 ### Waiting on others
 
@@ -103,13 +102,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group G6: SHELL-F-257, PLUGIN0-F-020, SHELL-B-285 building since 13:38)
+## Shell (pointer: group G6: SHELL-F-257, PLUGIN0-F-020, SHELL-B-285, SHELL-F-243 building since 13:38)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | shell / building since 13:38; tier: affected; PMBook row with the code |
 | >> | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | shell / building since 13:38; tier: affected; PMBook row with the code |
 | >> | G6 | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | shell / building since 13:38; tier: affected; PMBook row with the code |
+| >> | G6 | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | shell / go given (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -118,7 +118,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
-| | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
 ## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 13:29)
 
@@ -165,22 +164,22 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group B2: SHELL-B-286 built, waiting merge ea445ddd2)
+## Advisor (pointer: group B2: SHELL-B-286 built, waiting merge ea445ddd2; next: group B3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / building since 13:43; fixing the No OFA obligations freeze and the date field height (Muhammed's recheck); stays off main until he signs off |
 | >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / built, waiting merge ea445ddd2; own commit on advisor's branch; waits on Muhammed's F-201 recheck |
 | | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | PMBook row with the code |
+| ready | B3 | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / ready, group B3 (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
-| held | X | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / held (hub 07-12): held by Muhammed 07-12; label leaning 200 |
 
-## Compliance (pointer: group D/B: COMPLIANCE-DASHBOARD-F-066, SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253 go given (hub 07-12))
+## Compliance (pointer: group D/B: COMPLIANCE-DASHBOARD-F-066, SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253 go given (hub 07-12); next: group E)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -194,10 +193,10 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | D | COMPLIANCE-DASHBOARD-B-196 | Later: Act As refuses TESTDATA seats locally (no directory copy fallback) | Functional | 2 | compliance / PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-197 | Later: Sidebar tour: a table cell reads Could not be read | Functional | 1 | compliance / PMBook row with the code |
 | | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice (after OFA-B-627) | Functional | 1 | PMBook row with the code |
+| ready | E | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / ready, group E (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / held (hub 07-12): kept held by Muhammed 07-12; waits on design row C166 |
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
