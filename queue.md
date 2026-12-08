@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:51
+Updated: 2026-12-08 13:52
 
 ## Hub
 
@@ -165,13 +165,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-B-525 | Later: PERF: Questionnaire_Read (highest definition, 0295): OPTION (RECOMPILE) on the statement that reuses a 13-code plan for one code; keep only if the one-code and 13-code reads both improve or hold | Functional | 2 | Parked for a cached-plan measurement; on hold, with speed round 2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group B2: SHELL-B-286 built, waiting merge ea445ddd2; next: group B3)
+## Advisor (pointer: group B2: SHELL-B-286, SHELL-B-287 built, waiting merge ea445ddd2; next: group B3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / building since 13:43; fixing the No OFA obligations freeze and the date field height (Muhammed's recheck); stays off main until he signs off |
+| held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / in review since 13:52; Muhammed's recheck (freeze and date height fixed, 4c173e443); off main until he signs off |
 | >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / built, waiting merge ea445ddd2; own commit on advisor's branch; waits on Muhammed's F-201 recheck |
-| | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | PMBook row with the code |
+| >> | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | advisor / built, waiting merge 9d88be5bf; own commit after ea445ddd2; waits on Muhammed's F-201 recheck |
 | ready | B3 | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / ready, group B3 (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
