@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 19:14
+Updated: 2026-12-08 19:20
 
 ## Hub
 
@@ -123,11 +123,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-F-419 | Later: the OFA renewal tracker draws ActionRequired = ReplacedNoticeSigned (OFA-B-627); after design row O121 | Functional | 2 | next ps group, after O121; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: group 10: OFA-B-621, OFA-B-623, OFA-B-625, OFA-F-415, OFA-B-629, OFA-B-631, OFA-B-633, OFA-B-635, OFA-B-637, OFA-B-639, OFA-B-641, OFA-B-645 Integration since 15:32 (affected))
+## Portfolio Services 2 (pointer: group 10: OFA-B-621, OFA-B-623, OFA-B-625, OFA-F-415, OFA-B-629, OFA-B-631, OFA-B-633, OFA-B-635, OFA-B-637, OFA-B-639, OFA-B-641, OFA-B-645 Integration since 19:20 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
+| >> | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | ps2 / Integration since 19:20 (affected); resumed after limit reset; affected; slot 40 if needed; PMBook row with the code |
 | >> | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
 | >> | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
 | >> | 10 | OFA-F-415 | Later: Weekly reports: State Managers in To, Compliance in Cc | Functional | 2 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
