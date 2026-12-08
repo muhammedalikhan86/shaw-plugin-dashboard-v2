@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:23
+Updated: 2026-12-08 13:24
 
 ## Hub
 
@@ -66,6 +66,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | O117 | Exceptions > Add to the master: Product suggestion list closes on blur | ps2 | Open |
 | B190 | No OFA obligations and Next Reference Date reason dialogs open with the reason focused (ADVISOR-DASHBOARD-B-221) | advisor | Open |
 | O118 | OFA Dashboard Overview Needs attention: labels Pending Renewals and Open requests, one line each (OFA-B-629; with O111) | ps2 | Open |
+| O119 | Review the answers: Add an account to this month icon is a plus in a circle, like its neighbours (OFA-B-633) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -148,6 +149,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | 10 | OFA-F-415 | Later: Weekly reports: State Managers in To, Compliance in Cc | Functional | 2 | PMBook row with the code |
 | | 10 | OFA-B-629 | Later: Overview Needs attention labels: Pending Renewals, Open requests (one line each) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-631 | Later: Test data: accepted October rows S20185, S20278 get full answers, forecast and signatories | Functional | 1 | PMBook row with the code |
+| | 10 | OFA-B-633 | Later: Add an account to this month icon: plus in a circle (add_circle_outline) | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
