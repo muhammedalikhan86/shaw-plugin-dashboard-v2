@@ -40,6 +40,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 42. UAT 22 scope widened (Muhammed): look-and-feel, design-held items and OFA-F-419 come in
 43. advisor U22: PM-111 + PM-112 test-only cases, go given 09-12, tier affected
 44. shell U22 also: PM-127 close as stale (doc), PM-104 struck
+45. B194 boards built; shell repoints boards.steps/pilots.steps to shell.dc.html then deletes the six old Shell boards
 
 ### On hold
 
@@ -68,12 +69,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O115 | OFA-F-413 | ps2 | Open |
 | O121 | OFA-F-419 | ps | Open |
 | B194 | merge the five Shell boards and Launcher into shell.dc.html; Shell-Plugin0 stays | shell | Open |
-| B195 | OFA boards: breadcrumb subtitle -> info icon after the breadcrumb with tooltip (all three OFA tools) | ps2 | Open |
-| O122 | O109 Wording page draws the service-question slots (ServiceQuestionsCat1/Cat2) and the new page line (OFA-F-423) | ps | Open |
-| B196 | Compliance Wording board: remove the CAT 1 / CAT 2 service-question rows (moved to OFA, OFA-F-423) | compliance | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
