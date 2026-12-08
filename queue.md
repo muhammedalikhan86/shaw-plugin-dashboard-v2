@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:38
+Updated: 2026-12-08 13:39
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: compliance F-246 proof (offset 30, ~30 min, from 13:40); advisor 4220 held for Muhammed's F-201 recheck
+32. Stack slots: compliance F-246 proof (offset 30, ~30 min from 13:40); advisor 4220 held for Muhammed's F-201 recheck; next: ps2 group 9 built-app check, then shell G6 uat-data proof
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
 
 ### On hold
@@ -138,13 +138,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 building since 13:35)
+## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 Integration since 13:39 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / building since 13:35; tier: affected; review FAILED on 3 issues, retry 1; PMBook row with the code |
-| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / building since 13:35; tier: affected; review FAILED on 3 issues, retry 1; PMBook row with the code |
-| >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / in review since 13:09; tier: affected; no migration; PMBook row with the code |
+| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
+| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
+| >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
 | | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | PMBook row with the code |
 | | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | PMBook row with the code |
