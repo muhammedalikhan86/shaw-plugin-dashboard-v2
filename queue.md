@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 09:02
+Updated: 2026-12-09 09:03
 
 ## Hub
 
@@ -163,6 +163,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | U22 | COMPLIANCE-DASHBOARD-B-203 | Later: Signing and expiry: a PortfolioServices.WebAPI job actor reads the OFA tool, on screen and in export | Functional | 2 | go given 09-12; PMBook row with the code |
+| | U22 | COMPLIANCE-DASHBOARD-B-204 | Later: Audit log: expanded row's Old value / New value sit under When; must sit under What | Functional | 1 | go given 09-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
