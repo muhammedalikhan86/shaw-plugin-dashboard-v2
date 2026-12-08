@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:38
+Updated: 2026-12-08 14:49
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: compliance group B re-check (offset 30); advisor 4220 refreshing for Muhammed after the F-201 fixes
+32. Stack slots: compliance stack coming down (memory); 4220 hold released by Muhammed, advisor may use it
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
 34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 
@@ -159,13 +159,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | >> | X | OFA-F-417 | Later: Portfolio Services API adopts the action ID (UseShellActionId and the shaw.action_id session key beside the OFA-ADR-004 keys) | Functional | 1 | ps2 / building since 14:37; G8 (load balance, Muhammed); tier affected; PMBook row with the code |
 
-## Advisor (pointer: group B2: SHELL-B-286, SHELL-B-287 building since 14:32; next: group B3)
+## Advisor (pointer: group B2: SHELL-B-286, SHELL-B-287 building since 14:46; next: group B3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | B2 | ADVISOR-DASHBOARD-F-201 | Later: questionnaire table: always-on editors for Forecast ASF, Email (not the OFA inbox case), Payment Frequency and Next Reference Date, behind a feature switch, on in Development only; trial: Muhammed decides after seeing it; no design row until scheduled | Functional | ?? | advisor / in review since 13:52; Muhammed's recheck (freeze and date height fixed, 4c173e443); off main until he signs off |
-| >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / building since 14:32; F-201 recheck: date clip (edit.png) and checkbox-save freeze being fixed; then stack refresh for Muhammed on 4220 |
-| >> | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | advisor / building since 14:32; F-201 recheck: date clip (edit.png) and checkbox-save freeze being fixed; then stack refresh for Muhammed on 4220 |
+| >> | B2 | SHELL-B-286 | Later: table-tools: opening a date picker or select in a fitted table triggers a full refit (800 ms freeze); overlay-moved nodes are passing chrome | Functional | 1 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
+| >> | B2 | SHELL-B-287 | Later: table-tools: heading measure forces a full layout per column (~1 s per refit); batch it | Functional | 1 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
 | ready | B3 | ADVISOR-DASHBOARD-F-198 | Later: plan item 5: a Show all page size on every paged Adviser table, capped near 200 rows, "200 of N" at the cap; tested at 200, 400 and 1,000 rows. Ambiguous for Muhammed: label "All" or "200". Replaces the wishlist ask | Functional | 5 | advisor / ready, group B3 (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
@@ -174,6 +174,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | >> | X | ADVISOR-DASHBOARD-F-205 | Later: Advisor API adopts the action ID (UseShellActionId and the shaw.action_id session key) | Functional | 1 | advisor / building since 14:37; G8 (load balance, Muhammed); tier affected; PMBook row with the code |
+| >> | X | SHELL-B-288 | Later: table-fit: a change to a few body cells that still fit skips the whole-table fit (No OFA obligations save freeze, F-201) | Functional | 2 | advisor / building since 14:46; F-201 date clip fixed; B-288 save freeze; 4220 hold released by Muhammed; PMBook row with the code |
 
 ## Compliance (pointer: group B/D: SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253, COMPLIANCE-DASHBOARD-F-066, COMPLIANCE-DASHBOARD-F-063 Integration since 14:19 (affected))
 
