@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "workingDays": {
   "rule": "Mon-Fri",
   "holidays": [],
@@ -377,6 +377,11 @@
     "date": "2026-12-08",
     "pointsDone": 3399.5,
     "pointsDoneThatDay": 131.0
+   },
+   {
+    "date": "2026-12-09",
+    "pointsDone": 3399.5,
+    "pointsDoneThatDay": 0.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -385,45 +390,45 @@
   "method": "optimistic = the 2026-11-11 to 2026-11-15 rate (points per calendar day, the pace with the new skills); likely = mean of the two rates; pessimistic = whole-period rate (since 2026-10-28). The forecast counts Mon-Fri working days only; weekend points count in the totals.",
   "perComponent": {
    "Shell & Landing Page": {
-    "optimistic": "2026-12-09",
-    "likely": "2026-12-09",
-    "pessimistic": "2026-12-09",
+    "optimistic": "2026-12-10",
+    "likely": "2026-12-10",
+    "pessimistic": "2026-12-10",
     "rateLast10": 35.55,
     "rateWhole": 45.04
    },
    "Portfolio Services": {
-    "optimistic": "2026-12-09",
-    "likely": "2026-12-09",
-    "pessimistic": "2026-12-09",
+    "optimistic": "2026-12-10",
+    "likely": "2026-12-10",
+    "pessimistic": "2026-12-10",
     "rateLast10": 38.95,
     "rateWhole": 83.41
    },
    "Adviser": {
-    "optimistic": "2026-12-09",
-    "likely": "2026-12-09",
-    "pessimistic": "2026-12-09",
+    "optimistic": "2026-12-10",
+    "likely": "2026-12-10",
+    "pessimistic": "2026-12-10",
     "rateLast10": 18.12,
     "rateWhole": 48.09
    },
    "Compliance": {
-    "optimistic": "2026-12-09",
-    "likely": "2026-12-09",
-    "pessimistic": "2026-12-09",
+    "optimistic": "2026-12-10",
+    "likely": "2026-12-10",
+    "pessimistic": "2026-12-10",
     "rateLast10": 20.38,
     "rateWhole": 23.54
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-09",
-    "likely": "2026-12-10",
-    "pessimistic": "2026-12-11",
+    "optimistic": "2026-12-10",
+    "likely": "2026-12-11",
+    "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
     "rateWhole": 87.09
    }
   },
   "overall": {
-   "optimistic": "2026-12-09",
-   "likely": "2026-12-10",
-   "pessimistic": "2026-12-11",
+   "optimistic": "2026-12-10",
+   "likely": "2026-12-11",
+   "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 259.25,
@@ -511,7 +516,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-08T23:38:02+11:00",
+ "updatedAt": "2026-12-09T00:49:58+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -8675,6 +8680,11 @@
    "at": "2026-12-08T23:38:02+11:00",
    "change": "auto: hub main e816205ed",
    "pointsDone": 1.0
+  },
+  {
+   "at": "2026-12-09T00:49:58+11:00",
+   "change": "auto: hub main 031c8e3e4",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
