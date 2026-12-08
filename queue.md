@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 19:30
+Updated: 2026-12-08 19:33
 
 ## Hub
 
@@ -49,6 +49,9 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 ## Release plan
 
 **UAT 21** (released 08-12 19:27; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
+
+**UAT 22**
+0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568).
 
 
 ## Designer rows (out with the designer)
@@ -120,22 +123,10 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-F-419 | Later: the OFA renewal tracker draws ActionRequired = ReplacedNoticeSigned (OFA-B-627); after design row O121 | Functional | 2 | next ps group, after O121; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: group 10: OFA-B-621, OFA-B-623, OFA-B-625, OFA-F-415, OFA-B-629, OFA-B-631, OFA-B-633, OFA-B-635, OFA-B-637, OFA-B-639, OFA-B-641, OFA-B-645 Integration since 19:29 (affected))
+## Portfolio Services 2 (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | ps2 / Integration since 19:29 (affected); ready f2908e7e5 but CONFLICT x3; merging main in; real UAT 21 release waits on it; PMBook row with the code |
-| >> | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-F-415 | Later: Weekly reports: State Managers in To, Compliance in Cc | Functional | 2 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-629 | Later: Overview Needs attention labels: Pending Renewals, Open requests (one line each) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-631 | Later: Test data: accepted October rows S20185, S20278 get full answers, forecast and signatories | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-633 | Later: Add an account to this month icon: plus in a circle (add_circle_outline) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-635 | Later: OFA Team Renewal tracker still shows a terminated notice (OFA-F-375 gap) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-637 | Later: Test-register put-back after runbook flow 12 leaves a ClientClosure, History events and a queued email | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-639 | Later: Month-cycle runbook: S9973003 no longer in the Adviser review's With us list (quarantine step fails) | Functional | 1 | ps2 / building since 14:11; group 10 build since 14:52, 2 waves; PMBook row with the code |
-| >> | 10 | OFA-B-641 | Later: the signatories read leaves out accepted entries, so the Adviser accepted questionnaire row shows no salutation or email (accepted.png) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
-| >> | 10 | OFA-B-645 | Later: advisor.usp_QuestionnaireNotes_Read skips accepted entries, so an OFA Team note on an accepted entry is not shown to the Adviser | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
