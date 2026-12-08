@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:51
+Updated: 2026-12-08 14:56
 
 ## Hub
 
@@ -61,16 +61,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O113 | Outbox email preview card a fixed 40% of the content area, scrolls inside (OFA-B-617) | ps | Open |
-| O114 | Send now beside Cancel in the email-wall grace period (OFA-F-411) | ps2 | Open |
-| O115 | Attachments on the OFA Team's Back Office change request, same control as the Adviser's (OFA-F-413) | ps2 | Open |
-| O116 | Disabled Accept tip reads 'Waiting on: a; b.' as built (OFA-B-609); board follows build | ps | Open |
-| O117 | Exceptions > Add to the master: Product suggestion list closes on blur | ps2 | Open |
-| B190 | No OFA obligations and Next Reference Date reason dialogs open with the reason focused (ADVISOR-DASHBOARD-B-221) | advisor | Open |
-| O118 | OFA Dashboard Overview Needs attention: labels Pending Renewals and Open requests, one line each (OFA-B-629; with O111) | ps2 | Open |
-| O119 | Review the answers: Add an account to this month icon is a plus in a circle, like its neighbours (OFA-B-633) | ps2 | Open |
-| B191 | Sidebar: Plugin0 reads Component Library (PLUGIN0-F-020) | shell | Open |
-| O120 | OFA-F-415 | ps2 | Open |
+| O115 | OFA-F-413 | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
