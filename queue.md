@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 20:14
+Updated: 2026-12-08 20:16
 
 ## Hub
 
@@ -35,7 +35,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 36. UAT 21: release once ps2 group 10 and compliance D/E are merged (conservation mode; PS before Compliance)
 37. UAT 21 changelog in docs/releases.md + status deploy-log entry + compliance runbook lines (helper running)
 38. shell: sync B193 boards (sync-artboards, light checks)
-39. ps: automate runbook flows 9.10, 9.11, 9.12 (OFA-F-377, OFA-F-409 + COMPLIANCE-DASHBOARD-B-198) as business tests; ps raises the PMBook row with the code
 
 ### On hold
 
@@ -112,10 +111,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group e2e-ps: OFA-F-421 go given (hub 08-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | e2e-ps | OFA-F-421 | Later: automate runbook flows 9.10-9.12 | Functional | 3 | ps / go given (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
 
