@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 09:13
+Updated: 2026-12-09 09:17
 
 ## Hub
 
@@ -41,10 +41,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 43. advisor U22: PM-111 + PM-112 test-only cases, go given 09-12, tier affected
 44. shell U22 also: PM-127 close as stale (doc), PM-104 struck
 45. B194 boards built; shell repoints boards.steps/pilots.steps to shell.dc.html then deletes the six old Shell boards
-46. ps2 U22: switch on B195 (PS) + O115 scenarios, remove page-info board bridge; go 09-12
 47. all workers U22: switch on their B195/B196/O122 @skip scenarios with their group
 48. compliance findings 2026-12-03 items 4 (Product dash) and 7 (notice v2 date) to ps: next ps group
-49. ps2 U22: move B195 info button after </nav> on the 3 OFA boards (breaks App.openScreen), then remove bridge; designer note
 
 ### On hold
 
