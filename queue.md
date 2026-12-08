@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:50
+Updated: 2026-12-08 13:51
 
 ## Hub
 
@@ -30,6 +30,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
 32. Stack slots: compliance F-246 proof (offset 30, ~30 min from 13:40); advisor 4220 held for Muhammed's F-201 recheck; next: ps2 group 9 built-app check, then shell G6 uat-data proof
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
+34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 
 ### On hold
 
