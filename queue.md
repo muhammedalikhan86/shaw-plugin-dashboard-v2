@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 15:34
+Updated: 2026-12-08 15:36
 
 ## Hub
 
@@ -167,17 +167,17 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | X | SHELL-B-288 | Later: table-fit: a change to a few body cells that still fit skips the whole-table fit (No OFA obligations save freeze, F-201) | Functional | 2 | advisor / gate passed; F-201 date and B-288 built; 4220 up for Muhammed recheck |
 | | X | ADVISOR-DASHBOARD-B-224 | Later: Account history shows RenewalNoticeReissued and RenewalNoticeSignedAfterReissue spaced out; add their EVENT_WORDS (OFA-F-409, OFA-B-627) | Functional | 1 | advisor B3; PMBook row with the code |
 
-## Compliance (pointer: group D: COMPLIANCE-DASHBOARD-F-063 building since 15:20)
+## Compliance (pointer: group D/E: COMPLIANCE-DASHBOARD-F-063, COMPLIANCE-DASHBOARD-B-198 building since 15:35)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / building since 15:20; tier: affected; group E; PMBook row with the code |
-| | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice | Functional | 1 | PMBook row with the code |
+| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / building since 15:35; tier: affected; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
+| >> | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice | Functional | 1 | compliance / building since 15:35; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | REL-032 (time-travel flows) | Later: UAT runbook: end-to-end critical-path journeys run on a local stack with the test clock, one per branch; flow list to the hub first, then written | Docs | 5 | On hold; waits on Muhammed's A/B |
-| >> | X | COMPLIANCE-DASHBOARD-B-199 | Later: compliance docs still say /health is role-checked after F-066 (test-cases 7/10/11, test-runbook, handoff, revision, Version History) | Functional | 1 | compliance / building since 15:20; group E; PMBook row with the code |
-| >> | X | COMPLIANCE-DASHBOARD-B-200 | Later: flow-01-04-evidence L92 I open S20114 is blocked by a cdk overlay backdrop left after the column menu and Escape (fails on main 7b2ad7df2) | Functional | 1 | compliance / building since 15:20; group E; PMBook row with the code |
+| >> | X | COMPLIANCE-DASHBOARD-B-199 | Later: compliance docs still say /health is role-checked after F-066 (test-cases 7/10/11, test-runbook, handoff, revision, Version History) | Functional | 1 | compliance / building since 15:35; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
+| >> | X | COMPLIANCE-DASHBOARD-B-200 | Later: flow-01-04-evidence L92 I open S20114 is blocked by a cdk overlay backdrop left after the column menu and Escape (fails on main 7b2ad7df2) | Functional | 1 | compliance / building since 15:35; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
