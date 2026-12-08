@@ -186,7 +186,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 258.41,
+  "pointsPerWorkingDayWholePeriod": 252.03,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -376,8 +376,8 @@
    },
    {
     "date": "2026-12-08",
-    "pointsDone": 3388.5,
-    "pointsDoneThatDay": 120.0
+    "pointsDone": 3305.5,
+    "pointsDoneThatDay": 37.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -427,7 +427,7 @@
    "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 258.41,
+   "rateWhole": 252.03,
    "pointsRemaining": 74.0,
    "itemsRemaining": 36
   }
@@ -512,7 +512,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-08T14:28:38+11:00",
+ "updatedAt": "2026-12-08T14:32:57+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -8294,6 +8294,12 @@
    "change": "auto: hub main 6b7f14486",
    "pointsDone": 6.0,
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-08T14:32:57+11:00",
+   "change": "auto: hub main 3e403fb87",
+   "pointsDone": -83.0,
+   "pointsRaised": -83.0
   }
  ],
  "foundDuringBuild": {
