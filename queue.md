@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:00
+Updated: 2026-12-08 13:02
 
 ## Hub
 
@@ -36,6 +36,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 26. Next designer prompt: O113, O114, O115, O116, O117, B190, and the O111 answer (board follows build; waiting on Muhammed)
 27. Goes 08-12 after ps2 group 8: ps2 group 9 (F-411, B-619, F-413); shell G5 Packet C with the free stack slot (compliance 30 the other)
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
+29. Migration 0346 reserved for OFA-B-627 (ps); next free 0347
+30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
 
 ### On hold
 
