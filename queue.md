@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:02
+Updated: 2026-12-08 13:06
 
 ## Hub
 
@@ -17,24 +17,14 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 
 0. UAT 19 stabilisation: the handover to Luke; watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
 1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26, Luke's copy 1 of 06.12 with screenshots): read by Muhammed 07-12. In UAT 20: D2-01, D2-02, D2-04a, D2-09, D1-01b, D2-06, D2-05, D2-03, D2-10b (D2-01, D2-02 ps2 group 3; D2-09, D2-10b ps group 4) and D1-02b (on main, 90e649fd3). Withdrawn by Luke: D2-08, D2-04b, D2-04d. The rest are Later rows in the Portfolio Services backlog.
-2. UAT 20 merges (go 09:04): on main so far: ps2 group 1 (a121e3306), shell wave A (875aebe89), OFA-F-335 (d34bd8403), OFA-B-585 (0ca2d88cc), shell SHELL-B-272 to B-275 and OFA-B-563 part 1 (943c93a26, 30fad37cb), compliance's group (90e649fd3, migration 0318), advisor's SHELL-F-226 and T96 (c34c53fd6), ps group 1 (84ac66aca), advisor group 2 (8887d69ac), shell group 1 (3175baa0f), compliance group 1 (a43631ba7). Still to come: the full test run on main tonight (item 4).
 3. UAT 20 plan, wave A only plus Luke's HIGH items (Muhammed 07-12); Monday check-first pages (items 17, 18, 35, 40) being written to docs/hub/2026-12-07-monday-check-first.md. Raising (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
-4. Resumed on Muhammed's account 07-12 12:16; all five workers relaunched. Tonight after 18:00 (Muhammed 07-12): one full test run on main, `make down`, then `make test && npm run test:business` (manifests, 0318, 0322, seed data).
 5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
-6. UAT 20 scope frozen 2026-12-07; changelog and deploy notes drafted, release after ps group 2 and ps2 G4 merge and one full run on main
-7. Full run on main for UAT 20 (make down, make test, npm run test:business), started 14:55
 8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
 12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
-14. Waiting on Muhammed: may shell stop the app stack in the hub checkout? Blocks shell G1 wave 2 (PLUGIN0-F-019, SHELL-B-277) and Integration
 15. Full test run owed after compliance group C (c7dd2d080) once Muhammed allows full runs
 16. Full test run owed after shell G1 (689b9e3b5): Shell.Hosting and Shell.TestKit are shared
 18. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
-20. shell parks G4 docs; hub merges advisor 446eb5826, ps2 a226eb843, ps 4a15eeedb; shell re-applies
-21. design row O113 (Outbox preview card fixed 40% height, OFA-B-617) into the next designer prompt
-22. design row O114 (Send now in the grace period, OFA-F-411) into the next designer prompt
-24. Goes given 08-12 after shell G4: advisor group 6 (B-221, B-222, B-223, AddAccessDeniedSignal, B-283 steps); shell G5 (REL-049, SHELL-F-256, SHELL-B-284, drop @not-built-OFA-F-405 after ps2 group 8); ps OFA-F-407 after F-409; ps2 group 8 Integration with a stack slot
-26. Next designer prompt: O113, O114, O115, O116, O117, B190, and the O111 answer (board follows build; waiting on Muhammed)
-27. Goes 08-12 after ps2 group 8: ps2 group 9 (F-411, B-619, F-413); shell G5 Packet C with the free stack slot (compliance 30 the other)
+26. Next designer prompt: rows O113 to O117 and B190 (Designer rows table), plus the O111 answer (board follows build; waiting on Muhammed)
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migration 0346 reserved for OFA-B-627 (ps); next free 0347
 30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
@@ -69,13 +59,12 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O108 | Adviser Renewal tracker draws no terminated renewals (OFA-F-375) | advisor | Open |
-| M93 | Compliance Pending list draws no terminated renewals (OFA-F-375) | compliance | Open |
-| O109 | OFA Dashboard Wording page: Back Office request reminder slot (OFA-F-385); the Wording page itself may need drawing | ps2 | Open |
-| O110 | Accept tip names a signatory waiting on the Back Office (OFA-B-609) | ps | Open |
-| B186 | SHELL-F-236 | shell | Open |
-| T101 | ADVISOR-DASHBOARD-F-202 | advisor | Open |
-| M94 | COMPLIANCE-DASHBOARD-F-064 | compliance | Open |
+| O113 | Outbox email preview card a fixed 40% of the content area, scrolls inside (OFA-B-617) | ps | Open |
+| O114 | Send now beside Cancel in the email-wall grace period (OFA-F-411) | ps2 | Open |
+| O115 | Attachments on the OFA Team's Back Office change request, same control as the Adviser's (OFA-F-413) | ps2 | Open |
+| O116 | Disabled Accept tip reads 'Waiting on: a; b.' as built (OFA-B-609); board follows build | ps | Open |
+| O117 | Exceptions > Add to the master: Product suggestion list closes on blur | ps2 | Open |
+| B190 | No OFA obligations and Next Reference Date reason dialogs open with the reason focused (ADVISOR-DASHBOARD-B-221) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -109,13 +98,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group G5: REL-049, SHELL-F-256, SHELL-B-284 Integration since 12:39 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | PMBook row with the code |
-| | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | PMBook row with the code |
-| | G5 | SHELL-B-284 | Later: find.ts matches a drop-down name with or without a trailing * | Functional | 1 | PMBook row with the code |
+| >> | G5 | REL-049 | Later: UAT 21 runbooks: cover what changed since UAT 20; switch on steps whose items are now built | Functional | ?? | shell / Integration since 12:39 (affected); packet C stack proof |
+| >> | G5 | SHELL-F-256 | Later: automate Compliance Officer runbook steps 2.11, 11.1 (Open) and 13.8 | Functional | 2 | shell / Integration since 12:39 (affected); packet C stack proof |
+| >> | G5 | SHELL-B-284 | Later: find.ts matches a drop-down name with or without a trailing * | Functional | 1 | shell / Integration since 12:39 (affected); packet C stack proof |
 
 ### Backlog (unscheduled)
 
@@ -126,14 +115,15 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 12:20)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | PMBook row with the code |
-| | 9 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / PMBook row with the code |
-| | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | PMBook row with the code |
-| | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | PMBook row with the code |
+| >> | 6 | OFA-B-615 | Later: record history shows raw event names for F-377's four signing trail rows | Functional | 1 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
+| >> | 6 | OFA-B-617 | Later: Outbox email preview card: fixed 40% of the content area, scrolls inside | Functional | 1 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
+| >> | 6 | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
+| >> | 6 | OFA-F-407 | Later: Portfolio Services reports its alert signals (outbox waiting, failed uploads) on /health | Functional | 5 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
+| >> | 6 | OFA-B-627 | Later: Signature on a replaced (re-issued) notice is recorded silently; tell the OFA Team | Functional | 3 | ps / building since 12:20; tier: affected; paused: usage limit, resumes 14:30 |
 
 ### Backlog (unscheduled)
 
@@ -142,15 +132,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
-| | X | OFA-F-409 | Later: re-issue a renewal notice with a corrected fee | Functional | ?? | ps / held: Muhammed's answer on fee correction; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 building since 13:06)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | PMBook row with the code |
-| | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | PMBook row with the code |
-| | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | PMBook row with the code |
+| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / building since 13:06; tier: affected; PMBook row with the code |
+| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / building since 13:06; tier: affected; PMBook row with the code |
+| >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / building since 13:06; tier: affected; PMBook row with the code |
 | | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | PMBook row with the code |
 | | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | PMBook row with the code |
@@ -183,9 +172,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 08:25 (affected); plus ClientWordingsOnly on for UAT (F-064 ruling) |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 08:25 (affected); plus ClientWordingsOnly on for UAT (F-064 ruling) |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 08:25 (affected); plus ClientWordingsOnly on for UAT (F-064 ruling) |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 08:25 (affected); paused: usage limit, resumes 14:30; needs a stack slot |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
