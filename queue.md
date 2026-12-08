@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:00
+Updated: 2026-12-08 14:04
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: ps2 group 9 built-app check (offset 40, ~20 min); advisor 4220 held for Muhammed's F-201 recheck; next shell G6 uat-data proof, then compliance flow 7 x3
+32. Stack slots: compliance flow 7 x3 now; advisor 4220 held for Muhammed's F-201 recheck
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
 34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 
@@ -103,14 +103,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group G6: SHELL-F-257, PLUGIN0-F-020, SHELL-B-285, SHELL-F-243 Integration since 14:00 (affected))
+## Shell (pointer: group G6: SHELL-F-257, PLUGIN0-F-020, SHELL-B-285, SHELL-F-243 gate passed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | shell / Integration since 14:00 (affected); uat-data live proof on the stack slot now (from 14:00); PMBook row with the code |
-| >> | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | shell / Integration since 14:00 (affected); uat-data live proof on the stack slot now (from 14:00); PMBook row with the code |
-| >> | G6 | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | shell / Integration since 14:00 (affected); uat-data live proof on the stack slot now (from 14:00); PMBook row with the code |
-| >> | G6 | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | shell / Integration since 14:00 (affected); uat-data live proof on the stack slot now (from 14:00); PMBook row with the code |
+| >> | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | shell / gate passed; uat-data proof passed (counts match Misc, seed restored); finalize, arch v206; PMBook row with the code |
+| >> | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | shell / gate passed; uat-data proof passed (counts match Misc, seed restored); finalize, arch v206; PMBook row with the code |
+| >> | G6 | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | shell / gate passed; uat-data proof passed (counts match Misc, seed restored); finalize, arch v206; PMBook row with the code |
+| >> | G6 | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | shell / gate passed; uat-data proof passed (counts match Misc, seed restored); finalize, arch v206; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -185,9 +185,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 14:04 (affected); flow 7 alone x3 on the stack slot now (from 14:30), then gates |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 14:04 (affected); flow 7 alone x3 on the stack slot now (from 14:30), then gates |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 14:04 (affected); flow 7 alone x3 on the stack slot now (from 14:30), then gates |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
