@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 19:11
+Updated: 2026-12-08 19:14
 
 ## Hub
 
@@ -150,11 +150,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-B-643 | Later: a register mark older than StaleAfter is swept when a new mark is made, so a long runbook scenario can lose its own put-back | Functional | 1 | next ps2 group; PMBook row with the code |
 
-## Advisor (pointer: group backlog: ADVISOR-DASHBOARD-B-225 building since 19:10)
+## Advisor (pointer: group backlog: ADVISOR-DASHBOARD-B-225 building since 19:14)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | backlog | ADVISOR-DASHBOARD-B-225 | Later: PERF: 1.7 s long task after switching the questionnaire table to 200 rows (table fit over always-on fields); profile on make prod-profile | Functional | 2 | advisor / building since 19:10; UAT 21 blocker, user-tested freeze; tier affected; PMBook row with the code |
+| >> | backlog | ADVISOR-DASHBOARD-B-225 | Later: PERF: 1.7 s long task after switching the questionnaire table to 200 rows (table fit over always-on fields); profile on make prod-profile | Functional | 2 | advisor / building since 19:14; backlog; one quick repro only, not for UAT 21; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
