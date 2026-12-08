@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 22:53
+Updated: 2026-12-08 23:12
 
 ## Hub
 
@@ -53,7 +53,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 **UAT 21** (released 08-12 19:27; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 22**
-0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568); REL-032 end-to-end time-travel runbook journeys in Playwright; SHELL-B-290 business test red: shell notifications on LandingPagePlugin (fe6db67a1); SHELL-B-291 business test red: sidebar Component Library (@review-B191) (fe6db67a1); ADVISOR-DASHBOARD-F-206 Adviser Dashboard Attach a file is the icon button of board (c8b26f833); OFA-F-421 automate runbook flows 9.10-9.12 (320dd1380); COMPLIANCE-DASHBOARD-F-068 REL-032 time-travel journeys J1-J3 (b4aff1e11); ADVISOR-DASHBOARD-F-207 filters expanded by default (Adviser Dashboard only) (5cc573ea0); SHELL-B-292 table-tools table-fit thrashes layout on a 200-row table (98f3b3d81); COMPLIANCE-DASHBOARD-B-201 3 Jest reds on main (readable-words, app (17942f4e6).
+0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568); REL-032 end-to-end time-travel runbook journeys in Playwright; SHELL-B-290 business test red: shell notifications on LandingPagePlugin (fe6db67a1); SHELL-B-291 business test red: sidebar Component Library (@review-B191) (fe6db67a1); ADVISOR-DASHBOARD-F-206 Adviser Dashboard Attach a file is the icon button of board (c8b26f833); OFA-F-421 automate runbook flows 9.10-9.12 (320dd1380); COMPLIANCE-DASHBOARD-F-068 REL-032 time-travel journeys J1-J3 (b4aff1e11); ADVISOR-DASHBOARD-F-207 filters expanded by default (Adviser Dashboard only) (5cc573ea0); SHELL-B-292 table-tools table-fit thrashes layout on a 200-row table (98f3b3d81); COMPLIANCE-DASHBOARD-B-201 3 Jest reds on main (readable-words, app (17942f4e6); OFA-B-651 QuestionnaireRead one-code cost is the insert from (ba9892e6e); OFA-B-653 signing request covering email not seen when the month is (ba9892e6e); OFA-B-655 Settings > Wording: the two cards hang mid-page (ba9892e6e); OFA-F-423 service-question wording slots edited on the OFA Wording (ba9892e6e).
 
 
 ## Designer rows (out with the designer)
@@ -118,10 +118,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | perf-3 | OFA-B-651 | Later: PERF: Questionnaire_Read one-code cost is the insert from dbo.QuestionnaireAcceptedEntryOfMonth (15.5k pages for 1 code) | Functional | 2 | go given 08-12; PMBook row with the code |
-| | next | OFA-F-423 | Later: service-question wording slots edited on the OFA Wording page (moved from Compliance) | Functional | 3 | go given 08-12; PMBook row with the code |
-| | next | OFA-B-653 | Later: signing request covering email not seen when the month is issued; with e-signing off, still send it with a placeholder Annature link | Functional | 2 | go given 08-12; PMBook row with the code |
-| | next | OFA-B-655 | Later: Settings > Wording: the two cards hang mid-page; make them fill the full height | Functional | 1 | go given 08-12; PMBook row with the code |
 | | next | OFA-F-427 | Later: [engineering] Development-only POST /test-clock/jobs/notice-sender/run (like month-end) so the @OFA-B-653 scenario runs locally; unskip it | Functional | 2 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
@@ -166,7 +162,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | next | COMPLIANCE-DASHBOARD-F-071 | Later: remove service-question wording from Compliance Wording (moves to OFA-F-423); depends on OFA-F-423 | Functional | 1 | after e2e; PMBook row with the code |
+| | next | COMPLIANCE-DASHBOARD-F-071 | Later: remove service-question wording from Compliance Wording (moves to OFA-F-423) | Functional | 1 | after e2e; PMBook row with the code |
 | | next | COMPLIANCE-DASHBOARD-F-073 | Later: breadcrumb subtitle becomes an info icon right after the breadcrumb, text in a tooltip | Functional | 2 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
