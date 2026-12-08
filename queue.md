@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:09
+Updated: 2026-12-08 13:13
 
 ## Hub
 
@@ -28,6 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0346 reserved for OFA-B-627 (ps), 0345 for OFA-B-619 (ps2, if needed); 0343 retired unused; next free 0347
 30. Compliance F-246 live proof resumes after 14:30 reset; asks hub for a stack slot first
+31. advisor investigates (read-only, on the F-201 stack): accepted questionnaire rows S20185/S20278 show blank salutation, email, some answers (Muhammed, screenshot 2026-12-08-accepted.png)
 
 ### On hold
 
