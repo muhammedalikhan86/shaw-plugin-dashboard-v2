@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:12
+Updated: 2026-12-08 14:14
 
 ## Hub
 
@@ -70,6 +70,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | O118 | OFA Dashboard Overview Needs attention: labels Pending Renewals and Open requests, one line each (OFA-B-629; with O111) | ps2 | Open |
 | O119 | Review the answers: Add an account to this month icon is a plus in a circle, like its neighbours (OFA-B-633) | ps2 | Open |
 | B191 | Sidebar: Plugin0 reads Component Library (PLUGIN0-F-020) | shell | Open |
+| O120 | OFA-F-415 | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -103,11 +104,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group G7: SHELL-F-237 go given (hub 08-12))
+## Shell (pointer: group G7: SHELL-F-237 building since 14:12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | G7 | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | shell / go given (hub 08-12); tier: affected |
+| >> | G7 | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | shell / building since 14:12; tier: affected; G7 build since 14:07; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -115,7 +116,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
-| | X | PLUGIN0-F-021 | Later: Plugin0 API adopts the action ID (UseShellActionId and the shaw.action_id session key); after SHELL-F-237 | Functional | 1 | waits on SHELL-F-237; PMBook row with the code |
+| >> | X | PLUGIN0-F-021 | Later: Plugin0 API adopts the action ID (UseShellActionId and the shaw.action_id session key); after SHELL-F-237 | Functional | 1 | shell / building since 14:12; G7 build since 14:07; PMBook row with the code |
+| | X | SHELL-F-258 | Later: portfolio-services manifest lists the portfolio-services.jobs.alertsender switch (OFA-F-407) | Functional | 1 | G7; PMBook row with the code |
 
 ## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 13:29)
 
@@ -187,7 +189,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
-| | D | COMPLIANCE-DASHBOARD-B-196 | Later: Act As refuses TESTDATA seats locally (no directory copy fallback) | Functional | 2 | compliance / PMBook row with the code |
+| | D | COMPLIANCE-DASHBOARD-B-196 | Later: Act As refuses TESTDATA seats locally (no directory copy fallback) | Functional | 1 | compliance / PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-197 | Later: Sidebar tour: a table cell reads Could not be read | Functional | 1 | compliance / PMBook row with the code |
 | | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice (after OFA-B-627) | Functional | 1 | PMBook row with the code |
 | ready | E | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / ready, group E (hub 08-12); tier: affected |
