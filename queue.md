@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 19:20
+Updated: 2026-12-08 19:22
 
 ## Hub
 
@@ -32,6 +32,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 35. Shell: run the Compliance and Advisor API test projects at component tier on main 58df8796b (ps 0346 changed compliance.Notice and advisor read procedures)
+36. UAT 21: release once ps2 group 10 and compliance D/E are merged (conservation mode; PS before Compliance)
 
 ### On hold
 
@@ -123,11 +124,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 | | X | OFA-F-419 | Later: the OFA renewal tracker draws ActionRequired = ReplacedNoticeSigned (OFA-B-627); after design row O121 | Functional | 2 | next ps group, after O121; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: group 10: OFA-B-621, OFA-B-623, OFA-B-625, OFA-F-415, OFA-B-629, OFA-B-631, OFA-B-633, OFA-B-635, OFA-B-637, OFA-B-639, OFA-B-641, OFA-B-645 Integration since 19:20 (affected))
+## Portfolio Services 2 (pointer: group 10: OFA-B-621, OFA-B-623, OFA-B-625, OFA-F-415, OFA-B-629, OFA-B-631, OFA-B-633, OFA-B-635, OFA-B-637, OFA-B-639, OFA-B-641, OFA-B-645 gate passed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | ps2 / Integration since 19:20 (affected); resumed after limit reset; affected; slot 40 if needed; PMBook row with the code |
+| >> | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | ps2 / gate passed; Integration green (Jest 2370, PS .NET 695, Advisor .NET 176); Reviewer-Integration + Finalizer; PMBook row with the code |
 | >> | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
 | >> | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
 | >> | 10 | OFA-F-415 | Later: Weekly reports: State Managers in To, Compliance in Cc | Functional | 2 | ps2 / Integration since 15:32 (affected); Integration since 15:32 (affected, ~60 min); built-app slot next (offset 40); PMBook row with the code |
@@ -161,11 +162,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: group D/E: COMPLIANCE-DASHBOARD-F-063, COMPLIANCE-DASHBOARD-B-198 Integration since 18:56 (affected))
+## Compliance (pointer: group D/E: COMPLIANCE-DASHBOARD-F-063, COMPLIANCE-DASHBOARD-B-198 gate passed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / Integration since 18:56 (affected); affected/component.NET; stack slot offset 30; Audit log 5 Known-Red |
+| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / gate passed; live 93/20/4 (4 Audit log Known-Red, F-260 now on main); Reviewer-Integration + Finalizer |
 | >> | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice | Functional | 1 | compliance / building since 15:35; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
 
 ### Backlog (unscheduled)
