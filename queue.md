@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:56
+Updated: 2026-12-08 14:57
 
 ## Hub
 
@@ -139,6 +139,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | 10 | OFA-B-635 | Later: OFA Team Renewal tracker still shows a terminated notice (OFA-F-375 gap) | Functional | 1 | ps2 / building since 14:11; group 10 build since 14:52, 2 waves; PMBook row with the code |
 | >> | 10 | OFA-B-637 | Later: Test-register put-back after runbook flow 12 leaves a ClientClosure, History events and a queued email | Functional | 1 | ps2 / building since 14:11; group 10 build since 14:52, 2 waves; PMBook row with the code |
 | >> | 10 | OFA-B-639 | Later: Month-cycle runbook: S9973003 no longer in the Adviser review's With us list (quarantine step fails) | Functional | 1 | ps2 / building since 14:11; group 10 build since 14:52, 2 waves; PMBook row with the code |
+| | 10 | OFA-B-641 | Later: the signatories read leaves out accepted entries, so the Adviser accepted questionnaire row shows no salutation or email (accepted.png) | Functional | 1 | group 10; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
