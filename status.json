@@ -83,11 +83,11 @@
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
-    "pointsDone": 220.0,
-    "pointsRemaining": 8.0,
+    "pointsDone": 228.0,
+    "pointsRemaining": 0.0,
     "pointsTotal": 228.0,
-    "itemsDone": 100,
-    "itemsRemaining": 1
+    "itemsDone": 101,
+    "itemsRemaining": 0
    },
    "buildDoneOn": "2026-11-24"
   },
@@ -155,10 +155,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1212.5,
-   "pointsRemaining": 60.0,
-   "pointsTotal": 1272.5,
-   "itemsRemaining": 32,
+   "pointsDone": 1214.5,
+   "pointsRemaining": 63.0,
+   "pointsTotal": 1277.5,
+   "itemsRemaining": 33,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -185,7 +185,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 257.48,
+  "pointsPerWorkingDayWholePeriod": 257.63,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -375,8 +375,8 @@
    },
    {
     "date": "2026-12-08",
-    "pointsDone": 3376.5,
-    "pointsDoneThatDay": 108.0
+    "pointsDone": 3378.5,
+    "pointsDoneThatDay": 110.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -417,7 +417,7 @@
     "likely": "2026-12-10",
     "pessimistic": "2026-12-11",
     "rateLast10": 21.5,
-    "rateWhole": 85.4
+    "rateWhole": 85.55
    }
   },
   "overall": {
@@ -426,9 +426,9 @@
    "pessimistic": "2026-12-11",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 257.48,
-   "pointsRemaining": 60.0,
-   "itemsRemaining": 32
+   "rateWhole": 257.63,
+   "pointsRemaining": 63.0,
+   "itemsRemaining": 33
   }
  },
  "milestones": [
@@ -511,7 +511,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-08T20:31:24+11:00",
+ "updatedAt": "2026-12-08T20:36:42+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -8559,14 +8559,20 @@
    "at": "2026-12-08T20:31:24+11:00",
    "change": "auto: hub main 73e614860",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-08T20:36:42+11:00",
+   "change": "auto: hub main 56b4243a0",
+   "pointsDone": 2.0,
+   "pointsRaised": 5.0
   }
  ],
  "foundDuringBuild": {
-  "pointsDone": 382.0,
-  "pointsRemaining": 8.0,
+  "pointsDone": 390.0,
+  "pointsRemaining": 0.0,
   "pointsTotal": 390.0,
-  "itemsDone": 177,
-  "itemsRemaining": 1
+  "itemsDone": 178,
+  "itemsRemaining": 0
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
@@ -8574,10 +8580,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
+   "size": 3,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 2 items (2 not sized yet)"
+   "status": "Open, 3 items (2 not sized yet)"
   },
   {
    "id": "Portfolio Services",
