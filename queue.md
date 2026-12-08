@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 21:30
+Updated: 2026-12-08 22:07
 
 ## Hub
 
@@ -167,6 +167,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | next | COMPLIANCE-DASHBOARD-F-071 | Later: remove service-question wording from Compliance Wording (moves to OFA-F-423); depends on OFA-F-423 | Functional | 1 | after e2e; PMBook row with the code |
 | | next | COMPLIANCE-DASHBOARD-F-073 | Later: breadcrumb subtitle becomes an info icon right after the breadcrumb, text in a tooltip | Functional | 2 | go given 08-12; PMBook row with the code |
+| | reds | COMPLIANCE-DASHBOARD-B-201 | Later: 3 Jest reds on main (readable-words, app, page-search specs) since SHELL-F-260 added the Audit log nav item to the Compliance manifest | Functional | 1 | go given 08-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
