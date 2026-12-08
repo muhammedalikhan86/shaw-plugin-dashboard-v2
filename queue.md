@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 11:11
+Updated: 2026-12-08 11:13
 
 ## Hub
 
@@ -34,6 +34,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 21. design row O113 (Outbox preview card fixed 40% height, OFA-B-617) into the next designer prompt
 22. design row O114 (Send now in the grace period, OFA-F-411) into the next designer prompt
 23. Designer round 2026-12-08 (2): sync and findings running in a helper
+24. Merge advisor group 5 (2b5c38839, B-220) once shell parks its v205 pointers in docs/advisor-dashboard/architecture.md and project-management.md
 
 ### On hold
 
