@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 12:57
+Updated: 2026-12-08 12:59
 
 ## Hub
 
@@ -188,6 +188,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-196 | Later: Act As refuses TESTDATA seats locally (no directory copy fallback) | Functional | 2 | compliance / PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-197 | Later: Sidebar tour: a table cell reads Could not be read | Functional | 1 | compliance / PMBook row with the code |
+| | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice (after OFA-B-627) | Functional | 1 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
