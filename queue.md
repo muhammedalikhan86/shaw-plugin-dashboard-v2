@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 12:36
+Updated: 2026-12-08 12:37
 
 ## Hub
 
@@ -33,8 +33,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 21. design row O113 (Outbox preview card fixed 40% height, OFA-B-617) into the next designer prompt
 22. design row O114 (Send now in the grace period, OFA-F-411) into the next designer prompt
 24. Goes given 08-12 after shell G4: advisor group 6 (B-221, B-222, B-223, AddAccessDeniedSignal, B-283 steps); shell G5 (REL-049, SHELL-F-256, SHELL-B-284, drop @not-built-OFA-F-405 after ps2 group 8); ps OFA-F-407 after F-409; ps2 group 8 Integration with a stack slot
-25. Stack slots (cap 2): compliance 30 up; one free, next shell G5 packet C after ps2 group 8 merges
 26. Next designer prompt: O113, O114, O115, O116, O117, B190, and the O111 answer (board follows build; waiting on Muhammed)
+27. Goes 08-12 after ps2 group 8: ps2 group 9 (F-411, B-619, F-413); shell G5 Packet C with the free stack slot (compliance 30 the other)
 
 ### On hold
 
