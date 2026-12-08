@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 18:51
+Updated: 2026-12-08 18:56
 
 ## Hub
 
@@ -164,11 +164,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | >> | X | ADVISOR-DASHBOARD-B-224 | Later: Account history shows RenewalNoticeReissued and RenewalNoticeSignedAfterReissue spaced out; add their EVENT_WORDS (OFA-F-409, OFA-B-627) | Functional | 1 | advisor / building since 18:43; tier affected; PMBook row with the code |
 
-## Compliance (pointer: group D/E: COMPLIANCE-DASHBOARD-F-063, COMPLIANCE-DASHBOARD-B-198 building since 15:35)
+## Compliance (pointer: group D/E: COMPLIANCE-DASHBOARD-F-063, COMPLIANCE-DASHBOARD-B-198 Integration since 18:56 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / building since 15:35; tier: affected; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
+| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / Integration since 18:56 (affected); affected/component .NET; stack slot offset 30; Audit log 5 Known-Red waits on SHELL-F-260 |
 | >> | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice | Functional | 1 | compliance / building since 15:35; group E; B-198 unblocked by OFA-B-627 on main; PMBook row with the code |
 
 ### Backlog (unscheduled)
