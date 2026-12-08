@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:37
+Updated: 2026-12-08 13:38
 
 ## Hub
 
@@ -103,12 +103,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group G6: SHELL-F-257, PLUGIN0-F-020, SHELL-B-285 building since 13:38)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | PMBook row with the code |
-| | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | PMBook row with the code |
+| >> | G6 | SHELL-F-257 | Later: make uat-data: copy the test site's Misc data into this checkout's LocalDB so local shows what UAT shows | Functional | 5 | shell / building since 13:38; tier: affected; PMBook row with the code |
+| >> | G6 | PLUGIN0-F-020 | Later: Sidebar: Plugin0 is named Component Library | Functional | 1 | shell / building since 13:38; tier: affected; PMBook row with the code |
+| >> | G6 | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | shell / building since 13:38; tier: affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -118,7 +119,6 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-237 | Later: plan item 37: one ID per user action carried everywhere; browser errors captured | Functional | 5 | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-243 | Later: the shell's own audit writes (switches, pilot group and role changes) into the audit store OFA-F-365 | Functional | 3 | Held for intake; OFA-F-365 on main (a43631ba7) |
-| | X | SHELL-B-285 | Later: scripts/ofa-migration-checksums.ps1 cannot update the line of a migration not yet on main (PowerShell 5 stops on a git error; pwsh 7 says already on origin/main) | Functional | 1 | PMBook row with the code |
 
 ## Portfolio Services (pointer: group 6: OFA-B-615, OFA-B-617, OFA-F-409, OFA-F-407, OFA-B-627 building since 13:29)
 
