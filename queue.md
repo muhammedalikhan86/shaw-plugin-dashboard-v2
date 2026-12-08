@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 08:59
+Updated: 2026-12-09 09:00
 
 ## Hub
 
@@ -38,6 +38,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 40. After every open group is merged: shell runs the runbooks Playwright project once on main (own stack, one at a time), fixes runbook docs where a case is wrong or missing, reports pass/fail per flow
 41. UAT 22: bug fixes + open items now; designer round B194/B195/B196/O122/O115 out; deploy UAT 22 then runbooks in parallel (no full run first)
 42. UAT 22 scope widened (Muhammed): look-and-feel, design-held items and OFA-F-419 come in
+43. advisor U22: PM-111 + PM-112 test-only cases, go given 09-12, tier affected
+44. shell U22 also: PM-127 close as stale (doc), PM-104 struck
 
 ### On hold
 
@@ -109,6 +111,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | U22 | SHELL-B-294 | Later: Export refuses an empty or non-xlsx body and shows export failed (PM-103) | Functional | 1 | go given 09-12; PMBook row with the code |
+| | U22 | SHELL-B-295 | Later: CS8604 nullable warnings in ProductionSettingsTests (PM-107) | Functional | 1 | go given 09-12; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
