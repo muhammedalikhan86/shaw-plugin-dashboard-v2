@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 18:35
+Updated: 2026-12-08 18:36
 
 ## Hub
 
@@ -110,11 +110,11 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review; waits on ADVISOR-DASHBOARD-F-196 (plan item 4) | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | Raised 07-12 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group next: OFA-B-647 building since 18:36)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | next | OFA-B-647 | Later: Outbox: dragging the Subject column breaks the header and does not move it; To/CC field labels clipped in the detail panel | Functional | 3 | PMBook row with the code |
+| >> | next | OFA-B-647 | Later: Outbox: dragging the Subject column breaks the header and does not move it; To/CC field labels clipped in the detail panel | Functional | 3 | ps / building since 18:36; tier affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
