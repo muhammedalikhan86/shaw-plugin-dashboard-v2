@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 14:15
+Updated: 2026-12-08 14:17
 
 ## Hub
 
@@ -178,21 +178,21 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | ADVISOR-DASHBOARD-F-196 | Later: plan item 4: Adviser transfers: what the new Adviser sees of an account moved to them. Ambiguous, for Karl or Nick: all history or from the transfer; does the old Adviser lose access at once; the old Adviser's notes, documents and messages; who reports and totals stay with; is the transfer recorded. Plan item 20 depends on it | Functional | ?? | Raised 07-12; waits on Karl or Nick, then Muhammed's priority |
 | | X | ADVISOR-DASHBOARD-F-205 | Later: Advisor API adopts the action ID (UseShellActionId and the shaw.action_id session key); after SHELL-F-237 | Functional | 1 | waits on SHELL-F-237; PMBook row with the code |
 
-## Compliance (pointer: group D/B: COMPLIANCE-DASHBOARD-F-066, SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253 go given (hub 07-12); next: group E)
+## Compliance (pointer: group B/D: SHELL-F-246, COMPLIANCE-DASHBOARD-F-067, SHELL-F-253, COMPLIANCE-DASHBOARD-F-066, COMPLIANCE-DASHBOARD-F-063 Integration since 14:17 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / gate passed; flow 7 x3 passed; Reviewer-Integration re-gate, Finalizers |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / gate passed; flow 7 x3 passed; Reviewer-Integration re-gate, Finalizers |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / gate passed; flow 7 x3 passed; Reviewer-Integration re-gate, Finalizers |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 14:17 (affected); d05d0b2a9 conflicts in 4 docs; merging main in, then re-send |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 14:17 (affected); d05d0b2a9 conflicts in 4 docs; merging main in, then re-send |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 14:17 (affected); d05d0b2a9 conflicts in 4 docs; merging main in, then re-send |
+| >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 08-12); tier: affected |
+| >> | D | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / go given (hub 08-12); tier: affected |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-196 | Later: Act As refuses TESTDATA seats locally (no directory copy fallback) | Functional | 1 | compliance / PMBook row with the code |
 | | D | COMPLIANCE-DASHBOARD-B-197 | Later: Sidebar tour: a table cell reads Could not be read | Functional | 1 | compliance / PMBook row with the code |
 | | E | COMPLIANCE-DASHBOARD-B-198 | Later: Show a re-issued renewal's replaced notice as Replaced, not a second Closed notice (after OFA-B-627) | Functional | 1 | PMBook row with the code |
-| ready | E | COMPLIANCE-DASHBOARD-F-063 | Later: the audit review screen: search and export the audit log | Functional | 3 | compliance / ready, group E (hub 08-12); tier: affected |
 
 ### Backlog (unscheduled)
 
