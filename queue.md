@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 20:11
+Updated: 2026-12-08 20:14
 
 ## Hub
 
@@ -35,6 +35,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 36. UAT 21: release once ps2 group 10 and compliance D/E are merged (conservation mode; PS before Compliance)
 37. UAT 21 changelog in docs/releases.md + status deploy-log entry + compliance runbook lines (helper running)
 38. shell: sync B193 boards (sync-artboards, light checks)
+39. ps: automate runbook flows 9.10, 9.11, 9.12 (OFA-F-377, OFA-F-409 + COMPLIANCE-DASHBOARD-B-198) as business tests; ps raises the PMBook row with the code
 
 ### On hold
 
@@ -52,7 +53,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 **UAT 21** (released 08-12 19:27; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 22**
-0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568); OFA-B-469 perf fix; OFA-B-473 perf fix; OFA-B-485 perf fix; OFA-B-487 perf fix; OFA-B-501 perf fix; OFA-B-505 perf fix; OFA-B-489 perf fix; OFA-B-491 perf fix; OFA-B-503 perf fix; OFA-F-389 test-only skip of send countdown; REL-032 end-to-end time-travel runbook journeys in Playwright.
+0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568); REL-032 end-to-end time-travel runbook journeys in Playwright.
 
 
 ## Designer rows (out with the designer)
