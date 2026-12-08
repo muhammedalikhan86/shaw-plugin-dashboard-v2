@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-08 13:52
+Updated: 2026-12-08 13:53
 
 ## Hub
 
@@ -28,7 +28,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
 29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
 31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: compliance F-246 proof (offset 30, ~30 min from 13:40); advisor 4220 held for Muhammed's F-201 recheck; next: ps2 group 9 built-app check, then shell G6 uat-data proof
+32. Stack slots: ps2 group 9 built-app check (offset 40, ~20 min); advisor 4220 held for Muhammed's F-201 recheck; next shell G6 uat-data proof, then compliance flow 7 x3
 33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 once COMPLIANCE-DASHBOARD-B-196 and OFA-B-639 are on main
 34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
 
@@ -138,13 +138,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-319 | Later: Go-live load brings in each arrangement's pre-go-live Complii OFA periods (with REL-017 and REL-036); ambiguous: the source and how far back | Functional | 3 | On hold |
 | | X | OFA-F-321 | Later: The tool records an OFA period for each of its own renewals (new Source value, migration); ambiguous: which event, the span, who 'accepted by' is, No OFA and terminations | Functional | 3 | On hold; after F-319; the ambiguities go to Muhammed at build |
 
-## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 Integration since 13:39 (affected))
+## Portfolio Services 2 (pointer: group 9: OFA-F-411, OFA-B-619, OFA-F-413 Integration since 13:53 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
-| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
-| >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / Integration since 13:39 (affected); steps 1-3 now; built-app step on the next free slot (after compliance); PMBook row with the code |
+| >> | 9 | OFA-F-411 | Later: Send now beside Cancel in the email-wall grace period | Functional | 2 | ps2 / Integration since 13:53 (affected); built-app check on the stack slot (from 14:05); PMBook row with the code |
+| >> | 9 | OFA-B-619 | Later: Approve and Approve selected disabled while a send countdown runs | Functional | 2 | ps2 / Integration since 13:53 (affected); built-app check on the stack slot (from 14:05); PMBook row with the code |
+| >> | 9 | OFA-F-413 | Later: Attachments on the OFA Team's Back Office change request | Functional | 3 | ps2 / Integration since 13:53 (affected); built-app check on the stack slot (from 14:05); PMBook row with the code |
 | | 10 | OFA-B-621 | Later: Add to the master and Add by hand follow the O105 board (no Payment frequency for ACTIVE; Master status first) | Functional | 2 | PMBook row with the code |
 | | 10 | OFA-B-623 | Later: Compare dialog words Tool / Master / Confirm as the O106 board (after O112) | Functional | 1 | PMBook row with the code |
 | | 10 | OFA-B-625 | Later: test-register reset fails on FK_NoteAttachment_Note | Functional | 1 | PMBook row with the code |
@@ -185,9 +185,9 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | D | COMPLIANCE-DASHBOARD-F-066 | Later: Raised by the hub 2026-12-07; PMBook row with the code | Functional | 2 | compliance / go given (hub 07-12); tier: affected |
-| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
-| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
-| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 13:29 (affected); resumed 13:29 (hub); no-stack work first, asks for a slot at the live proof |
+| >> | B | SHELL-F-246 | UAT 21: runbook flow 2, OFA Team flows | Functional | 8 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
+| >> | B | COMPLIANCE-DASHBOARD-F-067 | Later: sample Renewal notice v5 docx for runbook step 12.14; held | Functional | 1 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
+| >> | B | SHELL-F-253 | Later: table-tools: a choice made in the last second before reload or tab close is saved (flush on page hide); follow-up to SHELL-F-241 | Functional | 1 | compliance / Integration since 13:53 (affected); live proof done 13:55; flow 7 hardening, then gates; flow 7 proof x3 on a slot |
 | | 4 | ADVISOR-DASHBOARD-B-219 | Later: ofa-questionnaire.feature: 29 scenarios fail on the shell target because a fresh stack opens the December 2026 cycle and they expect October's rows (date-bound); pin them to the test clock or their cycle | Functional | 2 | compliance / group 4 (hub 07-12); PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-194 | Later: Business-test Renewal notice v5.docx fails the real field check (8 fields outside a table row); rebuild from the business's Renewal notice | Functional | 1 | raised; PMBook row with the code |
 | | B | COMPLIANCE-DASHBOARD-B-195 | Later: Pending test expectation lacks the Terminated filter added by 0327 (red on main) | Functional | 1 | PMBook row with the code |
