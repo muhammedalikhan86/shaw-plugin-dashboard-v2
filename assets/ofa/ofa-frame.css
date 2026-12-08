@@ -1324,3 +1324,9 @@ mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"]:has(.trcf) .trh>:is(
 .trcf .trcfd{font:400 13px/18px var(--f);color:var(--mat-sys-outline)}
 /* O85: in the Quarantine list's Held for column (136px) the QUARANTINED · ANSWERED chip takes two lines rather than spill out of its column */
 .app-layer table.ot td[mat-cell]:is(.qaw,[classname~="qaw"]):not([data-free]) .stk>mat-chip,.app-layer table.ot[data-p66] td[mat-cell]:is(.qaw,[classname~="qaw"]):not([data-free]) .stk>mat-chip{white-space:normal!important;height:auto!important;min-height:24px;max-width:136px!important;box-sizing:border-box;padding-top:2px!important;padding-bottom:2px!important}
+
+/* O118 (OFA-B-629): the Overview's folded cards, bars only, share one row; tighter spacing so the title, bar and names fit at 976px and wider */
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"]{gap:8px}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trw{padding:0 8px!important}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trh>:is(.tl,[classname~="tl"]){flex:none!important;overflow:visible!important}
+mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trcf{gap:4px}
