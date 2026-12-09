@@ -155,10 +155,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1299.5,
-   "pointsRemaining": 52.0,
+   "pointsDone": 1306.5,
+   "pointsRemaining": 45.0,
    "pointsTotal": 1351.5,
-   "itemsRemaining": 22,
+   "itemsRemaining": 20,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -185,7 +185,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 264.25,
+  "pointsPerWorkingDayWholePeriod": 264.79,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -380,8 +380,8 @@
    },
    {
     "date": "2026-12-09",
-    "pointsDone": 3464.5,
-    "pointsDoneThatDay": 65.0
+    "pointsDone": 3471.5,
+    "pointsDoneThatDay": 72.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -422,7 +422,7 @@
     "likely": "2026-12-10",
     "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
-    "rateWhole": 92.09
+    "rateWhole": 92.63
    }
   },
   "overall": {
@@ -431,9 +431,9 @@
    "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 264.25,
-   "pointsRemaining": 52.0,
-   "itemsRemaining": 22
+   "rateWhole": 264.79,
+   "pointsRemaining": 45.0,
+   "itemsRemaining": 20
   }
  },
  "milestones": [
@@ -516,7 +516,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-09T15:42:46+11:00",
+ "updatedAt": "2026-12-09T15:46:54+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -9085,6 +9085,16 @@
    "at": "2026-12-09T15:42:46+11:00",
    "change": "auto: hub main 5a96d52f7",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-09T15:44:27+11:00",
+   "change": "auto: hub main 5a96d52f7",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-09T15:46:54+11:00",
+   "change": "auto: hub main 8a6c68db5",
+   "pointsDone": 7.0
   }
  ],
  "foundDuringBuild": {
@@ -9100,10 +9110,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 7,
+   "size": 0,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 4 items (2 not sized yet)"
+   "status": "Open, 2 items (2 not sized yet)"
   },
   {
    "id": "Portfolio Services",

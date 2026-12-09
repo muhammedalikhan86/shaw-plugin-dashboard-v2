@@ -7,13 +7,13 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:41
+Updated: 2026-12-09 15:46
 
 ## Hub
 
 **UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release about 17:00-17:30 after Muhammed pushes main. The load test on UAT 22 runs first.
 
-1. Load test on UAT 22 done 15:33 (FAIL: p95 2.35 s, slowest screen 5.41 s, 0 errors; send tail not timed: the hold's 10-min grace after switch-off). UAT restored and refreshed. Results going onto the status page. Send-tail re-time waits on Muhammed.
+1. Load test on UAT 22 done 15:33 (FAIL: p95 2.35 s, slowest screen 5.41 s, 0 errors; send tail not timed: the hold's 10-min grace after switch-off). UAT restored and refreshed. Results on the status page (v2 8d37f72). Send-tail re-time skipped for now (Muhammed 09-12).
 1a. After the UAT 23 release: Refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
 3. ps2: OFA-F-435 rework before U23a merges (the test master overlapped the accounts the UAT refresh seeds); then the hub re-runs the UAT onboarding in 4 goes.
 5. After 5 PM: full run (covers the owed shell G1 and compliance C runs), parity, runbooks; fix unambiguous bugs, critical/high first.
@@ -38,13 +38,12 @@ Updated: 2026-12-09 15:41
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3).
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
 6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
 7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
-9. shell (hub 09-12): SHELL-F-261 Audit log card on the Developer page
-10. shell (hub 09-12): SHELL-F-262 Developer page cards 3 x 2, equal size
+10. shell (hub 09-12): equal size
 12. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page
 13. ps2 (hub 09-12): say what was written and what was not
 14. ps2 (hub 09-12): OFA-B-665 after Load, say what was written and what was not
@@ -95,12 +94,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group U23c: SHELL-F-261, SHELL-F-262 Integration since 15:30 (affected))
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23c | SHELL-F-261 | UAT 23: Audit log card on the Developer page, with search and export | Functional | 5 | shell / Integration since 15:30 (affected) |
-| >> | U23c | SHELL-F-262 | UAT 23: Developer page cards 3 x 2, equal size, scroll inside | Functional | 2 | shell / Integration since 15:30 (affected) |
 
 ### Backlog (unscheduled)
 
@@ -120,7 +117,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
-| | X | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | after OFA-F-431; waits on SHELL-F-261 contract on main; PMBook row with the code |
+| | X | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | after OFA-F-431 contract on main; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: group U23a: OFA-F-433 Integration since 14:33 (affected))
 
