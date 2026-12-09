@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:55
+Updated: 2026-12-10 10:56
 
 ## Hub
 
@@ -46,15 +46,14 @@ Updated: 2026-12-10 10:55
 
 ## Designer rows (out with the designer)
 
-The 09-12 round is synced and merged (54364863d, 09-12): B198, B199, B200, B201, O123, O124, O125, O126, O127 checked Done and gone. The next prompt carries B202, B203 and O129, plus shell's B202 fixes (sample Plugin value "Shaw Portal", toolkit labels and order "Filter the list", "Export" before Columns), plus two add-ons: remove the Audit log from the designer's Compliance page (COMPLIANCE-DASHBOARD-F-074, else every sync brings it back), and O125's answer: yes, S20349 "Separate Initial OFA" is the right row (Accept + Reject); add one "Consent in the SOA" row beside it with Accept alone (ps 09-12).
-
-Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
+Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The next prompt carries B218, B219 and O142.
 
 | Row | Item | For | Status |
 |---|---|---|---|
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Drawn and built; ps2 marks it Done (row on its branch) |
 | B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
 | B219 | Adviser questionnaire table: the board stacks a blank line under every Payment frequency and Next Reference Date cell, so those fields sit higher than the rest of the row; keep every field on one line | advisor | Open |
+| O142 | Enter the answers: ask the OFA Team reason for Q1-Q6 and show each answer own OFA Team note (OFA-F-244) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -98,6 +97,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
+| | X | SHELL-B-305 | Later: measuring.ts FRAME lacks a uat side (type error no gate catches) | Functional | ?? | PMBook row with the code |
 
 ## Portfolio Services (pointer: idle)
 
@@ -131,12 +131,13 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | held | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / held (hub 10-12): tonight: the O70 parity check (Muhammed 10-12) |
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-244 built, waits for its stack window)
+## Advisor (pointer: ready: group 2 (ADVISOR-DASHBOARD-B-240))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | ADVISOR-DASHBOARD-B-244 | Later: Adviser questionnaire table: an edited cell shows its old value under the field and the field jumps up; keep every field on one line | Functional | 2 | building (advisor, since 10:01), tier: affected; PMBook row with the code |
 | ready | 2 | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (Muhammed 10-12: yes) | Functional | 2 | group 2, after OFA-B-708 is on main; tier: affected |
+| | 2 | ADVISOR-DASHBOARD-B-245 | Later: Adviser screen: the four small reads stall together under load (UAT 23 load test, 10 s each, p50 0.2 s) | Functional | ?? | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
