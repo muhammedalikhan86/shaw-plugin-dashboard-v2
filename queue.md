@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 19:26
+Updated: 2026-12-09 19:27
 
 ## Hub
 
@@ -47,6 +47,7 @@ Updated: 2026-12-09 19:26
 16. advisor (hub 09-12): ADVISOR-DASHBOARD-B-228 display name, never the LAN name, ADVISOR-DASHBOARD-F-218 retire the unused account-trail route
 17. shell (hub 09-12): SHELL-F-263 API logs go to Shaw Central, the Shaw way, SHELL-F-264 traces and spans logged with the logs, SHELL-F-265 display name, never the LAN name
 18. compliance (hub 09-12): COMPLIANCE-DASHBOARD-B-205 display names everywhere in Compliance, COMPLIANCE-DASHBOARD-F-076 closed month shows the sent notice PDF
+19. ps2 (hub 09-12): OFA-B-675 adviser review Excel export carries the changed, OFA-B-677 Enter the answers uses Material fields (text, OFA-F-440 issuance modal shows a counts table (publish, OFA-F-441 month moves to Issuance when quarantine answered, OFA-B-679 display name, never the LAN name
 
 
 ## Designer rows (out with the designer)
@@ -63,6 +64,8 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | O129 | Stage the master spreadsheet: the post-Load snackbar drawn as the server summary plus Not written: why (n rows) (OFA-B-665) | ps2 | Open |
 | B204 | Developer board (B202): sample Plugin value Shaw Portal, not Shell | shell | Open |
 | B205 | Developer board (B202): toolkit bar uses the toolkit labels and order (Filter the list, Export before Show or hide columns) | shell | Open |
+| O130 | Enter the answers: Material input fields and date picker inline | ps2 | Open |
+| O131 | Issuance modal: counts table (publish, cull, still in quarantine), no account list | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -130,10 +133,15 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group P2: OFA-B-675, OFA-B-677, OFA-F-440, OFA-F-441, OFA-B-679 go given (hub 09-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | P2 | OFA-B-675 | UAT 23: adviser review Excel export carries the changed values | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-677 | UAT 23: Enter the answers uses Material fields (text, date picker) | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-F-440 | UAT 23: issuance modal shows a counts table (publish, cull, still in quarantine), no account list | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-F-441 | UAT 23: month moves to Issuance when quarantine answered and With us all accepted, none waiting | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-679 | UAT 23: display name, never the LAN name, in Portfolio Services | Functional | 5 | ps2 / go given (hub 09-12); tier: affected |
 
 ### Backlog (unscheduled)
 
