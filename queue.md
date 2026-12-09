@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 06:33
+Updated: 2026-12-10 06:34
 
 ## Hub
 
@@ -138,14 +138,14 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 | | X | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | Later; from OFA-F-442 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group P8: OFA-B-693, OFA-B-695, OFA-B-697, OFA-B-699 Integration since 06:34 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | P8 | OFA-B-693 | Later: Exceptions add-to-master: Master status click blocked by an option overlay | Functional | ?? | go given (hub 10-12); PMBook row with the code |
-| | P8 | OFA-B-695 | Later: header row: drop -4px on page-info, as the board | Functional | ?? | go given (hub 10-12); PMBook row with the code |
-| | P8 | OFA-B-697 | Later: lift the stale overview Collapsed skip | Functional | ?? | go given (hub 10-12); PMBook row with the code |
-| | P8 | OFA-B-699 | Later: test cases for 6 drawn states | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| >> | P8 | OFA-B-693 | Later: Exceptions add-to-master: Master status click blocked by an option overlay | Functional | ?? | ps / Integration since 06:34 (affected) |
+| >> | P8 | OFA-B-695 | Later: header row: drop -4px on page-info, as the board | Functional | ?? | ps / Integration since 06:34 (affected) |
+| >> | P8 | OFA-B-697 | Later: lift the stale overview Collapsed skip | Functional | ?? | ps / Integration since 06:34 (affected) |
+| >> | P8 | OFA-B-699 | Later: test cases for 6 drawn states | Functional | ?? | ps / Integration since 06:34 (affected) |
 
 ### Backlog (unscheduled)
 
