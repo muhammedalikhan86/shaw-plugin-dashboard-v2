@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 19:30
+Updated: 2026-12-09 19:31
 
 ## Hub
 
@@ -21,7 +21,7 @@ Updated: 2026-12-09 19:30
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
-10. Advisor and Compliance raise a 1-pt ShawCentral connection-string item each (after SHELL-F-263); IDs to come.
+10. Advisor raises a 1-pt ShawCentral connection-string item (after SHELL-F-263); ID to come.
 
 ### On hold
 
@@ -40,7 +40,7 @@ Updated: 2026-12-09 19:30
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0); ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA Team's (eb34c11a1); ADVISOR-DASHBOARD-B-227 Account History shows note visibility as the board Only me (eb34c11a1).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0); ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA Team's (eb34c11a1); ADVISOR-DASHBOARD-B-227 Account History shows note visibility as the board Only me (eb34c11a1); COMPLIANCE-DASHBOARD-F-077 Compliance API logs reach Shaw Central (connection string).
 10. shell (hub 09-12): equal size
 13. ps2 (hub 09-12): say what was written and what was not
 14. ps2 (hub 09-12): say what was written and what was not
