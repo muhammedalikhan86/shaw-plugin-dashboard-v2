@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 12:20
+Updated: 2026-12-09 12:23
 
 ## Hub
 
@@ -56,10 +56,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 
 ## Release plan
 
-**UAT 21** (released 08-12 19:27; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
-**UAT 22**
-0. On main: OFA-F-415 Weekly reports: State Managers in To, Compliance in Cc (6ba76c568); OFA-B-621 Add to the master and Add by hand follow the O105 board (no (6ba76c568); OFA-B-623 Compare dialog words Tool / Master / Confirm as the O106 (6ba76c568); OFA-B-625 test-register reset fails on FKNoteAttachmentNote (6ba76c568); OFA-B-629 Overview Needs attention labels (6ba76c568); OFA-B-631 Test data: accepted October rows S20185 (6ba76c568); OFA-B-633 Add an account to this month icon (6ba76c568); OFA-B-635 OFA Team Renewal tracker still shows a terminated notice (6ba76c568); OFA-B-637 Test-register put-back after runbook flow 12 leaves a (6ba76c568); OFA-B-641 the signatories read leaves out accepted entries (6ba76c568); OFA-B-645 advisor.uspQuestionnaireNotesRead skips accepted entries (6ba76c568); OFA-B-639 Month-cycle runbook: S9973003 no longer in the Adviser (6ba76c568); REL-032 end-to-end time-travel runbook journeys in Playwright; SHELL-B-290 business test red: shell notifications on LandingPagePlugin (fe6db67a1); SHELL-B-291 business test red: sidebar Component Library (@review-B191) (fe6db67a1); ADVISOR-DASHBOARD-F-206 Adviser Dashboard Attach a file is the icon button of board (c8b26f833); OFA-F-421 automate runbook flows 9.10-9.12 (320dd1380); COMPLIANCE-DASHBOARD-F-068 REL-032 time-travel journeys J1-J3 (b4aff1e11); ADVISOR-DASHBOARD-F-207 filters expanded by default (Adviser Dashboard only) (5cc573ea0); SHELL-B-292 table-tools table-fit thrashes layout on a 200-row table (98f3b3d81); COMPLIANCE-DASHBOARD-B-201 3 Jest reds on main (readable-words, app (17942f4e6); OFA-B-651 QuestionnaireRead one-code cost is the insert from (ba9892e6e); OFA-B-653 signing request covering email not seen when the month is (ba9892e6e); OFA-B-655 Settings > Wording: the two cards hang mid-page (ba9892e6e); OFA-F-423 service-question wording slots edited on the OFA Wording (ba9892e6e); OFA-F-427 [engineering] Development-only POST (5f846d494); COMPLIANCE-DASHBOARD-F-071 remove service-question wording from Compliance Wording (952ed3508); OFA-B-657 2 .NET reds on main from OFA-F-407 (fbff22dce); OFA-B-643 a register mark older than StaleAfter is swept when a new (b5b965a5d); OFA-B-649 Outbox pane strips email table borders (sanitizer drops (b5b965a5d); OFA-B-525 QuestionnaireRead (highest definition, 0295) (b5b965a5d); OFA-F-425 breadcrumb subtitle becomes an info icon right after the (70a01530c); COMPLIANCE-DASHBOARD-F-073 breadcrumb subtitle becomes an info icon right after the (9fde02e0d); ADVISOR-DASHBOARD-F-209 breadcrumb subtitle becomes an info icon right after the (1917afab7); ADVISOR-DASHBOARD-B-225 1.7 s long task after switching the questionnaire table to (1917afab7); COMPLIANCE-DASHBOARD-B-202 closed months notes export says exported as Excel (e62ce8e21); SHELL-B-293 runbook steps: lingering tooltip blocks a click (CO-7) (3845c2574); COMPLIANCE-DASHBOARD-B-203 Signing and expiry: a PortfolioServices.WebAPI job actor (2fcd69db2); COMPLIANCE-DASHBOARD-B-204 Audit log: expanded row's Old value / New value sit under (2fcd69db2); SHELL-B-294 Export refuses an empty or non-xlsx body and shows export (46685a470); SHELL-B-295 CS8604 nullable warnings in ProductionSettingsTests (PM-107) (46685a470); OFA-F-319 Go-live load brings in each arrangement's pre-go-live (8ca4a4ff0); OFA-F-321 The tool records an OFA period for each of its own renewals (8ca4a4ff0); OFA-B-497 the month-wide lock held through the issue (8ca4a4ff0); OFA-B-659 UAT wordings do not match the Starters folder (Signing (65bc2c0b9); OFA-F-419 the OFA renewal tracker draws ActionRequired = (65bc2c0b9).
+**UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
@@ -129,7 +127,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
-| held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): after UAT 22 (Muhammed 09-12) |
+| held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 
 ## Portfolio Services (pointer: idle; merge blocked: CONFLICT (PS docs vs ps2 v459: merge main in, resolve, re-send 4a1a344a5))
 
@@ -156,7 +154,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 |---|---|---|---|---|---|---|
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
-| | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | after UAT 22 |
+| | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
 ## Advisor (pointer: idle)
 
