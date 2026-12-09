@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:51
+Updated: 2026-12-10 10:52
 
 ## Hub
 
@@ -57,7 +57,6 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | B206 | Shell-Pilots: no Login column, no login in the add-member picker, history text shows the name only | shell | Open |
 | B211 | ADVISOR-board-widths | advisor | Open |
 | B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
-| O141 | OFA Dashboard > Settings > Wording: the field library beside the editor, as Compliance Wording draws it | ps | Open |
 | B219 | Adviser questionnaire table: the board stacks a blank line under every Payment frequency and Next Reference Date cell, so those fields sit higher than the rest of the row; keep every field on one line | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
