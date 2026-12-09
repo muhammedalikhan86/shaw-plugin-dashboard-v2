@@ -42,7 +42,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 47. all workers U22: switch on their B195/B196/O122 @skip scenarios with their group
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
-52. compliance: demo site, one shell.html (every shell board, Home included) in shaw-plugin-dashboard-v2, go given 09-12 after shell sync 30ee5bd1f; commit local, no push
 54. Muhammed: add hannah.ilves and tobias.marlow to the UAT ofa pilot (Pilots page) so the test master spreadsheet (OFA-F-435) links
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
 
