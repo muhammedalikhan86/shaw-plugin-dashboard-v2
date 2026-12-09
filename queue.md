@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 05:13
+Updated: 2026-12-10 05:14
 
 ## Hub
 
@@ -26,6 +26,8 @@ Updated: 2026-12-10 05:13
 18. shell parity (shell + landing-page): board-only now, stack after ps
 20. shell S3: + dev-environment.md note: nx format:write reformats the whole repo in a worker checkout; run prettier on touched files (from compliance)
 21. stack order: ps parity (now), shell S3 proof + parity, advisor U23g, compliance C2
+22. ask Muhammed (morning): may the National seat extend the hold? Board offers it; OFA DB lets only State Managers. SM-only until he rules; advisor raises a held item
+23. shell S3: + seats.ts National comment (F-174 names the person)
 
 ### On hold
 
