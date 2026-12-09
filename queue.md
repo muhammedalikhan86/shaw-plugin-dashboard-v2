@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:23
+Updated: 2026-12-10 10:25
 
 ## Hub
 
@@ -48,31 +48,9 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Drawn and built; ps2 marks it Done (row on its branch) |
 | B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Drawn in the repo board by shell (6e70a4829); next prompt asks the designer to take it into their copy |
-| B203 | Adviser Initial OFAs: the Rejected row drawn 52px like every form row (46px now, no row menu; B201 follow-up) | advisor | Next prompt (end of review-advisor-dashboard.md) |
-| O129 | Stage the master spreadsheet: the post-Load snackbar drawn as the server summary plus Not written: why (n rows) (OFA-B-665) | ps2 | Open |
-| B204 | Developer board (B202): sample Plugin value Shaw Portal, not Shell | shell | Open |
-| B205 | Developer board (B202): toolkit bar uses the toolkit labels and order (Filter the list, Export before Show or hide columns) | shell | Open |
-| O130 | Enter the answers: inline Material fields (select, input, date picker) and a required reason per changed answer; built words: Fill in or change each answer in AFTER. / Why the OFA Team changed it · required / Type the forecast in dollars. / Not before today and not after the filled-in date. | ps2 | Open |
-| O131 | Issue the month: counts table (headers What happens / S-Accounts; rows To publish / To the cull list / Still in quarantine); held S-Account list removed | ps2 | Open |
 | B206 | Shell-Pilots: no Login column, no login in the add-member picker, history text shows the name only | shell | Open |
-| B207 | Shell-ActAs: display names on the chip, Currently acting as, Recent list and test-account row titles | shell | Open |
-| B208 | Shell-Developer Loaded: Acting as column shows display names, not logins (3 rows) | shell | Open |
-| B209 | Compliance closed month: notice PDF not-sent state (new Demo choice under Open as sent / PDF as sent, line: Not sent yet. This is the notice as it will be sent.) | compliance | Open |
-| O132 | OFA-F-437 | ps | Open |
-| O133 | OFA-B-669 | ps | Open |
-| B210 | COMPLIANCE-board-widths | compliance | Open |
 | O134 | OFA-board-widths | ps | Open |
 | B211 | ADVISOR-board-widths | advisor | Open |
-| O135 | OFA-F-377 | ps | Open |
-| O136 | OFA-F-377 | ps | Open |
-| O137 | OFA-F-409 | ps | Open |
-| O138 | OFA-B-386 | ps | Open |
-| B212 | SHELL-no-access-page | shell | Open |
-| B213 | SHELL-profile-states | shell | Open |
-| B214 | SHELL-photo-and-search | shell | Open |
-| B215 | ADVISOR-status-card-open | advisor | Open |
-| B216 | ADVISOR-tracking-filter-accounts | advisor | Open |
-| B217 | COMPLIANCE-field-library-today-format | compliance | Open |
 | B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
 | O139 | Review the answer dialog: inline fields as Enter the answers (OFA-B-702); Salutation a text field, required fields red (OFA-B-700) | ps2 | Open |
 | O140 | OFA Audit log filter: Who, Action, When from/to, S-Account, with All/None (OFA-F-443) | ps | Open |
