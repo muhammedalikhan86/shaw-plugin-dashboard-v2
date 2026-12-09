@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 09:26
+Updated: 2026-12-10 09:29
 
 ## Hub
 
@@ -142,6 +142,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | 1 | OFA-B-700 | Later: Enter the answers: Salutation as a text field; empty required fields outlined in red | Functional | 2 | go given (hub 10-12), tier: affected; PMBook row with the code |
 | | 1 | OFA-B-702 | Later: Review the answer: inline fields like Enter the answers, no underlined buttons | Functional | 3 | go given (hub 10-12); PMBook row with the code |
+| | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), after group 1; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
