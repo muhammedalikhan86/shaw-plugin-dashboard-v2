@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 05:15
+Updated: 2026-12-10 05:21
 
 ## Hub
 
@@ -164,20 +164,20 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
-## Advisor (pointer: group U23g: ADVISOR-DASHBOARD-B-229, ADVISOR-DASHBOARD-B-230, ADVISOR-DASHBOARD-B-232, ADVISOR-DASHBOARD-B-233, ADVISOR-DASHBOARD-B-234, ADVISOR-DASHBOARD-B-235, ADVISOR-DASHBOARD-B-236, ADVISOR-DASHBOARD-B-237, ADVISOR-DASHBOARD-B-238 go given (hub 10-12); next: group next)
+## Advisor (pointer: group U23g: ADVISOR-DASHBOARD-B-229, ADVISOR-DASHBOARD-B-230, ADVISOR-DASHBOARD-B-232, ADVISOR-DASHBOARD-B-233, ADVISOR-DASHBOARD-B-234, ADVISOR-DASHBOARD-B-235, ADVISOR-DASHBOARD-B-236, ADVISOR-DASHBOARD-B-237, ADVISOR-DASHBOARD-B-238 Integration since 05:22 (affected); next: group next)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23g | ADVISOR-DASHBOARD-B-229 | Later: parity test gaps: T101, B200, O108 scenarios; lift T102, T100 @skip | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-230 | Later: DA tip adviser codes | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-229 | Later: parity test gaps: T101, B200, O108 scenarios; lift T102, T100 @skip | Functional | 2 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-230 | Later: DA tip adviser codes | Functional | 1 | advisor / Integration since 05:22 (affected) |
 | held | U23g | ADVISOR-DASHBOARD-B-231 | Later: Arrangements banner while reading or failed | Functional | 2 | advisor / held (hub 10-12): out of U23g: needs a scope-matched pending-terminations count endpoint; next advisor group, size 2 |
-| >> | U23g | ADVISOR-DASHBOARD-B-232 | Later: empty Expand all | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-233 | Later: DA Reporting date 12px | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-234 | Later: RT expand column | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-235 | Later: by-adviser 6px | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-236 | Later: Back Office Requests as T99 | Functional | 3 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-237 | Later: 4px below the breadcrumb | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23g | ADVISOR-DASHBOARD-B-238 | Later: National seat OFA views draw an Adviser page, not the SM controls | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-232 | Later: empty Expand all | Functional | 1 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-233 | Later: DA Reporting date 12px | Functional | 1 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-234 | Later: RT expand column | Functional | 1 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-235 | Later: by-adviser 6px | Functional | 1 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-236 | Later: Back Office Requests as T99 | Functional | 3 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-237 | Later: 4px below the breadcrumb | Functional | 1 | advisor / Integration since 05:22 (affected) |
+| >> | U23g | ADVISOR-DASHBOARD-B-238 | Later: National seat OFA views draw an Adviser page, not the SM controls | Functional | 2 | advisor / Integration since 05:22 (affected) |
 | held | next | ADVISOR-DASHBOARD-B-239 | Later: National page line on the OFA views as the board | Functional | 1 | advisor / held (hub 10-12): next advisor group |
 | held | next | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (waits on Muhammed) | Functional | 2 | advisor / held (hub 10-12): waits on Muhammed: may National extend the hold? |
 
