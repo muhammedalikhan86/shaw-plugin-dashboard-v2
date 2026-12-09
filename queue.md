@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 05:05
+Updated: 2026-12-10 05:08
 
 ## Hub
 
@@ -25,7 +25,6 @@ Updated: 2026-12-10 05:05
 16. parity: advisor + compliance + ps (portfolio-services) board-only now; shell (shell + landing-page) after S2; built-app slots in stack order
 18. shell parity (shell + landing-page): board-only now, stack after ps
 19. stack order: ps parity (now), shell S3 proof + parity, advisor U23g
-20. compliance C2: field-library cell colour (B-166) + header row 8px/4px (F-073) + design row B217; IDs from compliance
 
 ### On hold
 
@@ -182,10 +181,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: idle)
+## Compliance (pointer: group C2: COMPLIANCE-DASHBOARD-B-206, COMPLIANCE-DASHBOARD-B-207 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | C2 | COMPLIANCE-DASHBOARD-B-206 | Later: Field library cells back to the secondary token | Functional | 2 | compliance / go given (hub 10-12); tier: affected |
+| >> | C2 | COMPLIANCE-DASHBOARD-B-207 | Later: header row as the board (breadcrumb y77, card y108) | Functional | 2 | compliance / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
