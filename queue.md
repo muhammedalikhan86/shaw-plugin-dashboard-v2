@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:27
+Updated: 2026-12-09 15:33
 
 ## Hub
 
@@ -15,7 +15,6 @@ Updated: 2026-12-09 15:27
 
 1. Load test on UAT 22 (helper, Muhammed ruled 09-12 15:02): harness running since 15:14; then cleanup, refresh, report. Stay off UAT until it is clean. The UAT 23 release and the onboarding re-run wait for it.
 3. ps2: OFA-F-435 rework before U23a merges (the test master overlapped the accounts the UAT refresh seeds); then the hub re-runs the UAT onboarding in 4 goes.
-4. Merge compliance designer sync: 0482304a4 conflicts again in business-tests/advisor-dashboard/features/s-account.feature after advisor U23a merged (98432c6e8); compliance merges main in once more and re-sends.
 5. After 5 PM: full run (covers the owed shell G1 and compliance C runs), parity, runbooks; fix unambiguous bugs, critical/high first.
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
@@ -38,14 +37,13 @@ Updated: 2026-12-09 15:27
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d).
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
 6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
 7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
 9. shell (hub 09-12): SHELL-F-261 Audit log card on the Developer page
 10. shell (hub 09-12): SHELL-F-262 Developer page cards 3 x 2, equal size
-11. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance
 12. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page
 13. ps2 (hub 09-12): say what was written and what was not
 14. ps2 (hub 09-12): OFA-B-665 after Load, say what was written and what was not
@@ -53,7 +51,7 @@ Updated: 2026-12-09 15:27
 
 ## Designer rows (out with the designer)
 
-The 09-12 round is synced (compliance 1982cbea2, 09-12): B198, B199, B200, B201, O123, O124, O125, O126, O127 checked Done and gone. The next prompt carries B202 and B203 plus two add-ons: remove the Audit log from the designer's Compliance page (COMPLIANCE-DASHBOARD-F-074, else every sync brings it back), and O125's answer: yes, S20349 "Separate Initial OFA" is the right row (Accept + Reject); add one "Consent in the SOA" row beside it with Accept alone (ps 09-12).
+The 09-12 round is synced and merged (54364863d, 09-12): B198, B199, B200, B201, O123, O124, O125, O126, O127 checked Done and gone. The next prompt carries B202 and B203 plus two add-ons: remove the Audit log from the designer's Compliance page (COMPLIANCE-DASHBOARD-F-074, else every sync brings it back), and O125's answer: yes, S20349 "Separate Initial OFA" is the right row (Accept + Reject); add one "Consent in the SOA" row beside it with Accept alone (ps 09-12).
 
 Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
@@ -96,12 +94,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group U23c: SHELL-F-261, SHELL-F-262 Integration since 15:30 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | U23c | SHELL-F-261 | UAT 23: Audit log card on the Developer page, with search and export | Functional | 5 | go given (hub 09-12); tier: affected |
-| | U23c | SHELL-F-262 | UAT 23: Developer page cards 3 x 2, equal size, scroll inside | Functional | 2 | go given (hub 09-12) |
+| >> | U23c | SHELL-F-261 | UAT 23: Audit log card on the Developer page, with search and export | Functional | 5 | shell / Integration since 15:30 (affected) |
+| >> | U23c | SHELL-F-262 | UAT 23: Developer page cards 3 x 2, equal size, scroll inside | Functional | 2 | shell / Integration since 15:30 (affected) |
 
 ### Backlog (unscheduled)
 
@@ -145,6 +143,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | U23d | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when (after OFA-F-431) | Functional | 3 | advisor / ready, group U23d (hub 09-12); tier: affected |
+| | U23d | ADVISOR-DASHBOARD-B-227 | Later: Account History shows note visibility as the board Only me chip (B199) | Functional | 1 | after OFA-F-431 API half, with F-217 |
 
 ### Backlog (unscheduled)
 
@@ -156,7 +155,6 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | U23c | COMPLIANCE-DASHBOARD-F-074 | UAT 23: Audit log page leaves Compliance | Functional | 2 | go given (hub 09-12); tier: affected; designer sync done 09-12; waits on SHELL-F-261 on main |
 | | U23c | COMPLIANCE-DASHBOARD-F-075 | UAT 23: Compliance change entries feed the Developer page Audit log | Functional | 2 | go given (hub 09-12); with F-074 |
 
 ### Backlog (unscheduled)
