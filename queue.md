@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 20:59
+Updated: 2026-12-09 21:32
 
 ## Hub
 
@@ -22,6 +22,7 @@ Updated: 2026-12-09 20:59
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
 10. After ps P1 merges: advisor switches on @F-217 built-app (seed S9971013 REJECTED, seed 2026-12-09.1); compliance finishes F-076 once OFA-F-442 (ps2 P2) is on main.
+11. Red after merge from OFA-F-431 (3 PS .NET tests): ps2 fixes in P2; bug ID to come.
 
 ### On hold
 
