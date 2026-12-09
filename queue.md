@@ -7,11 +7,11 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 16:09
+Updated: 2026-12-09 16:22
 
 ## Hub
 
-**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release about 17:00-17:30 after Muhammed pushes main. The load test on UAT 22 runs first.
+**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release about 17:30-17:45 (advisor U23d lands ~17:25) after Muhammed pushes main. The load test on UAT 22 runs first.
 
 1. Load test on UAT 22 done 15:33 (FAIL: p95 2.35 s, slowest screen 5.41 s, 0 errors; send tail not timed: the hold's 10-min grace after switch-off). UAT restored and refreshed. Results on the status page (v2 8d37f72). Send-tail re-time skipped for now (Muhammed 09-12).
 1a. After the UAT 23 release: Refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
@@ -125,7 +125,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23a | OFA-F-433 | Later: screen half (API half on main) of Anniversary list bulk quarantine/cull: n of N, cancel all, one note for all or one each | Functional | 5 | ps2 / board fit of F-433/F-434 to the 09-12 boards since 15:40, then parity, re-gate, Finalizers; ready by 17:00 (hard stop) |
+| >> | U23a | OFA-F-433 | Later: screen half (API half on main) of Anniversary list bulk quarantine/cull: n of N, cancel all, one note for all or one each | Functional | 5 | ps2 / F-434 parity PASS; F-433 layout fix + re-parity since 16:17, then re-gate, Finalizers; ready by 17:15 |
 | | U23a | OFA-F-435 | UAT 23: Master spreadsheet for testing on UAT: accounts that link to UAT test data | Functional | ?? | go given (hub 09-12); PMBook row with the code |
 | | U23a | OFA-F-434 | UAT 23: Stage the master spreadsheet: filter and search the unlinked accounts by category | Functional | ?? | go given (hub 09-12); PMBook row with the code |
 | | U23a | OFA-B-665 | UAT 23: after Load, say what was written and what was not | Functional | 2 | go given (hub 09-12); after F-435 rework; PMBook row with the code |
