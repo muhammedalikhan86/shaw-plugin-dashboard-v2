@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 09:41
+Updated: 2026-12-10 09:44
 
 ## Hub
 
@@ -21,6 +21,7 @@ Updated: 2026-12-10 09:41
 13. UAT load test OFA-F-361 on UAT 23 running (hub helper, from 09:10); then refresh test data and the onboarding test (1a).
 15. Tonight: OFA-F-308 O70 parity check (ps2).
 16. Workers: shell relaunched 10-12 for group 1 (SHELL-F-238, SHELL-F-266); the rest closed, relaunch with a go.
+17. Stack window: ps2 (offset 40) Board Parity for OFA-B-700 and OFA-B-702, from 09:43, about 25 min; others quiet
 
 ### On hold
 
@@ -121,6 +122,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
+| | X | SHELL-B-304 | Later: Layout measuring: Review no longer has the Change buttons; measure the inline fields | Functional | 1 | depends on OFA-B-702 on main; PMBook row with the code |
 
 ## Portfolio Services (pointer: idle)
 
@@ -151,6 +153,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | held | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / held (hub 10-12): tonight: the O70 parity check (Muhammed 10-12) |
+| | X | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | after OFA-B-702 merges; PMBook row with the code |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-B-240)
 
