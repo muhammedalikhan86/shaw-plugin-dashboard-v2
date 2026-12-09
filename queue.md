@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 09:57
+Updated: 2026-12-10 10:00
 
 ## Hub
 
@@ -77,6 +77,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
 | O139 | Review the answer dialog: inline fields as Enter the answers (OFA-B-702); Salutation a text field, required fields red (OFA-B-700) | ps2 | Open |
 | O140 | OFA Audit log filter: Who, Action, When from/to, S-Account, with All/None (OFA-F-443) | ps | Open |
+| O141 | OFA Dashboard > Settings > Wording: the field library beside the editor, as Compliance Wording draws it | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -132,6 +133,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | 1 | OFA-B-703 | Later: OFA Audit log: test-data register entries are developer-only, never on the OFA page | Functional | 2 | go given (hub 10-12), tier: affected; PMBook row with the code |
 | | 1 | OFA-F-443 | Later: OFA Audit log filter: Who, Action, When range, S-Account, with All / None | Functional | 3 | go given (hub 10-12); PMBook row with the code |
 | | 1 | OFA-B-705 | Later: Adviser emails greet the adviser by full name, never the adviser code (quarantine follow-up first) | Functional | 1 | go given (hub 10-12); PMBook row with the code |
+| | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | group 2, after group 1 merges; board first (O141); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
