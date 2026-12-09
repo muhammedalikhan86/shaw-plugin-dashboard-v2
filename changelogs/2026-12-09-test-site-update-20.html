@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update 22</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.pill { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.seen { font-weight: 500; }
+.why { margin: 0; color: var(--fg); }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 09-12-2026</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">A new test release is on the Shaw Portal test site. The portal, the Landing Page, Portfolio Services, the Adviser Dashboard and the Compliance Dashboard are all updated. The test data has been refreshed.</p>
+</header>
+<nav>
+  <a href="#portal">The portal</a>
+  <a href="#ps">Portfolio Services</a>
+  <a href="#adviser">Adviser Dashboard</a>
+  <a href="#compliance">Compliance Dashboard</a>
+</nav>
+<section class="part" id="portal">
+  <div class="part-head"><h2>The portal</h2><span class="tag">All tools</span></div>
+  <ol>
+    <li>Large tables load and fit faster.</li>
+    <li>An export that fails now says so, instead of giving an empty file.</li>
+  </ol>
+</section>
+<section class="part" id="ps">
+  <div class="part-head"><h2>Portfolio Services (OFA tool)</h2><span class="tag">OFA Team</span></div>
+  <h3>New</h3>
+  <ol>
+    <li>The OFA service questions are now worded in OFA Settings &gt; Wording, with hints for the six and five paragraphs.</li>
+    <li>The starter wordings are loaded, and a later update no longer overwrites wording the OFA Team has changed.</li>
+    <li>The covering email is sent when the month is issued.</li>
+    <li>Weekly reports go to the State Managers, with Compliance in copy.</li>
+    <li>The Renewal tracker hides terminated notices and shows when a replaced notice was signed.</li>
+    <li>OFA periods come from Complii, and the tool records a period for each renewal it handles.</li>
+    <li>The page description is an info icon right after the page path, on all three OFA tools.</li>
+  </ol>
+  <h3>Fixed</h3>
+  <ol>
+    <li>The Wording cards fill the page height.</li>
+    <li>Labels tidied to match the design.</li>
+    <li>Tables in emails keep their borders in the Outbox.</li>
+    <li>Questionnaires open faster.</li>
+  </ol>
+</section>
+<section class="part" id="adviser">
+  <div class="part-head"><h2>Adviser Dashboard</h2><span class="tag">Advisers</span></div>
+  <ol>
+    <li>The filter card starts open and remembers whether you closed it.</li>
+    <li>A new Attach a file button.</li>
+    <li>The page description is an info icon after the page path.</li>
+  </ol>
+</section>
+<section class="part" id="compliance">
+  <div class="part-head"><h2>Compliance Dashboard</h2><span class="tag">Compliance</span></div>
+  <ol>
+    <li>The service questions are no longer on the Wording page; the OFA Team words them in the OFA tool.</li>
+    <li>Steps taken automatically show the OFA tool as who did them.</li>
+    <li>Audit log: the old and new values sit under What.</li>
+    <li>The export message names the right file type.</li>
+    <li>The page description is an info icon after the page path.</li>
+  </ol>
+</section>
+</div>
