@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:34
+Updated: 2026-12-09 14:42
 
 ## Hub
 
@@ -44,6 +44,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
 56. ps2: OFA-F-435 rework before U23a merges: the test master overlaps accounts the UAT refresh already seeds; rebuild on unseeded pilot accounts, then re-run the UAT onboarding in 4 goes (hub helper). Also triage: Already-in-the-tool count 0 vs 13 differs; silent load; differ dialog with pilot on.
+57. compliance: designer sync (Muhammed 09-12: designer is done): sync-artboards, check open rows, demo refresh local only; then back to U23c.
 
 ### On hold
 
@@ -62,7 +63,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); OFA-B-661 after Load, say what was written and what was not.
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210).
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
 3. advisor (hub 09-12): ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own
 4. advisor (hub 09-12): ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts
@@ -75,6 +76,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 11. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance
 12. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page
 13. ps2 (hub 09-12): say what was written and what was not
+14. ps2 (hub 09-12): OFA-B-665 after Load, say what was written and what was not
 
 
 ## Designer rows (out with the designer)
@@ -164,6 +166,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | U23a | OFA-F-433 | Later: screen half (API half on main) of Anniversary list bulk quarantine/cull: n of N, cancel all, one note for all or one each | Functional | 5 | ps2 / Integration since 14:33 (affected) |
 | | U23a | OFA-F-435 | UAT 23: Master spreadsheet for testing on UAT: accounts that link to UAT test data | Functional | ?? | go given (hub 09-12); PMBook row with the code |
 | | U23a | OFA-F-434 | UAT 23: Stage the master spreadsheet: filter and search the unlinked accounts by category | Functional | ?? | go given (hub 09-12); PMBook row with the code |
+| | U23a | OFA-B-665 | UAT 23: after Load, say what was written and what was not | Functional | 2 | go given (hub 09-12); after F-435 rework; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
