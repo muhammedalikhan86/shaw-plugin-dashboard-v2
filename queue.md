@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:01
+Updated: 2026-12-10 10:04
 
 ## Hub
 
@@ -16,13 +16,13 @@ Updated: 2026-12-10 10:01
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-11. Local stack up in the hub checkout (localhost:4200) for Muhammed to check UAT 23; make down when he is done.
-12. Open questions for Muhammed (10-12): may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; SM-only until he rules); the designer B197 question (Preferences at 1440); is time travel and Act As production-safe (hub helper checking).
 13. UAT load test OFA-F-361 on UAT 23 running (hub helper, from 09:10); then refresh test data and the onboarding test (1a).
 15. Tonight: OFA-F-308 O70 parity check (ps2).
-16. Workers: shell relaunched 10-12 for group 1 (SHELL-F-238, SHELL-F-266); the rest closed, relaunch with a go.
 17. Stack window: ps2 (offset 40) Board Parity for OFA-B-700 and OFA-B-702, from 09:43, about 25 min; others quiet
-18. Designer round 2026-12-10 back (23 of 26): sync running in a helper. O134 not done, B211 and B202 partly; 4 designer questions with Muhammed
+19. Open question for Muhammed: may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; State Managers only until he rules)
+20. Workers: all five live (advisor opened 10-12 for B-244)
+21. Designer: 2026-12-10 (b) prompt sent 10-12 (O139, O140, O141; answers O134, B211, B206; B202 with our shell.dc.html). Sync of the 2026-12-10 round still in a helper. B218 goes after SHELL-F-267 is built
+22. Stack windows after ps2: shell (group 1 tests), then compliance and advisor (affected tests), then ps (F-443 parity)
 
 ### On hold
 
