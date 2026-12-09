@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 09:44
+Updated: 2026-12-10 09:45
 
 ## Hub
 
@@ -22,6 +22,7 @@ Updated: 2026-12-10 09:44
 15. Tonight: OFA-F-308 O70 parity check (ps2).
 16. Workers: shell relaunched 10-12 for group 1 (SHELL-F-238, SHELL-F-266); the rest closed, relaunch with a go.
 17. Stack window: ps2 (offset 40) Board Parity for OFA-B-700 and OFA-B-702, from 09:43, about 25 min; others quiet
+18. Designer round 2026-12-10 back (23 of 26): sync running in a helper. O134 not done, B211 and B202 partly; 4 designer questions with Muhammed
 
 ### On hold
 
@@ -167,11 +168,11 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: group 1: COMPLIANCE-DASHBOARD-B-209 building)
+## Compliance (pointer: group 1: COMPLIANCE-DASHBOARD-B-209 Integration since 09:45 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-209 | Later: Wording page: client wordings only; the Pending and Expired report emails leave it | Functional | 1 | building (compliance, since 09:35), tier: affected; PMBook row with the code |
+| >> | 1 | COMPLIANCE-DASHBOARD-B-209 | Later: Wording page: client wordings only; the Pending and Expired report emails leave it | Functional | 1 | compliance / Integration since 09:45 (affected) |
 
 ### Backlog (unscheduled)
 
