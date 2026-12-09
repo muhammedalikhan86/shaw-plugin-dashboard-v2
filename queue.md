@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:36
+Updated: 2026-12-10 10:42
 
 ## Hub
 
@@ -22,6 +22,7 @@ Updated: 2026-12-10 10:36
 22. Stack windows after ps2: shell (group 1 tests), then compliance and advisor (affected tests), then ps (F-443 parity)
 23. Stack windows: advisor next (B-244 scenario + layout), then shell (group 1 tests), then ps2 artboard business tests; ps after its group 1 review
 24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 after SHELL-F-267 is built; B219 next prompt
+25. Stack window: advisor (B-244) from 10:40; then ps2 browser slot (C139 + runbook flow 4, ~2 min)
 
 ### On hold
 
@@ -39,7 +40,7 @@ Updated: 2026-12-10 10:36
 **UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 24**
-0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8).
+0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad).
 
 ## Designer rows (out with the designer)
 
@@ -122,15 +123,14 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | 2 | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | group 2 with OFA-F-445, tier: affected; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: ready: group 2 (OFA-B-706); merge blocked: CONFLICT (business-tests/portfolio-services/steps/enter-the-answers.steps.ts))
+## Portfolio Services 2 (pointer: ready: group 2 (OFA-B-706))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 1 | OFA-B-700 | Later: Enter the answers: Salutation as a text field; empty required fields outlined in red | Functional | 2 | go given (hub 10-12), tier: affected; PMBook row with the code |
-| | 1 | OFA-B-702 | Later: Review the answer: inline fields like Enter the answers, no underlined buttons | Functional | 3 | go given (hub 10-12); PMBook row with the code |
 | | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), after group 1; PMBook row with the code |
 | ready | 2 | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | ps2 / ready, group 2 (hub 10-12); tier: affected |
 | | 2 | OFA-B-708 | Later: Role mapping: the National seat writes as the State Manager role so it may extend a hold (for ADVISOR-DASHBOARD-B-240) | Functional | 1 | group 2 with F-444 and B-706; blocks ADVISOR-DASHBOARD-B-240; PMBook row with the code |
+| | 2 | OFA-B-710 | Later: Business tests: fit the O130 inline answer-field steps to the board, so the review and enter scenarios run on the board again | Functional | 1 | group 2; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
