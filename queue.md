@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 03:52
+Updated: 2026-12-10 03:53
 
 ## Hub
 
@@ -24,7 +24,6 @@ Updated: 2026-12-10 03:52
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
 16. parity: advisor + compliance + ps (portfolio-services) board-only now; shell (shell + landing-page) after S2; built-app slots in stack order
 17. stack order: shell S2 (now), advisor, compliance, ps, then shell parity
-18. advisor: parity test gaps (T101, B200, O108 scenarios; lift T102, T100 @skip) as one ADVISOR-DASHBOARD-B, ID to come; then stack slot after shell (32 views, carried 11, F-217 twin)
 
 ### On hold
 
@@ -153,10 +152,11 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group U23g: ADVISOR-DASHBOARD-B-229 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | U23g | ADVISOR-DASHBOARD-B-229 | Later: parity test gaps: T101, B200, O108 scenarios; lift T102, T100 @skip | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
