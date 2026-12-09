@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 16:33
+Updated: 2026-12-09 16:38
 
 ## Hub
 
@@ -38,14 +38,12 @@ Updated: 2026-12-09 16:33
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc).
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
-6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
-7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
 10. shell (hub 09-12): equal size
 13. ps2 (hub 09-12): say what was written and what was not
-14. ps2 (hub 09-12): OFA-B-665 after Load, say what was written and what was not
+14. ps2 (hub 09-12): say what was written and what was not
 
 
 ## Designer rows (out with the designer)
@@ -122,14 +120,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | after OFA-F-431 contract on main; PMBook row with the code |
 | | X | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | after OFA-F-436; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: group U23a: OFA-F-433 Integration since 14:33 (affected))
+## Portfolio Services 2 (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23a | OFA-F-433 | Later: screen half (API half on main) of Anniversary list bulk quarantine/cull: n of N, cancel all, one note for all or one each | Functional | 5 | ps2 / F-434 parity PASS; F-433 layout fix + re-parity since 16:17, then re-gate, Finalizers; ready by 17:15 |
-| | U23a | OFA-F-435 | UAT 23: Master spreadsheet for testing on UAT: accounts that link to UAT test data | Functional | ?? | go given (hub 09-12); PMBook row with the code |
-| | U23a | OFA-F-434 | UAT 23: Stage the master spreadsheet: filter and search the unlinked accounts by category | Functional | ?? | go given (hub 09-12); PMBook row with the code |
-| | U23a | OFA-B-665 | UAT 23: after Load, say what was written and what was not | Functional | 2 | go given (hub 09-12); after F-435 rework; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
