@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 23:04
+Updated: 2026-12-10 00:14
 
 ## Hub
 
@@ -21,8 +21,8 @@ Updated: 2026-12-09 23:04
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
-10. After ps P1 merges: advisor switches on @F-217 built-app (seed S9971013 REJECTED, seed 2026-12-09.1); compliance finishes F-076 (ps2 P2) is on main.
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
+12. advisor: switching on @F-217 built-app (seed S9971013), go given 10-12 00:1x; then parked for parity
 
 ### On hold
 
@@ -41,11 +41,10 @@ Updated: 2026-12-09 23:04
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0); ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA Team's (eb34c11a1); ADVISOR-DASHBOARD-B-227 Account History shows note visibility as the board Only me (eb34c11a1); COMPLIANCE-DASHBOARD-F-077 Compliance API logs reach Shaw Central (connection string); ADVISOR-DASHBOARD-B-228 display name, never the LAN name (dd446e0cd); ADVISOR-DASHBOARD-F-218 retire the unused account-trail route (dd446e0cd); ADVISOR-DASHBOARD-F-219 Advisor API logs reach Shaw Central (connection string) (dd446e0cd); SHELL-F-263 API logs go to Shaw Central, the Shaw way (06ecd9b79); SHELL-F-264 traces and spans logged with the logs (06ecd9b79); SHELL-F-265 display name, never the LAN name, everywhere in the shell (06ecd9b79); OFA-F-442 Portfolio Services serves a notice PDF to Compliance (sent (f8a5cad2a); OFA-F-441 month moves to Issuance when quarantine answered and With (f8a5cad2a); OFA-F-440 issuance modal shows a counts table (publish, cull (f8a5cad2a); OFA-B-675 adviser review Excel export carries the changed values (f8a5cad2a); OFA-B-677 Enter the answers uses Material fields (text, date picker) (f8a5cad2a); OFA-B-679 display name, never the LAN name, in Portfolio Services (f8a5cad2a); OFA-B-685 fix the 3 PS .NET reds left by OFA-F-431 (0358 in-place (f8a5cad2a); SHELL-B-296 Developer health card contents match the B186 board (39516fbfe); SHELL-B-297 Developer Audit log person filter misses older matches (39516fbfe); SHELL-B-298 Developer health cards Release value and Unreachable / No (39516fbfe); COMPLIANCE-DASHBOARD-F-076 closed month shows the sent notice PDF (aae9514a9); COMPLIANCE-DASHBOARD-B-205 display names everywhere in Compliance (Quarantine export (aae9514a9); OFA-B-687 runbook flow-1 scenario 2 (75a620e55).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0); ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA Team's (eb34c11a1); ADVISOR-DASHBOARD-B-227 Account History shows note visibility as the board Only me (eb34c11a1); COMPLIANCE-DASHBOARD-F-077 Compliance API logs reach Shaw Central (connection string); ADVISOR-DASHBOARD-B-228 display name, never the LAN name (dd446e0cd); ADVISOR-DASHBOARD-F-218 retire the unused account-trail route (dd446e0cd); ADVISOR-DASHBOARD-F-219 Advisor API logs reach Shaw Central (connection string) (dd446e0cd); SHELL-F-263 API logs go to Shaw Central, the Shaw way (06ecd9b79); SHELL-F-264 traces and spans logged with the logs (06ecd9b79); SHELL-F-265 display name, never the LAN name, everywhere in the shell (06ecd9b79); OFA-F-442 Portfolio Services serves a notice PDF to Compliance (sent (f8a5cad2a); OFA-F-441 month moves to Issuance when quarantine answered and With (f8a5cad2a); OFA-F-440 issuance modal shows a counts table (publish, cull (f8a5cad2a); OFA-B-675 adviser review Excel export carries the changed values (f8a5cad2a); OFA-B-677 Enter the answers uses Material fields (text, date picker) (f8a5cad2a); OFA-B-679 display name, never the LAN name, in Portfolio Services (f8a5cad2a); OFA-B-685 fix the 3 PS .NET reds left by OFA-F-431 (0358 in-place (f8a5cad2a); SHELL-B-296 Developer health card contents match the B186 board (39516fbfe); SHELL-B-297 Developer Audit log person filter misses older matches (39516fbfe); SHELL-B-298 Developer health cards Release value and Unreachable / No (39516fbfe); COMPLIANCE-DASHBOARD-F-076 closed month shows the sent notice PDF (aae9514a9); COMPLIANCE-DASHBOARD-B-205 display names everywhere in Compliance (Quarantine export (aae9514a9); OFA-B-687 runbook flow-1 scenario 2 (75a620e55); OFA-F-436 OFA uploads and admin changes feed the Developer page Audit (d7de99807); OFA-F-437 OFA Audit log page in Portfolio Services, OFA events only (d7de99807); OFA-B-667 Local seed: S20349 through the OFA Notification Form (d7de99807); OFA-B-669 on the test site the Outbox says signing requests are not (d7de99807); OFA-B-671 Outbox Status filter has All, first and default (d7de99807); OFA-B-673 dates in emails and generated documents read 9 December 2028 (d7de99807); OFA-F-438 real client salutation through a new wording field (d7de99807).
 10. shell (hub 09-12): equal size
 13. ps2 (hub 09-12): say what was written and what was not
 14. ps2 (hub 09-12): say what was written and what was not
-15. ps (hub 09-12): OFA-B-669 on the test site the Outbox says signing requests
 16. advisor (hub 09-12): never the LAN name,
 17. shell (hub 09-12): the Shaw way, never the LAN name
 19. ps2 (hub 09-12): (text (publish, never the LAN name
@@ -74,6 +73,8 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | B207 | Shell-ActAs: display names on the chip, Currently acting as, Recent list and test-account row titles | shell | Open |
 | B208 | Shell-Developer Loaded: Acting as column shows display names, not logins (3 rows) | shell | Open |
 | B209 | Compliance closed month: notice PDF not-sent state (new Demo choice under Open as sent / PDF as sent, line: Not sent yet. This is the notice as it will be sent.) | compliance | Open |
+| O132 | OFA-F-437 | ps | Open |
+| O133 | OFA-B-669 | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -107,10 +108,11 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group FR: SHELL-B-299 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | FR | SHELL-B-299 | Later: table-tools heading hold, dropOf() 0 while no box | Functional | 1 | shell / go given (hub 10-12); tier: full |
 
 ### Backlog (unscheduled)
 
@@ -120,17 +122,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 | | X | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | Later; from OFA-F-442 |
 
-## Portfolio Services (pointer: group P1: OFA-F-436, OFA-B-667, OFA-B-669, OFA-F-437, OFA-B-671, OFA-B-673, OFA-F-438 Integration since 23:04 (affected))
+## Portfolio Services (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | P1 | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-B-669 | UAT 23: on the test site the Outbox says signing requests are not sent there | Functional | 2 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-F-437 | Later: OFA Audit log page in Portfolio Services, OFA events only | Functional | 5 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-B-671 | Later: Outbox Status filter has All, first and default | Functional | 1 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-B-673 | Later: dates in emails and generated documents read 9 December 2028 | Functional | 3 | ps / Integration since 23:04 (affected) |
-| >> | P1 | OFA-F-438 | Later: real client salutation through a new wording field | Functional | 5 | ps / Integration since 23:04 (affected) |
 
 ### Backlog (unscheduled)
 
@@ -138,12 +133,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
-## Portfolio Services 2 (pointer: group P3: OFA-B-681, OFA-B-683 go given (hub 09-12))
+## Portfolio Services 2 (pointer: group P4: OFA-B-681, OFA-B-683 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | P3 | OFA-B-681 | UAT 23: Back Office emails name the requester, not the login | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
-| >> | P3 | OFA-B-683 | UAT 23: Outbox, mail hold and the Audit log show names, not logins | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P4 | OFA-B-681 | UAT 23: Back Office emails name the requester, not the login | Functional | 2 | ps2 / go given (hub 10-12); tier: affected |
+| >> | P4 | OFA-B-683 | UAT 23: Outbox, mail hold and the Audit log show names, not logins | Functional | 3 | ps2 / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
