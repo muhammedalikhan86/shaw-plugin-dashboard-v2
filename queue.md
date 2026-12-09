@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:04
+Updated: 2026-12-10 10:06
 
 ## Hub
 
@@ -18,7 +18,6 @@ Updated: 2026-12-10 10:04
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 13. UAT load test OFA-F-361 on UAT 23 running (hub helper, from 09:10); then refresh test data and the onboarding test (1a).
 15. Tonight: OFA-F-308 O70 parity check (ps2).
-17. Stack window: ps2 (offset 40) Board Parity for OFA-B-700 and OFA-B-702, from 09:43, about 25 min; others quiet
 19. Open question for Muhammed: may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; State Managers only until he rules)
 20. Workers: all five live (advisor opened 10-12 for B-244)
 21. Designer: 2026-12-10 (b) prompt sent 10-12 (O139, O140, O141; answers O134, B211, B206; B202 with our shell.dc.html). Sync of the 2026-12-10 round still in a helper. B218 goes after SHELL-F-267 is built
@@ -78,6 +77,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | O139 | Review the answer dialog: inline fields as Enter the answers (OFA-B-702); Salutation a text field, required fields red (OFA-B-700) | ps2 | Open |
 | O140 | OFA Audit log filter: Who, Action, When from/to, S-Account, with All/None (OFA-F-443) | ps | Open |
 | O141 | OFA Dashboard > Settings > Wording: the field library beside the editor, as Compliance Wording draws it | ps | Open |
+| B219 | Adviser questionnaire table: the board stacks a blank line under every Payment frequency and Next Reference Date cell, so those fields sit higher than the rest of the row; keep every field on one line | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -111,20 +111,20 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 1: SHELL-F-238, SHELL-F-266 go given (hub 10-12))
+## Shell (pointer: group 1: SHELL-F-238, SHELL-F-266 go given (hub 10-12); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / go given (hub 10-12); tier: affected |
 | >> | 1 | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | shell / go given (hub 10-12); tier: affected |
 | | 1 | SHELL-F-267 | Later: Logs viewer on the Developer page: filter by action ID, trace ID, person, plugin, time, level | Functional | 5 | PMBook row with the code |
+| ready | 2 | SHELL-B-304 | Later: Layout measuring: Review no longer has the Change buttons; measure the inline fields | Functional | 1 | shell / ready, group 2 (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
-| | X | SHELL-B-304 | Later: Layout measuring: Review no longer has the Change buttons; measure the inline fields | Functional | 1 | depends on OFA-B-702 on main; PMBook row with the code |
 
 ## Portfolio Services (pointer: idle)
 
@@ -142,13 +142,14 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | X | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | PMBook row with the code |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: ready: group 2 (OFA-B-706))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | OFA-B-700 | Later: Enter the answers: Salutation as a text field; empty required fields outlined in red | Functional | 2 | go given (hub 10-12), tier: affected; PMBook row with the code |
 | | 1 | OFA-B-702 | Later: Review the answer: inline fields like Enter the answers, no underlined buttons | Functional | 3 | go given (hub 10-12); PMBook row with the code |
 | | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), after group 1; PMBook row with the code |
+| ready | 2 | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | ps2 / ready, group 2 (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -156,7 +157,6 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | held | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / held (hub 10-12): tonight: the O70 parity check (Muhammed 10-12) |
-| | X | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | after OFA-B-702 merges; PMBook row with the code |
 
 ## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-244 building)
 
