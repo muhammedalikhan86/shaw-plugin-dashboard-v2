@@ -180,12 +180,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: group C2: COMPLIANCE-DASHBOARD-B-206, COMPLIANCE-DASHBOARD-B-207 go given (hub 10-12))
+## Compliance (pointer: group C2: COMPLIANCE-DASHBOARD-B-206, COMPLIANCE-DASHBOARD-B-207 Integration since 06:24 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | C2 | COMPLIANCE-DASHBOARD-B-206 | Later: Field library cells back to the secondary token | Functional | 2 | compliance / go given (hub 10-12); tier: affected |
-| >> | C2 | COMPLIANCE-DASHBOARD-B-207 | Later: header row as the board (breadcrumb y77, card y108) | Functional | 2 | compliance / go given (hub 10-12); tier: affected |
+| >> | C2 | COMPLIANCE-DASHBOARD-B-206 | Later: Field library cells back to the secondary token | Functional | 2 | compliance / Integration since 06:24 (affected) |
+| >> | C2 | COMPLIANCE-DASHBOARD-B-207 | Later: header row as the board (breadcrumb y77, card y108) | Functional | 2 | compliance / Integration since 06:24 (affected) |
 
 ### Backlog (unscheduled)
 
