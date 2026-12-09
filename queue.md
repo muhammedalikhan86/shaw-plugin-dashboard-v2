@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 19:25
+Updated: 2026-12-09 19:26
 
 ## Hub
 
@@ -46,6 +46,7 @@ Updated: 2026-12-09 19:25
 15. ps (hub 09-12): OFA-B-669 on the test site the Outbox says signing requests
 16. advisor (hub 09-12): ADVISOR-DASHBOARD-B-228 display name, never the LAN name, ADVISOR-DASHBOARD-F-218 retire the unused account-trail route
 17. shell (hub 09-12): SHELL-F-263 API logs go to Shaw Central, the Shaw way, SHELL-F-264 traces and spans logged with the logs, SHELL-F-265 display name, never the LAN name
+18. compliance (hub 09-12): COMPLIANCE-DASHBOARD-B-205 display names everywhere in Compliance, COMPLIANCE-DASHBOARD-F-076 closed month shows the sent notice PDF
 
 
 ## Designer rows (out with the designer)
@@ -154,10 +155,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: idle)
+## Compliance (pointer: group C1: COMPLIANCE-DASHBOARD-B-205, COMPLIANCE-DASHBOARD-F-076 go given (hub 09-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | C1 | COMPLIANCE-DASHBOARD-B-205 | UAT 23: display names everywhere in Compliance (Quarantine export Hold column) | Functional | 2 | compliance / go given (hub 09-12); tier: affected |
+| >> | C1 | COMPLIANCE-DASHBOARD-F-076 | UAT 23: closed month shows the sent notice PDF, else the notice as it will be sent | Functional | 3 | compliance / go given (hub 09-12); tier: affected |
 
 ### Backlog (unscheduled)
 
