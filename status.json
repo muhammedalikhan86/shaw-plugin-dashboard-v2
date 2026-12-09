@@ -155,9 +155,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1423.5,
+   "pointsDone": 1415.5,
    "pointsRemaining": 27.0,
-   "pointsTotal": 1450.5,
+   "pointsTotal": 1442.5,
    "itemsRemaining": 16,
    "itemsRemainingUnsized": [
     "REL-024",
@@ -185,7 +185,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 276.02,
+  "pointsPerWorkingDayWholePeriod": 275.4,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -385,8 +385,8 @@
    },
    {
     "date": "2026-12-10",
-    "pointsDone": 3617.5,
-    "pointsDoneThatDay": 70.0
+    "pointsDone": 3609.5,
+    "pointsDoneThatDay": 62.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -427,7 +427,7 @@
     "likely": "2026-12-11",
     "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
-    "rateWhole": 101.64
+    "rateWhole": 101.02
    }
   },
   "overall": {
@@ -436,7 +436,7 @@
    "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 276.02,
+   "rateWhole": 275.4,
    "pointsRemaining": 27.0,
    "itemsRemaining": 16
   }
@@ -521,7 +521,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T08:55:18+11:00",
+ "updatedAt": "2026-12-10T09:06:26+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -9722,6 +9722,12 @@
    "at": "2026-12-10T08:55:18+11:00",
    "change": "auto: hub main a9435adbf",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-10T09:06:26+11:00",
+   "change": "auto: hub main aeb7451a0",
+   "pointsDone": -8.0,
+   "pointsRaised": -8.0
   }
  ],
  "foundDuringBuild": {
@@ -9874,14 +9880,6 @@
    "id": "REL-031",
    "item": "Adviser spelling in the product brief and the state of play",
    "size": 1,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "id": "REL-032",
-   "item": "UAT Runbook: test flows for the Compliance Officer, the Adviser and the OFA Team",
-   "size": 8,
    "phase": "Housekeeping",
    "owner": "Development team",
    "status": "Done"

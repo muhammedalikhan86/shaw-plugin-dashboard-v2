@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 08:55
+Updated: 2026-12-10 09:06
 
 ## Hub
 
@@ -16,10 +16,12 @@ Updated: 2026-12-10 08:55
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-9. Open questions for Muhammed (10-12): (a) restart the 5 UAT APIs (app_offline, dry run first) so their logs reach the Trace tables built in UAT Misc 10-12; (b) run the UAT load test OFA-F-361 now; (c) close REL-032, delivered by COMPLIANCE-DASHBOARD-F-068?; (d) go on SHELL-F-238 (size first), SHELL-F-266, OFA-F-308; (e) may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; SM-only until he rules); (f) the designer B197 question (Preferences at 1440).
-10. Designer prompt 2026-12-10 (26 rows + 2 add-ons) is in docs/design/artboards/ofa/review-portfolio-services.md: Muhammed sends it with shell.dc.html attached.
 11. Local stack up in the hub checkout (localhost:4200) for Muhammed to check UAT 23; make down when he is done.
-12. Workers closed 10-12; relaunch fresh with their queues when a go is given.
+12. Open questions for Muhammed (10-12): may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; SM-only until he rules); the designer B197 question (Preferences at 1440); is time travel and Act As production-safe (hub helper checking).
+13. UAT load test OFA-F-361 on UAT 23 running (hub helper, from 09:10); then refresh test data and the onboarding test (1a).
+14. UAT month-end job failed 08:28 (before the release); hub helper diagnosing.
+15. Tonight: OFA-F-308 O70 parity check (ps2).
+16. Workers: shell relaunched 10-12 for group 1 (SHELL-F-238, SHELL-F-266); the rest closed, relaunch with a go.
 
 ### On hold
 
@@ -104,18 +106,18 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 1: SHELL-F-238, SHELL-F-266 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / go given (hub 10-12); tier: affected |
+| >> | 1 | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
-| held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
-| | X | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | Later; from OFA-F-442 |
 
 ## Portfolio Services (pointer: idle)
 
@@ -138,7 +140,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
-| | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
+| held | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / held (hub 10-12): tonight: the O70 parity check (Muhammed 10-12) |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-B-240)
 
