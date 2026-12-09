@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 19:13
+Updated: 2026-12-09 19:15
 
 ## Hub
 
@@ -111,6 +111,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | >> | P1 | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | ps / go given (hub 09-12); tier: affected |
 | >> | P1 | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | ps / go given (hub 09-12); tier: affected |
+| | P1 | OFA-B-669 | Later: on the test site the Outbox says signing requests are not sent there | Functional | 2 | after OFA-B-667; not before UAT 23 ships |
 
 ### Backlog (unscheduled)
 
