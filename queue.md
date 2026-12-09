@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 09:06
+Updated: 2026-12-10 09:08
 
 ## Hub
 
@@ -19,7 +19,6 @@ Updated: 2026-12-10 09:06
 11. Local stack up in the hub checkout (localhost:4200) for Muhammed to check UAT 23; make down when he is done.
 12. Open questions for Muhammed (10-12): may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; SM-only until he rules); the designer B197 question (Preferences at 1440); is time travel and Act As production-safe (hub helper checking).
 13. UAT load test OFA-F-361 on UAT 23 running (hub helper, from 09:10); then refresh test data and the onboarding test (1a).
-14. UAT month-end job failed 08:28 (before the release); hub helper diagnosing.
 15. Tonight: OFA-F-308 O70 parity check (ps2).
 16. Workers: shell relaunched 10-12 for group 1 (SHELL-F-238, SHELL-F-266); the rest closed, relaunch with a go.
 
@@ -129,6 +128,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
+| | X | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: idle)
 
