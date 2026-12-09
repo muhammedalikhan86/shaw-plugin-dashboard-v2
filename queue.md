@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:27
+Updated: 2026-12-09 14:31
 
 ## Hub
 
@@ -43,7 +43,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
-56. UAT test (helper, Muhammed 09-12): onboard uat-pilot-preview.xlsx in 4 goes after his data refresh; report per go.
+56. ps2: OFA-F-435 rework before U23a merges: the test master overlaps accounts the UAT refresh already seeds; rebuild on unseeded pilot accounts, then re-run the UAT onboarding in 4 goes (hub helper). Also triage: Already-in-the-tool count 0 vs 13 differs; silent load; differ dialog with pilot on.
 
 ### On hold
 
