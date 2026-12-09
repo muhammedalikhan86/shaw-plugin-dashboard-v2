@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 13:56
+Updated: 2026-12-09 13:57
 
 ## Hub
 
@@ -44,7 +44,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
 56. shell + compliance: Audit log moves from Compliance to the Developer page; Developer page cards 3x2, equal size, scroll inside (user 09-12). Waiting on the item IDs from shell and compliance, then go rows.
-57. advisor: raising the bug where a shared S-Account shows a random adviser (U23a, after F-211) and the Later item to retire the /trail route. Waiting on the IDs, then queue rows.
 
 ### On hold
 
@@ -70,6 +69,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
 6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
 7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
+8. advisor (hub 09-12): ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your
 
 
 ## Designer rows (out with the designer)
@@ -171,11 +171,13 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | >> | U23a | ADVISOR-DASHBOARD-F-211 | UAT 23: Account history shows only the adviser's own personal notes (with visibility); OFA History stays | Functional | ?? | advisor / go given (hub 09-12); tier: affected |
 | >> | U23a | ADVISOR-DASHBOARD-F-213 | UAT 23: Questionnaire tracking: Rows renamed Accounts | Functional | 1 | advisor / go given (hub 09-12); tier: affected |
 | >> | U23a | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when (after OFA-F-431) | Functional | 3 | advisor / go given (hub 09-12); tier: affected |
+| | U23a | ADVISOR-DASHBOARD-B-226 | UAT 23: a shared S-Account shows the adviser in your scope, not a random one | Functional | 2 | go given (hub 09-12); after F-211 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | ADVISOR-DASHBOARD-F-218 | Later: retire the unused account-trail route | Functional | 2 | advisor / Raised 09-12 |
 
 ## Compliance (pointer: idle)
 
