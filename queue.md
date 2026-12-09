@@ -7,45 +7,20 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:03
+Updated: 2026-12-09 15:08
 
 ## Hub
 
-**UAT 20 is on (2026-12-07 09:04, Muhammed):** the built work merges and the workers build UAT 20. Speed round 2, telemetry, the production pilot and the parity findings stay on hold. The UAT 18 feedback rows wait on Muhammed's read.
+**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release about 17:00-17:30 after Muhammed pushes main. The load test on UAT 22 runs first.
 
-Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's 18:00 full run.
-
-0. UAT 19 stabilisation: the handover to Luke; watch the test site; UAT 19 feedback goes to the shell worker's list first, ranked, then Muhammed decides.
-1. UAT 18 feedback (OFA Tool UAT Feedback 04.12.26 and 06.12.26, Luke's copy 1 of 06.12 with screenshots): read by Muhammed 07-12. In UAT 20: D2-01, D2-02, D2-04a, D2-09, D1-01b, D2-06, D2-05, D2-03, D2-10b (D2-01, D2-02 ps2 group 3; D2-09, D2-10b ps group 4) and D1-02b (on main, 90e649fd3). Withdrawn by Luke: D2-08, D2-04b, D2-04d. The rest are Later rows in the Portfolio Services backlog.
-3. UAT 20 plan, wave A only plus Luke's HIGH items (Muhammed 07-12); Monday check-first pages (items 17, 18, 35, 40) being written to docs/hub/2026-12-07-monday-check-first.md. Raising (Muhammed's "UAT 20 Consolidated Plan.docx" on his Desktop, items 1-41): being raised as PMBook rows, nothing built; then Muhammed prioritises. shell: 1, 3, 9, 10, 11+33, 18, 20, 22, 25, 30, 36, 37, 38, 40; ps: 2, 6, 7, 8, 12+13+34, 16, 17, 26, 35; advisor: 4, 5; compliance: 21+39, 23; hub (REL rows in docs/leftovers.md): 14, 15, 19, 24, 27, 28, 29, 31, 32; 41 (Kanban for the hub skill) goes to the Claude Improvements session.
-5. Sync fees on UAT (Muhammed 07-12): SQL refuses the test site's request to start the GridPay job, nothing changes; left as it is. Test Sync fees on production once it is deployed (go-live check).
-8. ADVISOR-DASHBOARD-F-201 merges only after Muhammed's review
-12. advisor next group, before F-201: UAT 20 bugs ADVISOR-DASHBOARD-B-217 (2 pts, correction 'no such S-Account') and ADVISOR-DASHBOARD-B-218 (1 pt, Closures termination wording placeholder)
-15. Full test run owed after compliance group C (c7dd2d080) once Muhammed allows full runs
-16. Full test run owed after shell G1 (689b9e3b5): Shell.Hosting and Shell.TestKit are shared
-18. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
-26. Designer round 08-12 (4) sent 2026-12-08 (O113-O119, B190, B191, PAGES: Shell-* pages into one 'shell'); sync when the designer is done
-28. F-201 review: advisor brings up offset 20 (F-201 branch, switch on) for Muhammed to click through at localhost:4220 once shell's G5 stack is down; stays up until he is done
-29. Migrations: 0345 used by OFA-B-619 (ps2); 0346 reserved for OFA-B-627 (ps); 0343 retired unused; next free 0347
-31. Round 08-12 (4) also asks the designer to combine every Shell-* page into one page 'shell' (Launcher, LandingPagePlugin stay); at the sync, update the sync mapping and hub.json design.changeLogs
-32. Stack slots: ps2 next (built-app, ~25 min after its unit run); advisor 4220 up for Muhammed F-201 recheck
-33. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-34. Later, ask Muhammed: should Compliance's audit search (COMPLIANCE-DASHBOARD-F-063) also read the shell's dbo.ShellAuditEntry (SHELL-F-243)?
-35. Shell: run the Compliance and Advisor API test projects at component tier on main 58df8796b (ps 0346 changed compliance.Notice and advisor read procedures)
-36. UAT 21: release once ps2 group 10 and compliance D/E are merged (conservation mode; PS before Compliance)
-37. UAT 21 changelog in docs/releases.md + status deploy-log entry + compliance runbook lines (helper running)
-38. shell: sync B193 boards (sync-artboards, light checks)
-40. After every open group is merged: shell runs the runbooks Playwright project once on main (own stack, one at a time), fixes runbook docs where a case is wrong or missing, reports pass/fail per flow
-41. UAT 22: bug fixes + open items now; designer round B194/B195/B196/O122/O115 out; deploy UAT 22 then runbooks in parallel (no full run first)
-42. UAT 22 scope widened (Muhammed): look-and-feel, design-held items and OFA-F-419 come in
-44. shell U22 also: PM-127 close as stale (doc), PM-104 struck
-47. all workers U22: switch on their B195/B196/O122 @skip scenarios with their group
-49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
-50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
-55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
-56. ps2: OFA-F-435 rework before U23a merges: the test master overlaps accounts the UAT refresh already seeds; rebuild on unseeded pilot accounts, then re-run the UAT onboarding in 4 goes (hub helper). Also triage: Already-in-the-tool count 0 vs 13 differs; silent load; differ dialog with pilot on.
-57. compliance: designer sync (Muhammed 09-12: designer is done): sync-artboards, check open rows, demo refresh local only; then back to U23c.
-58. Load test on UAT 22 (helper, Muhammed ruled 09-12): full runbook incl. settings + API restart; then cleanup, refresh, report. The UAT 23 release and the onboarding re-run wait for it.
+1. Load test on UAT 22 (helper, Muhammed ruled 09-12 15:02): full runbook incl. settings + API restart; then cleanup, refresh, report. Stay off UAT until it is clean. The UAT 23 release and the onboarding re-run wait for it.
+2. Merge advisor U23a (ff1123046): blocked, CONFLICT in docs/advisor-dashboard/project-management.md after shell's v210 pointers (983463124); advisor merges main in and re-sends.
+3. ps2: OFA-F-435 rework before U23a merges (the test master overlapped the accounts the UAT refresh seeds); then the hub re-runs the UAT onboarding in 4 goes.
+4. compliance: designer sync (Muhammed 09-12: the designer is done): sync-artboards, check the open rows, demo refresh local only; then back to U23c.
+5. After 5 PM: full run (covers the owed shell G1 and compliance C runs), parity, runbooks; fix unambiguous bugs, critical/high first.
+6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
+7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
+8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 
 ### On hold
 
@@ -82,24 +57,25 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 
 ## Designer rows (out with the designer)
 
-Waiting on Muhammed, from the 2026-12-07 round (synced, fff2b9ab1): T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
+The designer's 09-12 round is back (Muhammed, 09-12 15:00). compliance is syncing it and checking every row below; each row leaves once its check says Done.
 
-Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn only when that item is planned.
+Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| B197 | shell.dc.html Preferences content scrolls 36px sideways at 1440 (B194 move regression) | shell | Open |
-| B198 | Adviser board: Portfolio and Book of business still draw the scope line as text; info icon after breadcrumb like the other pages (B195 gap) | advisor | Open |
-| O123 | OFA Settings > Wording board: Service questions CAT 1/CAT 2 say Expects 6/5 paragraphs, one per question (not takes no fields) | ps2 | Open |
-| O124 | Compliance review board draws a dash for Product on a No Record finding not in Complii | ps | Open |
-| O125 | Reject button + confirm with note on an adviser submission (OFA-F-431) | ps | Open |
-| O126 | Anniversary list bulk quarantine/cull dialog: n of N, cancel all, single or separate notes (OFA-F-433) | ps2 | Open |
-| B199 | Adviser account history: own notes only with visibility (ADVISOR-DASHBOARD-F-211) | advisor | Open |
-| B200 | Adviser questionnaire: Rows to Accounts, bulk quarantine (F-213, F-215) | advisor | Open |
-| B201 | Adviser Initial OFAs: Rejected state with note, who, when (ADVISOR-DASHBOARD-F-217) | advisor | Open |
-| O127 | Compliance board W46: v3 takes effect 02-09-2026 | ps | Open |
-| O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Open |
-| B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Open |
+| B197 | shell.dc.html Preferences content scrolls 36px sideways at 1440 (B194 move regression) | shell | Back 09-12, being checked |
+| B198 | Adviser board: Portfolio and Book of business still draw the scope line as text; info icon after breadcrumb like the other pages (B195 gap) | advisor | Back 09-12, being checked |
+| O123 | OFA Settings > Wording board: Service questions CAT 1/CAT 2 say Expects 6/5 paragraphs, one per question (not takes no fields) | ps2 | Back 09-12, being checked |
+| O124 | Compliance review board draws a dash for Product on a No Record finding not in Complii | ps | Back 09-12, being checked |
+| O125 | Reject button + confirm with note on an adviser submission (OFA-F-431) | ps | Back 09-12, being checked |
+| O126 | Anniversary list bulk quarantine/cull dialog: n of N, cancel all, single or separate notes (OFA-F-433); point 4 (bulk quarantine on the Anniversary list) dropped by add-on 09-12 | ps2 | Back 09-12, being checked |
+| B199 | Adviser account history: own notes only with visibility (ADVISOR-DASHBOARD-F-211) | advisor | Back 09-12, being checked |
+| B200 | Adviser questionnaire: Rows to Accounts, bulk quarantine (F-213, F-215) | advisor | Back 09-12, being checked |
+| B201 | Adviser Initial OFAs: Rejected state with note, who, when (ADVISOR-DASHBOARD-F-217) | advisor | Back 09-12, being checked |
+| O127 | Compliance board W46: v3 takes effect 02-09-2026 | ps | Back 09-12, being checked |
+| O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Back 09-12, being checked |
+| B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Not in this round: shell draws it itself for UAT 23; the add-on goes in the next prompt |
+| B203 | Adviser Initial OFAs: the Rejected row drawn 52px like every form row (46px now, no row menu; B201 follow-up) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
