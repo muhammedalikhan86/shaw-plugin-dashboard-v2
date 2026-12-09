@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1331.5,
-   "pointsRemaining": 34.0,
-   "pointsTotal": 1365.5,
-   "itemsRemaining": 19,
+   "pointsRemaining": 45.0,
+   "pointsTotal": 1376.5,
+   "itemsRemaining": 22,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -420,7 +420,7 @@
    "Maintenance and Fixes": {
     "optimistic": "2026-12-10",
     "likely": "2026-12-10",
-    "pessimistic": "2026-12-11",
+    "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
     "rateWhole": 94.56
    }
@@ -428,12 +428,12 @@
   "overall": {
    "optimistic": "2026-12-10",
    "likely": "2026-12-10",
-   "pessimistic": "2026-12-11",
+   "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 266.87,
-   "pointsRemaining": 34.0,
-   "itemsRemaining": 19
+   "pointsRemaining": 45.0,
+   "itemsRemaining": 22
   }
  },
  "milestones": [
@@ -516,7 +516,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-09T19:22:55+11:00",
+ "updatedAt": "2026-12-09T19:24:01+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -9173,6 +9173,11 @@
    "at": "2026-12-09T19:22:55+11:00",
    "change": "auto: hub main 4de29a341",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-09T19:24:01+11:00",
+   "change": "auto: hub main e6503c84d",
+   "pointsRaised": 11.0
   }
  ],
  "foundDuringBuild": {
@@ -9188,10 +9193,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 2,
+   "size": 13,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 3 items (2 not sized yet)"
+   "status": "Open, 6 items (2 not sized yet)"
   },
   {
    "id": "Portfolio Services",
