@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 03:25
+Updated: 2026-12-10 03:27
 
 ## Hub
 
@@ -22,7 +22,6 @@ Updated: 2026-12-10 03:25
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
-13. ps P6: runbook ofa-team flow-03-08 cull dialog + flow-09-11 cancel message, IDs to come; stack after ps2
 14. parity: advisor + compliance board-only parts now; built-app slots after ps2, ps
 15. stack order: ps2 (now), ps P6, shell S2 Integration ~25 min, advisor parity, compliance parity
 
@@ -125,10 +124,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 | | X | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | Later; from OFA-F-442 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group P6: OFA-B-689, OFA-B-691 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | P6 | OFA-B-689 | Later: runbook flow-03-08 reads the cull-list choice dialog (stale since OFA-F-433) | Functional | 1 | ps / go given (hub 10-12); tier: affected |
+| >> | P6 | OFA-B-691 | Later: runbook flow-09-11 reads the lasting cancel outcome, not the snackbar | Functional | 2 | ps / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
