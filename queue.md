@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:00
+Updated: 2026-12-09 15:03
 
 ## Hub
 
@@ -45,7 +45,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
 56. ps2: OFA-F-435 rework before U23a merges: the test master overlaps accounts the UAT refresh already seeds; rebuild on unseeded pilot accounts, then re-run the UAT onboarding in 4 goes (hub helper). Also triage: Already-in-the-tool count 0 vs 13 differs; silent load; differ dialog with pilot on.
 57. compliance: designer sync (Muhammed 09-12: designer is done): sync-artboards, check open rows, demo refresh local only; then back to U23c.
-58. Load test on deployed UAT (helper, Muhammed 09-12): refresh, run, refresh, update report. The UAT onboarding re-run waits until it ends.
+58. Load test on UAT 22 (helper, Muhammed ruled 09-12): full runbook incl. settings + API restart; then cleanup, refresh, report. The UAT 23 release and the onboarding re-run wait for it.
 
 ### On hold
 
