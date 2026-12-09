@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 03:40
+Updated: 2026-12-10 03:42
 
 ## Hub
 
@@ -23,7 +23,7 @@ Updated: 2026-12-10 03:40
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
 14. parity: advisor + compliance board-only parts now; built-app slots after ps2, ps
-15. stack order: ps2 (now), ps P6 (~10 min), shell S2 (~25 min), advisor parity, compliance parity; tell advisor + compliance to rerun the layout views case once SHELL-B-301 is on main
+15. stack order: ps P6 (now, from 04:1x), shell S2 (~25 min), advisor parity, compliance parity; tell advisor + compliance to rerun the layout views case once SHELL-B-301 is on main
 
 ### On hold
 
