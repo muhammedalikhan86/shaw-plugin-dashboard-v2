@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:22
+Updated: 2026-12-09 15:27
 
 ## Hub
 
@@ -59,10 +59,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| B197 | shell.dc.html Preferences content scrolls 36px sideways at 1440 (B194 move regression) | shell | Shell can't reproduce either (measured 09-12); shell switches on @review-B197 in U23c: green = Done, red = back to the designer with the state |
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Drawn and built; ps2 marks it Done (row on its branch) |
 | B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Drawn in the repo board by shell (6e70a4829); next prompt asks the designer to take it into their copy |
 | B203 | Adviser Initial OFAs: the Rejected row drawn 52px like every form row (46px now, no row menu; B201 follow-up) | advisor | Next prompt (end of review-advisor-dashboard.md) |
+| O129 | Stage the master spreadsheet: the post-Load snackbar drawn as the server summary plus Not written: why (n rows) (OFA-B-665) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
