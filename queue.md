@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 13:27
+Updated: 2026-12-09 13:32
 
 ## Hub
 
@@ -42,6 +42,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 47. all workers U22: switch on their B195/B196/O122 @skip scenarios with their group
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, UAT load test (F-361, report to status page), runbooks; fix unambiguous bugs critical/high first, cosmetic last
+51. shell: designer consolidation sync (Shell-Plugin0 and LandingPagePlugin pages now inside shell.dc.html); repo mappings, local boards, business-test board map; demo site waits on Muhammed
 
 ### On hold
 
@@ -64,6 +65,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 3. advisor (hub 09-12): ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own
 4. advisor (hub 09-12): ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
+6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
+7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
 
 
 ## Designer rows (out with the designer)
@@ -84,6 +87,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | B200 | Adviser questionnaire: Rows to Accounts, bulk quarantine (F-213, F-215) | advisor | Open |
 | B201 | Adviser Initial OFAs: Rejected state with note, who, when (ADVISOR-DASHBOARD-F-217) | advisor | Open |
 | O127 | Compliance board W46: v3 takes effect 02-09-2026 | ps | Open |
+| O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -147,6 +151,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | U23a | OFA-F-433 | Later: screen half (API half on main) of Anniversary list bulk quarantine/cull: n of N, cancel all, one note for all or one each | Functional | 5 | ps2 / go given (hub 09-12); tier: affected |
+| | U23a | OFA-F-435 | UAT 23: Master spreadsheet for testing on UAT: accounts that link to UAT test data | Functional | ?? | go given (hub 09-12); PMBook row with the code |
+| | U23a | OFA-F-434 | UAT 23: Stage the master spreadsheet: filter and search the unlinked accounts by category | Functional | ?? | go given (hub 09-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
