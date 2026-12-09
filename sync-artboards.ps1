@@ -3,12 +3,12 @@
   Refreshes the demo site from the artboards in the main shaw-plugin-dashboard checkout.
 
 .DESCRIPTION
-  Copies four artboard pages, their shared assets and support.js into this folder, then patches
+  Copies four artboard pages (the shell's boards are one page, shell.html), their shared assets and support.js into this folder, then patches
   them for the demo:
     - each page loads demo-nav.js, which makes the Shaw and Partners logo go back to mock-index.html;
     - the artboards link to each other by file name (the two advisor pages do), so each such link
       is pointed at that page's demo name from $pages;
-    - each page gets its browser-tab title from $titles below (the artboards carry none);
+    - each page gets its browser-tab title from $titles below (an artboard's own <title>, if any, is dropped);
     - stylesheet links into the design project's _ds/<system>/tokens/ folder are pointed at assets/ds/,
       which holds the same files;
     - support.js lets a page's setting come from the address, e.g. advisor.html?seat=SM%20%C2%B7%20all%20advisors,
@@ -36,7 +36,7 @@ $utf8 = New-Object System.Text.UTF8Encoding($false)
 
 # Demo page name -> artboard file, relative to $Source
 $pages = [ordered]@{
-  'plugin0.html'            = 'plugin0\Shell-Plugin0.dc.html'
+  'shell.html'              = 'shell\shell.dc.html'
   'portfolio-services.html' = 'ofa\ofa-portfolio-services.dc.html'
   'advisor.html'            = 'ofa\ofa-advisor-dashboard.dc.html'
   'compliance.html'         = 'ofa\ofa-compliance-dashboard.dc.html'
@@ -44,7 +44,7 @@ $pages = [ordered]@{
 
 # Demo page name -> browser-tab title. Muhammed's own names; edit here, not in the page.
 $titles = @{
-  'plugin0.html'            = 'Shaw Portal - Component Library'
+  'shell.html'              = 'Shaw Portal - Component Library'
   'portfolio-services.html' = 'Shaw Portal - Portfolio Services Dashboard'
   'advisor.html'            = 'Shaw Portal - Advisor Dashboard'
   'compliance.html'         = 'Shaw Portal - Compliance Dashboard'
@@ -56,10 +56,12 @@ function Replace-Once([string]$text, [string]$find, [string]$with, [string]$what
   return $text.Replace($find, $with)
 }
 
-# Shared assets. The ofa folder's set is a superset of plugin0's, and the files they share are identical.
+# Shared assets: the ofa folder's set, then the shell folder's on top (its imagery and logo; the files
+# both folders have are identical).
 $assets = Join-Path $Out 'assets'
 if (Test-Path $assets) { Remove-Item $assets -Recurse -Force }
 Copy-Item (Join-Path $Source 'ofa\assets') $assets -Recurse
+Copy-Item (Join-Path $Source 'shell\assets\*') $assets -Recurse -Force
 
 # support.js, with the address-bar settings patch
 $s = [IO.File]::ReadAllText((Join-Path $Source 'ofa\support.js'), $utf8)
@@ -72,6 +74,8 @@ $s = Replace-Once $s 'return h(Root, { ...defaults, ...entry.propOverrides || {}
 foreach ($name in $pages.Keys) {
   $from = Join-Path $Source $pages[$name]
   $p = [IO.File]::ReadAllText($from, $utf8)
+  # An artboard that carries its own <title> (shell.dc.html does) loses it: the demo's title from $titles is the one shown.
+  $p = [regex]::Replace($p, '\s*<title>[^<]*</title>', '')
   $p = Replace-Once $p '<script src="./support.js"></script>' ('<script src="./support.js"></script>' + "`n" + '<script src="./demo-nav.js"></script>' + "`n" + '<title>' + $titles[$name] + '</title>') $name
   # The designer's pages link their tokens from the design project's _ds folder; the same files are in assets/ds.
   # A page that links the whole system (styles.css) gets the token files the demo has, and the system's

@@ -86,14 +86,17 @@
         <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ loadName }}"><span></span></mat-progress-bar></sc-if>
         <div class="hdr">
           <div style="display:flex;flex-direction:column;min-width:0">
-            <nav aria-label="Breadcrumb" class="crumbs">
-              <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
-                <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
-                <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
-                <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
-              </sc-for>
+            <div class="crumbs-row" style="display:flex;align-items:center;gap:4px;min-width:0">
+              <nav aria-label="Breadcrumb" class="crumbs">
+                <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
+                  <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
+                  <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
+                  <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
+                </sc-for>
+              </nav>
+              <!-- B195: the info icon sits after </nav>, not inside it, so it is not read as a breadcrumb step (OFA-F-425) -->
               <sc-if value="{{ hTip }}" hint-placeholder-val="{{ false }}"><button matIconButton type="button" class="hinfo" data-b195="the page's line, behind an info icon after the breadcrumb" title="{{ hTip }}" matTooltip="{{ hTip }}" aria-label="{{ hTip }}" style="flex:none;width:24px;height:24px;padding:0;margin-left:4px;align-self:center;display:inline-flex;align-items:center;justify-content:center;color:var(--mat-sys-on-surface-variant)"><mat-icon style="font-size:18px;width:18px;height:18px;line-height:18px;font-variation-settings:'FILL' 0">info</mat-icon></button></sc-if>
-            </nav>
+            </div>
             <!-- B195: the line under the breadcrumb is now the info icon's tooltip -->
           </div>
           <div class="row" style="gap:12px;flex-wrap:nowrap;flex:none;align-items:center">
@@ -732,7 +735,7 @@ class Component extends DCLogic {
       /* B-160: no no-version state; every wording shows its v1 */
       blocks.push(block("Card", 12, { noMenu: true, fix: "true", wdCard: "true" /* W40: the card scrolls as one, so its versions table keeps its height above the two field boxes */, h: "calc(100vh - 126px)", title: w.nm, sub: "Current " + w.v + " · approved by " + w.ap + " · loaded " + w.ld + (w.pend ? " · " + w.pend[0] + " takes effect " + effOf(w.pend) + "; " + w.v + " stays current until then" : "") + " · Used for: " + w.used + (w.subj ? " · Email subject: " + ((s.wdSubj || {})[w.id] || w.subj) : "") /* W23, W43 */, actions: [btn("Load a new approved version", loadDlg, "icon", "upload")], parts: vt.concat(mf) }));
     }
-    const items = [{ label: "Home", icon: "home", top: true, onClick: () => this.setState({ snack: "Home opens the shell's landing page. It is not part of this mock." }) }, { label: "OFA Dashboard", icon: "fact_check" /* asked for by Lachlan 30-11-2026; never extension */, cls: "d1", mt: "12px" }].concat([["exl", "Cull list", "rule"], ["br", "Compliance review", "gpp_maybe"], ["qu", "Quarantine", "pause_circle"], ["sx", "Signing and expiry", "draw"], ["arr", "Arrangements", "folder_open"], ["cm", "Closed months", "history"], ["audit", "Audit log", "manage_search"] /* C166 (COMPLIANCE-DASHBOARD-F-063) */, ["ck", "OFA Checklist", "checklist"], ["wd", "Wording", "article"]].map(x => ({ label: x[1], icon: x[2], cls: (s.view === "rec" ? (s.from || "arr") : s.view) === x[0] ? "on" : "", onClick: () => this.go(x[0]), badge: null, bcls: "bn" })));
+    const items = [{ label: "Home", icon: "home", top: true, onClick: () => { window.location.href = "../shell/shell.html#home"; } }, { label: "OFA Dashboard", icon: "fact_check" /* asked for by Lachlan 30-11-2026; never extension */, cls: "d1", mt: "12px" }].concat([["exl", "Cull list", "rule"], ["br", "Compliance review", "gpp_maybe"], ["qu", "Quarantine", "pause_circle"], ["sx", "Signing and expiry", "draw"], ["arr", "Arrangements", "folder_open"], ["cm", "Closed months", "history"], ["audit", "Audit log", "manage_search"] /* C166 (COMPLIANCE-DASHBOARD-F-063) */, ["ck", "OFA Checklist", "checklist"], ["wd", "Wording", "article"]].map(x => ({ label: x[1], icon: x[2], cls: (s.view === "rec" ? (s.from || "arr") : s.view) === x[0] ? "on" : "", onClick: () => this.go(x[0]), badge: null, bcls: "bn" })));
     const errB = [];
     return Object.assign({
       demo: K.demo(this, { sels2: [{ key: "st", label: wdV ? "Page state · Wording" : "Page state", cur: wdV && unav ? "Failed" : st, opts: ["Populated", "Empty", "Loading", wdV ? "Failed" : "Data unavailable"], set: (v) => { const v2 = v === "Failed" ? "Data unavailable" : v; K.demoUrl({ state: v2 }); this.setState({ stNm: v2 }); } }, { key: "aust", label: "Audit log", hide: s.view !== "audit", cur: s.auSt || "As drawn", opts: ["As drawn", "No entries match", "Could not be read", "Loading"], set: (v) => this.setState({ auSt: v }) } /* C166 */, { key: "cmsg", label: "Open as sent · signatory status", hide: s.view !== "cm", cur: s.cmSgSt || "As drawn", opts: ["As drawn", "Sent electronically", "Not sent yet", "Failed to send", "Held back", "Closed"], set: (v) => this.setState({ cmSgSt: v }) }, { key: "cmpdf", label: "Open as sent · PDF as sent", hide: s.view !== "cm", cur: s.cmPdf || "Kept", opts: ["Kept", "Not kept", "Cannot be read"], set: (v) => this.setState({ cmPdf: v }) }, { key: "cmqw", label: "Read · service questions", hide: s.view !== "cm", cur: s.cmQw || "As drawn", opts: ["As drawn", "Loaded as a Word document"], set: (v) => this.setState({ cmQw: v }) } /* M28 */] }), /* P46: on Wording the failed state is Wording's own */ userInitials: "DK", userName: "Dervla Keane", userRole: "Compliance",

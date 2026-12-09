@@ -648,14 +648,17 @@ table.at td.nm{white-space:nowrap;font-weight:500}
         <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ loadName }}"><span></span></mat-progress-bar></sc-if>
         <div class="hdr">
           <div style="display:flex;flex-direction:column;min-width:0">
-            <nav aria-label="Breadcrumb" class="crumbs">
-              <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
-                <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
-                <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
-                <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
-              </sc-for>
+            <div class="crumbs-row" style="display:flex;align-items:center;gap:4px;min-width:0">
+              <nav aria-label="Breadcrumb" class="crumbs">
+                <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
+                  <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
+                  <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
+                  <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
+                </sc-for>
+              </nav>
+              <!-- B195: the info icon sits after </nav>, not inside it, so it is not read as a breadcrumb step (OFA-F-425) -->
               <sc-if value="{{ hTip }}" hint-placeholder-val="{{ false }}"><button matIconButton type="button" class="hinfo" data-b195="the page's line, behind an info icon after the breadcrumb" title="{{ hTip }}" matTooltip="{{ hTip }}" aria-label="{{ hTip }}" style="flex:none;width:24px;height:24px;padding:0;margin-left:4px;align-self:center;display:inline-flex;align-items:center;justify-content:center;color:var(--mat-sys-on-surface-variant)"><mat-icon style="font-size:18px;width:18px;height:18px;line-height:18px;font-variation-settings:'FILL' 0">info</mat-icon></button></sc-if>
-            </nav>
+            </div>
             <!-- B195: the line under the breadcrumb is now the info icon's tooltip -->
           </div>
           <div class="row" style="gap:12px;flex-wrap:nowrap;flex:none;align-items:center">
@@ -1377,7 +1380,7 @@ class Component extends DCLogic {
       sbWidth: open ? "268px" : "72px", glyphCol: open ? "40px" : "54px", labelOpacity: open ? 1 : 0, labelDelay: open ? "60ms" : "0ms", labelHits: open ? "auto" : "none",
       hoverIn: () => { clearTimeout(this._sbT); this._sbT = null; if (!this.state.hover) this.setState({ hover: true }); }, hoverOut: () => { clearTimeout(this._sbT); this._sbT = setTimeout(() => { this._sbT = null; this.setState({ hover: false }); }, (() => { try { const v = parseInt(localStorage.getItem("shaw.sidebarDelay"), 10); return (v >= 1 && v <= 10 ? v : 3) * 1000; } catch (e) { return 3000; } })()); }, pinned: s.pinned ? "true" : null, togglePin: () => this.setState({ pinned: !s.pinned }),
       sideItems: [{ label: "Adviser dashboard", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20', cls: "d1", mt: "4px", pad: open ? "8px" : "0px" }, { label: "My dashboard", icon: "dashboard", cls: "on", mt: "4px", pad: open ? "20px" : "0px" }],
-      openProfile: () => { window.location.href = "shell.dc.html#preferences"; },
+      openProfile: () => { window.location.href = "shell.html#preferences"; },
       query: s.query, hasQuery: s.query.length > 0, onQuery: (e) => this.setState({ query: e.target.value }), clearQuery: () => this.setState({ query: "" }),
       toggleBell: () => {}, bellOn: false, closeBell: () => {}, notes: [], snackOn: false, closeSnack: () => {},
       daSel: this._isDa() ? (() => { const op = !!s.daOpen, v = this._daPick(); return { label: "Advisers" /* B80 */, v, open: op, ae: op ? "true" : "false", go: () => this.setState({ daOpen: !op }), close: () => this.setState({ daOpen: false }), opts: DA_MAP.map(([n, sk]) => ({ label: n, sub: sk === "advisor" ? "Adviser" : "State Manager", sel: n === v ? "true" : "false", bg: n === v ? "var(--mat-sys-secondary-container)" : "transparent", fg: n === v ? "var(--mat-sys-on-secondary-container)" : "var(--mat-sys-on-surface)", pick: () => { this.setState({ daPick: n, daOpen: false, natAdv: null, natSet: null, view: "dash" }); if (this.props.onDaPick) this.props.onDaPick(n); } })) }; })() : null, /* B77; comment 7ae1be64: also drawn when the Advisor Dashboard imports this page, below the breadcrumbs, and named Advisors */
@@ -1732,7 +1735,7 @@ class Component extends DCLogic {
     const CNT = { month: rows.filter(r => bucketOf(r) === "due").length, signed: sig.filter(x => { if (x.term || x.exp || x.conf) return false; const g2 = x.sigs.map(g => g[2]); if (g2.includes("Declined") || g2.every(v => ["Signed", "Paper copy uploaded"].includes(v))) return false; const dd = diff(TODAY, add(x.oldRd || x.rd, 150)); return dd >= 0 && dd <= 30; }).length, init: init.filter(x => ["progress", "task"].includes(s.initOv[x.s] || x.st)).length, clos: clos.filter(c => ["run", "today", "over"].includes(c.st)).length };
     const grpOpen = s.ofaGrp !== false, onK = (s.rec && s.recFrom !== "book" ? (s.recFrom || s.tab) : s.rec ? null : s.tab);
     const items = [
-      { label: "Home", icon: "home", top: true, href: "LandingPagePlugin.dc.html", onClick: () => { window.location.href = "LandingPagePlugin.dc.html"; } },
+      { label: "Home", icon: "home", top: true, href: "../shell/shell.html#home", onClick: () => { window.location.href = "../shell/shell.html#home"; } },
       { label: "Adviser dashboard", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20', cls: "d1", mt: "12px" }, /* Adviser Dashboard glyph: real_estate_agent at weight 250, asked for by Lachlan 30-11-2026 */
       /* B79: Portfolio and Book of business are version 2 pages, shown only with Demo settings › Version 2 pages on */
       s.v2 && { label: "Portfolio", icon: "dashboard", title: "Portfolio", cls: s.tab === "portfolio" && !s.rec && s.pView !== "bookAll" ? "on" : "", onClick: () => this.setState({ tab: "portfolio", rec: null, dashKey: (s.dashKey || 0) + 1 }) },

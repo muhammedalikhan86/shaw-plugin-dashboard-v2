@@ -111,14 +111,17 @@ mat-tab-group[data-one="1"] mat-tab-header:is(.tabs,[classname~="tabs"]) mat-tab
         <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading"><span></span></mat-progress-bar></sc-if>
         <div class="hdr">
           <div style="display:flex;flex-direction:column;min-width:0">
-            <nav aria-label="Breadcrumb" class="crumbs">
-              <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
-                <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
-                <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
-                <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
-              </sc-for>
+            <div class="crumbs-row" style="display:flex;align-items:center;gap:4px;min-width:0">
+              <nav aria-label="Breadcrumb" class="crumbs">
+                <sc-for list="{{ crumbs }}" as="c" hint-placeholder-count="2">
+                  <sc-if value="{{ c.sep }}" hint-placeholder-val="{{ false }}"><mat-icon>chevron_right</mat-icon></sc-if>
+                  <sc-if value="{{ c.link }}" hint-placeholder-val="{{ false }}"><a role="link" tabindex="0" onClick="{{ c.go }}">{{ c.label }}</a></sc-if>
+                  <sc-if value="{{ c.cur }}" hint-placeholder-val="{{ true }}"><span aria-current="page">{{ c.label }}</span></sc-if>
+                </sc-for>
+              </nav>
+              <!-- B195: the info icon sits after </nav>, not inside it, so it is not read as a breadcrumb step (OFA-F-425) -->
               <sc-if value="{{ hTip }}" hint-placeholder-val="{{ false }}"><button matIconButton type="button" class="hinfo" data-b195="the page's line, behind an info icon after the breadcrumb" title="{{ hTip }}" matTooltip="{{ hTip }}" aria-label="{{ hTip }}" style="flex:none;width:24px;height:24px;padding:0;margin-left:4px;align-self:center;display:inline-flex;align-items:center;justify-content:center;color:var(--mat-sys-on-surface-variant)"><mat-icon style="font-size:18px;width:18px;height:18px;line-height:18px;font-variation-settings:'FILL' 0">info</mat-icon></button></sc-if>
-            </nav>
+            </div>
             <!-- B195: the line under the breadcrumb is now the info icon's tooltip -->
           </div>
           <div class="row" style="gap:12px;flex-wrap:nowrap;flex:none;align-items:center">
@@ -838,7 +841,7 @@ const smCell = (k) => { const a = A(k); if (a.brX || !a.br || a.br === "—") re
     /* Q2: the could-not-be-loaded card, in the OFA Checklist's error style (Demo settings › Page state › Could not be loaded). "The … could not be loaded." takes the page's name */
     { const LDN = { outbox: "outbox", due: "Overview", sig: "Renewal tracker", intake: "Initial OFAs", xrep: "Exceptions report", settings: "settings", cycle: "monthly cycle" }; if (st === "Could not be loaded" && LDN[s.view]) { hRun = null; hdrActs = []; blocks.splice(0, blocks.length, block("Card", 24, { bareState: true, noTools: true, noMenu: true, title: VIEWS[s.view], parts: [part("Empty", { icon: "cloud_off", title: s.view === "outbox" ? "The outbox could not be loaded" /* the app's words */ : "The " + LDN[s.view] + " could not be loaded.", text: "Try again in a moment." })] })); } }
     const items = [
-      { label: "Home", icon: "home", top: true, onClick: () => this.setState({ snack: "Home opens the shell's landing page. It is not part of this mock." }) },
+      { label: "Home", icon: "home", top: true, onClick: () => { window.location.href = "../shell/shell.html#home"; } },
       { label: "OFA Dashboard", icon: "fact_check", cls: "d1", mt: "12px" }, /* OFA Dashboard glyph: fact_check, asked for by Lachlan 30-11-2026; never extension */
       { label: "Overview", icon: "dashboard", v: "due" },
       { label: "The monthly cycle", icon: "event_repeat", v: "cycle" },
