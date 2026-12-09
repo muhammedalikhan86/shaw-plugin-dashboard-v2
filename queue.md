@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:07
+Updated: 2026-12-09 14:14
 
 ## Hub
 
@@ -171,14 +171,14 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
-## Advisor (pointer: group U23a: ADVISOR-DASHBOARD-F-211, ADVISOR-DASHBOARD-F-213, ADVISOR-DASHBOARD-F-217 go given (hub 09-12))
+## Advisor (pointer: group U23a: ADVISOR-DASHBOARD-F-211, ADVISOR-DASHBOARD-F-213 go given (hub 09-12); next: group U23d)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | U23a | ADVISOR-DASHBOARD-F-211 | UAT 23: Account history shows only the adviser's own personal notes (with visibility); OFA History stays | Functional | ?? | advisor / go given (hub 09-12); tier: affected |
 | >> | U23a | ADVISOR-DASHBOARD-F-213 | UAT 23: Questionnaire tracking: Rows renamed Accounts | Functional | 1 | advisor / go given (hub 09-12); tier: affected |
-| >> | U23a | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when (after OFA-F-431) | Functional | 3 | advisor / go given (hub 09-12); tier: affected |
 | | U23a | ADVISOR-DASHBOARD-B-226 | UAT 23: a shared S-Account shows the adviser in your scope, not a random one | Functional | 2 | go given (hub 09-12); after F-211 |
+| ready | U23d | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when (after OFA-F-431) | Functional | 3 | advisor / ready, group U23d (hub 09-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -191,7 +191,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | U23c | COMPLIANCE-DASHBOARD-F-074 | UAT 23: Audit log page leaves Compliance | Functional | 2 | go given (hub 09-12); tier: affected; merges with SHELL-F-261 |
-| | U23c | COMPLIANCE-DASHBOARD-F-075 | UAT 23: Compliance change entries feed the Developer page Audit log | Functional | ?? | go given (hub 09-12); with F-074; PMBook row with the code |
+| | U23c | COMPLIANCE-DASHBOARD-F-075 | UAT 23: Compliance change entries feed the Developer page Audit log | Functional | 2 | go given (hub 09-12); with F-074 |
 
 ### Backlog (unscheduled)
 
