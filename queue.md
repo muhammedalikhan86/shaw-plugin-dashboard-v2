@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:03
+Updated: 2026-12-09 14:07
 
 ## Hub
 
@@ -72,6 +72,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 9. shell (hub 09-12): SHELL-F-261 Audit log card on the Developer page
 10. shell (hub 09-12): SHELL-F-262 Developer page cards 3 x 2, equal size
 11. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance
+12. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page
 
 
 ## Designer rows (out with the designer)
@@ -190,6 +191,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | U23c | COMPLIANCE-DASHBOARD-F-074 | UAT 23: Audit log page leaves Compliance | Functional | 2 | go given (hub 09-12); tier: affected; merges with SHELL-F-261 |
+| | U23c | COMPLIANCE-DASHBOARD-F-075 | UAT 23: Compliance change entries feed the Developer page Audit log | Functional | ?? | go given (hub 09-12); with F-074; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
