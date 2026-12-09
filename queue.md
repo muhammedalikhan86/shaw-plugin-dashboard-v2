@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 03:29
+Updated: 2026-12-10 03:30
 
 ## Hub
 
@@ -23,8 +23,7 @@ Updated: 2026-12-10 03:29
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
 14. parity: advisor + compliance board-only parts now; built-app slots after ps2, ps
-15. stack order: ps2 (now), ps P6, shell S2 Integration ~25 min, advisor parity, compliance parity
-16. shell S2: + layout check Home link leaves the board (from compliance parity; blocks board-side views on every board); ID to come; tell advisor + compliance to rerun when on main
+15. stack order: ps2 (now), ps P6 (~10 min), shell S2 (~25 min), advisor parity, compliance parity; tell advisor + compliance to rerun the layout views case once SHELL-B-301 is on main
 
 ### On hold
 
@@ -110,12 +109,13 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group S2: SHELL-B-299, SHELL-B-300 go given (hub 10-12))
+## Shell (pointer: group S2: SHELL-B-299, SHELL-B-300, SHELL-B-301 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | S2 | SHELL-B-299 | Later: table-tools heading hold, dropOf() 0 while no box | Functional | 1 | shell / go given (hub 10-12); tier: affected |
 | >> | S2 | SHELL-B-300 | Later: e2e expectations still read shaw\jdoe after SHELL-F-265 | Functional | ?? | shell / go given (hub 10-12); tier: affected |
+| >> | S2 | SHELL-B-301 | Later: layout views check skips a view link whose click leaves the page | Functional | 2 | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
