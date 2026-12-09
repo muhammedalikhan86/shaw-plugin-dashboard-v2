@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 20:02
+Updated: 2026-12-09 20:11
 
 ## Hub
 
@@ -157,13 +157,13 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
-## Advisor (pointer: group U23e: ADVISOR-DASHBOARD-B-228, ADVISOR-DASHBOARD-F-218, ADVISOR-DASHBOARD-F-219 go given (hub 09-12))
+## Advisor (pointer: group U23e: ADVISOR-DASHBOARD-B-228, ADVISOR-DASHBOARD-F-218, ADVISOR-DASHBOARD-F-219 Integration since 20:11 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23e | ADVISOR-DASHBOARD-B-228 | UAT 23: display name, never the LAN name, everywhere in Advisor Dashboard | Functional | 3 | advisor / go given (hub 09-12); tier: affected |
-| >> | U23e | ADVISOR-DASHBOARD-F-218 | UAT 23: retire the unused account-trail route | Functional | 2 | advisor / go given (hub 09-12); tier: affected |
-| >> | U23e | ADVISOR-DASHBOARD-F-219 | UAT 23: Advisor API logs reach Shaw Central (connection string) | Functional | 1 | advisor / go given (hub 09-12); tier: affected |
+| >> | U23e | ADVISOR-DASHBOARD-B-228 | UAT 23: display name, never the LAN name, everywhere in Advisor Dashboard | Functional | 3 | advisor / Integration since 20:11 (affected) |
+| >> | U23e | ADVISOR-DASHBOARD-F-218 | UAT 23: retire the unused account-trail route | Functional | 2 | advisor / Integration since 20:11 (affected) |
+| >> | U23e | ADVISOR-DASHBOARD-F-219 | UAT 23: Advisor API logs reach Shaw Central (connection string) | Functional | 1 | advisor / Integration since 20:11 (affected) |
 
 ### Backlog (unscheduled)
 
