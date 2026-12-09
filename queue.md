@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 22:29
+Updated: 2026-12-09 22:30
 
 ## Hub
 
@@ -51,6 +51,7 @@ Updated: 2026-12-09 22:29
 19. ps2 (hub 09-12): (text (publish, never the LAN name
 21. advisor (hub 09-12): (connection
 22. ps2 (hub 09-12): (0358
+23. ps2 (hub 09-12): OFA-B-687 runbook flow-1 scenario 2, OFA-B-681 Back Office emails name the requester, OFA-B-683 Outbox, mail hold and the Audit log show names
 
 
 ## Designer rows (out with the designer)
@@ -139,13 +140,13 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group P3: OFA-B-687, OFA-B-681, OFA-B-683 go given (hub 09-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | P3 | OFA-B-681 | Later: Back Office emails name the requester, not the login | Functional | 2 | P3 after ps P1 merges |
-| | P3 | OFA-B-683 | Later: Outbox, mail hold and the Audit log show names, not logins | Functional | 3 | P3 after ps P1 merges |
-| | P3 | OFA-B-687 | Later: runbook flow-1 scenario 2, S9973002 shows no Adviser-change marker | Functional | 2 | P3; tonight runbook run on main decides |
+| >> | P3 | OFA-B-687 | UAT 23: runbook flow-1 scenario 2, S9973002 shows no Adviser-change marker | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P3 | OFA-B-681 | UAT 23: Back Office emails name the requester, not the login | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P3 | OFA-B-683 | UAT 23: Outbox, mail hold and the Audit log show names, not logins | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
 
 ### Backlog (unscheduled)
 
