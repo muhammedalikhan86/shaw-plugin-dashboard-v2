@@ -169,7 +169,6 @@
     "REL-041",
     "REL-042",
     "REL-043",
-    "REL-045",
     "SHELL-F-231",
     "SHELL-F-238"
    ],
@@ -521,7 +520,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T10:31:21+11:00",
+ "updatedAt": "2026-12-10T10:33:58+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -9884,6 +9883,11 @@
    "change": "auto: hub main fdf00661a",
    "pointsDone": 1.0,
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-10T10:33:58+11:00",
+   "change": "auto: hub main 4490dd755",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -10127,14 +10131,6 @@
    "phase": "UAT 20 plan",
    "owner": "Development team",
    "status": "Done"
-  },
-  {
-   "id": "REL-045",
-   "item": "Collect reported bugs from the testers' Teams chat",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
   },
   {
    "id": "REL-046",
