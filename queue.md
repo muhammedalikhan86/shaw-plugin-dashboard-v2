@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 20:11
+Updated: 2026-12-09 20:12
 
 ## Hub
 
@@ -103,13 +103,13 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group T1: SHELL-F-263, SHELL-F-264, SHELL-F-265 go given (hub 09-12))
+## Shell (pointer: group T1: SHELL-F-263, SHELL-F-264, SHELL-F-265 Integration since 20:12 (component))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | T1 | SHELL-F-263 | UAT 23: API logs go to Shaw Central, the Shaw way | Functional | 5 | shell / go given (hub 09-12); tier: component |
-| >> | T1 | SHELL-F-264 | UAT 23: traces and spans logged with the logs | Functional | 3 | shell / go given (hub 09-12); tier: component |
-| >> | T1 | SHELL-F-265 | UAT 23: display name, never the LAN name, everywhere in the shell | Functional | 3 | shell / go given (hub 09-12); tier: component |
+| >> | T1 | SHELL-F-263 | UAT 23: API logs go to Shaw Central, the Shaw way | Functional | 5 | shell / Integration since 20:12 (component) |
+| >> | T1 | SHELL-F-264 | UAT 23: traces and spans logged with the logs | Functional | 3 | shell / Integration since 20:12 (component) |
+| >> | T1 | SHELL-F-265 | UAT 23: display name, never the LAN name, everywhere in the shell | Functional | 3 | shell / Integration since 20:12 (component) |
 | | S1 | SHELL-B-296 | Later: Developer health card contents match the B186 board | Functional | 2 | after the UAT 23 release |
 
 ### Backlog (unscheduled)
