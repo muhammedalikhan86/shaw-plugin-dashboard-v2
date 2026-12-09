@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:46
+Updated: 2026-12-09 15:52
 
 ## Hub
 
@@ -38,7 +38,7 @@ Updated: 2026-12-09 15:46
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3).
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440.
 1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
 6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
@@ -51,7 +51,7 @@ Updated: 2026-12-09 15:46
 
 ## Designer rows (out with the designer)
 
-The 09-12 round is synced and merged (54364863d, 09-12): B198, B199, B200, B201, O123, O124, O125, O126, O127 checked Done and gone. The next prompt carries B202 and B203 plus two add-ons: remove the Audit log from the designer's Compliance page (COMPLIANCE-DASHBOARD-F-074, else every sync brings it back), and O125's answer: yes, S20349 "Separate Initial OFA" is the right row (Accept + Reject); add one "Consent in the SOA" row beside it with Accept alone (ps 09-12).
+The 09-12 round is synced and merged (54364863d, 09-12): B198, B199, B200, B201, O123, O124, O125, O126, O127 checked Done and gone. The next prompt carries B202, B203 and O129, plus shell's B202 fixes (sample Plugin value "Shaw Portal", toolkit labels and order "Filter the list", "Export" before Columns), plus two add-ons: remove the Audit log from the designer's Compliance page (COMPLIANCE-DASHBOARD-F-074, else every sync brings it back), and O125's answer: yes, S20349 "Separate Initial OFA" is the right row (Accept + Reject); add one "Consent in the SOA" row beside it with Accept alone (ps 09-12).
 
 Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the build's grey); Sync fees done/failed buttons (board's Close or the build's).
 
@@ -61,6 +61,8 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Drawn in the repo board by shell (6e70a4829); next prompt asks the designer to take it into their copy |
 | B203 | Adviser Initial OFAs: the Rejected row drawn 52px like every form row (46px now, no row menu; B201 follow-up) | advisor | Next prompt (end of review-advisor-dashboard.md) |
 | O129 | Stage the master spreadsheet: the post-Load snackbar drawn as the server summary plus Not written: why (n rows) (OFA-B-665) | ps2 | Open |
+| B204 | Developer board (B202): sample Plugin value Shaw Portal, not Shell | shell | Open |
+| B205 | Developer board (B202): toolkit bar uses the toolkit labels and order (Filter the list, Export before Show or hide columns) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -98,6 +100,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | S1 | SHELL-B-296 | Later: Developer health card contents match the B186 board | Functional | 2 | after the UAT 23 release |
 
 ### Backlog (unscheduled)
 
