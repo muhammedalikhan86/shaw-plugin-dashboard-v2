@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1291.5,
-   "pointsRemaining": 45.0,
-   "pointsTotal": 1336.5,
-   "itemsRemaining": 20,
+   "pointsRemaining": 54.0,
+   "pointsTotal": 1345.5,
+   "itemsRemaining": 23,
    "itemsRemainingUnsized": [
     "REL-024",
     "REL-047",
@@ -432,8 +432,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 263.87,
-   "pointsRemaining": 45.0,
-   "itemsRemaining": 20
+   "pointsRemaining": 54.0,
+   "itemsRemaining": 23
   }
  },
  "milestones": [
@@ -516,7 +516,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-09T13:58:01+11:00",
+ "updatedAt": "2026-12-09T14:01:30+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -8968,6 +8968,11 @@
    "at": "2026-12-09T13:58:01+11:00",
    "change": "auto: hub main dac642d9d",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-09T14:01:30+11:00",
+   "change": "auto: hub main fdca11f21",
+   "pointsRaised": 9.0
   }
  ],
  "foundDuringBuild": {
@@ -8983,10 +8988,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
+   "size": 7,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 2 items (2 not sized yet)"
+   "status": "Open, 4 items (2 not sized yet)"
   },
   {
    "id": "Portfolio Services",
@@ -9003,6 +9008,14 @@
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 3 items"
+  },
+  {
+   "id": "Compliance",
+   "item": "Compliance: bug fixes, discoveries and changes raised after the build",
+   "size": 2,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 1 item"
   },
   {
    "id": "REL-022",

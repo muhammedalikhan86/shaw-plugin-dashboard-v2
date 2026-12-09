@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 13:57
+Updated: 2026-12-09 14:01
 
 ## Hub
 
@@ -43,7 +43,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
-56. shell + compliance: Audit log moves from Compliance to the Developer page; Developer page cards 3x2, equal size, scroll inside (user 09-12). Waiting on the item IDs from shell and compliance, then go rows.
+56. ps: raise the PS item that serves the OFA audit store rows on GET /audit-log for the Developer page (waiting on the ID).
 
 ### On hold
 
@@ -70,6 +70,9 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 6. ps2 (hub 09-12): OFA-F-435 Master spreadsheet for testing on UAT
 7. ps2 (hub 09-12): OFA-F-434 Stage the master spreadsheet
 8. advisor (hub 09-12): ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your
+9. shell (hub 09-12): SHELL-F-261 Audit log card on the Developer page
+10. shell (hub 09-12): SHELL-F-262 Developer page cards 3 x 2, equal size
+11. compliance (hub 09-12): COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance
 
 
 ## Designer rows (out with the designer)
@@ -91,6 +94,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | B201 | Adviser Initial OFAs: Rejected state with note, who, when (ADVISOR-DASHBOARD-F-217) | advisor | Open |
 | O127 | Compliance board W46: v3 takes effect 02-09-2026 | ps | Open |
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Open |
+| B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -128,6 +132,8 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | U23c | SHELL-F-261 | UAT 23: Audit log card on the Developer page, with search and export | Functional | 5 | go given (hub 09-12); tier: affected |
+| | U23c | SHELL-F-262 | UAT 23: Developer page cards 3 x 2, equal size, scroll inside | Functional | 2 | go given (hub 09-12) |
 
 ### Backlog (unscheduled)
 
@@ -183,6 +189,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | U23c | COMPLIANCE-DASHBOARD-F-074 | UAT 23: Audit log page leaves Compliance | Functional | 2 | go given (hub 09-12); tier: affected; merges with SHELL-F-261 |
 
 ### Backlog (unscheduled)
 
