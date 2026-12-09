@@ -7,11 +7,11 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 16:41
+Updated: 2026-12-09 19:00
 
 ## Hub
 
-**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release about 17:30-17:45 (advisor U23d lands ~17:25) after Muhammed pushes main. The load test on UAT 22 runs first.
+**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release waits: advisor U23d (F-217, B-227) parked on the usage limit (resets 18:20); ship without it, or wait (Muhammed decides). The load test on UAT 22 runs first.
 
 1. Load test on UAT 22 done 15:33 (FAIL: p95 2.35 s, slowest screen 5.41 s, 0 errors; send tail not timed: the hold's 10-min grace after switch-off). UAT restored and refreshed. Results on the status page (v2 8d37f72). Send-tail re-time skipped for now (Muhammed 09-12).
 1a. After the UAT 23 release: Refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
@@ -38,8 +38,7 @@ Updated: 2026-12-09 16:41
 **UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
 
 **UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc).
-1. ps (hub 09-12): OFA-F-431 Initial OFA Waiting to be let in
+0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0).
 5. advisor (hub 09-12): ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA
 10. shell (hub 09-12): equal size
 13. ps2 (hub 09-12): say what was written and what was not
@@ -106,11 +105,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 
-## Portfolio Services (pointer: group U23b/P1: OFA-F-431, OFA-F-436, OFA-B-667 API half on main (3ca3a2032))
+## Portfolio Services (pointer: group P1: OFA-F-436, OFA-B-667 go given (hub 09-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23b | OFA-F-431 | UAT 23: Initial OFA Waiting to be let in: reject an adviser submission (confirm + note) | Functional | 8 | ps / API half on main (3ca3a2032); screen half Developer since 16:13, stack ~16:35, ready ~16:55; tier: affected |
 | >> | P1 | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | ps / go given (hub 09-12); tier: affected |
 | >> | P1 | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | ps / go given (hub 09-12); tier: affected |
 
@@ -137,7 +135,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23d | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when (after OFA-F-431) | Functional | 3 | advisor / Integration since 16:34 (affected) |
+| >> | U23d | ADVISOR-DASHBOARD-F-217 | UAT 23: Adviser sees a Rejected Initial OFA with the OFA Team's note, who and when | Functional | 3 | advisor / Integration since 16:34 (affected) |
 | >> | U23d | ADVISOR-DASHBOARD-B-227 | Later: Account History shows note visibility as the board Only me chip (B199) | Functional | 1 | advisor / Integration since 16:34 (affected) |
 
 ### Backlog (unscheduled)
