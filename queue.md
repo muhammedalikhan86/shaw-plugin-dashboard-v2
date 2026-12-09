@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 21:32
+Updated: 2026-12-09 21:33
 
 ## Hub
 
@@ -22,7 +22,6 @@ Updated: 2026-12-09 21:32
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
 10. After ps P1 merges: advisor switches on @F-217 built-app (seed S9971013 REJECTED, seed 2026-12-09.1); compliance finishes F-076 once OFA-F-442 (ps2 P2) is on main.
-11. Red after merge from OFA-F-431 (3 PS .NET tests): ps2 fixes in P2; bug ID to come.
 
 ### On hold
 
@@ -52,6 +51,7 @@ Updated: 2026-12-09 21:32
 19. ps2 (hub 09-12): OFA-B-675 adviser review Excel export carries the changed, OFA-B-677 Enter the answers uses Material fields (text, OFA-F-440 issuance modal shows a counts table (publish, OFA-F-441 month moves to Issuance when quarantine answered, OFA-B-679 display name, never the LAN name
 20. ps2 (hub 09-12): OFA-F-442 Portfolio Services serves a notice PDF to
 21. advisor (hub 09-12): (connection
+22. ps2 (hub 09-12): OFA-B-685 fix the 3 PS.NET reds left by (0358
 
 
 ## Designer rows (out with the designer)
@@ -140,16 +140,17 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
-## Portfolio Services 2 (pointer: group P2: OFA-F-442, OFA-B-675, OFA-B-677, OFA-F-440, OFA-F-441, OFA-B-679 Integration since 21:03 (affected))
+## Portfolio Services 2 (pointer: group P2: OFA-F-442, OFA-B-675, OFA-B-677, OFA-F-440, OFA-F-441, OFA-B-679, OFA-B-685 go given (hub 09-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | P2 | OFA-F-442 | UAT 23: Portfolio Services serves a notice PDF to Compliance (sent copy, else made now) | Functional | 2 | ps2 / Integration since 21:03 (affected) |
-| >> | P2 | OFA-B-675 | UAT 23: adviser review Excel export carries the changed values | Functional | 3 | ps2 / Integration since 21:03 (affected) |
-| >> | P2 | OFA-B-677 | UAT 23: Enter the answers uses Material fields (text, date picker) | Functional | 3 | ps2 / Integration since 21:03 (affected) |
-| >> | P2 | OFA-F-440 | UAT 23: issuance modal shows a counts table (publish, cull, still in quarantine), no account list | Functional | 3 | ps2 / Integration since 21:03 (affected) |
-| >> | P2 | OFA-F-441 | UAT 23: month moves to Issuance when quarantine answered and With us all accepted, none waiting | Functional | 2 | ps2 / Integration since 21:03 (affected) |
-| >> | P2 | OFA-B-679 | UAT 23: display name, never the LAN name, in Portfolio Services | Functional | 5 | ps2 / Integration since 21:03 (affected) |
+| >> | P2 | OFA-F-442 | UAT 23: Portfolio Services serves a notice PDF to Compliance (sent copy, else made now) | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-675 | UAT 23: adviser review Excel export carries the changed values | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-677 | UAT 23: Enter the answers uses Material fields (text, date picker) | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-F-440 | UAT 23: issuance modal shows a counts table (publish, cull, still in quarantine), no account list | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-F-441 | UAT 23: month moves to Issuance when quarantine answered and With us all accepted, none waiting | Functional | 2 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-679 | UAT 23: display name, never the LAN name, in Portfolio Services | Functional | 5 | ps2 / go given (hub 09-12); tier: affected |
+| >> | P2 | OFA-B-685 | UAT 23: fix the 3 PS .NET reds left by OFA-F-431 (0358 in-place path, rejected-notice field group) | Functional | 3 | ps2 / go given (hub 09-12); tier: affected |
 | | P3 | OFA-B-681 | Later: Back Office emails name the requester, not the login | Functional | 2 | P3 after ps P1 merges |
 | | P3 | OFA-B-683 | Later: Outbox, mail hold and the Audit log show names, not logins | Functional | 3 | P3 after ps P1 merges |
 
