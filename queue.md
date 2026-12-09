@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 16:22
+Updated: 2026-12-09 16:28
 
 ## Hub
 
@@ -108,7 +108,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 
-## Portfolio Services (pointer: group U23b: OFA-F-431 go given (hub 09-12))
+## Portfolio Services (pointer: group U23b: OFA-F-431 API half on main (3ca3a2032))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -120,6 +120,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | | X | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | after OFA-F-431 contract on main; PMBook row with the code |
+| | X | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | after OFA-F-436; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: group U23a: OFA-F-433 Integration since 14:33 (affected))
 
