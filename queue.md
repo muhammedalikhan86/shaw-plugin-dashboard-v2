@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 13:35
+Updated: 2026-12-09 13:38
 
 ## Hub
 
@@ -44,6 +44,8 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 50. After 5 PM (Lachlan): full run, parity, UAT load test (F-361, report to status page), runbooks; fix unambiguous bugs critical/high first, cosmetic last
 51. shell: designer consolidation sync (Shell-Plugin0 and LandingPagePlugin pages now inside shell.dc.html); repo mappings, local boards, business-test board map; demo site waits on Muhammed
 52. compliance: demo site, replace plugin0.html with one shell.html (every shell board, Home included) in shaw-plugin-dashboard-v2 sync-artboards.ps1, after shell finishes the consolidation sync; commit local, no push
+53. Muhammed: get the business wording for the Adviser email when the OFA Team rejects an Initial OFA (OFA-F-431, slot AdviserToldOfInitialOfaRejected)
+54. Muhammed: add hannah.ilves and tobias.marlow to the UAT ofa pilot (Pilots page) so the test master spreadsheet (OFA-F-435) links
 
 ### On hold
 
