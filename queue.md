@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 22:56
+Updated: 2026-12-09 23:04
 
 ## Hub
 
@@ -120,17 +120,17 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | held | X | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / held (hub 09-12): |
 | | X | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | Later; from OFA-F-442 |
 
-## Portfolio Services (pointer: group P1: OFA-F-436, OFA-B-667 go given (hub 09-12))
+## Portfolio Services (pointer: group P1: OFA-F-436, OFA-B-667, OFA-B-669, OFA-F-437, OFA-B-671, OFA-B-673, OFA-F-438 Integration since 23:04 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | P1 | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | ps / go given (hub 09-12); tier: affected |
-| >> | P1 | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | ps / go given (hub 09-12); tier: affected |
-| | P1 | OFA-B-669 | UAT 23: on the test site the Outbox says signing requests are not sent there | Functional | 2 | after OFA-B-667; not before UAT 23 ships |
-| | P1 | OFA-F-437 | Later: OFA Audit log page in Portfolio Services, OFA events only | Functional | 5 | after F-436 |
-| | P1 | OFA-B-671 | Later: Outbox Status filter has All, first and default | Functional | 1 | queued in P1 |
-| | P1 | OFA-B-673 | Later: dates in emails and generated documents read 9 December 2028 | Functional | 3 | queued in P1 |
-| | P1 | OFA-F-438 | Later: real client salutation through a new wording field | Functional | 5 | last in P1; hub uploads the template to UAT after the release |
+| >> | P1 | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-B-667 | Later: Local seed: S20349 through the OFA Notification Form, plus one REJECTED Initial OFA for an Adviser S-Account (unblocks @OFA-F-431 confirm-reject and advisor @F-217 built-app) | Functional | 2 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-B-669 | UAT 23: on the test site the Outbox says signing requests are not sent there | Functional | 2 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-F-437 | Later: OFA Audit log page in Portfolio Services, OFA events only | Functional | 5 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-B-671 | Later: Outbox Status filter has All, first and default | Functional | 1 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-B-673 | Later: dates in emails and generated documents read 9 December 2028 | Functional | 3 | ps / Integration since 23:04 (affected) |
+| >> | P1 | OFA-F-438 | Later: real client salutation through a new wording field | Functional | 5 | ps / Integration since 23:04 (affected) |
 
 ### Backlog (unscheduled)
 
