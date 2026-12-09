@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 05:43
+Updated: 2026-12-10 05:45
 
 ## Hub
 
@@ -28,7 +28,6 @@ Updated: 2026-12-10 05:43
 22. ask Muhammed (morning): may the National seat extend the hold? Board offers it; OFA DB lets only State Managers. SM-only until he rules; advisor raises a held item
 23. shell S3: + seats.ts National comment (F-174 names the person)
 24. ps2 P7 (URGENT, blocks UAT 23): Outbox regression, 4 reds, suspect P4; ID to come
-25. ps P8: Exceptions overlay + header -4px + overview skip + 6 state test cases; IDs to come
 26. stack order: shell S3 (now, short), ps2 P7, advisor U23g part 2, compliance C2, ps P8
 
 ### On hold
@@ -146,6 +145,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | P8 | OFA-B-693 | Later: Exceptions add-to-master: Master status click blocked by an option overlay | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| | P8 | OFA-B-695 | Later: header row: drop -4px on page-info, as the board | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| | P8 | OFA-B-697 | Later: lift the stale overview Collapsed skip | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| | P8 | OFA-B-699 | Later: test cases for 6 drawn states | Functional | ?? | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
