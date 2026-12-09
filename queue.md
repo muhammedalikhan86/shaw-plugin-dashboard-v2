@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:44
+Updated: 2026-12-10 10:47
 
 ## Hub
 
@@ -21,7 +21,7 @@ Updated: 2026-12-10 10:44
 20. Workers: all five live (advisor opened 10-12 for B-244)
 22. Stack windows after ps2: shell (group 1 tests), then compliance and advisor (affected tests), then ps (F-443 parity)
 23. Stack windows: advisor next (B-244 scenario + layout), then shell (group 1 tests), then ps2 artboard business tests; ps after its group 1 review
-24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 after SHELL-F-267 is built; B219 next prompt
+24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 is built; B219 next prompt
 25. Stack window: advisor (B-244) from 10:40; then ps2 browser slot (C139 + runbook flow 4, ~2 min)
 
 ### On hold
@@ -40,7 +40,7 @@ Updated: 2026-12-10 10:44
 **UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 24**
-0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad).
+0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page.
 
 ## Designer rows (out with the designer)
 
@@ -53,7 +53,6 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Drawn and built; ps2 marks it Done (row on its branch) |
 | B202 | Developer page: Audit log table card + 3x2 equal-card grid with inner scroll | shell | Drawn in the repo board by shell (6e70a4829); next prompt asks the designer to take it into their copy |
 | B206 | Shell-Pilots: no Login column, no login in the add-member picker, history text shows the name only | shell | Open |
-| O134 | OFA-board-widths | ps | Open |
 | B211 | ADVISOR-board-widths | advisor | Open |
 | B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
 | O139 | Review the answer dialog: inline fields as Enter the answers (OFA-B-702); Salutation a text field, required fields red (OFA-B-700) | ps2 | Open |
@@ -92,13 +91,10 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 1: SHELL-F-238, SHELL-F-266 Integration since 10:18 (affected); next: group 2)
+## Shell (pointer: ready: group 2 (SHELL-B-304))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-238 | Later: PERF: plan item 37: slow procedures and deadlocks tracked, a log viewer; waits on SHELL-F-232 | Functional | ?? | shell / Integration since 10:18 (affected) |
-| >> | 1 | SHELL-F-266 | Later: pilot gate takes a list of app-identity routes (server-to-server calls) | Functional | 2 | shell / Integration since 10:18 (affected) |
-| | 1 | SHELL-F-267 | Later: Logs viewer on the Developer page: filter by action ID, trace ID, person, plugin, time, level | Functional | 5 | PMBook row with the code |
 | ready | 2 | SHELL-B-304 | Later: Layout measuring: Review no longer has the Change buttons; measure the inline fields | Functional | 1 | shell / ready, group 2 (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
@@ -130,7 +126,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | >> | 2 | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | ps2 / go given (hub 10-12); tier: affected |
 | >> | 2 | OFA-B-708 | Later: Role mapping: the National seat writes as the State Manager role so it may extend a hold (for ADVISOR-DASHBOARD-B-240) | Functional | 1 | ps2 / go given (hub 10-12); tier: affected |
 | >> | 2 | OFA-B-710 | Later: Business tests: fit the O130 inline answer-field steps to the board, so the review and enter scenarios run on the board again | Functional | 1 | ps2 / go given (hub 10-12); tier: affected |
-| | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), after group 1; PMBook row with the code |
+| >> | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), group 2 running, tier: affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 

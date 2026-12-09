@@ -77,9 +77,9 @@
     "shell",
     "landing-page"
    ],
-   "pointsDone": 676.0,
+   "pointsDone": 684.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 676.0,
+   "pointsTotal": 684.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -155,9 +155,9 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1415.5,
-   "pointsRemaining": 29.0,
-   "pointsTotal": 1444.5,
+   "pointsDone": 1417.5,
+   "pointsRemaining": 28.0,
+   "pointsTotal": 1445.5,
    "itemsRemaining": 18,
    "itemsRemainingUnsized": [
     "REL-024",
@@ -169,8 +169,7 @@
     "REL-041",
     "REL-042",
     "REL-043",
-    "SHELL-F-231",
-    "SHELL-F-238"
+    "SHELL-F-231"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -184,7 +183,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 275.86,
+  "pointsPerWorkingDayWholePeriod": 276.63,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -384,8 +383,8 @@
    },
    {
     "date": "2026-12-10",
-    "pointsDone": 3615.5,
-    "pointsDoneThatDay": 68.0
+    "pointsDone": 3625.5,
+    "pointsDoneThatDay": 78.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -398,7 +397,7 @@
     "likely": "2026-12-11",
     "pessimistic": "2026-12-11",
     "rateLast10": 35.55,
-    "rateWhole": 45.88
+    "rateWhole": 46.5
    },
    "Portfolio Services": {
     "optimistic": "2026-12-11",
@@ -426,7 +425,7 @@
     "likely": "2026-12-11",
     "pessimistic": "2026-12-14",
     "rateLast10": 21.5,
-    "rateWhole": 101.02
+    "rateWhole": 101.17
    }
   },
   "overall": {
@@ -435,8 +434,8 @@
    "pessimistic": "2026-12-14",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 275.86,
-   "pointsRemaining": 29.0,
+   "rateWhole": 276.63,
+   "pointsRemaining": 28.0,
    "itemsRemaining": 18
   }
  },
@@ -520,7 +519,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T10:44:49+11:00",
+ "updatedAt": "2026-12-10T10:47:20+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -9904,6 +9903,12 @@
    "at": "2026-12-10T10:44:49+11:00",
    "change": "auto: hub main 041eb0570",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-10T10:47:20+11:00",
+   "change": "auto: hub main ebd4f933f",
+   "pointsDone": 10.0,
+   "pointsRaised": 9.0
   }
  ],
  "foundDuringBuild": {
@@ -9919,10 +9924,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 2,
+   "size": 1,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 3 items (2 not sized yet)"
+   "status": "Open, 2 items (1 not sized yet)"
   },
   {
    "id": "Portfolio Services",
@@ -10250,7 +10255,7 @@
    "what": "The same busiest month, run on the real test site, with 20 advisers and the OFA Team using the tool at the same time.",
    "ref": "OFA-F-062",
    "result": "Failed",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "sections": [
     {
      "heading": "Where it runs",
@@ -10306,7 +10311,7 @@
  ],
  "loadTestRuns": {
   "title": "UAT load test: each run against its targets",
-  "summary": "UAT 22: every bulk step is now under 30 s and errors are down from 167 to 0. It still fails on p95 2.35 s (target 2 s), one 5.4 s questionnaire load, and the send tail, not timed because the approval hold's 10-minute grace held the notices.",
+  "summary": "UAT 23: every bulk step stays well under 30 s and errors stay at 0; p95 is down from 2.35 s to 2.21 s (target 2 s) and the send tail was timed for the first time (about 43 notices a minute). It still fails: one burst held the adviser screen's small reads for about 10 s, so the slowest questionnaire load was 12.1 s.",
   "unitNote": "Seconds, p95 (95 in 100 requests were this fast or faster) unless the row says otherwise. Red cells miss their target.",
   "runs": [
    {
@@ -10338,6 +10343,12 @@
     "run": "09-12 15:15",
     "month": "2027-01",
     "report": "dist/load-test/ofa-f-274/2026-12-09-uat22/report.md"
+   },
+   {
+    "release": "UAT 23",
+    "run": "10-12 09:24",
+    "month": "2027-01",
+    "report": "dist/load-test/ofa-f-274/2026-12-10-uat23/report.md"
    }
   ],
   "rows": [
@@ -10351,14 +10362,16 @@
      61.41,
      36.5,
      54.34,
-     7.0
+     7.0,
+     12.13
     ],
     "calls": [
      "GET /cycles/{month}/answers",
      "GET /ofa/questionnaire",
      "GET /cycles/{month}/answers",
      "POST /cycles/{month}/publish",
-     "POST /cycles/{month}/issue"
+     "POST /cycles/{month}/issue",
+     "GET /ofa/questionnaire"
     ],
     "group": "Overall"
    },
@@ -10373,7 +10386,8 @@
      32.45,
      4.36,
      4.24,
-     3.54
+     3.54,
+     3.09
     ],
     "group": "Requests"
    },
@@ -10388,10 +10402,12 @@
      60.18,
      5.84,
      2.89,
-     1.8
+     1.8,
+     1.19
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -10410,10 +10426,12 @@
      58.62,
      31.54,
      32.1,
-     4.25
+     4.25,
+     1.89
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -10432,10 +10450,12 @@
      30.64,
      4.54,
      2.43,
-     1.84
+     1.84,
+     1.67
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -10454,7 +10474,8 @@
      2.33,
      1.97,
      4.67,
-     2.6
+     2.6,
+     10.23
     ],
     "group": "Requests"
    },
@@ -10469,7 +10490,8 @@
      2.07,
      1.89,
      4.29,
-     2.65
+     2.65,
+     10.02
     ],
     "group": "Requests"
    },
@@ -10484,7 +10506,8 @@
      1.03,
      1.93,
      4.25,
-     2.47
+     2.47,
+     10.02
     ],
     "group": "Requests"
    },
@@ -10499,7 +10522,8 @@
      1.9,
      1.94,
      4.3,
-     2.3
+     2.3,
+     10.02
     ],
     "group": "Requests"
    },
@@ -10514,7 +10538,8 @@
      2.65,
      2.15,
      4.51,
-     3.52
+     3.52,
+     2.5
     ],
     "group": "Requests"
    },
@@ -10529,7 +10554,8 @@
      3.07,
      36.5,
      11.92,
-     4.89
+     4.89,
+     5.1
     ],
     "group": "Requests"
    },
@@ -10544,7 +10570,8 @@
      0.87,
      1.52,
      29.5,
-     3.36
+     3.36,
+     2.61
     ],
     "group": "Requests"
    },
@@ -10559,7 +10586,8 @@
      0.1,
      0.05,
      0.1,
-     0.15
+     0.15,
+     0.2
     ],
     "group": "Requests"
    },
@@ -10574,7 +10602,8 @@
      0.05,
      4.13,
      0.22,
-     0.34
+     0.34,
+     0.43
     ],
     "group": "Requests"
    },
@@ -10589,7 +10618,8 @@
      60.1,
      36.51,
      30.23,
-     5.41
+     5.41,
+     12.13
     ],
     "group": "Screens"
    },
@@ -10604,7 +10634,8 @@
      31.54,
      4.24,
      5.39,
-     4.1
+     4.1,
+     11.11
     ],
     "group": "Screens"
    },
@@ -10619,10 +10650,12 @@
      0.75,
      5.38,
      1.32,
-     1.08
+     1.08,
+     0.86
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -10641,10 +10674,12 @@
      18.15,
      23.99,
      54.34,
-     1.03
+     1.03,
+     0.51
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -10663,10 +10698,12 @@
      29.16,
      67.46,
      75.6,
-     4.88
+     4.88,
+     4.85
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -10685,12 +10722,14 @@
      30.03,
      null,
      30.05,
-     0.4
+     0.4,
+     1.93
     ],
     "notes": [
      "b",
      null,
      "c",
+     null,
      null,
      null
     ],
@@ -10707,10 +10746,12 @@
      0.63,
      32.07,
      32.56,
-     7.0
+     7.0,
+     5.12
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -10729,6 +10770,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "notes": [
@@ -10736,7 +10778,8 @@
      "d",
      "e",
      "e",
-     "f"
+     "f",
+     "g"
     ],
     "group": "Bulk steps"
    },
@@ -10751,6 +10794,7 @@
      323,
      242,
      167,
+     0,
      0
     ],
     "group": "Errors"
@@ -10762,8 +10806,9 @@
    "c": "Not measured: the 100 accounts to bring back were not ready to accept on the review read, so none were brought back.",
    "d": "Not timed: no notice went out, because the month was issued with every accepted answer still to settle.",
    "e": "Not timed: the issue step failed (error 500), so no notice went out.",
-   "f": "Not timed: the notices were still held. The approval hold was switched off minutes before the run, and a hold switched off keeps holding for its 10-minute grace, so no notice went out while the run timed the sends."
+   "f": "Not timed: the notices were still held. The approval hold was switched off minutes before the run, and a hold switched off keeps holding for its 10-minute grace, so no notice went out while the run timed the sends.",
+   "g": "Timed for the first time: about 43 notices a minute, held back by the document maker (Chromium). Only a batch of 20 fits the one-minute run, so 2,980 notices take about 70 minutes to go out."
   },
-  "where": "From the five report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
+  "where": "From the six report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
  }
 }
