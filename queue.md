@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 06:46
+Updated: 2026-12-10 06:58
 
 ## Hub
 
@@ -162,16 +162,16 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 
-## Advisor (pointer: group U23h: ADVISOR-DASHBOARD-B-231, ADVISOR-DASHBOARD-B-239 go given (hub 10-12); next: group next)
+## Advisor (pointer: group U23h: ADVISOR-DASHBOARD-B-231, ADVISOR-DASHBOARD-B-239, ADVISOR-DASHBOARD-B-241, ADVISOR-DASHBOARD-B-242, ADVISOR-DASHBOARD-B-243 Integration since 07:00 (affected); next: group next)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23h | ADVISOR-DASHBOARD-B-231 | Later: Arrangements banner while reading or failed | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
-| >> | U23h | ADVISOR-DASHBOARD-B-239 | Later: National page line on the OFA views as the board | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23h | ADVISOR-DASHBOARD-B-231 | Later: Arrangements banner while reading or failed | Functional | 2 | advisor / Integration since 07:00 (affected) |
+| >> | U23h | ADVISOR-DASHBOARD-B-239 | Later: National page line on the OFA views as the board | Functional | 1 | advisor / Integration since 07:00 (affected) |
 | held | next | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (waits on Muhammed) | Functional | 2 | advisor / held (hub 10-12): waits on Muhammed: may National extend the hold? |
-| | U23h | ADVISOR-DASHBOARD-B-241 | Later: one-adviser line reads the board words on the OFA views | Functional | ?? | go given (hub 10-12); PMBook row with the code |
-| | U23h | ADVISOR-DASHBOARD-B-242 | Later: State Manager with one adviser reads the board seat-one line | Functional | ?? | go given (hub 10-12); PMBook row with the code |
-| | U23h | ADVISOR-DASHBOARD-B-243 | Later: single-adviser State Manager: no Adviser picker, as the board | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| >> | U23h | ADVISOR-DASHBOARD-B-241 | Later: one-adviser line reads the board words on the OFA views | Functional | ?? | advisor / Integration since 07:00 (affected) |
+| >> | U23h | ADVISOR-DASHBOARD-B-242 | Later: State Manager with one adviser reads the board seat-one line | Functional | ?? | advisor / Integration since 07:00 (affected) |
+| >> | U23h | ADVISOR-DASHBOARD-B-243 | Later: single-adviser State Manager: no Adviser picker, as the board | Functional | ?? | advisor / Integration since 07:00 (affected) |
 
 ### Backlog (unscheduled)
 
