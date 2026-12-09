@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 04:15
+Updated: 2026-12-10 04:17
 
 ## Hub
 
@@ -25,7 +25,6 @@ Updated: 2026-12-10 04:15
 16. parity: advisor + compliance + ps (portfolio-services) board-only now; shell (shell + landing-page) after S2; built-app slots in stack order
 18. shell parity (shell + landing-page): board-only now, stack after ps
 19. stack order: compliance parity (now), ps parity, shell parity
-20. advisor U23g: B-229 + B-236 (Back Office Requests: filter/export/info, second lines, chips) + B-230..B-235 (carried parity); IDs from advisor
 21. shell S3: 5 frame gaps from advisor parity (status card 4px, legend 16px, info 8px, chevron colour, breadcrumb 4px); ID to come
 
 ### On hold
@@ -160,11 +159,19 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | Waits on Muhammed's O70 parity go |
 | | X | OFA-F-429 | Later: Renewal read returns replaced-notice facts: full O121 tip and export marker | Functional | 2 | |
 
-## Advisor (pointer: group U23g: ADVISOR-DASHBOARD-B-229 go given (hub 10-12))
+## Advisor (pointer: group U23g: ADVISOR-DASHBOARD-B-229, ADVISOR-DASHBOARD-B-230, ADVISOR-DASHBOARD-B-231, ADVISOR-DASHBOARD-B-232, ADVISOR-DASHBOARD-B-233, ADVISOR-DASHBOARD-B-234, ADVISOR-DASHBOARD-B-235, ADVISOR-DASHBOARD-B-236, ADVISOR-DASHBOARD-B-237 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | U23g | ADVISOR-DASHBOARD-B-229 | Later: parity test gaps: T101, B200, O108 scenarios; lift T102, T100 @skip | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-230 | Later: DA tip adviser codes | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-231 | Later: Arrangements banner while reading or failed | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-232 | Later: empty Expand all | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-233 | Later: DA Reporting date 12px | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-234 | Later: RT expand column | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-235 | Later: by-adviser 6px | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-236 | Later: Back Office Requests as T99 | Functional | 3 | advisor / go given (hub 10-12); tier: affected |
+| >> | U23g | ADVISOR-DASHBOARD-B-237 | Later: 4px below the breadcrumb | Functional | 1 | advisor / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
