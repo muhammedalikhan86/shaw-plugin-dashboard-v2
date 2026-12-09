@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 10:22
+Updated: 2026-12-10 10:23
 
 ## Hub
 
@@ -159,12 +159,12 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 | | X | OFA-F-361 | Later: PERF: plan item 26: rerun the load tests on UAT 20 and publish the results to the status page; a gap over OFA-F-062 | Functional | 2 | Raised 07-12 by ps for ps2 |
 | held | X | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / held (hub 10-12): tonight: the O70 parity check (Muhammed 10-12) |
 
-## Advisor (pointer: ready: group 2 (ADVISOR-DASHBOARD-B-240))
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-244 built, waits for its stack window)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 1 | ADVISOR-DASHBOARD-B-244 | Later: Adviser questionnaire table: an edited cell shows its old value under the field and the field jumps up; keep every field on one line | Functional | 2 | building (advisor, since 10:01), tier: affected; PMBook row with the code |
-| ready | 2 | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (waits on Muhammed) | Functional | 2 | advisor / ready, group 2 (hub 10-12); tier: affected |
+| ready | 2 | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (Muhammed 10-12: yes) | Functional | 2 | group 2, after OFA-B-708 is on main; tier: affected |
 
 ### Backlog (unscheduled)
 
