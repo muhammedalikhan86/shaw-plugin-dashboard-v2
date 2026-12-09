@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:01
+Updated: 2026-12-09 14:03
 
 ## Hub
 
@@ -43,7 +43,6 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
-56. ps: raise the PS item that serves the OFA audit store rows on GET /audit-log for the Developer page (waiting on the ID).
 
 ### On hold
 
@@ -153,6 +152,7 @@ Later rounds: B186 (SHELL-F-236 developer landing page), a new screen, drawn onl
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
+| | X | OFA-F-436 | Later: OFA uploads and admin changes feed the Developer page Audit log | Functional | 3 | after OFA-F-431; waits on SHELL-F-261 contract on main; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: group U23a: OFA-F-433 go given (hub 09-12))
 
