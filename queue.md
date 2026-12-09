@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 03:27
+Updated: 2026-12-10 03:29
 
 ## Hub
 
@@ -24,6 +24,7 @@ Updated: 2026-12-10 03:27
 11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
 14. parity: advisor + compliance board-only parts now; built-app slots after ps2, ps
 15. stack order: ps2 (now), ps P6, shell S2 Integration ~25 min, advisor parity, compliance parity
+16. shell S2: + layout check Home link leaves the board (from compliance parity; blocks board-side views on every board); ID to come; tell advisor + compliance to rerun when on main
 
 ### On hold
 
