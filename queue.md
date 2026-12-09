@@ -7,25 +7,19 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 08:02
+Updated: 2026-12-10 08:55
 
 ## Hub
 
-**UAT 23 (Muhammed 09-12):** everything goes in (U23a ps2 + advisor, U23b ps, U23c shell + compliance, U23d advisor F-217); release waits for advisor U23d (Muhammed 09-12 19:0x), ready ~19:35; then Muhammed pushes main and the hub releases ~19:45. The load test on UAT 22 runs first.
 
-1. Load test on UAT 22 done 15:33 (FAIL: p95 2.35 s, slowest screen 5.41 s, 0 errors; send tail not timed: the hold's 10-min grace after switch-off). UAT restored and refreshed. Results on the status page (v2 8d37f72). Send-tail re-time skipped for now (Muhammed 09-12).
-1a. After the UAT 23 release: Refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
-3. ps2: OFA-F-435 rework before U23a merges (the test master overlapped the accounts the UAT refresh seeds); then the hub re-runs the UAT onboarding in 4 goes.
-5. After 5 PM: full run (covers the owed shell G1 and compliance C runs), parity, runbooks; fix unambiguous bugs, critical/high first.
+1a. Now (UAT 23 is out): refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-9. UAT 23 held for Muhammed feedback 09-12 (12 points, routed to every worker; IDs to come). Then: full run, runbook update, runbook run, full parity, new issues list worked overnight. Release on Muhammed push in the morning.
-11. OFA-B-687 dig: advisor (questionnaire save and Submit) and ps2 (PS review read) in parallel; owner fixes.
-16. parity: advisor + compliance + ps (portfolio-services) board-only now; shell (shell + landing-page) after S2; built-app slots in stack order
-18. shell parity (shell + landing-page): board-only now, stack after ps
-22. ask Muhammed (morning): may the National seat extend the hold? Board offers it; OFA DB lets only State Managers. SM-only until he rules; advisor raises a held item
-24. ps2 P7 (URGENT, blocks UAT 23): Outbox regression, 4 reds, suspect P4; ID to come
+9. Open questions for Muhammed (10-12): (a) restart the 5 UAT APIs (app_offline, dry run first) so their logs reach the Trace tables built in UAT Misc 10-12; (b) run the UAT load test OFA-F-361 now; (c) close REL-032, delivered by COMPLIANCE-DASHBOARD-F-068?; (d) go on SHELL-F-238 (size first), SHELL-F-266, OFA-F-308; (e) may the National seat extend the hold (ADVISOR-DASHBOARD-B-240; SM-only until he rules); (f) the designer B197 question (Preferences at 1440).
+10. Designer prompt 2026-12-10 (26 rows + 2 add-ons) is in docs/design/artboards/ofa/review-portfolio-services.md: Muhammed sends it with shell.dc.html attached.
+11. Local stack up in the hub checkout (localhost:4200) for Muhammed to check UAT 23; make down when he is done.
+12. Workers closed 10-12; relaunch fresh with their queues when a go is given.
 
 ### On hold
 
@@ -40,21 +34,7 @@ Updated: 2026-12-10 08:02
 
 ## Release plan
 
-
-**UAT 22** (released 09-12 11:57; shell, Landing Page, Portfolio Services, Advisor Dashboard, Compliance Dashboard, web and API each): see docs/releases.md.
-
-**UAT 23**
-0. On main: OFA-B-663 Seed renewal notice versions dated before the go-live (fdc08f210); ADVISOR-DASHBOARD-F-211 Account history shows only the adviser's own personal notes (98432c6e8); ADVISOR-DASHBOARD-F-213 Questionnaire tracking: Rows renamed Accounts (98432c6e8); ADVISOR-DASHBOARD-B-226 a shared S-Account shows the adviser in your scope (98432c6e8); COMPLIANCE-DASHBOARD-F-074 Audit log page leaves Compliance (54364863d); SHELL-F-261 Audit log card on the Developer page, with search and export (19d43b3d3); SHELL-F-262 Developer page cards 3 x 2, equal size, scroll inside (19d43b3d3); SHELL-B-145 Built /profile page overflows sideways at 1440; COMPLIANCE-DASHBOARD-F-075 Compliance change entries feed the Developer page Audit log (bc50a551e); OFA-F-433 screen half (API half on main) of Anniversary list bulk (ffead4ebc); OFA-F-434 Stage the master spreadsheet (ffead4ebc); OFA-F-435 Master spreadsheet for testing on UAT (ffead4ebc); OFA-B-665 after Load, say what was written and what was not (ffead4ebc); OFA-F-431 Initial OFA Waiting to be let in (4d10395b0); ADVISOR-DASHBOARD-F-217 Adviser sees a Rejected Initial OFA with the OFA Team's (eb34c11a1); ADVISOR-DASHBOARD-B-227 Account History shows note visibility as the board Only me (eb34c11a1); COMPLIANCE-DASHBOARD-F-077 Compliance API logs reach Shaw Central (connection string); ADVISOR-DASHBOARD-B-228 display name, never the LAN name (dd446e0cd); ADVISOR-DASHBOARD-F-218 retire the unused account-trail route (dd446e0cd); ADVISOR-DASHBOARD-F-219 Advisor API logs reach Shaw Central (connection string) (dd446e0cd); SHELL-F-263 API logs go to Shaw Central, the Shaw way (06ecd9b79); SHELL-F-264 traces and spans logged with the logs (06ecd9b79); SHELL-F-265 display name, never the LAN name, everywhere in the shell (06ecd9b79); OFA-F-442 Portfolio Services serves a notice PDF to Compliance (sent (f8a5cad2a); OFA-F-441 month moves to Issuance when quarantine answered and With (f8a5cad2a); OFA-F-440 issuance modal shows a counts table (publish, cull (f8a5cad2a); OFA-B-675 adviser review Excel export carries the changed values (f8a5cad2a); OFA-B-677 Enter the answers uses Material fields (text, date picker) (f8a5cad2a); OFA-B-679 display name, never the LAN name, in Portfolio Services (f8a5cad2a); OFA-B-685 fix the 3 PS .NET reds left by OFA-F-431 (0358 in-place (f8a5cad2a); SHELL-B-296 Developer health card contents match the B186 board (39516fbfe); SHELL-B-297 Developer Audit log person filter misses older matches (39516fbfe); SHELL-B-298 Developer health cards Release value and Unreachable / No (39516fbfe); COMPLIANCE-DASHBOARD-F-076 closed month shows the sent notice PDF (aae9514a9); COMPLIANCE-DASHBOARD-B-205 display names everywhere in Compliance (Quarantine export (aae9514a9); OFA-B-687 runbook flow-1 scenario 2 (75a620e55); OFA-F-436 OFA uploads and admin changes feed the Developer page Audit (d7de99807); OFA-F-437 OFA Audit log page in Portfolio Services, OFA events only (d7de99807); OFA-B-667 Local seed: S20349 through the OFA Notification Form (d7de99807); OFA-B-669 on the test site the Outbox says signing requests are not (d7de99807); OFA-B-671 Outbox Status filter has All, first and default (d7de99807); OFA-B-673 dates in emails and generated documents read 9 December 2028 (d7de99807); OFA-F-438 real client salutation through a new wording field (d7de99807); OFA-B-681 Back Office emails name the requester, not the login (e4326674a); OFA-B-683 Outbox, mail hold and the Audit log show names, not logins (e4326674a); OFA-B-688 runbook month-cycle step reads the old S-Account textbox (b7df8ae8b); OFA-B-689 runbook flow-03-08 reads the cull-list choice dialog (stale (fd21c1992); OFA-B-691 runbook flow-09-11 reads the lasting cancel outcome (fd21c1992); SHELL-B-299 table-tools heading hold, dropOf() 0 while no box (ef2384736); SHELL-B-300 e2e expectations still read shaw\jdoe after SHELL-F-265 (ef2384736); SHELL-B-301 layout views check skips a view link whose click leaves the (ef2384736); SHELL-B-302 table-tools status card (dc16661e5); ADVISOR-DASHBOARD-B-229 parity test gaps: T101, B200, O108 scenarios (a2bfedf01); ADVISOR-DASHBOARD-B-230 DA tip adviser codes (a2bfedf01); ADVISOR-DASHBOARD-B-232 empty Expand all (a2bfedf01); ADVISOR-DASHBOARD-B-233 DA Reporting date 12px (a2bfedf01); ADVISOR-DASHBOARD-B-234 RT expand column (a2bfedf01); ADVISOR-DASHBOARD-B-235 by-adviser 6px (a2bfedf01); ADVISOR-DASHBOARD-B-236 Back Office Requests as T99 (a2bfedf01); ADVISOR-DASHBOARD-B-237 4px below the breadcrumb (a2bfedf01); ADVISOR-DASHBOARD-B-238 National seat OFA views draw an Adviser page (a2bfedf01); OFA-B-690 Outbox 4 reds, prove on fresh test data (2a6fcf1dd); COMPLIANCE-DASHBOARD-B-206 Field library cells back to the secondary token (2a0f57234); COMPLIANCE-DASHBOARD-B-207 header row as the board (breadcrumb y77, card y108) (2a0f57234); OFA-B-693 Exceptions add-to-master (2b45d43d8); OFA-B-695 header row: drop -4px on page-info, as the board (2b45d43d8); OFA-B-697 lift the stale overview Collapsed skip (2b45d43d8); OFA-B-699 test cases for 6 drawn states (2b45d43d8); OFA-F-429 Renewal read returns replaced-notice facts (aa4769357); ADVISOR-DASHBOARD-B-231 Arrangements banner while reading or failed (fd3b3b2cb); ADVISOR-DASHBOARD-B-239 National page line on the OFA views as the board (fd3b3b2cb); ADVISOR-DASHBOARD-B-241 one-adviser line reads the board words on the OFA views (fd3b3b2cb); ADVISOR-DASHBOARD-B-242 State Manager with one adviser reads the board seat-one line (fd3b3b2cb); ADVISOR-DASHBOARD-B-243 single-adviser State Manager (fd3b3b2cb).
-10. shell (hub 09-12): equal size
-13. ps2 (hub 09-12): say what was written and what was not
-14. ps2 (hub 09-12): say what was written and what was not
-16. advisor (hub 09-12): never the LAN name,
-17. shell (hub 09-12): the Shaw way, never the LAN name
-19. ps2 (hub 09-12): (text (publish, never the LAN name
-21. advisor (hub 09-12): (connection
-22. ps2 (hub 09-12): (0358
-23. ps2 (hub 09-12): mail hold and the Audit log show names
-
+**UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 ## Designer rows (out with the designer)
 
