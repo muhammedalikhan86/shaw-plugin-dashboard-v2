@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 15:17
+Updated: 2026-12-09 15:22
 
 ## Hub
 
@@ -114,7 +114,7 @@ Waiting on Muhammed, from the 2026-12-07 round: T99 chips (board colours or the 
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | U23b | OFA-F-431 | UAT 23: Initial OFA Waiting to be let in: reject an adviser submission (confirm + note) | Functional | 8 | ps / API half Developer retry since 15:16 (one pinned count); then the screen half; tier: affected |
+| >> | U23b | OFA-F-431 | UAT 23: Initial OFA Waiting to be let in: reject an adviser submission (confirm + note) | Functional | 8 | ps / API half Integration since 15:25 (downscoped: affected, ~15 min); then ready, then the screen half; tier: affected |
 
 ### Backlog (unscheduled)
 
