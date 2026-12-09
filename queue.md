@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-09 14:17
+Updated: 2026-12-09 14:23
 
 ## Hub
 
@@ -43,6 +43,7 @@ Stacks: hub checkout up for Muhammed (started 13:37); make down before tonight's
 49. ps2 U22 next: OFA-F-419 (O121 drawn 08-12); PMBook row at build
 50. After 5 PM (Lachlan): full run, parity, runbooks; fix unambiguous bugs critical/high first, cosmetic last (load test moved to right after UAT 23)
 55. Right after UAT 23 is released: UAT load test (OFA-F-361, ps2), results to the status page
+56. ps2: UAT bug (Muhammed 09-12): after loading one account, staging the master again still offers it. ps2 raising the OFA-B ID, folded into U23a; then queue row.
 
 ### On hold
 
