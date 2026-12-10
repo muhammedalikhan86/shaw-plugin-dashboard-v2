@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 14:17
+Updated: 2026-12-10 15:07
 
 ## Hub
 
@@ -99,12 +99,12 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 | | X | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | Raised 10-12 (Muhammed); waits on B221; PMBook row with the code |
 
-## Portfolio Services (pointer: group 2: OFA-F-445, OFA-B-711 go given (hub 10-12))
+## Portfolio Services (pointer: group 2: OFA-F-445, OFA-B-711 Integration since 15:07 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | go given (hub 10-12); PMBook row with the code |
-| >> | 2 | OFA-B-711 | Later: Identity lookup: fresh 6 h, served up to 12 h, refreshed in the background, one shared lookup (load test) | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
+| >> | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | ps / Integration since 15:07 (affected) |
+| >> | 2 | OFA-B-711 | Later: Identity lookup: fresh 6 h, served up to 12 h, refreshed in the background, one shared lookup (load test) | Functional | ?? | ps / Integration since 15:07 (affected) |
 
 ### Backlog (unscheduled)
 
@@ -114,6 +114,8 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | >> | 2 | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | go given (hub 10-12); PMBook row with the code |
 | | X | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | Raised 10-12 (Muhammed); after G2; PMBook row with the code |
 | | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | Raised 10-12 (Muhammed); waits on O145; PMBook row with the code |
+| | X | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / Raised 10-12 |
+| | X | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / Raised 10-12 |
 
 ## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12))
 
