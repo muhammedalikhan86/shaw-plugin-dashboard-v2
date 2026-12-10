@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 13:20
+Updated: 2026-12-10 13:21
 
 ## Hub
 
@@ -55,6 +55,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | B220 | Compliance Audit log is 13px wider than its card | compliance | Open |
 | O145 | PS account lookup: one S-Account, its status and a filterable event timeline with visuals; Audit log stays as is | ps | Open |
 | B221 | Developer page: one Events timeline with filters (feature switches, job runs, PS account events, errors) | shell | Open |
+| O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
