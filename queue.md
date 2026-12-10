@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 22:44
+Updated: 2026-12-10 22:58
 
 ## Hub
 
@@ -25,7 +25,6 @@ Updated: 2026-12-10 22:44
 34. Function complete by Wed 16-12 (user 10-12). Building: ps G3 (F-451, F-449, F-453, F-455, B-713, B-715, B-717), ps2 G4 Initial OFA (F-454, F-456, F-458), advisor F-220, shell G7. HELD until then: UAT 24 cut and release, load-test rerun, speed round 2, full Jest, .NET helper, onboarding 1a, next designer round, telemetry, 03-12 parity findings. January: production go-live steps, dry run, backups, security review, handover.
 35. Before UAT 24: update docs/uat-runbook/uat-20/ofa-team.md flows 14.3 and 15 (new by-hand button, no nominate tick box) for OFA-F-454 and ADVISOR-DASHBOARD-F-220
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
-37. Stack window: ps, from 22:10, ~25 min (F-451 Board Parity), then make down
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
 
 ### On hold
@@ -97,12 +96,12 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 4: OFA-F-451, OFA-F-453 go given (hub 10-12))
+## Portfolio Services (pointer: group 4: OFA-F-451, OFA-F-453 Integration since 23:10 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / go given (hub 10-12); tier: affected |
-| >> | 4 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 4 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / Integration since 23:10 (affected) |
+| >> | 4 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / Integration since 23:10 (affected) |
 | | 4 | OFA-B-719 | Later: usp_LeftOut_Add calls SYSUTCDATETIME directly; NowUtcEverywhereTests red | Functional | 1 | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
