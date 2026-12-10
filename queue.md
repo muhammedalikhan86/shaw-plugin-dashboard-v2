@@ -18,7 +18,6 @@ Updated: 2026-12-11 10:39
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 20. Workers: none open (11-12); every worker queue is empty.
 22. Stack windows: a stack for Muhammed from 11-12; it comes down before the UAT 24 release. Owed after the release: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
-26. .NET left unproven 11-12: Shell.WebAPI, ComplianceDashboard, PortfolioServices; rerun with the stack down, before the UAT 24 release (stopped by Muhammed)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
 34. Function complete reached 11-12 (Muhammed). Hub now: full test run, UAT 24 runbook (35), UAT 24 release. Still held: load-test rerun, speed round 2, onboarding 1a, next designer round, telemetry, 03-12 parity findings, SHELL-F-231. January: production go-live steps, dry run, backups, security review, handover.
