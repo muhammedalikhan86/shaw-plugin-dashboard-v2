@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 15:59
+Updated: 2026-12-10 16:00
 
 ## Hub
 
@@ -17,7 +17,7 @@ Updated: 2026-12-10 15:59
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 20. Workers: all five live (advisor opened 10-12 for B-244)
-22. Stack windows: now: ps OFA-B-711 + OFA-B-701 Integration (affected, no stack). Tonight ~19:15 (hub-run): ps2 OFA-F-447 O140 + OFA-F-308 O70 parity and @review-O70, then ps OFA-F-445 O141 parity > per-API .NET tests helper
+22. Stack windows: none until function complete (user 10-12: parity checks and full runs deferred; tonight's window cancelled). Owed afterwards: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
@@ -81,28 +81,29 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 8: SHELL-F-231 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 8 | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 
-## Portfolio Services (pointer: group 2/3: OFA-F-445, OFA-F-451, OFA-F-449, OFA-F-453, OFA-B-713, OFA-B-715, OFA-B-717 Integration since 15:07 (affected))
+## Portfolio Services (pointer: group 3: OFA-F-449, OFA-F-451, OFA-B-713, OFA-B-717, OFA-B-715, OFA-F-455, OFA-F-453, OFA-F-445 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | ps / Integration since 15:07 (affected) |
-| >> | 3 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / go given (hub 10-12); tier: affected |
 | >> | 3 | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | ps / go given (hub 10-12); tier: affected |
-| >> | 3 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / go given (hub 10-12); tier: affected |
 | >> | 3 | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / go given (hub 10-12); tier: affected |
-| >> | 3 | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / go given (hub 10-12); tier: affected |
 | >> | 3 | OFA-B-717 | Later: All PS chips in capitals, .06em spacing | Functional | 2 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-455 | Later: Reference Date more than 365 days or under 3 months ahead asks to confirm (Luke D2-04c) | Functional | 5 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | ps / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -122,23 +123,24 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-220 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 4 | ADVISOR-DASHBOARD-F-220 | Later: Start an OFA notification form = the by-hand window with fee basis, salutation, signers, Reference Date today+365, notes and attachments | Functional | 8 | advisor / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: idle)
+## Compliance (pointer: group X: COMPLIANCE-DASHBOARD-B-212 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | X | COMPLIANCE-DASHBOARD-B-212 | Later: All Compliance chips in capitals.06em spacing | Functional | 1 | compliance / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | COMPLIANCE-DASHBOARD-B-212 | Later: All Compliance chips in capitals.06em spacing | Functional | 1 | compliance / held (hub 10-12): |

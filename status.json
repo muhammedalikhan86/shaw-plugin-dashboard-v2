@@ -84,10 +84,10 @@
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
     "pointsDone": 229.0,
-    "pointsRemaining": 0.0,
-    "pointsTotal": 229.0,
+    "pointsRemaining": 3.0,
+    "pointsTotal": 232.0,
     "itemsDone": 102,
-    "itemsRemaining": 0
+    "itemsRemaining": 1
    },
    "buildDoneOn": "2026-11-24"
   },
@@ -166,8 +166,7 @@
     "REL-038",
     "REL-039",
     "REL-040",
-    "REL-041",
-    "SHELL-F-231"
+    "REL-041"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -523,7 +522,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T15:59:15+11:00",
+ "updatedAt": "2026-12-10T16:00:51+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10281,26 +10280,23 @@
    "at": "2026-12-10T15:59:15+11:00",
    "change": "auto: hub main 8e6cb147f",
    "pointsDone": 13.0
+  },
+  {
+   "at": "2026-12-10T16:00:51+11:00",
+   "change": "auto: hub main 4ec5523c0",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
   "pointsDone": 397.0,
-  "pointsRemaining": 0.0,
-  "pointsTotal": 397.0,
+  "pointsRemaining": 3.0,
+  "pointsTotal": 400.0,
   "itemsDone": 181,
-  "itemsRemaining": 0
+  "itemsRemaining": 1
  },
  "buildCompletedOn": "2026-11-23",
  "deploymentBacklogNote": "scripts/publish-status.py builds deploymentBacklog and waitingOnOthers from the hub checkout: docs/leftovers.md (The stack: Test site, Prod site, Housekeeping; Waiting on others), with public wording from docs/hub/status-plan.json, plus one Fixes and changes row per build component carrying its open points. Maintenance and Fixes holds every bug fix, discovery and new requirement or change after the build (buildCompletedOn), including every change from Luke: leftovers.md's rows and every open point on the build components. A row with no size is not counted here.",
  "deploymentBacklog": [
-  {
-   "id": "Shell & Landing Page",
-   "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
-   "phase": "Fixes and changes",
-   "owner": "Development team",
-   "status": "Open, 1 item (1 not sized yet)"
-  },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
