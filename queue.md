@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 14:05
+Updated: 2026-12-10 14:17
 
 ## Hub
 
@@ -19,7 +19,7 @@ Updated: 2026-12-10 14:05
 20. Workers: all five live (advisor opened 10-12 for B-244)
 22. Stack windows: now: ps OFA-B-711 + OFA-B-701 Integration (affected, no stack). Tonight ~19:15 (hub-run): ps2 OFA-F-447 O140 + OFA-F-308 O70 parity and @review-O70, then ps OFA-F-445 O141 parity > per-API .NET tests helper
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
-30. Rerun the UAT load test once ADVISOR-DASHBOARD-B-245, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
+30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
 32. Designer round (c) sync running (background helper): sync-artboards full, then raise the shell check-matrix item and unhold OFA-F-451 and SHELL-F-269
 
@@ -39,7 +39,7 @@ Updated: 2026-12-10 14:05
 **UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 24**
-0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845); SHELL-F-268 Table toolkit: multi-pick values filter with All/None and (9ca771aa3); OFA-F-444 Local test data carries the wordings as they are on UAT (0095ef57f); OFA-B-706 Remove the unused Change answer and Change signatory dialogs (0095ef57f); OFA-B-710 Business tests: fit the O130 inline answer-field steps to (0095ef57f); OFA-F-361 plan item 26: rerun the load tests on UAT 20 and publish; COMPLIANCE-DASHBOARD-B-211 closed-month Quarantine list overflows its card at 1440px (750b98073); SHELL-B-310 Layout check openers: skip when no month fits (97ed34aac).
+0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845); SHELL-F-268 Table toolkit: multi-pick values filter with All/None and (9ca771aa3); OFA-F-444 Local test data carries the wordings as they are on UAT (0095ef57f); OFA-B-706 Remove the unused Change answer and Change signatory dialogs (0095ef57f); OFA-B-710 Business tests: fit the O130 inline answer-field steps to (0095ef57f); OFA-F-361 plan item 26: rerun the load tests on UAT 20 and publish; COMPLIANCE-DASHBOARD-B-211 closed-month Quarantine list overflows its card at 1440px (750b98073); SHELL-B-310 Layout check openers: skip when no month fits (97ed34aac); ADVISOR-DASHBOARD-B-240 Extend the hold for National (Muhammed 10-12: yes) (d2e4f9bf0); ADVISOR-DASHBOARD-B-245 Adviser screen: the four small reads stall together under (d2e4f9bf0); ADVISOR-DASHBOARD-B-246 Signatories: the Change how <name> signs comboboxes have a (d2e4f9bf0); ADVISOR-DASHBOARD-B-247 Questionnaire Tracking card ends 114px above the window (d2e4f9bf0); ADVISOR-DASHBOARD-B-248 POST /client-errors refused on the Adviser page (d2e4f9bf0); ADVISOR-DASHBOARD-B-249 (d2e4f9bf0); ADVISOR-DASHBOARD-B-250 Adviser screen: join the 4 small reads into one request (d2e4f9bf0).
 
 ## Designer rows (out with the designer)
 
@@ -127,16 +127,10 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 2: ADVISOR-DASHBOARD-B-240, ADVISOR-DASHBOARD-B-245, ADVISOR-DASHBOARD-B-246, ADVISOR-DASHBOARD-B-247, ADVISOR-DASHBOARD-B-248, ADVISOR-DASHBOARD-B-250 go given (hub 10-12))
+## Advisor (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (Muhammed 10-12: yes) | Functional | 2 | advisor / go given (hub 10-12); tier: affected |
-| >> | 2 | ADVISOR-DASHBOARD-B-245 | Later: Adviser screen: the four small reads stall together under load (UAT 23 load test, 10 s each, p50 0.2 s) | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
-| >> | 2 | ADVISOR-DASHBOARD-B-246 | Later: Signatories: the Change how <name> signs comboboxes have a tip but no info icon | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
-| >> | 2 | ADVISOR-DASHBOARD-B-247 | Later: Questionnaire Tracking card ends 114px above the window bottom | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
-| >> | 2 | ADVISOR-DASHBOARD-B-248 | Later: POST /client-errors refused on the Adviser page | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
-| >> | 2 | ADVISOR-DASHBOARD-B-250 | Later: Adviser screen: join the 4 small reads into one request | Functional | ?? | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
