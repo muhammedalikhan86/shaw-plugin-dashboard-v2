@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 21:03
+Updated: 2026-12-10 21:07
 
 ## Hub
 
@@ -25,6 +25,7 @@ Updated: 2026-12-10 21:03
 34. Function complete by Wed 16-12 (user 10-12). Building: ps G3 (F-451, F-449, F-453, F-455, B-713, B-715, B-717), ps2 G4 Initial OFA (F-454, F-456, F-458), advisor F-220, shell G7. HELD until then: UAT 24 cut and release, load-test rerun, speed round 2, full Jest, .NET helper, onboarding 1a, next designer round, telemetry, 03-12 parity findings. January: production go-live steps, dry run, backups, security review, handover.
 35. Before UAT 24: update docs/uat-runbook/uat-20/ofa-team.md flows 14.3 and 15 (new by-hand button, no nominate tick box) for OFA-F-454 and ADVISOR-DASHBOARD-F-220
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
+37. Stack window: ps from 21:07, G3 board checks (B-715, B-717), then G3 Finalizer
 
 ### On hold
 
