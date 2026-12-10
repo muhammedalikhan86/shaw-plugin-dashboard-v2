@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 15:13
+Updated: 2026-12-10 15:15
 
 ## Hub
 
@@ -112,8 +112,9 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / Raised 10-12 |
 | | X | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / Raised 10-12 |
 | | X | OFA-B-717 | Later: All PS chips in capitals, .06em spacing | Functional | 2 | ps / Raised 10-12 |
+| | X | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / Raised 10-12 |
 
-## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12))
+## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12); merge blocked: CONFLICT (docs/design/artboards/ofa/review-portfolio-services.md))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
