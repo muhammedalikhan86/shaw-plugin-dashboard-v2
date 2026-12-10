@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 15:33
+Updated: 2026-12-10 15:59
 
 ## Hub
 
@@ -22,6 +22,7 @@ Updated: 2026-12-10 15:33
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
 33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
+34. Function complete by Wed 16-12 (user 10-12). Building: ps G3 (F-451, F-449, F-453, F-455, B-713, B-715, B-717), ps2 G4 Initial OFA (F-454, F-456, F-458), advisor F-220, shell G7. HELD until then: UAT 24 cut and release, load-test rerun, speed round 2, full Jest, .NET helper, onboarding 1a, next designer round, telemetry, 03-12 parity findings. January: production go-live steps, dry run, backups, security review, handover.
 
 ### On hold
 
@@ -39,7 +40,7 @@ Updated: 2026-12-10 15:33
 **UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 24**
-0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845); SHELL-F-268 Table toolkit: multi-pick values filter with All/None and (9ca771aa3); OFA-F-444 Local test data carries the wordings as they are on UAT (0095ef57f); OFA-B-706 Remove the unused Change answer and Change signatory dialogs (0095ef57f); OFA-B-710 Business tests: fit the O130 inline answer-field steps to (0095ef57f); OFA-F-361 plan item 26: rerun the load tests on UAT 20 and publish; COMPLIANCE-DASHBOARD-B-211 closed-month Quarantine list overflows its card at 1440px (750b98073); SHELL-B-310 Layout check openers: skip when no month fits (97ed34aac); ADVISOR-DASHBOARD-B-240 Extend the hold for National (Muhammed 10-12: yes) (d2e4f9bf0); ADVISOR-DASHBOARD-B-245 Adviser screen: the four small reads stall together under (d2e4f9bf0); ADVISOR-DASHBOARD-B-246 Signatories: the Change how <name> signs comboboxes have a (d2e4f9bf0); ADVISOR-DASHBOARD-B-247 Questionnaire Tracking card ends 114px above the window (d2e4f9bf0); ADVISOR-DASHBOARD-B-248 POST /client-errors refused on the Adviser page (d2e4f9bf0); ADVISOR-DASHBOARD-B-249 (d2e4f9bf0); ADVISOR-DASHBOARD-B-250 Adviser screen: join the 4 small reads into one request (d2e4f9bf0); ADVISOR-DASHBOARD-B-252 Questionnaire width test measures the field only (8be818ba6); ADVISOR-DASHBOARD-B-253 Advisor chips in capitals, .06em spacing (8be818ba6); OFA-B-711 Identity lookup: fresh 6 h, served up to 12 h (d3a6d93fd); OFA-B-701 Issue refuses a month while the previous month end has not (d3a6d93fd).
+0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845); SHELL-F-268 Table toolkit: multi-pick values filter with All/None and (9ca771aa3); OFA-F-444 Local test data carries the wordings as they are on UAT (0095ef57f); OFA-B-706 Remove the unused Change answer and Change signatory dialogs (0095ef57f); OFA-B-710 Business tests: fit the O130 inline answer-field steps to (0095ef57f); OFA-F-361 plan item 26: rerun the load tests on UAT 20 and publish; COMPLIANCE-DASHBOARD-B-211 closed-month Quarantine list overflows its card at 1440px (750b98073); SHELL-B-310 Layout check openers: skip when no month fits (97ed34aac); ADVISOR-DASHBOARD-B-240 Extend the hold for National (Muhammed 10-12: yes) (d2e4f9bf0); ADVISOR-DASHBOARD-B-245 Adviser screen: the four small reads stall together under (d2e4f9bf0); ADVISOR-DASHBOARD-B-246 Signatories: the Change how <name> signs comboboxes have a (d2e4f9bf0); ADVISOR-DASHBOARD-B-247 Questionnaire Tracking card ends 114px above the window (d2e4f9bf0); ADVISOR-DASHBOARD-B-248 POST /client-errors refused on the Adviser page (d2e4f9bf0); ADVISOR-DASHBOARD-B-249 (d2e4f9bf0); ADVISOR-DASHBOARD-B-250 Adviser screen: join the 4 small reads into one request (d2e4f9bf0); ADVISOR-DASHBOARD-B-252 Questionnaire width test measures the field only (8be818ba6); ADVISOR-DASHBOARD-B-253 Advisor chips in capitals, .06em spacing (8be818ba6); OFA-B-711 Identity lookup: fresh 6 h, served up to 12 h (d3a6d93fd); OFA-B-701 Issue refuses a month while the previous month end has not (d3a6d93fd); SHELL-F-269 Developer page Events timeline with filters (B221); SHELL-F-270 Developer page: health check matrix; SHELL-F-271 Shell chips in capitals, .06em spacing; SHELL-B-311 Layout check: clip fields to their scroll box before the.
 
 ## Designer rows (out with the designer)
 
@@ -80,14 +81,10 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 7: SHELL-F-269, SHELL-F-270, SHELL-F-271, SHELL-B-311 go given (hub 10-12))
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | shell / go given (hub 10-12); tier: affected |
-| >> | 7 | SHELL-F-270 | Later: Developer page: health check matrix | Functional | 5 | shell / go given (hub 10-12); tier: affected |
-| >> | 7 | SHELL-F-271 | Later: Shell chips in capitals, .06em spacing | Functional | 2 | shell / go given (hub 10-12); tier: affected |
-| >> | 7 | SHELL-B-311 | Later: Layout check: clip fields to their scroll box before the overlap test (was ADVISOR-DASHBOARD-B-251) | Functional | 1 | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -95,23 +92,23 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
 
-## Portfolio Services (pointer: group 2: OFA-F-445 Integration since 15:07 (affected))
+## Portfolio Services (pointer: group 2/3: OFA-F-445, OFA-F-451, OFA-F-449, OFA-F-453, OFA-B-713, OFA-B-715, OFA-B-717 Integration since 15:07 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | ps / Integration since 15:07 (affected) |
+| >> | 3 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-B-717 | Later: All PS chips in capitals, .06em spacing | Functional | 2 | ps / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
-| | X | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | Raised 10-12 (Muhammed); after G2; PMBook row with the code |
-| ready | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / released from hold (hub 10-12): O145 Done in round (c) |
-| | X | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / Raised 10-12 |
-| | X | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / Raised 10-12 |
-| | X | OFA-B-717 | Later: All PS chips in capitals, .06em spacing | Functional | 2 | ps / Raised 10-12 |
-| | X | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / Raised 10-12 |
 
 ## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12); merge blocked: CONFLICT (docs/design/artboards/ofa/review-portfolio-services.md))
 
@@ -144,4 +141,4 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | COMPLIANCE-DASHBOARD-B-212 | Later: All Compliance chips in capitals, .06em spacing | Functional | 1 | compliance / held (hub 10-12): after SHELL-F-271 lands |
+| held | X | COMPLIANCE-DASHBOARD-B-212 | Later: All Compliance chips in capitals.06em spacing | Functional | 1 | compliance / held (hub 10-12): |
