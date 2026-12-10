@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:37
+Updated: 2026-12-10 12:41
 
 ## Hub
 
@@ -117,14 +117,14 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | | X | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | Raised 10-12 (Muhammed); after G2; PMBook row with the code |
 | | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | Raised 10-12 (Muhammed); waits on O145; PMBook row with the code |
 
-## Portfolio Services 2 (pointer: group 2: OFA-B-706, OFA-B-708, OFA-B-710, OFA-F-444 go given (hub 10-12); merge blocked: CONFLICT (7 PS docs; merge main in (547adf231)))
+## Portfolio Services 2 (pointer: group 2: OFA-B-706, OFA-B-708, OFA-B-710, OFA-F-444 built, waiting merge 062001157)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | ps2 / go given (hub 10-12); tier: affected |
+| >> | 2 | OFA-B-706 | Later: Remove the unused Change answer and Change signatory dialogs | Housekeeping | 1 | ps2 / built, waiting merge 062001157; tier: affected |
 | >> | 2 | OFA-B-708 | Later: Role mapping: the National seat writes as the State Manager role so it may extend a hold (for ADVISOR-DASHBOARD-B-240) | Functional | 1 | ps2 / go given (hub 10-12); tier: affected |
-| >> | 2 | OFA-B-710 | Later: Business tests: fit the O130 inline answer-field steps to the board, so the review and enter scenarios run on the board again | Functional | 1 | ps2 / go given (hub 10-12); tier: affected |
-| >> | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | go given (hub 10-12), group 2 running, tier: affected; PMBook row with the code |
+| >> | 2 | OFA-B-710 | Later: Business tests: fit the O130 inline answer-field steps to the board, so the review and enter scenarios run on the board again | Functional | 1 | ps2 / built, waiting merge 062001157; tier: affected |
+| >> | 2 | OFA-F-444 | Later: Local test data carries the wordings as they are on UAT | Functional | 3 | ps2 / built, waiting merge 062001157; tier: affected |
 
 ### Backlog (unscheduled)
 
