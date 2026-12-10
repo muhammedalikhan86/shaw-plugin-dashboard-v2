@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 15:16
+Updated: 2026-12-10 15:27
 
 ## Hub
 
@@ -17,7 +17,7 @@ Updated: 2026-12-10 15:16
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 20. Workers: all five live (advisor opened 10-12 for B-244)
-22. Stack windows: now: advisor ADVISOR-DASHBOARD-B-251 confirm (~10 min, from 15:37); ps OFA-B-711 + OFA-B-701 Integration (affected, no stack). Tonight ~19:15 (hub-run): ps2 OFA-F-447 O140 + OFA-F-308 O70 parity and @review-O70, then ps OFA-F-445 O141 parity > per-API .NET tests helper
+22. Stack windows: now: ps OFA-B-711 + OFA-B-701 Integration (affected, no stack). Tonight ~19:15 (hub-run): ps2 OFA-F-447 O140 + OFA-F-308 O70 parity and @review-O70, then ps OFA-F-445 O141 parity > per-API .NET tests helper
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
@@ -80,13 +80,14 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 7: SHELL-F-269, SHELL-F-270, SHELL-F-271 go given (hub 10-12))
+## Shell (pointer: group 7: SHELL-F-269, SHELL-F-270, SHELL-F-271, SHELL-B-311 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | shell / go given (hub 10-12); tier: affected |
 | >> | 7 | SHELL-F-270 | Later: Developer page: health check matrix | Functional | 5 | shell / go given (hub 10-12); tier: affected |
 | >> | 7 | SHELL-F-271 | Later: Shell chips in capitals, .06em spacing | Functional | 2 | shell / go given (hub 10-12); tier: affected |
+| >> | 7 | SHELL-B-311 | Later: Layout check: clip fields to their scroll box before the overlap test (was ADVISOR-DASHBOARD-B-251) | Functional | 1 | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
