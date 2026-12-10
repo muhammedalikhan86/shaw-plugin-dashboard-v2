@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 11:44
+Updated: 2026-12-10 11:52
 
 ## Hub
 
@@ -94,6 +94,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | SHELL-B-308 | Later: Layout check: drop the stale KNOWN entries (O17, B211, B210 x2) and match the Expired report control | Functional | ?? | shell / go given (hub 10-12); tier: affected |
+| | 4 | SHELL-B-309 | Later: Identity lookup: keep 30 min, refresh in the background, share one lookup (load test) | Functional | ?? | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -109,6 +110,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | >> | 1 | OFA-F-443 | Later: OFA Audit log filter: Who, Action, When range, S-Account, with All / None | Functional | 3 | ps / Integration since 11:40 (affected) |
 | >> | 1 | OFA-B-705 | Later: Adviser emails greet the adviser by full name, never the adviser code (quarantine follow-up first) | Functional | 1 | ps / Integration since 11:40 (affected) |
 | | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | group 2, after group 1 merges; board first (O141); PMBook row with the code |
+| | 2 | OFA-B-711 | Later: Identity lookup: keep 30 min, refresh in the background, share one lookup (load test) | Functional | ?? | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -152,6 +154,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | 1 | COMPLIANCE-DASHBOARD-B-210 | Later: Identity lookup: keep 30 min, refresh in the background, share one lookup (load test) | Functional | 2 | >> go given (hub 10-12); tier: affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
