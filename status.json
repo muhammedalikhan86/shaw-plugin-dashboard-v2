@@ -167,8 +167,6 @@
     "REL-039",
     "REL-040",
     "REL-041",
-    "REL-042",
-    "REL-043",
     "SHELL-F-231"
    ],
    "foundDuringBuild": {
@@ -519,7 +517,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T11:27:10+11:00",
+ "updatedAt": "2026-12-10T11:29:17+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10002,6 +10000,11 @@
    "at": "2026-12-10T11:27:10+11:00",
    "change": "auto: hub main 486e18e23",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-10T11:29:17+11:00",
+   "change": "auto: hub main d9508d11d",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -10217,22 +10220,6 @@
   {
    "id": "REL-041",
    "item": "Security review, starting with database passwords",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-042",
-   "item": "Check how closely the test site matches the live site",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-043",
-   "item": "A second test site closer to the live site",
    "size": null,
    "phase": "UAT 20 plan",
    "owner": "Muhammed",
