@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 11:18
+Updated: 2026-12-10 11:19
 
 ## Hub
 
@@ -25,7 +25,6 @@ Updated: 2026-12-10 11:18
 25. Stack window: advisor (B-244) from 10:40; then ps2 browser slot (C139 + runbook flow 4, ~2 min)
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
-28. Shell-target layout check for SHELL-B-304 after advisor window
 29. Stack windows: shell layout (now) > ps F-443 (~40 min) > ps2 at Integration > per-API .NET tests
 
 ### On hold
@@ -88,17 +87,18 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 3: SHELL-B-305, SHELL-B-307 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3 | SHELL-B-305 | Later: measuring.ts FRAME lacks a uat side (type error no gate catches) | Functional | ?? | shell / go given (hub 10-12); tier: affected |
+| >> | 3 | SHELL-B-307 | Later: Layout check: openPublishedMonth should prefer a published month not yet issued, else skip the openers | Functional | ?? | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
-| | X | SHELL-B-305 | Later: measuring.ts FRAME lacks a uat side (type error no gate catches) | Functional | ?? | PMBook row with the code |
 
 ## Portfolio Services (pointer: idle)
 
