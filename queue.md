@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 11:19
+Updated: 2026-12-10 11:26
 
 ## Hub
 
@@ -26,6 +26,8 @@ Updated: 2026-12-10 11:19
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
 29. Stack windows: shell layout (now) > ps F-443 (~40 min) > ps2 at Integration > per-API .NET tests
+30. Rerun the UAT load test once ADVISOR-DASHBOARD-B-245 is released to UAT (blocks go-live, Muhammed 10-12)
+31. Stack window: advisor G2 layout + B-248 console (after ps2 and shell rerun)
 
 ### On hold
 
