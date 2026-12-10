@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 11:52
+Updated: 2026-12-10 11:55
 
 ## Hub
 
@@ -144,6 +144,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | >> | 2 | ADVISOR-DASHBOARD-B-246 | Later: Signatories: the Change how <name> signs comboboxes have a tip but no info icon | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
 | >> | 2 | ADVISOR-DASHBOARD-B-247 | Later: Questionnaire Tracking card ends 114px above the window bottom | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
 | >> | 2 | ADVISOR-DASHBOARD-B-248 | Later: POST /client-errors refused on the Adviser page | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
+| | 2 | ADVISOR-DASHBOARD-B-250 | Later: Adviser screen: join the 4 small reads into one request | Functional | ?? | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
