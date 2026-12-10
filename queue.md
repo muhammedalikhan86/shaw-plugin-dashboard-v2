@@ -7,22 +7,19 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:55
+Updated: 2026-12-10 12:59
 
 ## Hub
 
 
-1a. Now (UAT 23 is out): refresh test data, then the onboarding test in 4 goes with ps2's new file (10 rows, X91/X94/X99).
+1a. Onboarding test 1a on UAT 23 (not run yet): refresh UAT test data first, then the onboarding test in 4 with ps2's new file (10 rows, X91/X94/X99).
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-15. Tonight: OFA-F-308 O70 parity check (ps2).
 20. Workers: all five live (advisor opened 10-12 for B-244)
 22. Stack windows: compliance B-211 (now, from 12:58) > shell B-310 probe (short) > advisor G2 layout + B-248 console > ps F-445 parity (O141) > per-API .NET tests helper
-24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 is built; B219 next prompt
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
-27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
-30. Rerun the UAT load test once ADVISOR-DASHBOARD-B-245 is released to UAT (blocks go-live, Muhammed 10-12)
+30. Rerun the UAT load test once ADVISOR-DASHBOARD-B-245, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
 
 ### On hold
@@ -45,7 +42,7 @@ Updated: 2026-12-10 12:55
 
 ## Designer rows (out with the designer)
 
-Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The next prompt carries B218, B219 and O142.
+Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B219, B220, B221, plus his direct ask that the Developer health section becomes a check matrix (settled, see rulings). Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
@@ -106,7 +103,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-F-445 | Later: OFA Dashboard Wording page: add the field library, as on the Compliance Wording page | Functional | 3 | go given (hub 10-12); PMBook row with the code |
-| >> | 2 | OFA-B-711 | Later: Identity lookup: keep 30 min, refresh in the background, share one lookup (load test) | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
+| >> | 2 | OFA-B-711 | Later: Identity lookup: fresh 6 h, served up to 12 h, refreshed in the background, one shared lookup (load test) | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -129,7 +126,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 2: ADVISOR-DASHBOARD-B-240, ADVISOR-DASHBOARD-B-245, ADVISOR-DASHBOARD-B-246, ADVISOR-DASHBOARD-B-247, ADVISOR-DASHBOARD-B-248 go given (hub 10-12))
+## Advisor (pointer: group 2: B-240, B-245, B-246, B-247, B-248, B-250 building; waiting for its stack window)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -138,20 +135,20 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | >> | 2 | ADVISOR-DASHBOARD-B-246 | Later: Signatories: the Change how <name> signs comboboxes have a tip but no info icon | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
 | >> | 2 | ADVISOR-DASHBOARD-B-247 | Later: Questionnaire Tracking card ends 114px above the window bottom | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
 | >> | 2 | ADVISOR-DASHBOARD-B-248 | Later: POST /client-errors refused on the Adviser page | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
-| | 2 | ADVISOR-DASHBOARD-B-250 | Later: Adviser screen: join the 4 small reads into one request | Functional | ?? | go given (hub 10-12); PMBook row with the code |
+| >> | 2 | ADVISOR-DASHBOARD-B-250 | Later: Adviser screen: join the 4 small reads into one request | Functional | ?? | go given (hub 10-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: idle)
+## Compliance (pointer: group 1: COMPLIANCE-DASHBOARD-B-211, stack window now)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | COMPLIANCE-DASHBOARD-B-211 | Later: closed-month Quarantine list overflows its card at 1440px with Keep open on | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-B-211 | Later: closed-month Quarantine list overflows its card at 1440px with Keep open on | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
