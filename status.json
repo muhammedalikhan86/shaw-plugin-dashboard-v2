@@ -167,8 +167,7 @@
     "REL-039",
     "REL-040",
     "REL-041",
-    "SHELL-F-231",
-    "ADVISOR-DASHBOARD-B-251"
+    "SHELL-F-231"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -518,7 +517,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T15:27:23+11:00",
+ "updatedAt": "2026-12-10T15:31:49+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10260,6 +10259,11 @@
    "at": "2026-12-10T15:27:23+11:00",
    "change": "auto: hub main dfd42382a",
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-10T15:31:49+11:00",
+   "change": "auto: hub main f92fac752",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -10287,14 +10291,6 @@
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 2 items"
-  },
-  {
-   "id": "Adviser",
-   "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 0,
-   "phase": "Fixes and changes",
-   "owner": "Development team",
-   "status": "Open, 1 item (1 not sized yet)"
   },
   {
    "id": "REL-022",
