@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:20
+Updated: 2026-12-10 12:27
 
 ## Hub
 
@@ -18,15 +18,11 @@ Updated: 2026-12-10 12:20
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 15. Tonight: OFA-F-308 O70 parity check (ps2).
 20. Workers: all five live (advisor opened 10-12 for B-244)
-22. Stack windows after ps2: shell (group 1 tests), then compliance and advisor (affected tests), then ps (F-443 parity)
-23. Stack windows: advisor next (B-244 scenario + layout), then shell (group 1 tests), then ps2 artboard business tests; ps after its group 1 review
+22. Stack windows: shell G3+G4 rerun (now, from 12:26) > advisor G2 layout + B-248 console > ps F-445 parity (O141) > per-API .NET tests helper
 24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 is built; B219 next prompt
-25. Stack window: advisor (B-244) from 10:40; then ps2 browser slot (C139 + runbook flow 4, ~2 min)
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
-29. Stack windows: shell layout (now) > ps F-443 (~40 min) > ps2 at Integration > per-API .NET tests
 30. Rerun the UAT load test once ADVISOR-DASHBOARD-B-245 is released to UAT (blocks go-live, Muhammed 10-12)
-31. Stack window: advisor G2 layout + B-248 console (after ps2 and shell rerun)
 
 ### On hold
 
@@ -157,3 +153,4 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | COMPLIANCE-DASHBOARD-B-211 | Later: closed-month Quarantine list overflows its card at 1440px with Keep open on | Functional | ?? | go given (hub 10-12); tier: affected; PMBook row with the code |
