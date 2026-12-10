@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 10:36
+Updated: 2026-12-11 10:39
 
 ## Hub
 
@@ -18,9 +18,8 @@ Updated: 2026-12-11 10:36
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 20. Workers: none open (11-12); every worker queue is empty.
 22. Stack windows: a stack for Muhammed from 11-12; it comes down before the UAT 24 release. Owed after the release: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
-26. Running 11-12: .NET tests of every API on main (part of the full run)
+26. .NET left unproven 11-12: Shell.WebAPI, ComplianceDashboard, PortfolioServices; rerun with the stack down, before the UAT 24 release (stopped by Muhammed)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
-31. Running 11-12: full Jest run (all apps + table-tools) on main
 33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
 34. Function complete reached 11-12 (Muhammed). Hub now: full test run, UAT 24 runbook (35), UAT 24 release. Still held: load-test rerun, speed round 2, onboarding 1a, next designer round, telemetry, 03-12 parity findings, SHELL-F-231. January: production go-live steps, dry run, backups, security review, handover.
 35. Runbook for UAT 24 done 11-12 (4297c0e07, c4b4e9962). After the release, route to a worker: business-tests flow-16-initial-ofa.feature (adviser) still expects OFA Notification Form / Platform account / Send to the OFA Team (now Add an arrangement by hand / Platform / Submit); flow-13-15-initial-ofas.feature @skip 15.7 can be lifted.
@@ -113,7 +112,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-722 | UAT 24: Initial OFAs Add by hand and Edit platform: no Fee basis or Signers, hint gone, Platform fields aligned | Functional | 2 | ps2 / go given (hub 11-12); tier: affected |
+| >> | 1 | OFA-B-722 | UAT 24: Initial OFAs Add by hand and Edit platform: no Fee basis or Signers, hint gone, Platform fields aligned | Functional | 3 | ps2 / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
