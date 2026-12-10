@@ -522,7 +522,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-10T23:13:22+11:00",
+ "updatedAt": "2026-12-10T23:15:23+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10482,6 +10482,11 @@
    "change": "auto: hub main 1e613561c",
    "pointsDone": 1.0,
    "pointsRaised": 1.0
+  },
+  {
+   "at": "2026-12-10T23:15:23+11:00",
+   "change": "auto: hub main 132c4791b",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
