@@ -53,7 +53,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -813,25 +813,25 @@ mat-chip[data-oc][data-tone="grey"]{background:#404040!important;border:1px soli
         </sc-if>
 
         <sc-if value="{{ bPlugin0.noAccessOn }}" hint-placeholder-val="{{ false }}">
-          <mat-card appearance="outlined" style="flex:1;justify-content:center;align-items:center;min-height:480px;gap:0;padding:56px 40px">
+          <mat-card appearance="outlined" data-b212="the one no-access page (SHELL-F-005, SHELL-F-012)" style="flex:1;justify-content:center;align-items:center;min-height:480px;gap:0;padding:56px 40px">
             <div style="display:flex;flex-direction:column;gap:24px;max-width:520px;align-items:flex-start">
               <mat-icon style="font-size:40px;width:40px;height:40px;color:var(--mat-sys-outline)">apps</mat-icon>
               <div style="display:flex;flex-direction:column;gap:8px">
-                <span class="eyebrow">No portals assigned</span>
+                <span class="eyebrow">No plugins assigned</span>
                 <div style="display:inline-flex;flex-direction:column;align-self:flex-start;gap:6px">
-                  <h1 class="h1">You Don't Have Access to Any Dashboards Yet</h1>
+                  <h1 class="h1">You don't have access to any plugins yet</h1>
                   <span style="height:4px;border-radius:9999px;background:#E84810;width:100%"></span>
                 </div>
-                <span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface-variant);text-wrap:pretty">Your account is signed in, but no dashboards have been assigned to your directory groups. Once access is granted the dashboards appear in the sidebar and load automatically.</span>
+                <span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface-variant);text-wrap:pretty">Your account is signed in, but no plugins have been assigned to your directory groups yet. Once access is granted, each plugin appears in the sidebar and opens from there.</span>
               </div>
               <mat-card appearance="outlined" style="width:100%;gap:4px;background:var(--mat-sys-surface-variant);border-color:transparent">
                 <span class="eyebrow">Signed in as</span>
-                <span style="font:var(--mat-sys-title-small)">Alex Nguyen · firstname.lastname@shawandpartners.com.au</span>
-                <span class="mut">Advice Operations · Windows authentication</span>
-                <span class="mut">Groups: ADV-OPS</span>
+                <span style="font:var(--mat-sys-title-small)">Alex Nguyen</span>
+                <span class="mut">SHAW\alex.nguyen</span>
+                <span class="mut">Advice Operations</span>
               </mat-card>
               <div class="row" style="gap:12px">
-                <button matButton="filled"><mat-icon>badge</mat-icon>Request access</button>
+                <button matButton="filled"><mat-icon>mail</mat-icon>Request access</button>
               </div>
             </div>
           </mat-card>
@@ -960,7 +960,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -1184,15 +1184,16 @@ body{min-width:1280px;min-height:720px}
           <mat-card appearance="outlined" style="gap:0">
             <div style="display:flex;flex-direction:column;gap:2px"><mat-card-title>Profile</mat-card-title><mat-card-subtitle>Your directory record</mat-card-subtitle></div>
             <div class="row" style="gap:12px;padding:16px 0 8px;flex-wrap:nowrap">
-              <span style="width:40px;height:40px;border-radius:9999px;background:#000000;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font:700 16px/20px var(--f);flex:none">MK</span>
-              <span style="font:700 14px/20px var(--f)">MuhammedAli Khan</span>
+              <span style="width:40px;height:40px;border-radius:9999px;background:#000000;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font:700 16px/20px var(--f);flex:none">{{ bPreferences.idInit }}</span>
+              <span style="font:700 14px/20px var(--f);overflow-wrap:anywhere">{{ bPreferences.idName }}</span><!-- B213 (3): when the directory knew nothing, the sign-in account stands as the name -->
             </div>
             <div class="dl2" style="border-top:1px solid var(--mat-sys-surface-container-high)">
-              <span class="k">Job title</span><span class="v">Senior Developer</span>
-              <span class="k">Department</span><span class="v">IT</span>
-              <span class="k">Email</span><span class="v" style="overflow-wrap:anywhere">firstname.lastname@shawandpartners.com.au</span>
+              <span class="k">Job title</span><span class="v">{{ bPreferences.idTitle }}</span>
+              <span class="k">Department</span><span class="v">{{ bPreferences.idDept }}</span>
+              <span class="k">Email</span><span class="v" style="overflow-wrap:anywhere">{{ bPreferences.idEmail }}</span>
               <span class="k">Sign-in account</span><span class="v">shaw\muhammedali.khan</span>
             </div>
+            <sc-if value="{{ bPreferences.isDev }}" hint-placeholder-val="{{ true }}"><!-- B213 (1): developers only -->
             <div class="row" style="justify-content:space-between;padding:12px 0 10px">
               <span class="eyebrow" style="color:var(--mat-sys-on-surface)">Roles &amp; groups</span>
               <span style="font:400 11px/16px var(--f)">{{ bPreferences.roleCount }}</span>
@@ -1204,14 +1205,18 @@ body{min-width:1280px;min-height:720px}
                 </sc-for>
               </mat-chip-set>
             </div>
+            </sc-if>
           </mat-card>
           <!-- B142 (SHELL-F-184): the Release card, two states (Tweaks › States › releaseState) -->
           <mat-card appearance="outlined" style="gap:0">
             <div style="display:flex;flex-direction:column;gap:2px"><div class="row" style="gap:8px;flex-wrap:nowrap"><mat-card-title>Release</mat-card-title><sc-if value="{{ bPreferences.relUat }}" hint-placeholder-val="{{ true }}"><mat-chip appearance="outlined">UAT</mat-chip></sc-if></div><mat-card-subtitle>What this copy of Shaw Portal is running</mat-card-subtitle></div>
             <!-- B173 (SHELL-F-184): label and value pairs, laid out as the Profile card's rows -->
+            <sc-if value="{{ bPreferences.relErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:24px 4px 8px"><mat-icon style="font-size:32px;width:32px;height:32px;color:var(--mat-sys-error)">error</mat-icon><span style="font:700 14px/20px var(--f)">The release details could not be read.</span><span class="mut" style="max-width:420px;text-wrap:pretty">Nothing has changed. Try again in a moment.</span><button matButton="filled" onClick="{{ bPreferences.retryRel }}" style="margin-top:6px">Try again</button></div></sc-if><!-- B213 (2): one section failed while the others show -->
+            <sc-if value="{{ bPreferences.relOk }}" hint-placeholder-val="{{ true }}">
             <div class="dl2" style="margin-top:12px;border-top:1px solid var(--mat-sys-surface-container-high)">
               <sc-for list="{{ bPreferences.relRows }}" as="r" hint-placeholder-count="8"><span class="k">{{ r.name }}</span><span class="v" style="overflow-wrap:anywhere">{{ r.val }}</span></sc-for>
             </div>
+            </sc-if>
           </mat-card>
           </div>
 
@@ -1220,6 +1225,7 @@ body{min-width:1280px;min-height:720px}
               <div style="display:flex;flex-direction:column;gap:2px"><mat-card-title>Your plugins</mat-card-title><mat-card-subtitle>Set which one opens at sign-in, and which ones may raise notifications</mat-card-subtitle></div>
               <span style="font:400 11px/16px var(--f);padding-top:4px">{{ bPreferences.accessCount }}</span>
             </div>
+            <sc-if value="{{ bPreferences.prefErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:24px 4px 8px"><mat-icon style="font-size:32px;width:32px;height:32px;color:var(--mat-sys-error)">error</mat-icon><span style="font:700 14px/20px var(--f)">Your preferences could not be read.</span><span class="mut" style="max-width:420px;text-wrap:pretty">Nothing has changed. Try again in a moment.</span><button matButton="filled" onClick="{{ bPreferences.retryPrefs }}" style="margin-top:6px">Try again</button></div></sc-if><!-- B213 (2): the preferences read failed; the identity still shows -->
             <sc-if value="{{ bPreferences.hasDashboards }}" hint-placeholder-val="{{ true }}">
               <div class="ph"><span>Plugin</span><span style="text-align:center">Opens at sign-in</span><span style="text-align:center">Notifications</span></div>
               <sc-for list="{{ bPreferences.dashRows }}" as="d" hint-placeholder-count="3">
@@ -1266,6 +1272,7 @@ body{min-width:1280px;min-height:720px}
                 </span>
                 <span style="font:400 11px/16px var(--f)">{{ bPreferences.notifySummary }}</span>
               </div>
+              <sc-if value="{{ bPreferences.saveErr }}" hint-placeholder-val="{{ false }}"><div role="alert" class="row" style="gap:8px;flex-wrap:nowrap;padding:12px 4px 0"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-error)">error</mat-icon><mat-error style="font:400 13px/20px var(--f)">Your preferences were not saved. Your choices are still as you picked them; try again in a moment.</mat-error></div></sc-if><!-- B213 (2): the save failed -->
             </sc-if>
             <sc-if value="{{ bPreferences.noDashboards }}" hint-placeholder-val="{{ false }}">
               <div style="padding:40px 4px 8px;display:flex;flex-direction:column;gap:10px;align-items:flex-start">
@@ -1330,7 +1337,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -1659,8 +1666,7 @@ body{min-width:1280px;min-height:720px}
                 <button class="aa-row" role="menuitem" onClick="{{ a.onClick }}" style="height:56px">
                   <mat-icon style="font-size:22px;width:22px;height:22px;color:#000000">person</mat-icon>
                   <span style="display:flex;flex-direction:column;flex:1;min-width:0">
-                    <span style="font:700 14px/20px var(--f);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ a.login }}</span>
-                    <span style="font:400 11px/16px var(--f);color:var(--mat-sys-on-surface-variant);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ a.name }}</span>
+                    <span style="font:700 14px/20px var(--f);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ a.name }}</span><!-- B207: name and seat, never the login -->
                   </span>
                   <span style="flex:none;display:inline-flex;align-items:center;gap:8px">
                     <mat-chip style="flex:none;display:inline-flex;align-items:center">{{ a.seat }}</mat-chip>
@@ -1763,7 +1769,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -2184,7 +2190,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -2487,11 +2493,11 @@ mat-form-field:is(.of,[classname~="of"]) mat-error{padding:0 16px;font:400 11px/
                 <button matButton="outlined" onClick="{{ p.openAdd }}"><mat-icon>person_add</mat-icon>Add member</button>
               </div>
               <table mat-table class="dt" aria-label="Members of {{ p.name }}">
-                <colgroup><col style="width:26%"><col style="width:20%"><col style="width:26%"><col style="width:20%"><col style="width:64px"></colgroup>
-                <thead><tr><th mat-header-cell>Name</th><th mat-header-cell>Login</th><th mat-header-cell>Added by</th><th mat-header-cell>Added</th><th mat-header-cell></th></tr></thead>
+                <colgroup><col style="width:36%"><col style="width:30%"><col style="width:26%"><col style="width:64px"></colgroup><!-- B206: the Login column is gone -->
+                <thead><tr><th mat-header-cell>Name</th><th mat-header-cell>Added by</th><th mat-header-cell>Added</th><th mat-header-cell></th></tr></thead>
                 <tbody>
                   <sc-for list="{{ p.members }}" as="m" hint-placeholder-count="2">
-                    <tr><td mat-cell>{{ m.name }}</td><td mat-cell>{{ m.login }}</td><td mat-cell>{{ m.by }}</td><td mat-cell>{{ m.at }}</td><td mat-cell><button matIconButton aria-label="{{ m.removeLabel }}" title="{{ m.removeLabel }}" onClick="{{ m.remove }}"><mat-icon>person_remove</mat-icon></button></td></tr>
+                    <tr><td mat-cell>{{ m.name }}</td><td mat-cell>{{ m.by }}</td><td mat-cell>{{ m.at }}</td><td mat-cell><button matIconButton aria-label="{{ m.removeLabel }}" title="{{ m.removeLabel }}" onClick="{{ m.remove }}"><mat-icon>person_remove</mat-icon></button></td></tr>
                   </sc-for>
                 </tbody>
               </table>
@@ -2560,7 +2566,7 @@ mat-form-field:is(.of,[classname~="of"]) mat-error{padding:0 16px;font:400 11px/
           <mat-dialog-content>
             <mat-form-field class="of" appearance="outline">
               <mat-label>Search for a person</mat-label>
-              <div class="field"><mat-icon>search</mat-icon><input matInput aria-label="Search for a person" value="{{ bPilots.addQuery }}" onChange="{{ bPilots.onAddQuery }}" placeholder="Name or login" style="flex:1;min-width:0;border:none;outline:none;background:none;color:inherit"></div>
+              <div class="field"><mat-icon>search</mat-icon><input matInput aria-label="Search for a person" value="{{ bPilots.addQuery }}" onChange="{{ bPilots.onAddQuery }}" placeholder="Name" style="flex:1;min-width:0;border:none;outline:none;background:none;color:inherit"></div>
               <mat-hint>People are found in the company directory.</mat-hint>
             </mat-form-field>
             <!-- B168: the whole staff list, narrowed by the search; tick rows to pick people -->
@@ -2571,7 +2577,7 @@ mat-form-field:is(.of,[classname~="of"]) mat-error{padding:0 16px;font:400 11px/
                   <sc-for list="{{ bPilots.addResults }}" as="r" hint-placeholder-count="4">
                     <mat-list-option role="option" aria-selected="{{ r.ac }}" tabindex="0" onClick="{{ r.pick }}" style="display:flex;align-items:center;gap:8px;height:64px;padding:0 16px;cursor:pointer">
                       <span data-b169="the leading tick box, where Material puts it in a two-line option: at the top, not centred" style="align-self:flex-start;margin-top:8px;width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center"><mat-checkbox checked="{{ r.on }}" aria-hidden="true" tabindex="-1" style="padding-left:0;min-height:0"><span class="box"><mat-icon>check</mat-icon></span></mat-checkbox></span>
-                      <span style="display:flex;flex-direction:column;min-width:0"><span style="font:400 13px/18px var(--f);color:var(--mat-sys-on-surface)">{{ r.name }} <span class="fs-d">{{ r.login }}</span></span><span class="fs-d">{{ r.unit }} · {{ r.title }}</span></span>
+                      <span style="display:flex;flex-direction:column;min-width:0"><span style="font:400 13px/18px var(--f);color:var(--mat-sys-on-surface)">{{ r.name }}</span><!-- B206: the name alone, no login --><span class="fs-d">{{ r.unit }} · {{ r.title }}</span></span>
                     </mat-list-option>
                   </sc-for>
                 </mat-selection-list>
@@ -2657,7 +2663,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -2825,8 +2831,64 @@ mat-tree-node:last-child{border-bottom:none}
 .fs-ed mat-error{display:block;padding:4px 0 0}
 .fs-hl mat-list-item{min-height:0;padding:12px 16px;border-bottom:1px solid var(--mat-sys-surface-container-high)}
 @keyframes dvInd{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
-.dv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:8px;align-items:start}
-mat-card:is(.dv-card,[classname~="dv-card"]){gap:0;padding:16px 16px 12px}
+.dv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:380px;gap:8px}
+/* Option C (agreed 10-12-2026): the health section is one check matrix; each plugin, release and check opens its details on hover or focus */
+table.dv-mx{width:100%;table-layout:fixed}
+table.dv-mx td[mat-cell]{overflow:visible;white-space:nowrap}
+table.dv-mx th.c,table.dv-mx td.c{text-align:center}
+.dv-hv{position:relative;display:inline-flex;align-items:center;gap:8px;outline:none;border-radius:6px;cursor:default}
+.dv-hv:focus-visible{box-shadow:0 0 0 2px var(--mat-sys-primary)}
+.dv-hv>.dv-pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);left:0;width:380px;white-space:normal;text-align:left;background:var(--mat-sys-surface);border-radius:8px;box-shadow:var(--mat-sys-level2);padding:12px 16px}
+.dv-hv:hover>.dv-pop,.dv-hv:focus>.dv-pop,.dv-hv:focus-within>.dv-pop{display:block}
+.dv-hv.mid>.dv-pop{left:50%;transform:translateX(-50%);width:300px}
+.dv-pop .dv-ph{display:flex;align-items:center;gap:8px;font:500 14px/20px var(--f);margin-bottom:4px}
+.dv-pop .dv-ck{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:2px;padding:8px 0;border-bottom:1px solid var(--mat-sys-surface-container-high)}
+.dv-pop .dv-ck:last-child{border-bottom:none}
+.dv-cell{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 8px;border-radius:6px;font:500 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.dv-cell mat-icon{font-size:16px;width:16px;height:16px;color:inherit}
+.dv-cell[data-st="ok"]{background:color-mix(in srgb,var(--shaw-teal) 10%,var(--mat-sys-surface));color:var(--shaw-teal)}
+.dv-cell[data-st="bad"]{background:color-mix(in srgb,var(--shaw-orange) 12%,var(--mat-sys-surface));color:var(--mat-sys-error)}
+.dv-cell[data-st="skip"]{background:var(--mat-sys-surface-container-high);color:var(--mat-sys-on-surface-variant)}
+.dv-na{font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+/* B218 (SHELL-F-267), B221 (SHELL-F-269): the Logs card; its Log rows and the Events timeline share the card as two tabs */
+.dv-tabs{display:flex;border-bottom:1px solid var(--mat-sys-outline-variant);padding:0 8px}
+.dv-tabs mat-tab{display:inline-flex;align-items:center;height:44px;padding:0 16px;cursor:pointer;border-bottom:3px solid transparent;font:500 12px/18px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--mat-sys-on-surface-variant)}
+.dv-tabs mat-tab[active]{color:var(--mat-sys-primary);border-bottom-color:var(--mat-sys-primary)}
+table.dv-lg{width:100%}
+table.dv-lg td[mat-cell]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+table.dv-lg td.dv-det{white-space:normal;background:var(--mat-sys-surface-container-low);padding:12px 24px 16px 56px}
+.dv-det pre{margin:8px 0 0;font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mat-sys-on-surface)}
+.dv-tl{position:relative;padding:8px 24px 16px 24px}
+.dv-ev{position:relative;display:grid;grid-template-columns:24px 128px 136px 160px 140px minmax(0,1fr) 40px;align-items:center;column-gap:12px;min-height:44px}
+.dv-evi{position:relative}
+.dv-evi::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:1px;background:var(--mat-sys-outline-variant)}
+.dv-evi:first-child::before{top:22px}
+.dv-evi:last-child::before{bottom:calc(100% - 22px)}
+.dv-ev>mat-icon{position:relative;z-index:1;font-size:18px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;border-radius:9999px;background:var(--mat-sys-surface);color:var(--mat-sys-on-surface-variant)}
+.dv-ev>span{font:400 12px/16px var(--f);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.dv-evd{margin:0 0 8px 36px;padding:12px 16px;background:var(--mat-sys-surface-container-low);border-radius:6px}
+.dv-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 12px}
+.dv-fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;padding:8px 24px}
+.dv-ff{display:flex;flex-direction:column;gap:4px;min-width:0;position:relative}
+.dv-ff .box{position:relative;display:flex;align-items:center;gap:8px;height:48px;padding:0 12px;border:1px solid var(--mat-sys-outline);border-radius:4px;background:var(--mat-sys-surface)}
+.dv-ff .box>.lab{position:absolute;top:-8px;left:10px;padding:0 4px;background:var(--mat-sys-surface);font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.dv-ff .box input{flex:1;min-width:0;border:none;outline:none;background:none;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface)}
+.dv-ff .hint{font:400 11px/16px var(--f);color:var(--mat-sys-on-surface-variant);padding-left:12px}
+.dv-ff mat-select-panel{position:absolute;left:0;right:0;top:52px;z-index:5;background:var(--mat-sys-surface-container);border-radius:4px;box-shadow:var(--mat-sys-level2);padding:4px 0}
+.dv-ff mat-option{display:flex;align-items:center;min-height:40px;padding:0 16px;cursor:pointer;font:400 13px/20px var(--f)}
+.dv-ff mat-option[aria-selected="true"]{background:var(--mat-sys-secondary-container)}
+.dv-ck2{display:flex;align-items:center;gap:12px;min-height:36px;cursor:pointer}
+.dv-ck2 .bx{box-sizing:border-box;flex:none;width:18px;height:18px;border-radius:2px;border:2px solid var(--mat-sys-on-surface-variant);display:inline-flex;align-items:center;justify-content:center}
+.dv-ck2[aria-checked="true"] .bx{background:var(--mat-sys-primary);border-color:var(--mat-sys-primary)}
+.dv-ck2 .bx mat-icon{font-size:16px;width:16px;height:16px;color:var(--mat-sys-on-primary)}
+mat-card:is(.dv-card,[classname~="dv-card"]){gap:0;padding:16px 16px 12px;height:100%;min-height:0;overflow:auto}
+.of{position:relative;display:flex;align-items:center;gap:8px;height:48px;padding:0 12px 0 16px;border:1px solid var(--mat-sys-outline);border-radius:4px;background:var(--mat-sys-surface)}
+.of:hover{border-color:var(--mat-sys-on-surface)}
+.of:focus-within{border-color:var(--mat-sys-primary);box-shadow:inset 0 0 0 1px var(--mat-sys-primary)}
+.of input{flex:1;min-width:0;height:auto;border:none;outline:none;background:none;padding:0;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface)}
+.of mat-icon{font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)}
+table.dv-au{width:100%}
+table.dv-au td[mat-cell]{overflow:hidden;text-overflow:ellipsis}
 .dv-hd{display:flex;align-items:center;gap:12px;min-height:32px}
 .dv-hd>mat-icon{font-size:24px;width:24px;height:24px;color:var(--mat-sys-on-surface-variant)}
 .dv-grid mat-list-item:is(.dv-chk,[classname~="dv-chk"]){display:grid!important;align-items:baseline;min-height:0;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:2px;padding:10px 0;border-bottom:1px solid var(--mat-sys-surface-container-high)}
@@ -2915,38 +2977,109 @@ mat-card:is(.dv-card,[classname~="dv-card"]){gap:0;padding:16px 16px 12px}
             <button matButton="outlined" onClick="{{ bDeveloper.goSwitches }}"><mat-icon>toggle_on</mat-icon>Feature switches</button>
           </div>
         </div>
-        <div class="dv-grid" role="list" aria-label="Health of the shell and each plugin">
-          <sc-for list="{{ bDeveloper.cards }}" as="c" hint-placeholder-count="6">
-            <mat-card appearance="outlined" class="dv-card" role="listitem" aria-busy="{{ c.busy }}">
-              <div class="dv-hd">
-                <mat-icon aria-hidden="true">{{ c.icon }}</mat-icon>
-                <mat-card-title role="heading" aria-level="2" style="flex:1;min-width:0">{{ c.name }}</mat-card-title>
-                <sc-if value="{{ c.chip }}" hint-placeholder-val="{{ true }}"><mat-chip class="dv-st" data-st="{{ c.tone }}">{{ c.chip }}</mat-chip></sc-if>
-              </div>
-              <sc-if value="{{ c.loading }}" hint-placeholder-val="{{ false }}">
-                <mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ c.loadLabel }}" style="display:block;height:4px;margin:12px 0 4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar>
-              </sc-if>
-              <sc-if value="{{ c.note }}" hint-placeholder-val="{{ false }}"><p style="margin:12px 0 4px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ c.note }}</p></sc-if>
-              <sc-if value="{{ c.hasChecks }}" hint-placeholder-val="{{ true }}">
-                <mat-list role="list" aria-label="{{ c.checksLabel }}" style="padding:4px 0 0">
-                  <sc-for list="{{ c.checks }}" as="k" hint-placeholder-count="3">
-                    <mat-list-item role="listitem" class="dv-chk">
-                      <span class="row" style="gap:8px;min-width:0"><span class="dv-n">{{ k.name }}</span><mat-chip class="dv-st" data-st="{{ k.tone }}">{{ k.st }}</mat-chip></span>
-                      <span class="dv-ms">{{ k.ms }}</span>
-                      <span class="dv-d" style="grid-column:1 / -1">{{ k.detail }}</span>
-                      <sc-if value="{{ k.run }}" hint-placeholder-val="{{ false }}"><span class="dv-d" style="grid-column:1 / -1">{{ k.run }}</span></sc-if>
-                    </mat-list-item>
+        <!-- Option C (agreed 10-12-2026, sent to the build as the B218/B221 amendment): the health section is one check matrix, one row per plugin. Release is the commit and its build time, or "No API" / "Not reported". The plugin, its release and each check open their details on hover or focus -->
+        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:visible" aria-label="Health of the shell and each plugin">
+          <table mat-table class="dt dv-mx" aria-label="Health of the shell and each plugin">
+            <colgroup><col style="width:220px"><col style="width:220px"><col style="width:170px"><col><col><col><col><col style="width:170px"></colgroup>
+            <thead><tr><th mat-header-cell style="width:220px">Plugin</th><th mat-header-cell style="width:210px">Release</th><th mat-header-cell style="width:170px">Status</th><th mat-header-cell class="c">Service</th><th mat-header-cell class="c">Database</th><th mat-header-cell class="c">Shell</th><th mat-header-cell class="c">Background jobs</th><th mat-header-cell style="width:170px">Checked</th></tr></thead>
+            <tbody>
+              <sc-for list="{{ bDeveloper.mx }}" as="m" hint-placeholder-count="6">
+                <tr aria-busy="{{ m.busy }}">
+                  <td mat-cell><span class="dv-hv" tabindex="0" aria-label="{{ m.aria }}"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">{{ m.icon }}</mat-icon><span style="font:500 13px/20px var(--f)">{{ m.name }}</span><div class="dv-pop" role="tooltip"><div class="dv-ph"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">{{ m.icon }}</mat-icon>{{ m.name }}<sc-if value="{{ m.chip }}" hint-placeholder-val="{{ true }}"><mat-chip class="dv-st" data-st="{{ m.tone }}">{{ m.chip }}</mat-chip></sc-if></div><sc-if value="{{ m.note }}" hint-placeholder-val="{{ false }}"><p class="dv-d" style="margin:0 0 4px;font-size:13px;line-height:20px">{{ m.note }}</p></sc-if><sc-for list="{{ m.checks }}" as="k" hint-placeholder-count="2"><div class="dv-ck"><span class="row" style="gap:8px;min-width:0;flex-wrap:nowrap"><span class="dv-n">{{ k.name }}</span><mat-chip class="dv-st" data-st="{{ k.tone }}">{{ k.st }}</mat-chip></span><span class="dv-ms">{{ k.ms }}</span><span class="dv-d" style="grid-column:1 / -1">{{ k.detail }}</span><sc-if value="{{ k.run }}" hint-placeholder-val="{{ false }}"><span class="dv-d" style="grid-column:1 / -1">{{ k.run }}</span></sc-if></div></sc-for><sc-if value="{{ m.hasKv }}" hint-placeholder-val="{{ true }}"><div class="dv-kv"><sc-for list="{{ m.kv }}" as="r" hint-placeholder-count="4"><span class="k">{{ r.k }}</span><span class="v">{{ r.v }}</span></sc-for></div></sc-if></div></span></td>
+                  <td mat-cell><sc-if value="{{ m.rel }}" hint-placeholder-val="{{ true }}"><span class="dv-hv" tabindex="0" aria-label="Release of {{ m.name }}" style="font-variant-numeric:tabular-nums">{{ m.rel.text }}<div class="dv-pop" role="tooltip" style="width:420px"><div class="dv-ph"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">deployed_code</mat-icon>Release</div><div class="dv-kv" style="border-top:none;margin-top:0;padding-top:0"><span class="k">Deploy tag</span><span class="v">{{ m.rel.tag }}</span><span class="k">Commit</span><span class="v">{{ m.rel.commit }}</span><span class="k">Built</span><span class="v">{{ m.rel.built }}</span></div></div></span></sc-if><sc-if value="{{ m.relNa }}" hint-placeholder-val="{{ false }}"><span class="dv-na">{{ m.relNa }}</span></sc-if></td>
+                  <td mat-cell><sc-if value="{{ m.loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ m.loadLabel }}" style="display:block;width:96px;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar></sc-if><sc-if value="{{ m.chip }}" hint-placeholder-val="{{ false }}"><mat-chip class="dv-st" data-st="{{ m.tone }}">{{ m.chip }}</mat-chip></sc-if></td>
+                  <sc-for list="{{ m.cells }}" as="c" hint-placeholder-count="4"><td mat-cell class="c"><sc-if value="{{ c.on }}" hint-placeholder-val="{{ true }}"><span class="dv-hv mid" tabindex="0" aria-label="{{ c.aria }}"><span class="dv-cell" data-st="{{ c.tone }}"><mat-icon aria-hidden="true">{{ c.icon }}</mat-icon>{{ c.label }}</span><div class="dv-pop" role="tooltip"><sc-for list="{{ c.checks }}" as="k" hint-placeholder-count="2"><div class="dv-ck"><span class="row" style="gap:8px;min-width:0;flex-wrap:nowrap"><span class="dv-n">{{ k.name }}</span><mat-chip class="dv-st" data-st="{{ k.tone }}">{{ k.st }}</mat-chip></span><span class="dv-ms">{{ k.ms }}</span><span class="dv-d" style="grid-column:1 / -1">{{ k.detail }}</span><sc-if value="{{ k.run }}" hint-placeholder-val="{{ false }}"><span class="dv-d" style="grid-column:1 / -1">{{ k.run }}</span></sc-if></div></sc-for></div></span></sc-if><sc-if value="{{ c.na }}" hint-placeholder-val="{{ false }}"><span class="dv-na">{{ c.na }}</span></sc-if></td></sc-for>
+                  <td mat-cell><span class="dv-na">{{ m.checked }}</span></td>
+                </tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </mat-card>
+        <!-- B202: the Audit log card, full width under the grid, in the table toolkit's pattern (head row, then the table) -->
+        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:hidden;margin-top:8px" aria-label="Audit log">
+          <div style="padding:8px 20px 8px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+            <div class="row" style="gap:4px;flex:1 1 240px;min-width:0;flex-wrap:nowrap"><mat-card-title role="heading" aria-level="2">Audit log</mat-card-title><mat-icon aria-label="Changes only: every change made on the Feature switches and Pilots pages" title="Changes only: every change made on the Feature switches and Pilots pages" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
+            <div class="row" style="gap:4px;flex-wrap:nowrap;align-items:center;flex:none">
+              <div class="of" style="width:320px;max-width:100%;gap:12px"><mat-icon aria-hidden="true" style="font-size:24px;width:24px;height:24px">search</mat-icon><input matInput type="search" aria-label="Search the audit log" placeholder="Search this table…"></div>
+              <!-- B205: the tools' names and order in every state -->
+              <button matIconButton aria-label="Filter the list" title="Filter the list" aria-haspopup="dialog" style="margin-left:8px"><mat-icon>filter_list</mat-icon></button>
+              <button matIconButton aria-label="Export" title="Export"><mat-icon>download</mat-icon></button>
+              <button matIconButton aria-label="Show or hide columns" title="Show or hide columns" aria-haspopup="menu"><mat-icon>view_column</mat-icon></button>
+            </div>
+          </div>
+          <sc-if value="{{ bDeveloper.auLoading }}" hint-placeholder-val="{{ false }}">
+            <mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading the audit log" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar>
+          </sc-if>
+          <sc-if value="{{ bDeveloper.auTable }}" hint-placeholder-val="{{ true }}">
+            <div style="overflow:auto;border-top:1px solid var(--mat-sys-outline-variant)">
+              <table mat-table class="dt dv-au" aria-label="Audit log">
+                <colgroup><col style="width:140px"><col style="width:100px"><col style="width:90px"><col style="width:150px"><col style="width:190px"><col style="width:170px"><col></colgroup>
+                <thead><tr><th mat-header-cell>When</th><th mat-header-cell>Person</th><th mat-header-cell>Acting as</th><th mat-header-cell>Plugin</th><th mat-header-cell>Action</th><th mat-header-cell>Subject</th><th mat-header-cell>Detail</th></tr></thead>
+                <tbody>
+                  <sc-for list="{{ bDeveloper.auRows }}" as="a" hint-placeholder-count="9">
+                    <tr><td mat-cell>{{ a.when }}</td><td mat-cell>{{ a.person }}</td><td mat-cell>{{ a.as }}</td><td mat-cell>{{ a.plugin }}</td><td mat-cell>{{ a.action }}</td><td mat-cell>{{ a.subject }}</td><td mat-cell>{{ a.detail }}</td></tr>
                   </sc-for>
-                </mat-list>
-              </sc-if>
-              <sc-if value="{{ c.hasKv }}" hint-placeholder-val="{{ true }}">
-                <div class="dv-kv">
-                  <sc-for list="{{ c.kv }}" as="r" hint-placeholder-count="4"><span class="k">{{ r.k }}</span><span class="v">{{ r.v }}</span></sc-for>
-                </div>
-              </sc-if>
-            </mat-card>
-          </sc-for>
-        </div>
+                </tbody>
+              </table>
+            </div>
+          </sc-if>
+          <sc-if value="{{ bDeveloper.auNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.auNote }}</p></sc-if>
+        </mat-card>
+        <!-- B218 (SHELL-F-267): the Logs card, full width under the Audit log, in the table toolkit's pattern. B221 (SHELL-F-269): the Events timeline shares the card as a second tab; the head, search and tools serve whichever tab is open, and each tab keeps its own filter. Demo: Board › developerLogs -->
+        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:hidden;margin-top:8px" aria-label="Logs">
+          <div style="padding:8px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+            <div class="row" style="gap:4px;flex:1 1 240px;min-width:0;flex-wrap:nowrap"><mat-card-title role="heading" aria-level="2">Logs</mat-card-title><mat-icon aria-label="Every API's log rows and request spans, newest first: an hour unless filtered, at most 7 days" title="Every API's log rows and request spans, newest first: an hour unless filtered, at most 7 days" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
+            <div class="row" style="gap:4px;flex-wrap:nowrap;align-items:center;flex:none">
+              <div class="of" style="width:320px;max-width:100%;gap:12px"><mat-icon aria-hidden="true" style="font-size:24px;width:24px;height:24px">search</mat-icon><input matInput type="search" aria-label="Search the logs" placeholder="Search this table…"></div>
+              <button matIconButton aria-label="{{ bDeveloper.lgFName }}" title="{{ bDeveloper.lgFName }}" aria-haspopup="dialog" onClick="{{ bDeveloper.openF }}" style="margin-left:8px"><mat-icon>{{ bDeveloper.lgFIc }}</mat-icon></button>
+              <button matIconButton aria-label="Export" title="Export"><mat-icon>download</mat-icon></button>
+              <button matIconButton aria-label="Show or hide columns" title="Show or hide columns" aria-haspopup="menu"><mat-icon>view_column</mat-icon></button>
+            </div>
+          </div>
+          <mat-tab-header class="dv-tabs" role="tablist" aria-label="Logs"><sc-for list="{{ bDeveloper.lgTabs }}" as="t" hint-placeholder-count="2"><mat-tab role="tab" tabindex="0" aria-selected="{{ t.sel }}" active="{{ t.act }}" onClick="{{ t.go }}">{{ t.label }}</mat-tab></sc-for></mat-tab-header>
+          <sc-if value="{{ bDeveloper.lgLoading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar></sc-if>
+          <sc-if value="{{ bDeveloper.isRows }}" hint-placeholder-val="{{ true }}">
+            <p role="status" style="margin:0;padding:12px 20px;font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.lgWin }}</p>
+            <sc-if value="{{ bDeveloper.lgTable }}" hint-placeholder-val="{{ true }}">
+              <div style="overflow:auto;border-top:1px solid var(--mat-sys-outline-variant)">
+                <table mat-table class="dt dv-lg" aria-label="Log rows">
+                  <colgroup><col style="width:156px"><col style="width:120px"><col style="width:160px"><col style="width:150px"><col style="width:200px"><col><col style="width:64px"></colgroup>
+                  <thead><tr><th mat-header-cell>When</th><th mat-header-cell>Level</th><th mat-header-cell>Plugin</th><th mat-header-cell>Person</th><th mat-header-cell>Method</th><th mat-header-cell>Message</th><th mat-header-cell aria-label="Details"></th></tr></thead>
+                  <tbody>
+                    <sc-for list="{{ bDeveloper.lgRows }}" as="l" hint-placeholder-count="6">
+                      <tr><td mat-cell>{{ l.when }}</td><td mat-cell><mat-chip class="dv-st" data-st="{{ l.tone }}">{{ l.level }}</mat-chip></td><td mat-cell>{{ l.plugin }}</td><td mat-cell>{{ l.person }}</td><td mat-cell title="{{ l.method }}">{{ l.method }}</td><td mat-cell title="{{ l.msg }}">{{ l.msg }}</td><td mat-cell><button matIconButton aria-label="{{ l.expName }}" title="{{ l.expName }}" aria-expanded="{{ l.ae }}" onClick="{{ l.toggle }}"><mat-icon>{{ l.expIc }}</mat-icon></button></td></tr>
+                      <sc-if value="{{ l.open }}" hint-placeholder-val="{{ false }}"><tr><td mat-cell colSpan="7" class="dv-det"><div class="row" style="gap:8px"><button matButton="text">Action {{ l.action }}</button><button matButton="text">Trace {{ l.trace }}</button></div><pre>{{ l.det }}</pre></td></tr></sc-if>
+                    </sc-for>
+                  </tbody>
+                </table>
+              </div>
+            </sc-if>
+            <sc-if value="{{ bDeveloper.lgNote }}" hint-placeholder-val="{{ false }}"><p role="{{ bDeveloper.lgNoteRole }}" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.lgNote }}</p></sc-if>
+          </sc-if>
+          <sc-if value="{{ bDeveloper.isEvents }}" hint-placeholder-val="{{ false }}">
+            <sc-if value="{{ bDeveloper.evChips }}" hint-placeholder-val="{{ false }}"><div class="dv-chips" style="padding-top:12px"><sc-for list="{{ bDeveloper.evChips }}" as="c" hint-placeholder-count="2"><mat-chip style="display:inline-flex;align-items:center;gap:4px">{{ c.label }}<button matIconButton aria-label="Remove {{ c.label }}" onClick="{{ c.clear }}" style="width:24px;height:24px"><mat-icon style="font-size:18px;width:18px;height:18px">cancel</mat-icon></button></mat-chip></sc-for><button matButton="text" onClick="{{ bDeveloper.evClear }}"><mat-icon>filter_alt_off</mat-icon>Clear filters</button></div></sc-if>
+            <sc-if value="{{ bDeveloper.evList }}" hint-placeholder-val="{{ true }}">
+              <div class="dv-tl" role="list" aria-label="Events, newest first" style="border-top:1px solid var(--mat-sys-outline-variant)">
+                <sc-for list="{{ bDeveloper.evRows }}" as="e" hint-placeholder-count="6">
+                  <div role="listitem" class="dv-evi"><div class="dv-ev"><mat-icon aria-hidden="true">{{ e.icon }}</mat-icon><span>{{ e.when }}</span><span><mat-chip class="dv-st" data-st="{{ e.tone }}">{{ e.kind }}</mat-chip></span><span>{{ e.plugin }}</span><span>{{ e.person }}</span><span title="{{ e.sum }}" style="font-size:13px;line-height:20px">{{ e.sum }}</span><sc-if value="{{ e.toggle }}" hint-placeholder-val="{{ false }}"><button matIconButton aria-label="{{ e.expName }}" title="{{ e.expName }}" aria-expanded="{{ e.ae }}" onClick="{{ e.toggle }}"><mat-icon>{{ e.expIc }}</mat-icon></button></sc-if></div>
+                  <sc-if value="{{ e.open }}" hint-placeholder-val="{{ false }}"><div class="dv-evd"><div class="row" style="gap:8px"><button matButton="text">Action {{ e.action }}</button><button matButton="text">Trace {{ e.trace }}</button></div><pre style="margin:8px 0 0;font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere">{{ e.det }}</pre></div></sc-if></div>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{ bDeveloper.evNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.evNote }}</p></sc-if>
+          </sc-if>
+          <sc-if value="{{ bDeveloper.lgCap }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:12px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)">Showing the newest 500 entries. Narrow the filter to see the rest.</p></sc-if>
+        </mat-card>
+        <!-- B218 (5): "Filter · Logs"; B221: "Filter · Events"; in the toolkit filter dialog's look -->
+        <sc-if value="{{ bDeveloper.fOn }}" hint-placeholder-val="{{ false }}">
+          <div class="overlay" style="position:fixed;z-index:80" onClick="{{ bDeveloper.closeF }}"></div>
+          <mat-dialog role="dialog" aria-labelledby="dvFltT" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:81;width:640px;max-height:calc(100vh - 48px);overflow:auto;border-radius:12px;background:var(--mat-sys-surface);box-shadow:var(--mat-sys-level2);display:flex;flex-direction:column">
+            <div style="display:flex;align-items:center;gap:8px;padding:20px 24px 4px"><span id="dvFltT" mat-dialog-title style="flex:1;font:var(--mat-sys-headline-small)">{{ bDeveloper.fTitle }}</span><button matIconButton aria-label="Close" title="Close" onClick="{{ bDeveloper.closeF }}"><mat-icon>close</mat-icon></button></div>
+            <sc-if value="{{ bDeveloper.fLogs }}" hint-placeholder-val="{{ false }}"><div class="dv-fl"><div class="dv-ff"><div class="box"><span class="lab">From</span><input matInput aria-label="From" placeholder="DD-MM-YYYY HH:mm" value="{{ bDeveloper.fl.from }}" onChange="{{ bDeveloper.fl.onFrom }}"></input></div><span class="hint">Empty: an hour before To</span></div><div class="dv-ff"><div class="box"><span class="lab">To</span><input matInput aria-label="To" placeholder="DD-MM-YYYY HH:mm" value="{{ bDeveloper.fl.to }}" onChange="{{ bDeveloper.fl.onTo }}"></input></div><span class="hint">Empty: now</span></div><div class="dv-ff"><div class="box"><span class="lab">Action or trace ID</span><input matInput aria-label="Action or trace ID" placeholder="" value="{{ bDeveloper.fl.id }}" onChange="{{ bDeveloper.fl.onId }}"></input></div></div><div class="dv-ff"><div class="box"><span class="lab">Person</span><input matInput aria-label="Person" placeholder="" value="{{ bDeveloper.fl.person }}" onChange="{{ bDeveloper.fl.onPerson }}"></input></div></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Plugin" aria-expanded="{{ bDeveloper.fl.plugin.ae }}" onClick="{{ bDeveloper.fl.plugin.go }}" style="cursor:pointer"><span class="lab">Plugin</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fl.plugin.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fl.plugin.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Plugin"><sc-for list="{{ bDeveloper.fl.plugin.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Level" aria-expanded="{{ bDeveloper.fl.level.ae }}" onClick="{{ bDeveloper.fl.level.go }}" style="cursor:pointer"><span class="lab">Level</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fl.level.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fl.level.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Level"><sc-for list="{{ bDeveloper.fl.level.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div style="grid-column:1 / -1"><div class="dv-ff"><div class="box"><span class="lab">Text</span><input matInput aria-label="Text" placeholder="" value="{{ bDeveloper.fl.text }}" onChange="{{ bDeveloper.fl.onText }}"></input></div><span class="hint">Part of the method or the details</span></div></div></div></sc-if>
+            <sc-if value="{{ bDeveloper.fEvents }}" hint-placeholder-val="{{ false }}"><div class="dv-fl"><div role="group" aria-label="Kind" style="grid-column:1 / -1;display:flex;flex-direction:column"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><span style="font:500 10px/14px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--mat-sys-on-surface-variant)">Kind</span><span class="row" style="gap:4px"><button matButton="text" onClick="{{ bDeveloper.fe.all }}">All</button><button matButton="text" onClick="{{ bDeveloper.fe.none }}">None</button></span></div><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr))"><sc-for list="{{ bDeveloper.fe.kinds }}" as="k" hint-placeholder-count="4"><mat-checkbox class="dv-ck2" role="checkbox" tabindex="0" aria-checked="{{ k.ac }}" onClick="{{ k.go }}"><span class="bx"><sc-if value="{{ k.on }}" hint-placeholder-val="{{ false }}"><mat-icon>check</mat-icon></sc-if></span><span style="font:400 13px/20px var(--f)">{{ k.label }}</span></mat-checkbox></sc-for></div></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Person" aria-expanded="{{ bDeveloper.fe.person.ae }}" onClick="{{ bDeveloper.fe.person.go }}" style="cursor:pointer"><span class="lab">Person</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fe.person.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fe.person.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Person"><sc-for list="{{ bDeveloper.fe.person.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Plugin" aria-expanded="{{ bDeveloper.fe.plugin.ae }}" onClick="{{ bDeveloper.fe.plugin.go }}" style="cursor:pointer"><span class="lab">Plugin</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fe.plugin.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fe.plugin.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Plugin"><sc-for list="{{ bDeveloper.fe.plugin.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box"><span class="lab">From</span><input matInput aria-label="From" placeholder="DD-MM-YYYY" value="{{ bDeveloper.fe.from }}" onChange="{{ bDeveloper.fe.onFrom }}"></input></div></div><div class="dv-ff"><div class="box"><span class="lab">To</span><input matInput aria-label="To" placeholder="DD-MM-YYYY" value="{{ bDeveloper.fe.to }}" onChange="{{ bDeveloper.fe.onTo }}"></input></div></div></div></sc-if>
+            <div style="display:flex;justify-content:flex-end;gap:8px;padding:16px 24px 20px"><button matButton="text" onClick="{{ bDeveloper.closeF }}">Cancel</button><button matButton="text" onClick="{{ bDeveloper.resetF }}">Reset</button><button matButton="filled" onClick="{{ bDeveloper.applyF }}">Apply</button></div>
+          </mat-dialog>
+        </sc-if>
         </sc-if>
         <!-- B186 (6): someone outside the developer group: the shell's not-found card, as LandingPagePlugin draws it -->
         <sc-if value="{{ bDeveloper.notDev }}" hint-placeholder-val="{{ false }}">
@@ -3023,7 +3156,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -3206,7 +3339,7 @@ body{min-width:1280px;min-height:720px}
       <div style="width:min(420px,100%);flex:none">
         <mat-card appearance="outlined" data-q12="the results panel is the search box's width, 420px, under it" style="width:100%;padding:0;gap:0;max-height:360px;overflow:auto;background:var(--mat-sys-surface);color:var(--mat-sys-on-surface);border:1px solid var(--mat-sys-outline-variant);box-shadow:none;pointer-events:auto">
           <sc-if value="{{ bHome.srLoading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Searching" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;width:40%;height:100%;background:var(--mat-sys-primary)"></span></mat-progress-bar></sc-if>
-          <sc-if value="{{ bHome.srHits }}" hint-placeholder-val="{{ false }}"><div class="row" data-b174="the RESULTS header with the count, as SearchPanel" style="justify-content:space-between;padding:12px 16px 0"><span class="eyebrow">Results</span><span class="eyebrow">{{ bHome.srCount }}</span></div><mat-list style="padding:8px 0"><sc-for list="{{ bHome.srList }}" as="h" hint-placeholder-count="3"><mat-list-item style="cursor:pointer"><mat-icon style="font-size:24px;color:var(--mat-sys-on-surface-variant);font-variation-settings:{{ h.fvs }}">{{ h.icon }}</mat-icon><span class="lines"><span matListItemTitle style="font:500 14px/20px var(--f)">{{ h.title }}</span><span matListItemLine>{{ h.line }}</span></span></mat-list-item></sc-for></mat-list></sc-if>
+          <sc-if value="{{ bHome.srHits }}" hint-placeholder-val="{{ false }}"><div class="row" data-b174="the RESULTS header with the count, as SearchPanel" style="justify-content:space-between;padding:12px 16px 0"><span class="eyebrow">Results</span><span class="eyebrow">{{ bHome.srCount }}</span></div><mat-list style="padding:8px 0"><sc-for list="{{ bHome.srList }}" as="h" hint-placeholder-count="3"><mat-list-item data-info="{{ h.info }}" style="cursor:{{ h.cur }}"><mat-icon style="font-size:24px;color:var(--mat-sys-on-surface-variant);font-variation-settings:{{ h.fvs }}">{{ h.icon }}</mat-icon><span class="lines"><span matListItemTitle style="font:500 14px/20px var(--f)">{{ h.title }}</span><span matListItemLine>{{ h.line }}</span></span></mat-list-item></sc-for></mat-list></sc-if>
           <sc-if value="{{ bHome.srNone }}" hint-placeholder-val="{{ false }}"><div role="status" data-b174="a 32px search_off centred above the words, as SearchPanel" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:24px 16px"><mat-icon style="font-size:32px;width:32px;height:32px;color:var(--mat-sys-on-surface-variant)" data-q11g="the Search empty state's icon">search_off</mat-icon><span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface)">{{ bHome.srNoneText }}</span></div></sc-if>
         </mat-card>
       </div>
@@ -3236,7 +3369,7 @@ body{min-width:1280px;min-height:720px}
       <mat-divider style="margin:0"></mat-divider>
       <!-- K5: the account row is a button that opens the account menu (mat-menu), as on Shell-FeatureSwitches -->
       <div role="button" tabindex="0" aria-haspopup="menu" aria-expanded="{{ bHome.acctAe }}" aria-label="Account menu" onClick="{{ bHome.toggleAcct }}" style="padding:12px 18px;display:flex;align-items:center;gap:12px;overflow:hidden;flex:none;cursor:pointer">
-        <span style="width:36px;height:36px;border-radius:9999px;background:var(--mat-sys-inverse-surface);color:var(--mat-sys-inverse-on-surface);display:flex;align-items:center;justify-content:center;font:var(--mat-sys-label-medium);flex:none"><sc-if value="{{ bHome.whoOk }}" hint-placeholder-val="{{ true }}">MK</sc-if><sc-if value="{{ bHome.whoBad }}" hint-placeholder-val="{{ false }}"><mat-icon style="font-size:20px" data-q11c="a person icon while the sign-in check has failed">person</mat-icon></sc-if></span>
+        <span style="width:36px;height:36px;border-radius:9999px;background:var(--mat-sys-inverse-surface);color:var(--mat-sys-inverse-on-surface);display:flex;align-items:center;justify-content:center;font:var(--mat-sys-label-medium);flex:none;overflow:hidden"><sc-if value="{{ bHome.photo }}" hint-placeholder-val="{{ false }}"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' fill='%23929292'/%3E%3Ccircle cx='36' cy='28' r='13' fill='%23E6E6E6'/%3E%3Cpath d='M10 72c2-17 13-26 26-26s24 9 26 26z' fill='%23E6E6E6'/%3E%3C/svg%3E" alt="" data-b214="a sample profile photo in the disc's place, cropped to the circle (SHELL-F-031)" style="width:36px;height:36px;object-fit:cover;border-radius:9999px;display:block"></sc-if><sc-if value="{{ bHome.initials }}" hint-placeholder-val="{{ true }}">MK</sc-if><sc-if value="{{ bHome.whoBad }}" hint-placeholder-val="{{ false }}"><mat-icon style="font-size:20px" data-q11c="a person icon while the sign-in check has failed">person</mat-icon></sc-if></span>
         <sc-if value="{{ bHome.whoOk }}" hint-placeholder-val="{{ true }}"><span style="display:flex;flex-direction:column;min-width:0;white-space:nowrap;opacity:{{ bHome.labelOpacity }};transition:opacity 160ms ease {{ bHome.labelDelay }}">
           <span style="font:var(--mat-sys-title-small)">MuhammedAli Khan</span>
           <span class="mut" style="overflow:hidden;text-overflow:ellipsis">Senior Developer, IT</span>
@@ -3262,6 +3395,30 @@ body{min-width:1280px;min-height:720px}
           <nav aria-label="Breadcrumb" class="row" style="gap:4px;flex-wrap:nowrap;font:500 11px/16px var(--f);letter-spacing:.14em;text-transform:uppercase;color:#404040"><span aria-current="page" style="color:var(--mat-sys-on-surface)">Home</span></nav>
           <p style="margin:2px 0 0;font:400 11px/16px var(--f);color:#404040">{{ bHome.greeting }}</p>
         </div>
+        </sc-if>
+        <sc-if value="{{ bHome.noAccOn }}" hint-placeholder-val="{{ false }}">
+          <mat-card appearance="outlined" data-b212="the one no-access page (SHELL-F-005, SHELL-F-012)" style="flex:1;justify-content:center;align-items:center;min-height:480px;gap:0;padding:56px 40px">
+            <div style="display:flex;flex-direction:column;gap:24px;max-width:520px;align-items:flex-start">
+              <mat-icon style="font-size:40px;width:40px;height:40px;color:var(--mat-sys-outline)">apps</mat-icon>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <span class="eyebrow">No plugins assigned</span>
+                <div style="display:inline-flex;flex-direction:column;align-self:flex-start;gap:6px">
+                  <h1 class="h1">You don't have access to any plugins yet</h1>
+                  <span style="height:4px;border-radius:9999px;background:#E84810;width:100%"></span>
+                </div>
+                <span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface-variant);text-wrap:pretty">Your account is signed in, but no plugins have been assigned to your directory groups yet. Once access is granted, each plugin appears in the sidebar and opens from there.</span>
+              </div>
+              <mat-card appearance="outlined" style="width:100%;gap:4px;background:var(--mat-sys-surface-variant);border-color:transparent">
+                <span class="eyebrow">Signed in as</span>
+                <span style="font:var(--mat-sys-title-small)">MuhammedAli Khan</span>
+                <span class="mut">SHAW\muhammedali.khan</span>
+                <span class="mut">IT</span>
+              </mat-card>
+              <div class="row" style="gap:12px">
+                <button matButton="filled"><mat-icon>mail</mat-icon>Request access</button>
+              </div>
+            </div>
+          </mat-card>
         </sc-if>
         <sc-if value="{{ bHome.stOn }}" hint-placeholder-val="{{ false }}"><mat-card appearance="outlined" data-q11="the shell's error and empty states, from Demo settings › Shell state" style="padding:0"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:48px 16px"><mat-icon style="font-size:24px;color:var(--mat-sys-on-surface-variant)">{{ bHome.stIcon }}</mat-icon><sc-if value="{{ bHome.stEyebrow }}" hint-placeholder-val="{{ false }}"><span class="eyebrow">{{ bHome.stEyebrow }}</span></sc-if><span style="font:var(--mat-sys-title-small);color:var(--mat-sys-on-surface)">{{ bHome.stTitle }}</span><sc-if value="{{ bHome.stText }}" hint-placeholder-val="{{ false }}"><span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface-variant)">{{ bHome.stText }}</span></sc-if><sc-if value="{{ bHome.stBtn }}" hint-placeholder-val="{{ false }}"><button matButton="outlined" onClick="{{ bHome.stGo }}" style="margin-top:8px">{{ bHome.stBtn }}</button></sc-if></div></mat-card></sc-if>
         <sc-if value="{{ bHome.stNote }}" hint-placeholder-val="{{ false }}"><span class="mut" data-b150="a note beside the state, not part of the screen (SHELL-B-243)" style="padding:0 4px">No Try again when the plugin is refused or the plugin list could not be read.</span></sc-if>
@@ -3326,7 +3483,7 @@ body{min-width:1280px;min-height:720px}
 </div>
 </section></sc-if>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 900}, "board": {"editor": "enum", "default": "Shell-Plugin0", "options": ["Shell-Plugin0", "Shell-Preferences", "Shell-ActAs", "Shell-FeatureSwitches", "Shell-Pilots", "Shell-Developer", "Launcher", "LandingPagePlugin"], "section": "Board"}, "plugin0NoAccess": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0NotificationsOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Notifications": {"editor": "enum", "options": ["Empty", "Two unread", "After Mark all as read"], "default": "Two unread", "tsType": "string", "section": "Shell-Plugin0"}, "plugin0AccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Developer": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Plugin0"}, "preferencesPluginCount": {"editor": "range", "default": 3, "min": 0, "max": 3, "step": 1, "tsType": "number", "section": "Shell-Preferences"}, "preferencesSavedDefaultUnavailable": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesReleaseState": {"editor": "enum", "options": ["Test site", "Development"], "default": "Test site", "tsType": "string", "section": "Shell-Preferences"}, "preferencesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Preferences"}, "actasState": {"editor": "enum", "options": ["idle", "open", "acting", "actingOpen", "list", "listLoading", "listEmpty", "refreshButton", "refreshConfirm", "refreshRunning", "refreshDone", "refreshFailed", "clockIdle", "clockPinned", "clockDiffer", "clockOpen", "clockError", "clockRun", "clockRunRefused", "noAccount"], "default": "open", "tsType": "string", "section": "Shell-ActAs"}, "actasRecent": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-ActAs"}, "actasRefreshStep": {"editor": "enum", "options": ["Starting… (no percentage yet)", "Seeding the OFA register · 40%"], "default": "Starting… (no percentage yet)", "tsType": "string", "section": "Shell-ActAs"}, "actasRefreshError": {"editor": "enum", "options": ["The refresh failed.", "The refresh could not start.", "The refresh was interrupted; try again.", "You are not allowed to refresh the test data.", "Lost contact with the refresh; it may still be running. Wait a few minutes, then reload the portal."], "default": "The refresh failed.", "tsType": "string", "section": "Shell-ActAs"}, "switchesPageState": {"editor": "enum", "options": ["Loaded", "Loading", "No switches", "Page failed"], "default": "Loaded", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesHistory": {"editor": "enum", "options": ["Closed", "Populated", "No history yet", "Could not be read"], "default": "Closed", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesSaveResult": {"editor": "enum", "options": ["Saved", "Refused", "Failed"], "default": "Saved", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "switchesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "pilotsPageState": {"editor": "enum", "options": ["Populated", "Empty", "Loading", "Could not be loaded"], "default": "Populated", "tsType": "string", "section": "Shell-Pilots"}, "pilotsDialog": {"editor": "enum", "options": ["None", "Edit plugins", "Add member", "Add member · searching", "Add member · picked", "Add member · no one found", "Add member · loading", "History", "History · no history yet", "History · could not be read", "New pilot", "New pilot · invalid name"], "default": "None", "tsType": "string", "section": "Shell-Pilots"}, "pilotsAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Pilots"}, "developerViewer": {"editor": "enum", "options": ["Developer", "Outside the developer group"], "default": "Developer", "tsType": "string", "section": "Shell-Developer"}, "developerAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Developer"}, "launcherRunAnimation": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Launcher"}, "homeRole": {"editor": "enum", "options": ["Development team", "Advisor", "No plugins"], "default": "Development team", "tsType": "string", "section": "LandingPagePlugin"}, "homeNamed": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeKeepOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeShellState": {"editor": "enum", "options": ["As drawn", "Search · results", "Search · no matches", "Search · loading", "Notifications open", "Plugin fails to load", "Plugin list unavailable", "Sign-in check fails", "No plugins assigned", "No access to this plugin", "Page not found", "Not in pilot", "Shell too old for cards"], "default": "As drawn", "tsType": "string", "section": "LandingPagePlugin"}, "homeAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 900}, "board": {"editor": "enum", "default": "Shell-Plugin0", "options": ["Shell-Plugin0", "Shell-Preferences", "Shell-ActAs", "Shell-FeatureSwitches", "Shell-Pilots", "Shell-Developer", "Launcher", "LandingPagePlugin"], "section": "Board"}, "plugin0NoAccess": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0NotificationsOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Notifications": {"editor": "enum", "options": ["Empty", "Two unread", "After Mark all as read"], "default": "Two unread", "tsType": "string", "section": "Shell-Plugin0"}, "plugin0AccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Developer": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Plugin0"}, "preferencesPluginCount": {"editor": "range", "default": 3, "min": 0, "max": 3, "step": 1, "tsType": "number", "section": "Shell-Preferences"}, "preferencesSavedDefaultUnavailable": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesReleaseState": {"editor": "enum", "options": ["Test site", "Development"], "default": "Test site", "tsType": "string", "section": "Shell-Preferences"}, "preferencesState": {"editor": "enum", "default": "As drawn", "options": ["As drawn", "Preferences could not be read", "Save fails", "One section fails", "Directory knew nothing"], "section": "Shell-Preferences"}, "preferencesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Preferences"}, "actasState": {"editor": "enum", "options": ["idle", "open", "acting", "actingOpen", "list", "listLoading", "listEmpty", "refreshButton", "refreshConfirm", "refreshRunning", "refreshDone", "refreshFailed", "clockIdle", "clockPinned", "clockDiffer", "clockOpen", "clockError", "clockRun", "clockRunRefused", "noAccount"], "default": "open", "tsType": "string", "section": "Shell-ActAs"}, "actasRecent": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-ActAs"}, "actasRefreshStep": {"editor": "enum", "options": ["Starting… (no percentage yet)", "Seeding the OFA register · 40%"], "default": "Starting… (no percentage yet)", "tsType": "string", "section": "Shell-ActAs"}, "actasRefreshError": {"editor": "enum", "options": ["The refresh failed.", "The refresh could not start.", "The refresh was interrupted; try again.", "You are not allowed to refresh the test data.", "Lost contact with the refresh; it may still be running. Wait a few minutes, then reload the portal."], "default": "The refresh failed.", "tsType": "string", "section": "Shell-ActAs"}, "switchesPageState": {"editor": "enum", "options": ["Loaded", "Loading", "No switches", "Page failed"], "default": "Loaded", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesHistory": {"editor": "enum", "options": ["Closed", "Populated", "No history yet", "Could not be read"], "default": "Closed", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesSaveResult": {"editor": "enum", "options": ["Saved", "Refused", "Failed"], "default": "Saved", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "switchesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "pilotsPageState": {"editor": "enum", "options": ["Populated", "Empty", "Loading", "Could not be loaded"], "default": "Populated", "tsType": "string", "section": "Shell-Pilots"}, "pilotsDialog": {"editor": "enum", "options": ["None", "Edit plugins", "Add member", "Add member · searching", "Add member · picked", "Add member · no one found", "Add member · loading", "History", "History · no history yet", "History · could not be read", "New pilot", "New pilot · invalid name"], "default": "None", "tsType": "string", "section": "Shell-Pilots"}, "pilotsAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Pilots"}, "developerViewer": {"editor": "enum", "options": ["Developer", "Outside the developer group"], "default": "Developer", "tsType": "string", "section": "Shell-Developer"}, "developerAuditState": {"editor": "enum", "options": ["Loaded", "Empty", "Loading", "Error", "Plugin unreadable"], "default": "Loaded", "tsType": "string", "section": "Shell-Developer"}, "developerLogs": {"editor": "enum", "default": "Log rows · Loaded", "options": ["Log rows · Loaded", "Log rows · One row opened", "Log rows · Loading", "Log rows · Empty", "Log rows · Error", "Log rows · Capped", "Log rows · Filter open", "Events · Loaded", "Events · Filtered", "Events · Empty", "Events · Loading", "Events · Filter open"], "tsType": "string", "section": "Shell-Developer"}, "developerAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Developer"}, "launcherRunAnimation": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Launcher"}, "homeRole": {"editor": "enum", "options": ["Development team", "Advisor", "No plugins"], "default": "Development team", "tsType": "string", "section": "LandingPagePlugin"}, "homeNamed": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeKeepOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeShellState": {"editor": "enum", "options": ["As drawn", "Search · results", "Search · no matches", "Search · loading", "Notifications open", "Plugin fails to load", "Plugin list unavailable", "Sign-in check fails", "No plugins assigned", "No access to this plugin", "Page not found", "Not in pilot", "Shell too old for cards"], "default": "As drawn", "tsType": "string", "section": "LandingPagePlugin"}, "homePhoto": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}}'>
 /* B194: each board keeps its own logic. ShellBoard stands in for DCLogic so a board's code runs unchanged inside this one page: its state lives on its own instance, and setState redraws the page. */
 class ShellBoard {
   constructor(props) { this.props = props || {}; }
@@ -3348,6 +3505,7 @@ class Component extends ShellBoard {
   state = (() => { let d = 3; try { const v = parseInt(localStorage.getItem("shaw.sidebarDelay"), 10); if (v >= 1 && v <= 10) d = v; } catch (e) {} return { hover: false, pinned: true /* K6: starts pinned open */, acct: null, query: "", bell: false, snack: false, delayOpen: false, saved: { def: "home", off: {}, delay: d, keep: true }, draft: { def: "home", off: {}, delay: d, keep: true } /* K7: Home selected at first; K6: Keep open by default on at first */ }; })();
   componentWillUnmount() { clearTimeout(this._snack); clearTimeout(this._sbT); }
   renderVals() {
+    { const ps = this.props.pageState || "As drawn"; if (this._psK !== ps) { this._psK = ps; Object.assign(this.state, { fixed: {}, saveErr: ps === "Save fails" }, ps === "Save fails" ? { draft: Object.assign({}, this.state.saved, { off: { plugin0: true } }) } /* B213: drawn after a failed save, a change still as picked */ : {}); } }
     const s = this.state, open = s.pinned || s.hover;
     const count = Math.max(0, Math.min(POOL.length, this.props.pluginCount ?? 3));
     const list = POOL.slice(0, count);
@@ -3369,7 +3527,11 @@ class Component extends ShellBoard {
       defGone: gone, keepDraft: s.draft.keep ? "true" : null, toggleKeepDraft: () => this.setState({ draft: Object.assign({}, s.draft, { keep: !s.draft.keep }) }), /* K6 */
       query: s.query, hasQuery: s.query.length > 0, onQuery: (e) => this.setState({ query: e.target.value }), clearQuery: () => this.setState({ query: "" }),
       toggleBell: () => this.setState({ bell: !s.bell }), closeBell: () => this.setState({ bell: false }), bellOn: s.bell,
-      hasDashboards: count > 0, noDashboards: count === 0,
+      /* B213 (SHELL-F-189, SHELL-F-018, SHELL-F-015): Demo › preferencesState draws each error and the directory that knew nothing */
+      ...(() => { const ps = this.props.pageState || "As drawn", fx = s.fixed || {}, prefErr = ps === "Preferences could not be read" && !fx.prefs, relErr = ps === "One section fails" && !fx.rel, nobody = ps === "Directory knew nothing";
+        return { prefErr, relErr, relOk: !relErr, retryPrefs: () => this.setState({ fixed: Object.assign({}, this.state.fixed, { prefs: true }) }), retryRel: () => this.setState({ fixed: Object.assign({}, this.state.fixed, { rel: true }) }),
+          saveErr: !!s.saveErr, idName: nobody ? "shaw\\muhammedali.khan" : "MuhammedAli Khan", idInit: nobody ? "?" : "MK", idTitle: nobody ? "—" : "Senior Developer", idDept: nobody ? "—" : "IT", idEmail: nobody ? "—" : "firstname.lastname@shawandpartners.com.au", _ps: ps }; })(),
+      hasDashboards: count > 0 && !(((this.props.pageState || "As drawn") === "Preferences could not be read") && !(s.fixed || {}).prefs), noDashboards: count === 0 && !(((this.props.pageState || "As drawn") === "Preferences could not be read") && !(s.fixed || {}).prefs),
       accessCount: count + (count === 1 ? " plugin" : " plugins"),
       notifySummary: notifyCount + " of " + count + " raising notifications",
       dashRows: list.map(d => ({ label: d.id === "home" ? "Home (landing page)" /* K7 */ : d.label, note: d.note, icon: d.icon, fvs: d.fvs,
@@ -3380,7 +3542,7 @@ class Component extends ShellBoard {
       delayOpts: Array.from({ length: 10 }, (_, i) => i + 1).map(n => ({ label: n + (n === 1 ? " second" : " seconds"), sel: n === s.draft.delay ? "true" : "false", on: n === s.draft.delay ? "true" : null, bg: n === s.draft.delay ? "var(--mat-sys-secondary-container)" : "transparent", pick: () => this.setState({ delayOpen: false, draft: Object.assign({}, s.draft, { delay: n }) }) })),
       roles: ROLE_GROUPS.map(name => ({ name })), roleCount: ROLE_TOTAL + " roles and groups",
       saveDisabled: dirty ? null : "true",
-      save: () => { if (!dirty) return; clearTimeout(this._snack); try { localStorage.setItem("shaw.sidebarDelay", String(s.draft.delay)); } catch (e) {} this.setState({ saved: { def: s.draft.def, off: Object.assign({}, s.draft.off), delay: s.draft.delay, keep: s.draft.keep }, snack: true }); this._snack = setTimeout(() => this.setState({ snack: false }), 4000); },
+      save: () => { if (!dirty) return; if ((this.props.pageState || "As drawn") === "Save fails") { this.setState({ saveErr: true }); return; } /* B213: the choice stays as picked */ clearTimeout(this._snack); try { localStorage.setItem("shaw.sidebarDelay", String(s.draft.delay)); } catch (e) {} this.setState({ saved: { def: s.draft.def, off: Object.assign({}, s.draft.off), delay: s.draft.delay, keep: s.draft.keep }, snack: true }); this._snack = setTimeout(() => this.setState({ snack: false }), 4000); },
       discard: () => { if (!dirty) return; this.setState({ delayOpen: false, draft: { def: s.saved.def, off: Object.assign({}, s.saved.off), delay: s.saved.delay, keep: s.saved.keep } }); },
       snackOn: s.snack, closeSnack: () => this.setState({ snack: false }),
       notes: [
@@ -3406,6 +3568,8 @@ Object.assign(PRESETS, { clockIdle: { tc: "idle" }, clockPinned: { tc: "pinned" 
 ["clockIdle", "clockPinned", "clockDiffer", "clockOpen", "clockError", "clockRun", "clockRunRefused"].forEach(k => { PRESETS[k] = Object.assign({ actingAs: null, open: false, list: null, rf: "refreshButton", tcOpen: false, tcErr: false, tcRun: null }, PRESETS[k]); });
 PRESETS.noAccount = { actingAs: "unknown.name", open: false, list: null, na: true }; /* B188: Act As stored a name the directory does not know */
 const RECENT = ["lscott", "sam.elliott", "unknown.name", "craig.macdonald"];
+// B207: Act As shows display names everywhere; the Username box still takes a username. Sample names for the sample accounts; an account the directory does not know (B188) has no name, so its account name shows
+const DNAME = { lscott: "Lena Scott", "sam.elliott": "Sam Elliott", "craig.macdonald": "Craig Macdonald" };
 // SHELL-F-206: the test data's people, sorted by name, each with their seat, and a State Manager with their state too.
 const TEST_ACCOUNTS = [
   { login: "briony.glenarvon.da", name: "Briony Glenarvon DA", seat: "Dealer's Assistant" },
@@ -3428,9 +3592,9 @@ class Component extends ShellBoard {
     const showRecent = this.props.recent ?? true;
     if (this.state.keyR !== showRecent) { this.state.keyR = showRecent; this.state.recent = showRecent ? RECENT.slice() : []; }
     const { actingAs, open, draft, list } = this.state;
-    const n = this.norm(draft), recent = this.state.recent.filter(r => r !== actingAs);
+    const n = this.norm(draft), recent = this.state.recent.filter(r => r !== actingAs), dn = (a) => { const t = TEST_ACCOUNTS.find(x => x.login === a); return t ? t.name : DNAME[a] || a; };
     return {
-      isIdle: !actingAs, isActing: !!actingAs, actingAs: actingAs || "", open,
+      isIdle: !actingAs, isActing: !!actingAs, actingAs: actingAs ? dn(actingAs) : "" /* B207 */, open,
       chevron: open ? "expand_less" : "expand_more",
       triggerBg: open ? "rgba(255,255,255,.16)" : "transparent",
       formTitle: actingAs ? "Switch to another user" : "Emulate a user",
@@ -3446,7 +3610,7 @@ class Component extends ShellBoard {
       onKey: e => { if (e.key === "Enter") this.actAs(draft); if (e.key === "Escape") this.setState({ open: false }); },
       submitDisabled: n ? null : "true", submit: () => this.actAs(draft),
       hasRecent: recent.length > 0,
-      recent: recent.map(a => ({ account: a, onClick: () => this.actAs(a) })),
+      recent: recent.map(a => ({ account: dn(a) /* B207 */, onClick: () => this.actAs(a) })),
       clearRecent: () => this.setState({ recent: [] }),
       query: this.state.query, hasQuery: this.state.query.length > 0, onQuery: e => this.setState({ query: e.target.value }), clearQuery: () => this.setState({ query: "" }),
       toggleBell: () => {},
@@ -3647,7 +3811,7 @@ const SEED = () => [{
   name: "ofa", on: true, plugins: ["Adviser dashboard", "Compliance Dashboard", "OFA Dashboard"],
   members: [{ name: "Luke Hoffmann", login: "lhoffmann", by: ME, at: "01-12-2026 9:30 am" }],
   hist: [
-    { what: "Added member Luke Hoffmann (lhoffmann)", who: ME, as: null, at: "01-12-2026 9:30 am" },
+    { what: "Added member Luke Hoffmann" /* B206 */, who: ME, as: null, at: "01-12-2026 9:30 am" },
     { what: "Set plugins to Adviser dashboard, Compliance Dashboard, OFA Dashboard", who: ME, as: null, at: "01-12-2026 9:20 am" },
     { what: "Created pilot ofa", who: ME, as: null, at: "01-12-2026 9:15 am" },
   ] }];
@@ -3680,7 +3844,7 @@ class Component extends ShellBoard {
       plugins: x.plugins, noPlugins: x.plugins.length === 0, noMembers: x.members.length === 0,
       openHist: openFor(x.name, "History"), openPlugins: openFor(x.name, "Edit plugins"), openAdd: openFor(x.name, "Add member"),
       members: x.members.map(m => ({ name: m.name, login: m.login, by: m.by, at: at(m.at), removeLabel: "Remove " + m.name + " from " + x.name,
-        remove: () => edit(x.name, y => Object.assign({}, y, { members: y.members.filter(z => z.login !== m.login), hist: log(y, "Removed member " + m.name + " (" + m.login + ")") })) })),
+        remove: () => edit(x.name, y => Object.assign({}, y, { members: y.members.filter(z => z.login !== m.login), hist: log(y, "Removed member " + m.name) /* B206 */ })) })),
     }));
 
     const cur = tgt ? (s.draft || tgt.plugins) : [];
@@ -3723,7 +3887,7 @@ class Component extends ShellBoard {
       addResults: found.map(d => { const on = picked.includes(d.login); return { name: d.name, login: d.login, unit: d.unit, title: d.title, on: on ? "true" : null, ac: on ? "true" : "false",
         pick: () => this.setState({ dlg: dlg, target: tgt.name, query: q, pick: on ? picked.filter(z => z !== d.login) : picked.concat(d.login) }) }; }),
       addOff: picked.length && !addLoading ? null : "true",
-      addSave: () => { const ds = DIRECTORY.filter(d => picked.includes(d.login) && !taken.includes(d.login)); if (!ds.length) return; edit(tgt.name, y => Object.assign({}, y, { members: y.members.concat(ds.map(d => ({ name: d.name, login: d.login, by: ME, at: stamp() }))), hist: ds.reduce((h, d) => [{ what: "Added member " + d.name + " (" + d.login + ")", who: ME, as: null, at: stamp() }].concat(h), y.hist) })); close(); },
+      addSave: () => { const ds = DIRECTORY.filter(d => picked.includes(d.login) && !taken.includes(d.login)); if (!ds.length) return; edit(tgt.name, y => Object.assign({}, y, { members: y.members.concat(ds.map(d => ({ name: d.name, login: d.login, by: ME, at: stamp() }))), hist: ds.reduce((h, d) => [{ what: "Added member " + d.name /* B206: names, no login */, who: ME, as: null, at: stamp() }].concat(h), y.hist) })); close(); },
       newOn: dlg === "New pilot" || dlg === "New pilot · invalid name", newName: nn, newBad: nnBad || nnDup ? "true" : null, newOk: !(nnBad || nnDup),
       newErr: nnDup ? "A pilot with this name already exists." : "Use lowercase letters, digits and hyphens only.",
       onNewName: (e) => this.setState({ dlg: dlg, newName: e.target.value }),
@@ -3751,17 +3915,32 @@ const chk = (name, st, detail, ms, run) => ({ name, st, tone: T[st] || "none", d
 const CARDS = [
   { name: "Shaw Portal", icon: "dashboard", st: "Healthy",
     checks: [chk("Service", "Healthy", "Responding", "4 ms"), chk("Database", "Healthy", "Connected to the shell database", "18 ms"), chk("Background job notifications.digest", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 06:00:02 · Succeeded")],
-    kv: [["Release", "1.42.0 · 9f3c2a1"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "62 ms"]] },
+    kv: [["Release", "deploy/uat/shell-api-20261208-083910 · 15616065e"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "62 ms"]] },
   { name: "Home", icon: "home", st: "No API", note: "This plugin has no API, so there is nothing to check.",
-    kv: [["Release", "1.42.0 · 9f3c2a1"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "—"]] },
+    kv: [["Release", "—"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "—"]] },
   { name: "Adviser Dashboard", icon: "real_estate_agent", st: "Unhealthy",
     checks: [chk("Service", "Healthy", "Responding", "6 ms"), chk("Database", "Unhealthy", "No answer within 5 seconds", "5,004 ms"), chk("Shell", "Healthy", "The shell answered", "21 ms"), chk("Background job warehouse.sync", "Unhealthy", "The last run failed", "9 ms", "Last run 08-12-2026 05:00:00 · Failed")],
     kv: [["Release", "Development build"], ["Environment", "Not known"], ["Checked", "08-12-2026 09:14:06"], ["Response time", "5,112 ms"]] },
   { name: "OFA Dashboard", icon: "fact_check", st: null, loading: true },
   { name: "Compliance Dashboard", icon: "verified_user", st: "No health check yet", note: "This plugin's API answers, but it has no health check yet.",
-    kv: [["Release", "2.3.1 · 41be07d"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "48 ms"]] },
+    kv: [["Release", "deploy/uat/compliance-dashboard-api-20261208-084226 · 41be07d1c"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "48 ms"]] },
   { name: "Plugin0", icon: null, st: "Unreachable", note: "The plugin's API did not answer.",
     kv: [["Release", "Not known"], ["Environment", "Not known"], ["Checked", "08-12-2026 09:14:15"], ["Response time", "No answer after 10 seconds"]] },
+];
+
+/* B202: the audit log, changes only, newest first. Fictional people and accounts */
+const ar = (when, person, as, plugin, action, subject, detail) => ({ when, person, as, plugin, action, subject, detail });
+/* B204: the shell's own rows read Shaw Portal. B208: names, never a login, in Acting as and Detail */
+const AUDIT = [
+  ar("08-12-2026 09:02:41", "Jordan Lee", "—", "Portfolio Services", "Master spreadsheet uploaded", "OFA master spreadsheet", "master-2026-12.xlsx · 1,204 rows"),
+  ar("08-12-2026 08:47:10", "Sam Patel", "—", "Shaw Portal", "Pilot member added", "Early access pilot", "Ada Marchetti added"),
+  ar("07-12-2026 16:20:55", "Jordan Lee", "—", "Shaw Portal", "Pilot plugins set", "Early access pilot", "Adviser Dashboard, OFA Dashboard"),
+  ar("07-12-2026 15:58:03", "Jordan Lee", "—", "Shaw Portal", "Pilot group created", "Early access pilot", "Created with no members"),
+  ar("07-12-2026 11:31:26", "Sam Patel", "Luke Hoffmann", "Shaw Portal", "Feature switch set", "refresh-test-data", "Off to On · Test"),
+  ar("06-12-2026 14:12:09", "Jordan Lee", "—", "Shaw Portal", "Pilot member removed", "Early access pilot", "Luke Hoffmann removed"),
+  ar("05-12-2026 10:05:44", "Sam Patel", "—", "Compliance Dashboard", "Feature switch set", "audit-export", "On to Off · Test"),
+  ar("04-12-2026 17:40:12", "Jordan Lee", "—", "Portfolio Services", "Master spreadsheet uploaded", "OFA master spreadsheet", "master-2026-11.xlsx · 1,187 rows"),
+  ar("04-12-2026 09:18:30", "Sam Patel", "Ada Marchetti", "Shaw Portal", "Feature switch set", "sidebar-delay-seconds", "3 to 5 · Test"),
 ];
 
 class Component extends ShellBoard {
@@ -3772,12 +3951,67 @@ class Component extends ShellBoard {
     const dev = (p.viewer || "Developer") === "Developer";
     const acctOn = s.acct === null ? !!p.accountMenuOpen : s.acct;
     const q0 = s.query || "";
+    const au = p.auditState || "Loaded";
     const cards = CARDS.map(c => { const load = !!c.loading || s.refreshing; return {
       name: c.name, icon: c.icon || "extension" /* a plugin with no icon of its own */, busy: load ? "true" : "false",
       chip: load ? null : c.st, tone: T[c.st] || "none", loading: load, loadLabel: "Checking " + c.name,
       note: load ? null : (c.note || null), hasChecks: !load && !!(c.checks && c.checks.length), checks: c.checks || [], checksLabel: "Checks for " + c.name,
       hasKv: !load && !!c.kv, kv: (c.kv || []).map(([k, v]) => ({ k, v })) }; });
-    return {
+    /* Option C: the check matrix, built from the same cards */
+    const KIND = (k) => /^Background job/.test(k.name) ? "Background jobs" : /^Database/.test(k.name) ? "Database" : k.name, COLS = ["Service", "Database", "Shell", "Background jobs"];
+    const relOf = (c) => { const r = ((c.kv || []).find(x => x[0] === "Release") || [])[1]; const m = r ? /^(deploy\/[a-z]+\/.+-(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)\d\d) · (\w+)$/.exec(r) : null; if (!m) return null; const built = m[4] + "-" + m[3] + "-" + m[2] + " " + m[5] + ":" + m[6]; return { text: m[7] + " · " + built, tag: m[1], commit: m[7], built }; };
+    const mx = cards.map((c, i) => { const c0 = CARDS[i], load = c.loading, rel = load ? null : relOf(c0), ks = (c0.checks || []).map(k => Object.assign({}, k, { tone: T[k.st] || "none" }));
+      return Object.assign({}, c, { aria: c0.name + (c.chip ? ": " + c.chip : ""), rel, relNa: rel ? null : load ? null : c0.st === "No API" ? "No API" : "Not reported", checked: load ? "—" : (((c0.kv || []).find(x => x[0] === "Checked") || [])[1] || "—"), checks: ks,
+        cells: COLS.map(col => { const g = ks.filter(k => KIND(k) === col); if (load || !g.length) return { on: null, na: load ? "—" : c0.st === "No API" ? "No API" : "—" }; const bad = g.find(k => k.tone === "bad"), skip = g.every(k => k.st === "Skipped"); return { on: "true", na: null, tone: bad ? "bad" : skip ? "skip" : "ok", icon: bad ? "error" : skip ? "remove" : "check", label: bad ? bad.st : skip ? "Skipped" : g.length > 1 ? g.length + " healthy" : g[0].ms, aria: c0.name + " · " + col, checks: g }; }) }); });
+    /* B218 (SHELL-F-267), B221 (SHELL-F-269): the Logs card's log rows and Events timeline. Sample rows; IDs, methods and details are sample values */
+    const LS = p.logs || "Log rows · Loaded", evTab = (s.lgTab || (/^Events/.test(LS) ? "ev" : "rows")) === "ev";
+    if (this._lsK !== LS) { this._lsK = LS; Object.assign(this.state, { lgTab: /^Events/.test(LS) ? "ev" : "rows", lgOpen: LS === "Log rows · One row opened" ? { l0: true } : {}, evOpen: {}, fOn: /Filter open$/.test(LS), evF: LS === "Events · Filtered" ? { kinds: ["Account event", "Error"], person: "All", plugin: "OFA Dashboard", from: "08-12-2026", to: "" } : null, lgF: null, fd: null, selOpen: null }); }
+    const st = this.state, lw = (k, v) => ({ k, v });
+    const LOGS = [
+      { id: "l0", when: "08-12-2026 09:58:12", level: "Error", plugin: "OFA Dashboard", person: "Corinne Abbott", method: "POST /api/cycle/issue", msg: "The month could not be issued: a signing request failed to send.", action: "7f3a91c2", trace: "4be1d07a9c55", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nSed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+      { id: "l1", when: "08-12-2026 09:51:40", level: "Warning", plugin: "Adviser Dashboard", person: "Hannah Ilves", method: "GET /api/questionnaire", msg: "The warehouse answered slowly (5,004 ms).", action: "2c8e4b10", trace: "9d0f61a2e3b4", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { id: "l2", when: "08-12-2026 09:44:03", level: "Information", plugin: "Shaw Portal", person: "MuhammedAli Khan", method: "PUT /api/feature-switches/exceptions-report", msg: "Feature switch turned on.", action: "b61d2f07", trace: "e1a7c3d95f20", det: "Lorem ipsum dolor sit amet." },
+      { id: "l3", when: "08-12-2026 09:31:27", level: "Information", plugin: "OFA Dashboard", person: "—", method: "JOB monthly-cycle", msg: "The monthly cycle job ran: 412 accounts.", action: "0a4c8e3f", trace: "53b9e2a1c7d6", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { id: "l4", when: "08-12-2026 09:12:55", level: "Information", plugin: "Compliance Dashboard", person: "Dervla Keane", method: "GET /api/compliance-review", msg: "Compliance review read.", action: "c3e0a7b4", trace: "71f2d8b0a6e9", det: "Lorem ipsum dolor sit amet." },
+    ];
+    const LVT = { Error: "bad", Warning: "wait", Information: "none" };
+    const EV = [
+      { id: "e0", when: "08-12-2026 09:58", kind: "Error", plugin: "OFA Dashboard", person: "Corinne Abbott", sum: "The month could not be issued: a signing request failed to send.", action: "7f3a91c2", trace: "4be1d07a9c55", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nSed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+      { id: "e1", when: "08-12-2026 09:44", kind: "Feature switch", plugin: "Shaw Portal", person: "MuhammedAli Khan", sum: "Turned on Exceptions report" },
+      { id: "e2", when: "08-12-2026 09:31", kind: "Job run", plugin: "OFA Dashboard", person: "—", sum: "Monthly cycle job ran, 412 accounts" },
+      { id: "e3", when: "08-12-2026 09:20", kind: "Account event", plugin: "OFA Dashboard", person: "Owen Pritchard", sum: "S20167 moved to quarantine" },
+      { id: "e4", when: "07-12-2026 16:05", kind: "Account event", plugin: "OFA Dashboard", person: "Corinne Abbott", sum: "S20114 answers entered by the OFA Team" },
+      { id: "e5", when: "07-12-2026 06:00", kind: "Job run", plugin: "Shaw Portal", person: "—", sum: "Notifications digest job ran, 38 emails" },
+      { id: "e6", when: "06-12-2026 11:12", kind: "Feature switch", plugin: "Compliance Dashboard", person: "Sam Patel", sum: "Turned off Audit export" },
+    ];
+    const KINDS = ["Feature switch", "Job run", "Account event", "Error"], KICON = { "Feature switch": "toggle_on", "Job run": "schedule", "Account event": "person", Error: "error" }, KT = { Error: "bad" };
+    const PLUGS = ["Shaw Portal", "Adviser Dashboard", "OFA Dashboard", "Compliance Dashboard"], PEOPLE = [...new Set(EV.map(e => e.person).filter(x => x !== "—"))].sort();
+    const dk = (d) => /^\d\d-\d\d-\d{4}/.test(d || "") ? d.slice(6, 10) + d.slice(3, 5) + d.slice(0, 2) : null;
+    const EF = st.evF, evHit = EV.filter(e => !EF || ((EF.kinds == null || EF.kinds.includes(e.kind)) && (EF.person === "All" || !EF.person || EF.person === e.person) && (EF.plugin === "All" || !EF.plugin || EF.plugin === e.plugin) && (!dk(EF.from) || dk(e.when) >= dk(EF.from)) && (!dk(EF.to) || dk(e.when) <= dk(EF.to))));
+    const evChips = !EF ? [] : [].concat(EF.kinds ? [{ label: "Kind: " + (EF.kinds.length ? EF.kinds.join(", ") : "None"), k: "kinds", v: null }] : []).concat(EF.person && EF.person !== "All" ? [{ label: "Person: " + EF.person, k: "person", v: "All" }] : []).concat(EF.plugin && EF.plugin !== "All" ? [{ label: "Plugin: " + EF.plugin, k: "plugin", v: "All" }] : []).concat(EF.from || EF.to ? [{ label: "When: " + (EF.from || "…") + " – " + (EF.to || "…"), k: "dates", v: null }] : []).map(c => ({ label: c.label, clear: () => this.setState({ evF: Object.assign({}, this.state.evF, c.k === "dates" ? { from: "", to: "" } : { [c.k]: c.v }) }) }));
+    const lgLoading = LS === "Log rows · Loading" || LS === "Events · Loading", lgRowsOn = LS === "Log rows · Loaded" || LS === "Log rows · One row opened" || LS === "Log rows · Capped" || LS === "Log rows · Filter open";
+    const fl = st.lgF || { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" }, fd = st.fd || (evTab ? Object.assign({ kinds: null, person: "All", plugin: "All", from: "", to: "" }, st.evF || {}) : Object.assign({}, fl));
+    const setD = (o) => this.setState({ fd: Object.assign({}, fd, o) }), sel = (key, lab, opts) => { const op = st.selOpen === key; return { v: fd[key] || "All", ae: op ? "true" : "false", open: op ? "true" : null, go: () => this.setState({ selOpen: op ? null : key }), opts: opts.map(o => ({ label: o, sel: o === (fd[key] || "All") ? "true" : "false", pick: () => this.setState({ fd: Object.assign({}, fd, { [key]: o }), selOpen: null }) })) }; };
+    const lgN = ["from", "to", "id", "person", "text"].filter(k => (fl[k] || "").trim()).length + (fl.plugin !== "All" ? 1 : 0) + (fl.level !== "All" ? 1 : 0), evN = evChips.length, nF = evTab ? evN : lgN;
+    const logsVals = {
+      lgTabs: [["rows", "Log rows"], ["ev", "Events"]].map(([k, l]) => ({ label: l, sel: (k === "ev") === evTab ? "true" : "false", act: (k === "ev") === evTab ? "true" : null, go: () => this.setState({ lgTab: k }) })),
+      isRows: !evTab, isEvents: evTab, lgLoading,
+      lgWin: (fl.from || "08-12-2026 09:00") + " to " + (fl.to || "08-12-2026 10:00") + (fl.level !== "All" ? " · Level: " + fl.level : "") + (fl.plugin !== "All" ? " · Plugin: " + fl.plugin : "") + ((fl.person || "").trim() ? " · Person: " + fl.person.trim() : "") + ((fl.id || "").trim() ? " · ID: " + fl.id.trim() : "") + ((fl.text || "").trim() ? " · Text: " + fl.text.trim() : ""),
+      lgTable: lgRowsOn, lgRows: (lgRowsOn ? LOGS : []).filter(l => fl.level === "All" || l.level === fl.level).filter(l => fl.plugin === "All" || l.plugin === fl.plugin).map(l => { const o = !!(st.lgOpen || {})[l.id]; return Object.assign({}, l, { tone: LVT[l.level], open: o, ae: o ? "true" : "false", expIc: o ? "expand_less" : "expand_more", expName: o ? "Hide the details" : "Show the details", toggle: () => this.setState({ lgOpen: Object.assign({}, this.state.lgOpen, { [l.id]: !o }) }) }); }),
+      lgNote: LS === "Log rows · Empty" ? "No log entries in this window." : LS === "Log rows · Error" ? "The logs could not be read." : null, lgNoteRole: LS === "Log rows · Error" ? "alert" : "status",
+      lgCap: !evTab && LS === "Log rows · Capped",
+      evChips: evTab && evChips.length ? evChips : null, evClear: () => this.setState({ evF: null }),
+      evList: evTab && !lgLoading && LS !== "Events · Empty" && evHit.length > 0, evRows: (LS === "Events · Empty" ? [] : evHit).map(e => { const o = !!(st.evOpen || {})[e.id], err = e.kind === "Error"; return Object.assign({}, e, { icon: KICON[e.kind], tone: KT[e.kind] || "none", open: err && o, ae: o ? "true" : "false", expIc: o ? "expand_less" : "expand_more", expName: o ? "Hide the details" : "Show the details", toggle: err ? () => this.setState({ evOpen: Object.assign({}, this.state.evOpen, { [e.id]: !o }) }) : null }); }),
+      evNote: evTab && !lgLoading && (LS === "Events · Empty" || !evHit.length) ? "No events in this window." : null,
+      lgFName: nF ? "Filter the list · " + nF + " on" : "Filter the list", lgFIc: nF ? "filter_alt" : "filter_list",
+      openF: () => this.setState({ fOn: true, fd: null, selOpen: null }), closeF: () => this.setState({ fOn: false, fd: null, selOpen: null }),
+      fOn: !!st.fOn, fTitle: evTab ? "Filter · Events" : "Filter · Logs", fLogs: !evTab, fEvents: evTab,
+      resetF: () => this.setState({ fd: evTab ? { kinds: null, person: "All", plugin: "All", from: "", to: "" } : { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" } }),
+      applyF: () => this.setState(evTab ? { evF: Object.assign({}, fd), fOn: false, fd: null, selOpen: null } : { lgF: Object.assign({}, fd), fOn: false, fd: null, selOpen: null }),
+      fl: { from: fd.from || "", to: fd.to || "", id: fd.id || "", person: fd.person || "", text: fd.text || "", onFrom: (e) => setD({ from: e.target.value }), onTo: (e) => setD({ to: e.target.value }), onId: (e) => setD({ id: e.target.value }), onPerson: (e) => setD({ person: e.target.value }), onText: (e) => setD({ text: e.target.value }), plugin: sel("plugin", "Plugin", ["All"].concat(PLUGS)), level: sel("level", "Level", ["All", "Error", "Warning", "Information"]) },
+      fe: { all: () => setD({ kinds: null }), none: () => setD({ kinds: [] }), kinds: KINDS.map(k => { const cur = fd.kinds == null ? KINDS : fd.kinds, on = cur.includes(k); return { label: k, on: on ? "true" : null, ac: on ? "true" : "false", go: () => { const n = on ? cur.filter(x => x !== k) : cur.concat(k); setD({ kinds: n.length === KINDS.length ? null : n }); } }; }), person: sel("person", "Person", ["All"].concat(PEOPLE)), plugin: sel("plugin", "Plugin", ["All"].concat(PLUGS)), from: fd.from || "", to: fd.to || "", onFrom: (e) => setD({ from: e.target.value }), onTo: (e) => setD({ to: e.target.value }) },
+    };
+    return Object.assign(logsVals, { mx }, {
       query: q0, hasQuery: q0.length > 0, onQuery: (e) => this.setState({ query: e.target.value }), clearQuery: () => this.setState({ query: "" }),
       goPilots: () => { window.location.href = "shell.html#pilots"; },
       goSwitches: () => { window.location.href = "shell.html#switches"; },
@@ -3796,6 +4030,9 @@ class Component extends ShellBoard {
       goPrefs: () => { window.location.href = "shell.html#preferences"; },
       isLoading: false,
       isDevPage: dev, notDev: !dev, cards,
+      auLoading: au === "Loading", auTable: au === "Loaded" || au === "Empty" || au === "Loading" || au === "Plugin unreadable",
+      auRows: (au === "Loaded" || au === "Plugin unreadable") ? AUDIT : [],
+      auNote: au === "Empty" ? "No audit entries match." : au === "Error" ? "The audit log could not be read." : au === "Plugin unreadable" ? "Portfolio Services's entries could not be read." : null,
       refreshAll: () => { this.setState({ refreshing: true }); clearTimeout(this._rf); this._rf = setTimeout(() => this.setState({ refreshing: false }), 900); },
       toggleBell: () => this.setState({ bell: !s.bell }), closeBell: () => this.setState({ bell: false }), bellOn: s.bell,
       notes: [
@@ -3803,7 +4040,7 @@ class Component extends ShellBoard {
         { title: "Annature envelope signed by L & S Brennan", line: "2 hours ago" },
         { title: "Monthly fee run completed", line: "Yesterday, 6:02 pm" },
       ],
-    };
+    });
   }
 }
 
@@ -4289,8 +4526,8 @@ class Component extends ShellBoard {
   renderVals() {
     const s = this.state, open = s.pinned || s.hover, role = this.props.role ?? "Development team", dev = role === "Development team", ss = this.props.shellState || "As drawn", noPl = ss === "No plugins assigned" || ss === "Plugin list unavailable" || ss === "Sign-in check fails" /* B175: with no identity, no plugin list is read */, empty = role === "No plugins" || noPl, noSent = role !== "Development team" /* B176: only Plugin0 sends the landing page cards */;
     /* Q10, Q12: search results under the 420px toolbar box; Q11: the shell's error and empty states; Q14b: the shell too old to pass cards. Every state carries plain words (O57) */
-    const srQ = ss === "Search · results" ? "Re" : ss === "Search · no matches" ? "Quokka" : ss === "Search · loading" ? "Re" : s.query, srLoad = ss === "Search · loading", PAGES = [{ title: "Plugin0", line: "Plugin", icon: "menu_book", dev: true }, { title: "Adviser Dashboard", line: "Plugin", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20' }, { title: "Renewal tracker", line: "OFA Dashboard", icon: "draw" }, { title: "Initial OFAs", line: "OFA Dashboard", icon: "inbox" }, { title: "Preferences", line: "Shell", icon: "tune" }].filter(x => !x.dev || dev), hits = srQ ? PAGES.filter(x => (x.title + " " + x.line).toLowerCase().includes(srQ.toLowerCase())) : [];
-    const ST = { "Plugin fails to load": ["error", "Plugin0 could not be loaded. Try again later." /* B148 (SHELL-B-243): the app names the plugin; "This plugin could not be loaded. Try again later." only when it has no name */, null, "Try again"], "Sign-in check fails": ["person_off", "We couldn't confirm who you are right now.", null, "Try again"], "No plugins assigned": ["extension_off", "No plugins assigned", null, "Request access"] /* B140: "No access to this plugin" draws no card: the shell stays on Home */, "Page not found": ["link_off", "This page could not be found. Check the link or go back to Home.", null, null], "Not in pilot": ["science", "This page is in a pilot", "It is open to the people taking part for now. Ask your manager if you should be one of them.", null, "Pilot"] /* B160: a plugin held in a pilot the person is not part of; rail and top bar stay, no button */ }[ss] || null;
+    const srQ = ss === "Search · results" ? "Re" : ss === "Search · no matches" ? "Quokka" : ss === "Search · loading" ? "Re" : s.query, srLoad = ss === "Search · loading", PAGES = [{ title: "Plugin0", line: "Plugin", icon: "menu_book", dev: true }, { title: "Adviser Dashboard", line: "Plugin", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20' }, { title: "Renewal tracker", line: "OFA Dashboard", icon: "draw" }, { title: "Initial OFAs", line: "OFA Dashboard", icon: "inbox" }, { title: "Preferences", line: "Shell", icon: "tune" }, { title: "Lorem ipsum dolor sit amet", line: "Information", icon: "info", info: true } /* B214 (SHELL-F-021): a result that is information only: no hover, pointer, chevron or link look; its words lorem ipsum */].filter(x => !x.dev || dev).map(x => Object.assign({ cur: x.info ? "default" : "pointer", info: x.info ? "true" : null }, x, { info: x.info ? "true" : null })), hits = srQ ? PAGES.filter(x => (x.title + " " + x.line).toLowerCase().includes(srQ.toLowerCase())) : [];
+    const ST = { "Plugin fails to load": ["error", "Plugin0 could not be loaded. Try again later." /* B148 (SHELL-B-243): the app names the plugin; "This plugin could not be loaded. Try again later." only when it has no name */, null, "Try again"], "Sign-in check fails": ["person_off", "We couldn't confirm who you are right now.", null, "Try again"], /* B212: "No plugins assigned" draws the one no-access page (noAccOn) */ /* B140: "No access to this plugin" draws no card: the shell stays on Home */ "Page not found": ["link_off", "This page could not be found. Check the link or go back to Home.", null, null], "Not in pilot": ["science", "This page is in a pilot", "It is open to the people taking part for now. Ask your manager if you should be one of them.", null, "Pilot"] /* B160: a plugin held in a pilot the person is not part of; rail and top bar stay, no button */ }[ss] || null;
     return {
       sbWidth: open ? "268px" : "72px", glyphCol: open ? "40px" : "54px", labelOpacity: open ? 1 : 0, labelDelay: open ? "60ms" : "0ms", labelHits: open ? "auto" : "none",
       hoverIn: () => { clearTimeout(this._sbT); this._sbT = null; if (!this.state.hover) this.setState({ hover: true }); }, hoverOut: () => { clearTimeout(this._sbT); this._sbT = setTimeout(() => { this._sbT = null; this.setState({ hover: false }); }, (() => { try { const v = parseInt(localStorage.getItem("shaw.sidebarDelay"), 10); return (v >= 1 && v <= 10 ? v : 3) * 1000; } catch (e) { return 3000; } })()); }, pinned: s.pinned ? "true" : null, togglePin: () => this.setState({ pinned: !s.pinned }),
@@ -4305,8 +4542,8 @@ class Component extends ShellBoard {
       hasCards: !empty && !noSent && !ST && ss !== "Shell too old for cards", noCards: (empty || (noSent && ss !== "Shell too old for cards")) && !ST && ss !== "Plugin list unavailable", devOn: dev,
       srOn: !!srQ, srLoading: srLoad, srHits: !srLoad && hits.length > 0, srList: hits, srCount: String(hits.length), srNone: !srLoad && !!srQ && !hits.length, srNoneText: "No matches for “" + srQ + "”",
       badge: s.read ? null : "3", allRead: s.read ? "true" : null, markRead: () => this.setState({ read: true }),
-      plUnav: ss === "Plugin list unavailable" || ss === "Sign-in check fails" /* B175 */, pad0: open ? "8px" : "0px", whoOk: ss !== "Sign-in check fails", whoBad: ss === "Sign-in check fails",
-      stOn: !!ST, stIcon: ST ? ST[0] : null, stTitle: ST ? ST[1] : null, stText: ST ? ST[2] : null, stBtn: ST ? ST[3] : null, stEyebrow: ST ? ST[4] || null : null, stGo: () => {},
+      plUnav: ss === "Plugin list unavailable" || ss === "Sign-in check fails" /* B175 */, pad0: open ? "8px" : "0px", whoOk: ss !== "Sign-in check fails", whoBad: ss === "Sign-in check fails", photo: ss !== "Sign-in check fails" && this.props.photo === true /* B214 */, initials: ss !== "Sign-in check fails" && this.props.photo !== true,
+      noAccOn: ss === "No plugins assigned" /* B212 */, stOn: !!ST, stIcon: ST ? ST[0] : null, stTitle: ST ? ST[1] : null, stText: ST ? ST[2] : null, stBtn: ST ? ST[3] : null, stEyebrow: ST ? ST[4] || null : null, stGo: () => {},
       headOn: !["Page not found", "Sign-in check fails", "Plugin fails to load", "Not in pilot"].includes(ss) /* B149 */, stNote: ss === "Plugin fails to load" /* B150 */,
       oldOn: ss === "Shell too old for cards", oldCards: (dev ? ["plugin0-fixture"] : []).concat(["advisor-dashboard"]),
     };
@@ -4316,7 +4553,7 @@ class Component extends ShellBoard {
 return Component;
 })();
 const BOARDS = { home: BOARD_home, plugin0: BOARD_plugin0, preferences: BOARD_preferences, actas: BOARD_actas, switches: BOARD_switches, pilots: BOARD_pilots, developer: BOARD_developer, launcher: BOARD_launcher };
-const PROPS = {home: (p) => ({ role: p.homeRole ?? "Development team", named: p.homeNamed ?? true, keepOpen: p.homeKeepOpen ?? false, shellState: p.homeShellState ?? "As drawn", accountMenuOpen: p.homeAccountMenuOpen ?? false }), plugin0: (p) => ({ noAccess: p.plugin0NoAccess ?? false, notificationsOpen: p.plugin0NotificationsOpen ?? false, notifications: p.plugin0Notifications ?? "Two unread", accountMenuOpen: p.plugin0AccountMenuOpen ?? false, developer: p.plugin0Developer ?? true }), preferences: (p) => ({ pluginCount: p.preferencesPluginCount ?? 3, savedDefaultUnavailable: p.preferencesSavedDefaultUnavailable ?? false, releaseState: p.preferencesReleaseState ?? "Test site", accountMenuOpen: p.preferencesAccountMenuOpen ?? false, developer: p.preferencesDeveloper ?? true }), actas: (p) => ({ state: p.actasState ?? "open", recent: p.actasRecent ?? true, refreshStep: p.actasRefreshStep ?? "Starting… (no percentage yet)", refreshError: p.actasRefreshError ?? "The refresh failed." }), switches: (p) => ({ pageState: p.switchesPageState ?? "Loaded", history: p.switchesHistory ?? "Closed", saveResult: p.switchesSaveResult ?? "Saved", developer: p.switchesDeveloper ?? true, accountMenuOpen: p.switchesAccountMenuOpen ?? false }), pilots: (p) => ({ pageState: p.pilotsPageState ?? "Populated", dialog: p.pilotsDialog ?? "None", accountMenuOpen: p.pilotsAccountMenuOpen ?? false }), developer: (p) => ({ viewer: p.developerViewer ?? "Developer", accountMenuOpen: p.developerAccountMenuOpen ?? false }), launcher: (p) => ({ runAnimation: p.launcherRunAnimation ?? false })};
+const PROPS = {home: (p) => ({ role: p.homeRole ?? "Development team", named: p.homeNamed ?? true, keepOpen: p.homeKeepOpen ?? false, shellState: p.homeShellState ?? "As drawn", photo: p.homePhoto ?? false, accountMenuOpen: p.homeAccountMenuOpen ?? false }), plugin0: (p) => ({ noAccess: p.plugin0NoAccess ?? false, notificationsOpen: p.plugin0NotificationsOpen ?? false, notifications: p.plugin0Notifications ?? "Two unread", accountMenuOpen: p.plugin0AccountMenuOpen ?? false, developer: p.plugin0Developer ?? true }), preferences: (p) => ({ pageState: p.preferencesState ?? "As drawn", pluginCount: p.preferencesPluginCount ?? 3, savedDefaultUnavailable: p.preferencesSavedDefaultUnavailable ?? false, releaseState: p.preferencesReleaseState ?? "Test site", accountMenuOpen: p.preferencesAccountMenuOpen ?? false, developer: p.preferencesDeveloper ?? true }), actas: (p) => ({ state: p.actasState ?? "open", recent: p.actasRecent ?? true, refreshStep: p.actasRefreshStep ?? "Starting… (no percentage yet)", refreshError: p.actasRefreshError ?? "The refresh failed." }), switches: (p) => ({ pageState: p.switchesPageState ?? "Loaded", history: p.switchesHistory ?? "Closed", saveResult: p.switchesSaveResult ?? "Saved", developer: p.switchesDeveloper ?? true, accountMenuOpen: p.switchesAccountMenuOpen ?? false }), pilots: (p) => ({ pageState: p.pilotsPageState ?? "Populated", dialog: p.pilotsDialog ?? "None", accountMenuOpen: p.pilotsAccountMenuOpen ?? false }), developer: (p) => ({ viewer: p.developerViewer ?? "Developer", accountMenuOpen: p.developerAccountMenuOpen ?? false, auditState: p.developerAuditState ?? "Loaded", logs: p.developerLogs ?? "Log rows · Loaded" }), launcher: (p) => ({ runAnimation: p.launcherRunAnimation ?? false })};
 const HASH = {"plugin0": "Shell-Plugin0", "preferences": "Shell-Preferences", "actas": "Shell-ActAs", "switches": "Shell-FeatureSwitches", "pilots": "Shell-Pilots", "developer": "Shell-Developer", "launcher": "Launcher", "home": "LandingPagePlugin"};
 class Component extends DCLogic {
   constructor(props) { super(props); this.state = { board: null, __tick: 0 }; this.__b = null; }

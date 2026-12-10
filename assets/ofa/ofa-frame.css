@@ -30,7 +30,7 @@ input[matInput],textarea[matInput]{font:400 13px/20px var(--f)}
 mat-select{font:400 12px/16px var(--f)}
 mat-select mat-icon{font-size:24px;width:24px;height:24px}
 mat-checkbox,mat-radio-button{min-height:32px}
-mat-chip,mat-chip-option{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+mat-chip,mat-chip-option,mat-chip-row{height:24px;padding:0 10px;border-radius:6px;font:400 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
 mat-chip[appearance="outlined"],mat-chip-option[appearance="outlined"],mat-chip,mat-chip-option{border-color:var(--mat-sys-surface-container-high)}
 mat-chip[highlighted],mat-chip-option[selected]{background:var(--mat-sys-secondary-container);border-color:var(--mat-sys-secondary-container);color:var(--mat-sys-on-secondary-container)}
 mat-chip mat-icon,mat-chip-option mat-icon{font-size:16px}
@@ -1093,7 +1093,7 @@ table.ot[data-frz="bk"] thead th:is(:nth-child(1),:nth-child(2),:nth-child(3)){z
 table.ot[data-frz="bk"] tbody tr:nth-child(even)>td:is(:nth-child(1),:nth-child(2),:nth-child(3)){background-color:inherit}
 table.ot[data-frz="bk"] tfoot td:is(:nth-child(1),:nth-child(2),:nth-child(3)){z-index:6!important;background-color:var(--mat-sys-surface-container-low)!important}
 /* B70: an applied filter is a highlighted chip (the design system's selected chip), not a status chip; the "Filters on" row stays out of the frame-wide status-chip rule */
-.app-layer mat-chip-set[aria-label="Filters on"] mat-chip[highlighted]{background:var(--app-chip-selected-bg)!important;border:1px solid var(--app-chip-selected-bg)!important;color:var(--app-chip-selected-fg)!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;border-radius:var(--mat-chip-container-shape-radius,var(--app-radius))!important}
+.app-layer mat-chip-set[aria-label="Filters on"] mat-chip[highlighted]{background:var(--app-chip-selected-bg)!important;border:1px solid var(--app-chip-selected-bg)!important;color:var(--app-chip-selected-fg)!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:.06em!important;border-radius:var(--mat-chip-container-shape-radius,var(--app-radius))!important}
 .app-layer mat-chip-set[aria-label="Filters on"] mat-chip[highlighted] [matChipRemove],.app-layer mat-chip-set[aria-label="Filters on"] mat-chip[highlighted] mat-icon{color:var(--app-chip-selected-fg)!important}
 /* C154: the OFA Team's chip sheet. Chip text is always white; lime and amber chips take look D (bold white, 12px) by the OFA Team's decision, the contrast check set aside for these two */
 .app-layer mat-chip:is([data-tone="lv1"],[data-tone="att"],[data-tone="lv2"]){color:#FFFFFF!important;font-weight:700!important;font-size:12px!important;letter-spacing:.04em!important}
@@ -1330,3 +1330,21 @@ mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"]{gap:
 mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trw{padding:0 8px!important}
 mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trh>:is(.tl,[classname~="tl"]){flex:none!important;overflow:visible!important}
 mat-card:is(.trk,[classname~="trk"])[data-collapsed="true"][data-bo="true"] .trcf{gap:4px}
+/* B203 (ADVISOR-DASHBOARD-B-078): the Adviser board's read-only Rejected Initial OFA row is as tall as the rows that carry a menu */
+.app-layer table.ot > tbody > tr:is(.r52,[classname~="r52"]) > td[mat-cell]{height:52px}
+/* O139 (OFA-B-702): a required note left empty draws Material's error state: red outline, its "required" hint in red */
+.app-layer mat-form-field:is(.mof,[classname~="mof"])[data-err="true"] textarea:is(.moft,[classname~="moft"]){border-color:var(--mat-sys-error)!important;box-shadow:inset 0 0 0 1px var(--mat-sys-error)!important}
+.app-layer mat-form-field:is(.mof,[classname~="mof"])[data-err="true"] :is(.mofl,[classname~="mofl"]){color:var(--mat-sys-error)!important}
+.fgf .hint[data-err="true"]{color:var(--mat-sys-error)}
+/* B219 (ADVISOR-DASHBOARD-B-244): every field of a Questionnaire row stands level. A before line (with its undo) or the Next Reference Date's error line sits under its field, in space the whole row keeps, so no field moves */
+.app-layer table.ot > tbody > tr:is(.vb,[classname~="vb"]) > td[mat-cell]{padding-bottom:22px!important}
+.app-layer table.ot td:is(.vstk,[classname~="vstk"]) .cl{position:relative}
+.app-layer table.ot td:is(.vstk,[classname~="vstk"]) .cl>.sub{position:absolute;top:100%;left:0;margin-top:2px}
+.app-layer table.ot td:is(.vstk,[classname~="vstk"]) mat-form-field{position:relative}
+.app-layer table.ot td:is(.vstk,[classname~="vstk"]) mat-form-field>mat-error{position:absolute;top:100%;left:0;white-space:nowrap;margin-top:2px}
+/* O145 (OFA-F-451): the Account lookup timeline: a small icon per event and a plain vertical line joining them */
+mat-list[data-tl="true"] mat-list-item{position:relative}
+mat-list[data-tl="true"] mat-list-item::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:var(--mat-sys-outline-variant)}
+mat-list[data-tl="true"] mat-list-item:first-child::before{top:50%}
+mat-list[data-tl="true"] mat-list-item:last-child::before{bottom:50%}
+mat-list[data-tl="true"] mat-list-item>mat-icon{position:relative;z-index:1;background:var(--mat-sys-surface);border-radius:9999px}
