@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:30
+Updated: 2026-12-10 12:32
 
 ## Hub
 
@@ -55,6 +55,8 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | O143 | Arrangement record table is 35-79px wider than its card | ps | Open |
 | O144 | Back Office Requests: the S-Account column wraps | ps | Open |
 | B220 | Compliance Audit log is 13px wider than its card | compliance | Open |
+| O145 | PS account lookup: one S-Account, its status and a filterable event timeline with visuals; Audit log stays as is | ps | Open |
+| B221 | Developer page: one Events timeline with filters (feature switches, job runs, PS account events, errors) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -96,6 +98,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
+| | X | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | Raised 10-12 (Muhammed); waits on B221; PMBook row with the code |
 
 ## Portfolio Services (pointer: group 2: OFA-F-445, OFA-B-711 go given (hub 10-12))
 
@@ -112,6 +115,7 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | >> | 2 | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | go given (hub 10-12); PMBook row with the code |
 | | X | OFA-F-447 | Later: Audit log adopts the multi-pick filters (O140); waits on SHELL-F-268 | Functional | ?? | PMBook row with the code; waits on SHELL-F-268 |
 | | X | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | Raised 10-12 (Muhammed); after G2; PMBook row with the code |
+| | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | Raised 10-12 (Muhammed); waits on O145; PMBook row with the code |
 
 ## Portfolio Services 2 (pointer: group 2: OFA-B-706, OFA-B-708, OFA-B-710 go given (hub 10-12))
 
