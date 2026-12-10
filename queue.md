@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 16:17
+Updated: 2026-12-10 16:18
 
 ## Hub
 
@@ -128,11 +128,11 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-220 built, waiting merge 5b91e32ee)
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-220 built, waiting merge dc2c4e402)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | ADVISOR-DASHBOARD-F-220 | Later: Start an OFA notification form = the by-hand window with fee basis, salutation, signers, Reference Date today+365, notes and attachments | Functional | 8 | advisor / built, waiting merge 5b91e32ee; tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-F-220 | Later: Start an OFA notification form = the by-hand window with fee basis, salutation, signers, Reference Date today+365, notes and attachments | Functional | 8 | advisor / built, waiting merge dc2c4e402; tier: affected |
 
 ### Backlog (unscheduled)
 
