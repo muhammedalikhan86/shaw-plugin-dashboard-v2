@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 23:18
+Updated: 2026-12-11 10:10
 
 ## Hub
 
@@ -16,13 +16,13 @@ Updated: 2026-12-10 23:18
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-20. Workers: all five live (advisor opened 10-12 for B-244)
-22. Stack windows: none until function complete (user 10-12: parity checks and full runs deferred; tonight's window cancelled). Owed afterwards: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
-26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
+20. 20. Workers: none open (11-12); every worker queue is empty.
+22. 22. Stack windows: a stack for Muhammed from 11-12; it comes down before the UAT 24 release. Owed after the release: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
+26. 26. Running 11-12: .NET tests of every API on main (part of the full run)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
-31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
+31. 31. Running 11-12: full Jest run (all apps + table-tools) on main
 33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
-34. Function complete by Wed 16-12 (user 10-12). Building: ps G3 (F-451, F-449, F-453, F-455, B-713, B-715, B-717), ps2 G4 Initial OFA (F-454, F-456, F-458), advisor F-220, shell G7. HELD until then: UAT 24 cut and release, load-test rerun, speed round 2, full Jest, .NET helper, onboarding 1a, next designer round, telemetry, 03-12 parity findings. January: production go-live steps, dry run, backups, security review, handover.
+34. 34. Function complete reached 11-12 (Muhammed). Hub now: full test run, UAT 24 runbook (35), UAT 24 release. Still held: load-test rerun, speed round 2, onboarding 1a, next designer round, telemetry, 03-12 parity findings, SHELL-F-231. January: production go-live steps, dry run, backups, security review, handover.
 35. Before UAT 24: update docs/uat-runbook/uat-20/ofa-team.md flows 14.3 and 15 (new by-hand button, no nominate tick box) for OFA-F-454 and ADVISOR-DASHBOARD-F-220
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
@@ -105,7 +105,6 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
 ## Portfolio Services 2 (pointer: idle)
 
