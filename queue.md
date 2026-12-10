@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:27
+Updated: 2026-12-10 12:28
 
 ## Hub
 
@@ -18,7 +18,7 @@ Updated: 2026-12-10 12:27
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
 15. Tonight: OFA-F-308 O70 parity check (ps2).
 20. Workers: all five live (advisor opened 10-12 for B-244)
-22. Stack windows: shell G3+G4 rerun (now, from 12:26) > advisor G2 layout + B-248 console > ps F-445 parity (O141) > per-API .NET tests helper
+22. Stack windows: shell G3+G4 rerun (after its G5 Integration) > compliance B-211 layout > advisor G2 layout + B-248 console > ps F-445 parity (O141) > per-API .NET tests helper
 24. Designer: 2026-12-10 (b) round back (Muhammed 10-12); a helper syncs both rounds, then checks O134, O139, O140, O141, B211, B202, B206. B218 is built; B219 next prompt
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
@@ -85,11 +85,11 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 5: SHELL-F-268 Integration since 12:35 (component))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | SHELL-F-268 | Later: Table toolkit: multi-pick values filter with All/None and type-to-add (O140) | Functional | ?? | shell / go given (hub 10-12); tier: component; PMBook row with the code |
+| >> | 5 | SHELL-F-268 | Later: Table toolkit: multi-pick values filter with All/None and type-to-add (O140) | Functional | ?? | shell / Integration since 12:35 (component) |
 
 ### Backlog (unscheduled)
 
