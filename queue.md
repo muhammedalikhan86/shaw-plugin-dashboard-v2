@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 11:01
+Updated: 2026-12-10 11:03
 
 ## Hub
 
@@ -26,6 +26,7 @@ Updated: 2026-12-10 11:01
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 27. Next designer prompt: B218 (Developer page Logs section, SHELL-F-267 built) and B219 (Adviser questionnaire blank line)
 28. Shell-target layout check for SHELL-B-304 after advisor window
+29. Stack windows: shell layout (now) > ps F-443 (~40 min) > ps2 at Integration > per-API .NET tests
 
 ### On hold
 
@@ -138,6 +139,9 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | | 1 | ADVISOR-DASHBOARD-B-244 | Later: Adviser questionnaire table: an edited cell shows its old value under the field and the field jumps up; keep every field on one line | Functional | 2 | building (advisor, since 10:01), tier: affected; PMBook row with the code |
 | ready | 2 | ADVISOR-DASHBOARD-B-240 | Later: Extend the hold for National (Muhammed 10-12: yes) | Functional | 2 | group 2, after OFA-B-708 is on main; tier: affected |
 | | 2 | ADVISOR-DASHBOARD-B-245 | Later: Adviser screen: the four small reads stall together under load (UAT 23 load test, 10 s each, p50 0.2 s) | Functional | ?? | PMBook row with the code |
+| | 2 | ADVISOR-DASHBOARD-B-246 | Later: Signatories: the Change how <name> signs comboboxes have a tip but no info icon | Functional | ?? | PMBook row with the code |
+| | 2 | ADVISOR-DASHBOARD-B-247 | Later: Questionnaire Tracking card ends 114px above the window bottom | Functional | ?? | PMBook row with the code |
+| | 2 | ADVISOR-DASHBOARD-B-248 | Later: POST /client-errors refused on the Adviser page | Functional | ?? | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
