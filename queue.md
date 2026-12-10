@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 10:32
+Updated: 2026-12-11 10:34
 
 ## Hub
 
@@ -26,7 +26,6 @@ Updated: 2026-12-11 10:32
 35. Runbook for UAT 24 done 11-12 (4297c0e07, c4b4e9962). After the release, route to a worker: business-tests flow-16-initial-ofa.feature (adviser) still expects OFA Notification Form / Platform account / Send to the OFA Team (now Add an arrangement by hand / Platform / Submit); flow-13-15-initial-ofas.feature @skip 15.7 can be lifted.
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
-39. advisor (11-12, Muhammed), go given, tier affected: Initial OFA start window: S-Account first, expands to the account details like PS Add by hand; Adviser fields kept; Fee basis and Signers kept as the Adviser drop-downs; platform adding as on PS; flow-16 business test fixed. ID to be raised by advisor.
 
 ### On hold
 
@@ -46,6 +45,7 @@ Updated: 2026-12-11 10:32
 **UAT 24**
 0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845); SHELL-F-268 Table toolkit: multi-pick values filter with All/None and (9ca771aa3); OFA-F-444 Local test data carries the wordings as they are on UAT (0095ef57f); OFA-B-706 Remove the unused Change answer and Change signatory dialogs (0095ef57f); OFA-B-710 Business tests: fit the O130 inline answer-field steps to (0095ef57f); OFA-F-361 plan item 26: rerun the load tests on UAT 20 and publish; COMPLIANCE-DASHBOARD-B-211 closed-month Quarantine list overflows its card at 1440px (750b98073); SHELL-B-310 Layout check openers: skip when no month fits (97ed34aac); ADVISOR-DASHBOARD-B-240 Extend the hold for National (Muhammed 10-12: yes) (d2e4f9bf0); ADVISOR-DASHBOARD-B-245 Adviser screen: the four small reads stall together under (d2e4f9bf0); ADVISOR-DASHBOARD-B-246 Signatories: the Change how <name> signs comboboxes have a (d2e4f9bf0); ADVISOR-DASHBOARD-B-247 Questionnaire Tracking card ends 114px above the window (d2e4f9bf0); ADVISOR-DASHBOARD-B-248 POST /client-errors refused on the Adviser page (d2e4f9bf0); ADVISOR-DASHBOARD-B-249 (d2e4f9bf0); ADVISOR-DASHBOARD-B-250 Adviser screen: join the 4 small reads into one request (d2e4f9bf0); ADVISOR-DASHBOARD-B-252 Questionnaire width test measures the field only (8be818ba6); ADVISOR-DASHBOARD-B-253 Advisor chips in capitals, .06em spacing (8be818ba6); OFA-B-711 Identity lookup: fresh 6 h, served up to 12 h (d3a6d93fd); OFA-B-701 Issue refuses a month while the previous month end has not (d3a6d93fd); SHELL-F-269 Developer page Events timeline with filters (B221); SHELL-F-270 Developer page: health check matrix; SHELL-F-271 Shell chips in capitals, .06em spacing; SHELL-B-311 Layout check: clip fields to their scroll box before the; COMPLIANCE-DASHBOARD-B-212 All Compliance chips in capitals.06em spacing (4c93c033d); OFA-F-455 Reference Date more than 365 days or under 3 months ahead (fdea70126); ADVISOR-DASHBOARD-F-220 Start an OFA notification form = the by-hand window with (fc6bd5c0e); OFA-F-449 Logs record why an account is left out; OFA-F-445 OFA Dashboard Wording page; OFA-F-462 Adviser Start form side; OFA-F-454 By-hand window on Separate Initial OFAs with the 5 new; OFA-F-460 Material controls instead of underlined edits on both; OFA-F-458 Prepare and send preview like the renewals one; OFA-F-456 Download menu item beside Prepare and send electronically; ADVISOR-DASHBOARD-B-255 Questionnaire signatories (832b53c60); ADVISOR-DASHBOARD-B-256 Initial OFA start: platform account number takes free text (832b53c60); ADVISOR-DASHBOARD-B-257 Initial OFA start: more gap between Reference Date and (832b53c60); OFA-F-447 Audit log adopts the multi-pick filters (O140) (b886423be); OFA-F-308 the O70 Board Parity Check (1440px) and the @review-O70 (b886423be); OFA-B-718 Initial OFA tab: platform account number read-only with (b886423be); OFA-B-720 Initial OFA: Prepare and send electronically dialog holds (b886423be); OFA-B-715 PS load dialog lacks the board field list (12f50f1ae); OFA-B-717 All PS chips in capitals, .06em spacing (12f50f1ae); OFA-B-713 Enter the answers: multi-holder row (12f50f1ae); OFA-F-451 Account lookup: one S-Account (a11b859ea); OFA-F-453 Job run history read route for the shell Events timeline (a11b859ea); OFA-B-719 uspLeftOutAdd calls SYSUTCDATETIME directly (a11b859ea); SHELL-B-312 (9c0fcda68); OFA-B-721 fix the 0363 seed rows that sit outside a transaction (fac6990df).
 1. ps2 (hub 11-12): OFA-B-722 Initial OFAs Add by hand and Edit platform
+2. advisor (hub 11-12): ADVISOR-DASHBOARD-F-221 Initial OFA start window
 
 ## Designer rows (out with the designer)
 
@@ -119,10 +119,11 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-F-221 go given (hub 11-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | ADVISOR-DASHBOARD-F-221 | UAT 24: Initial OFA start window: S-Account first, expands to the details like PS; Adviser Fee basis and Signers drop-downs kept; platforms added as on PS | Functional | 5 | advisor / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
