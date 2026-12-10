@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 22:58
+Updated: 2026-12-10 23:07
 
 ## Hub
 
@@ -103,6 +103,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | >> | 4 | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / Integration since 23:10 (affected) |
 | >> | 4 | OFA-F-453 | Later: Job run history read route for the shell Events timeline | Functional | 3 | ps / Integration since 23:10 (affected) |
 | | 4 | OFA-B-719 | Later: usp_LeftOut_Add calls SYSUTCDATETIME directly; NowUtcEverywhereTests red | Functional | 1 | go given (hub 10-12); PMBook row with the code |
+| | 5 | OFA-B-721 | Later: fix the 0363 seed rows that sit outside a transaction (migration check red) | Functional | 1 | go given (hub 23:07); PMBook row with the code; migration 0372 |
 
 ### Backlog (unscheduled)
 
