@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 15:07
+Updated: 2026-12-10 15:11
 
 ## Hub
 
@@ -21,7 +21,7 @@ Updated: 2026-12-10 15:07
 26. After advisor window: helper runs PortfolioServices, AdvisorDashboard, ComplianceDashboard and Plugin0 .NET tests on main (Shell.Hosting changed in shell G1)
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 31. Full Jest run (all apps + table-tools) after the stack windows: SHELL-F-268 changed the shared toolkit
-32. Designer round (c) sync running (background helper): sync-artboards full, then raise the shell check-matrix item and unhold OFA-F-451 and SHELL-F-269
+33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
 
 ### On hold
 
@@ -48,14 +48,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | Row | Item | For | Status |
 |---|---|---|---|
 | O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | Drawn and built; ps2 marks it Done (row on its branch) |
-| B218 | Developer page: Logs section (SHELL-F-267), drawn after the build | shell | Open |
-| B219 | Adviser questionnaire table: the board stacks a blank line under every Payment frequency and Next Reference Date cell, so those fields sit higher than the rest of the row; keep every field on one line | advisor | Open |
-| O142 | Enter the answers: ask the OFA Team reason for Q1-Q6 and show each answer own OFA Team note (OFA-F-244) | ps2 | Open |
 | O143 | Arrangement record table is 35-79px wider than its card | ps | Open |
-| O144 | Back Office Requests: the S-Account column wraps | ps | Open |
-| B220 | Compliance Audit log is 13px wider than its card | compliance | Open |
-| O145 | PS account lookup: one S-Account, its status and a filterable event timeline with visuals; Audit log stays as is | ps | Open |
-| B221 | Developer page: one Events timeline with filters (feature switches, job runs, PS account events, errors) | shell | Open |
 | O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -87,17 +80,19 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 7: SHELL-F-269, SHELL-F-270, SHELL-F-271 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 7 | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | shell / go given (hub 10-12); tier: affected |
+| >> | 7 | SHELL-F-270 | Later: Developer page: health check matrix | Functional | 5 | shell / go given (hub 10-12); tier: affected |
+| >> | 7 | SHELL-F-271 | Later: Shell chips in capitals, .06em spacing | Functional | 2 | shell / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-231 | Later: plan item 20: permission checks review (plan item 4) | Functional | ?? | Raised 07-12 |
-| | X | SHELL-F-269 | Later: Developer page Events timeline with filters (B221) | Functional | ?? | Raised 10-12 (Muhammed); waits on B221; PMBook row with the code |
 
 ## Portfolio Services (pointer: group 2: OFA-F-445, OFA-B-711 Integration since 15:07 (affected))
 
@@ -113,9 +108,10 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 | >> | 2 | OFA-B-701 | Later: Issue refuses a month while the previous month end has not run; month-end job reports a stranded month once, not hourly | Functional | 2 | go given (hub 10-12); PMBook row with the code |
 | | X | OFA-F-449 | Later: Logs record why an account is left out: excluded branch, month not built, Outbox skip reason | Functional | ?? | Raised 10-12 (Muhammed); after G2; PMBook row with the code |
-| | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | Raised 10-12 (Muhammed); waits on O145; PMBook row with the code |
+| ready | X | OFA-F-451 | Later: Account lookup: one S-Account, its status and event timeline (O145) | Functional | ?? | ps / released from hold (hub 10-12): O145 Done in round (c) |
 | | X | OFA-B-713 | Later: Enter the answers: multi-holder row, Salutation sub-cells out of line with Email sub-cells | Functional | 2 | ps / Raised 10-12 |
 | | X | OFA-B-715 | Later: PS load dialog lacks the board field list (after OFA-F-445) | Functional | 3 | ps / Raised 10-12 |
+| | X | OFA-B-717 | Later: All PS chips in capitals, .06em spacing | Functional | 3 | ps / Raised 10-12 |
 
 ## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12))
 
@@ -129,16 +125,18 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-251, ADVISOR-DASHBOARD-B-252, ADVISOR-DASHBOARD-B-253 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3 | ADVISOR-DASHBOARD-B-251 | Later: Questionnaire: Payment frequency and Next Reference Date touch the sticky row menu while scrolling sideways (1920px) | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
+| >> | 3 | ADVISOR-DASHBOARD-B-252 | Later: Questionnaire width test measures the field only | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
+| >> | 3 | ADVISOR-DASHBOARD-B-253 | Later: Advisor chips in capitals, .06em spacing | Functional | ?? | advisor / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-B-251 | Later: Questionnaire: Payment frequency and Next Reference Date touch the sticky row menu while scrolling sideways (1920px) | Functional | ?? | Raised 10-12; backlog; PMBook row with the code |
 
 ## Compliance (pointer: idle)
 
@@ -149,3 +147,4 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | COMPLIANCE-DASHBOARD-B-212 | Later: All Compliance chips in capitals, .06em spacing | Functional | 2 | compliance / Raised 10-12 |
