@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 12:18
+Updated: 2026-12-10 12:20
 
 ## Hub
 
@@ -44,7 +44,7 @@ Updated: 2026-12-10 12:18
 **UAT 23** (released 10-12 08:49; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 24**
-0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9).
+0. On main: COMPLIANCE-DASHBOARD-B-209 Wording page: client wordings only (ccf67fcf8); OFA-B-700 Enter the answers: Salutation as a text field (eeea203ad); OFA-B-702 Review the answer: inline fields like Enter the answers (eeea203ad); SHELL-F-238 plan item 37: slow procedures and deadlocks tracked; SHELL-F-266 pilot gate takes a list of app-identity routes; SHELL-F-267 Logs viewer on the Developer page; SHELL-B-304 Layout measuring: Review no longer has the Change buttons (cdecbad20); ADVISOR-DASHBOARD-B-244 Adviser questionnaire table (b68680824); SHELL-B-306 Logs section: untyped LEVELCHIP index breaks the shell dev; SHELL-B-305 measuring.ts FRAME lacks a uat side (type error no gate (ea0bf0a1b); SHELL-B-307 Layout check: openPublishedMonth should prefer a published (ea0bf0a1b); SHELL-B-308 Layout check: drop the stale KNOWN entries (O17, B211 (d1f24457b); SHELL-B-309 Identity lookup: keep 30 min, refresh in the background (d1f24457b); OFA-F-443 OFA Audit log filter (733b8cdd9); OFA-B-703 OFA Audit log: test-data register entries are (733b8cdd9); OFA-B-705 Adviser emails greet the adviser by full name (733b8cdd9); COMPLIANCE-DASHBOARD-B-210 Identity lookup: keep 30 min, refresh in the background (2d405b845).
 
 ## Designer rows (out with the designer)
 
@@ -148,11 +148,10 @@ Rounds 2026-12-10 and (b) are synced (ceaf170bb, 3c667b06b): every row Done. The
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Compliance (pointer: group 1: COMPLIANCE-DASHBOARD-B-210 Integration since 12:10 (affected))
+## Compliance (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | COMPLIANCE-DASHBOARD-B-210 | Later: Identity lookup: keep 30 min, refresh in the background, share one lookup (load test) | Functional | 2 | compliance / Integration since 12:10 (affected) |
 
 ### Backlog (unscheduled)
 
