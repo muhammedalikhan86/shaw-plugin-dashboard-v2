@@ -72,6 +72,15 @@ details li:last-child{margin-bottom:0}
 .ltruns td.miss{color:var(--added);font-weight:500}
 .ltruns td.miss::after{content:" ✕";font-size:11px}
 .ltruns sup{color:var(--muted);font-size:11px;margin-left:2px}
+/* Load test runs: Measure and Target stay put, the run columns scroll sideways inside the card. */
+.ltscroll{overflow-x:auto;max-width:100%}
+.ltscroll table{width:100%}
+.ltscroll td.num,.ltscroll th.num{white-space:nowrap}
+.ltscroll .ltm,.ltscroll .ltt{position:sticky;background:var(--card);z-index:2;box-sizing:border-box}
+.ltscroll .ltm{left:0;width:220px;min-width:220px;max-width:220px}
+.ltscroll .ltt{left:220px;min-width:110px;border-right:1px solid var(--line);box-shadow:4px 0 4px -3px rgba(0,0,0,.18)}
+.ltscroll tr.grp td{position:static}
+.ltscroll tr.grp .ltg{position:sticky;left:12px}
 .ltruns ol.fn{margin:12px 0 0;padding-left:20px;font-size:13px;line-height:20px;color:var(--muted);list-style:lower-alpha}
 table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
 th{text-align:left;font-weight:500;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -329,11 +338,11 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       var ltMiss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};
       var ltFmt=function(r,v){return r.unit==="count"?n(v):v.toFixed(2)+" s";};
       var lh='<h3 style="margin:0 0 8px;font-size:17px;font-weight:500">'+esc(lr.title)+'</h3><p class="lead">'+esc(lr.summary)+'</p>'+lr.runs.filter(function(u){return u.page;}).map(function(u){return '<p class="lead"><a href="'+esc(u.page)+'">Read the '+esc(u.release)+' load test report</a></p>';}).join("")+'<p class="sub">'+esc(lr.unitNote)+'</p>'+
-        '<div class="tablewrap"><table><thead><tr><th>Measure</th><th>Target</th>'+lr.runs.map(function(u){return '<th class="num">'+(u.page?'<a href="'+esc(u.page)+'" title="Read the '+esc(u.release)+' load test report">'+esc(u.release)+'</a>':esc(u.release))+'</th>';}).join("")+'</tr></thead><tbody>';
+        '<div class="ltscroll"><table><thead><tr><th class="ltm">Measure</th><th class="ltt">Target</th>'+lr.runs.map(function(u){return '<th class="num">'+(u.page?'<a href="'+esc(u.page)+'" title="Read the '+esc(u.release)+' load test report">'+esc(u.release)+'</a>':esc(u.release))+'</th>';}).join("")+'</tr></thead><tbody>';
       var ltG=null;
       lr.rows.forEach(function(r){
-        if(r.group&&r.group!==ltG){ltG=r.group;lh+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'">'+esc(ltG)+'</td></tr>';}
-        lh+='<tr><td>'+esc(r.name)+'</td><td>'+esc(r.target)+'</td>'+r.values.map(function(v,i){
+        if(r.group&&r.group!==ltG){ltG=r.group;lh+='<tr class="grp"><td colspan="'+(2+lr.runs.length)+'"><span class="ltg">'+esc(ltG)+'</span></td></tr>';}
+        lh+='<tr><td class="ltm">'+esc(r.name)+'</td><td class="ltt">'+esc(r.target)+'</td>'+r.values.map(function(v,i){
           var f=(r.notes&&r.notes[i])?'<sup>'+esc(r.notes[i])+'</sup>':'';
           if(v==null)return '<td class="num">—'+f+'</td>';
           var c=(r.calls&&r.calls[i])?'<small>'+esc(r.calls[i])+'</small>':'';
