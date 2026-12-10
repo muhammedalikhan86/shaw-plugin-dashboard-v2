@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 10:35
+Updated: 2026-12-11 10:36
 
 ## Hub
 
@@ -26,6 +26,7 @@ Updated: 2026-12-11 10:35
 35. Runbook for UAT 24 done 11-12 (4297c0e07, c4b4e9962). After the release, route to a worker: business-tests flow-16-initial-ofa.feature (adviser) still expects OFA Notification Form / Platform account / Send to the OFA Team (now Add an arrangement by hand / Platform / Submit); flow-13-15-initial-ofas.feature @skip 15.7 can be lifted.
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
+39. ps2 (11-12, Muhammed), go given: hide the PS Account lookup for UAT 24, same group as OFA-B-722; ID to be raised by ps2. Workers: targeted tests only.
 
 ### On hold
 
