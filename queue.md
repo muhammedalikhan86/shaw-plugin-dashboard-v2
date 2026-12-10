@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-10 20:20
+Updated: 2026-12-10 20:22
 
 ## Hub
 
@@ -45,6 +45,7 @@ Updated: 2026-12-10 20:20
 1. advisor (hub 10-12): ADVISOR-DASHBOARD-B-255 Questionnaire signatories
 2. advisor (hub 10-12): ADVISOR-DASHBOARD-B-256 Initial OFA start: platform account number takes
 3. advisor (hub 10-12): ADVISOR-DASHBOARD-B-257 Initial OFA start: more gap between Reference
+4. ps2 (hub 10-12): OFA-B-718 Initial OFA tab: platform account number
 
 ## Designer rows (out with the designer)
 
@@ -112,12 +113,13 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 |---|---|---|---|---|---|---|
 | | X | (UAT18 D2-04c) | Later: Luke (UAT 18 feedback): a Reference Date more than 365 days ahead, or within 3 months of today, should ask the person to confirm, wherever a Reference Date is entered (he marked it for further discussion). Proposed: one shared confirmation on every Reference Date entry (by hand, *Add to the master*, *Correct the Reference Date*), once Luke settles the two limits. Open question: are 365 days and 3 months the limits, and do they apply on the Adviser's side too; default: those limits, on the OFA Team's screens only | Functional | 3 |; rank MED |
 
-## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308 go given (hub 10-12))
+## Portfolio Services 2 (pointer: group 3: OFA-F-447, OFA-F-308, OFA-B-718 go given (hub 10-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | OFA-F-447 | Later: Audit log adopts the multi-pick filters (O140) | Functional | ?? | ps2 / go given (hub 10-12); tier: affected |
 | >> | 3 | OFA-F-308 | Later: the O70 Board Parity Check (1440px) and the @review-O70 scenario, then Done | Functional | 3 | ps2 / go given (hub 10-12); tier: affected |
+| >> | 3 | OFA-B-718 | UAT 24: Initial OFA tab: platform account number read-only with edit icon; modal edits all 3 fields | Functional | ?? | ps2 / go given (hub 10-12); tier: affected |
 
 ### Backlog (unscheduled)
 
