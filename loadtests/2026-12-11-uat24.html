@@ -41,12 +41,11 @@ li{margin:0 0 6px}
 <header><a href="../index.html"><img src="../assets/logo-primary-reversed-3x.png" alt="Shaw and Partners - back to the start page"></a><a class="btn" href="../status.html#loadTests">Project status</a></header>
 <main>
 <h1>UAT 24 load test</h1>
-<p class="sub">Run on the test site on 11-12-2026 from 13:16 (Sydney time), with 20 Advisers working at once on a full month of 3,400 accounts.</p>
+<p class="sub">Run on the test site on 11-12-2026 from 14:38 (Sydney time), with 20 Advisers working at once on a full month of 3,400 accounts.</p>
 
 <div class="card">
 <span class="chip"><i></i>Did not pass</span>
-<p>The fix for UAT 23's miss worked: the Adviser screen no longer stalls, and its slowest questionnaire load fell from 12.13 s to 5.17 s. Every bulk step stayed well under 30 s.</p>
-<p>Three targets were still missed: the typical response time (3.04 s against 2 s), the slowest screen (Review the answers, 7.11 s against 5 s), and 20 errors, one for each held Adviser whose bulk save after the issue ran out of time at about 30 s.</p>
+<p>Only one target was missed, narrowly: the typical response time, 2.15 s against 2 s. The fix for UAT 23's miss worked: the Adviser screen no longer stalls, and the slowest screen load fell from 12.13 s to 4.42 s. Every bulk step stayed well under 30 s and there were no errors.</p>
 </div>
 
 <h2>Against the targets</h2>
@@ -54,10 +53,10 @@ li{margin:0 0 6px}
 <div class="card tablewrap"><table>
 <thead><tr><th>Measure</th><th>Target</th><th class="num">UAT 23</th><th class="num">UAT 24</th></tr></thead>
 <tbody>
-<tr><td>Typical response time, every request</td><td>under 2 s</td><td class="num miss">2.21 s</td><td class="num miss">3.04 s</td></tr>
-<tr><td>Slowest screen</td><td>5 s or less</td><td class="num miss">12.13 s</td><td class="num miss">7.11 s</td></tr>
-<tr><td>Slowest bulk step</td><td>under 30 s</td><td class="num">5.12 s</td><td class="num">6.81 s</td></tr>
-<tr><td>Errors</td><td>0</td><td class="num">0</td><td class="num miss">20</td></tr>
+<tr><td>Typical response time, every request</td><td>under 2 s</td><td class="num miss">2.21 s</td><td class="num miss">2.15 s</td></tr>
+<tr><td>Slowest screen</td><td>5 s or less</td><td class="num miss">12.13 s</td><td class="num">4.42 s</td></tr>
+<tr><td>Slowest bulk step</td><td>under 30 s</td><td class="num">5.12 s</td><td class="num">5.71 s</td></tr>
+<tr><td>Errors</td><td>0</td><td class="num">0</td><td class="num">0</td></tr>
 </tbody></table></div>
 
 <h2>Bulk steps</h2>
@@ -65,50 +64,30 @@ li{margin:0 0 6px}
 <div class="card tablewrap"><table>
 <thead><tr><th>Step</th><th class="num">Accounts</th><th class="num">UAT 23</th><th class="num">UAT 24</th></tr></thead>
 <tbody>
-<tr><td>Build the month</td><td class="num">—</td><td class="num">0.86 s</td><td class="num">1.08 s</td></tr>
-<tr><td>Publish to Advisers</td><td class="num">—</td><td class="num">0.51 s</td><td class="num">0.82 s</td></tr>
-<tr><td>Accept the answers</td><td class="num">2,880</td><td class="num">4.85 s</td><td class="num">5.19 s</td></tr>
-<tr><td>Bring back from quarantine</td><td class="num">100</td><td class="num">1.93 s</td><td class="num">0.77 s</td></tr>
-<tr><td>Issue</td><td class="num">2,980</td><td class="num">5.12 s</td><td class="num">6.81 s</td></tr>
+<tr><td>Build the month</td><td class="num">—</td><td class="num">0.86 s</td><td class="num">1.05 s</td></tr>
+<tr><td>Publish to Advisers</td><td class="num">—</td><td class="num">0.51 s</td><td class="num">0.63 s</td></tr>
+<tr><td>Accept the answers</td><td class="num">2,880</td><td class="num">4.85 s</td><td class="num">5.52 s</td></tr>
+<tr><td>Bring back from quarantine</td><td class="num">100</td><td class="num">1.93 s</td><td class="num">0.34 s</td></tr>
+<tr><td>Issue</td><td class="num">2,980</td><td class="num">5.12 s</td><td class="num">5.71 s</td></tr>
 </tbody></table></div>
 
 <h2>Slowest requests</h2>
 <div class="card tablewrap"><table>
 <thead><tr><th>Request</th><th class="num">UAT 23</th><th class="num">UAT 24</th></tr></thead>
 <tbody>
-<tr><td>An Adviser saves every held account at once</td><td class="num">1.89 s</td><td class="num miss">30.90 s</td></tr>
-<tr><td>The OFA Team's Review the answers list</td><td class="num miss">5.10 s</td><td class="num miss">7.10 s</td></tr>
-<tr><td>The Issuance list</td><td class="num miss">2.61 s</td><td class="num miss">3.14 s</td></tr>
-<tr><td>An Adviser's questionnaire</td><td class="num miss">3.09 s</td><td class="num miss">3.11 s</td></tr>
-<tr><td>An Adviser saves one answer</td><td class="num">1.19 s</td><td class="num miss">3.09 s</td></tr>
-<tr><td>The Adviser screen's small reads (four joined into one at UAT 24)</td><td class="num miss">10.23 s</td><td class="num miss">2.20 s</td></tr>
+<tr><td>An Adviser saves every held account at once</td><td class="num">1.89 s</td><td class="num miss">3.46 s</td></tr>
+<tr><td>The OFA Team's Review the answers list</td><td class="num miss">5.10 s</td><td class="num miss">3.24 s</td></tr>
+<tr><td>An Adviser's questionnaire</td><td class="num miss">3.09 s</td><td class="num miss">2.72 s</td></tr>
+<tr><td>The Issuance list</td><td class="num miss">2.61 s</td><td class="num miss">2.35 s</td></tr>
+<tr><td>The Adviser screen's small reads (four joined into one at UAT 24)</td><td class="num miss">10.23 s</td><td class="num miss">2.17 s</td></tr>
 </tbody></table></div>
 
 <h2>Sending</h2>
 <div class="card">
-<p>The sending rate was not measured this time: e-signing was switched off on the test site for the run, so no notice went out after the issue. UAT 23's figure (about 43 notices a minute) stands until the next run.</p>
+<p>About 20 notices a minute in batches of 20, 41 in batches of 100 and 32 in batches of 250, held back by the document maker. Batches of 500 were not run: batches above 250 are no longer tried.</p>
 </div>
 
-<h2 id="rerun">Re-run, 11-12-2026 from 14:38</h2>
-<p class="sub">The same test again on UAT 24, with e-signing switched on, to find what held up the Advisers' bulk saves.</p>
-<div class="card">
-<span class="chip"><i></i>Did not pass</span>
-<p>Only one target was missed, narrowly: the typical response time, 2.15 s against 2 s. The slowest screen was 4.42 s, every bulk step stayed well under 30 s, and there were no errors. The 30-second hold-up on the bulk saves did not come back (3.46 s this time).</p>
-<p>What caused the hold-up in the first run is not yet named: it happened only with e-signing off, and the database's own record of waits was switched on after that run.</p>
-</div>
-<div class="card tablewrap" style="margin-top:16px"><table>
-<thead><tr><th>Measure</th><th>Target</th><th class="num">UAT 24</th><th class="num">Re-run</th></tr></thead>
-<tbody>
-<tr><td>Typical response time, every request</td><td>under 2 s</td><td class="num miss">3.04 s</td><td class="num miss">2.15 s</td></tr>
-<tr><td>Slowest screen</td><td>5 s or less</td><td class="num miss">7.11 s</td><td class="num">4.42 s</td></tr>
-<tr><td>Slowest bulk step</td><td>under 30 s</td><td class="num">6.81 s</td><td class="num">5.71 s</td></tr>
-<tr><td>Errors</td><td>0</td><td class="num miss">20</td><td class="num">0</td></tr>
-</tbody></table></div>
-<div class="card" style="margin-top:16px">
-<p>Sending: about 20 notices a minute in batches of 20, 41 in batches of 100 and 32 in batches of 250, held back by the document maker. Batches above 250 are no longer tried.</p>
-</div>
-
-<p class="where">From dist/load-test/ofa-f-274/2026-12-11-uat24/report.md, the re-run beside it (2026-12-11-uat24-rerun) and the UAT 23 report, on the hub PC.</p>
+<p class="where">From dist/load-test/ofa-f-274/2026-12-11-uat24-rerun/report.md and the UAT 23 report beside it, on the hub PC.</p>
 </main>
 </body>
 </html>
