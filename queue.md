@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 11:32
+Updated: 2026-12-11 11:34
 
 ## Hub
 
@@ -25,7 +25,7 @@ Updated: 2026-12-11 11:32
 36. Next designer round: O140 board shows 7 Action choices and an Action chip; the API gives only Changed (OFA-F-447)
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
 39. ps2 (11-12, Muhammed), go given: hide the PS Account lookup for UAT 24, same group as OFA-B-722; ID to be raised by ps2. Workers: targeted tests only.
-40. SHELL-F-231 gaps go in UAT 25 (Muhammed 11-12). After the UAT 24 release: ps2 raises the PS item (open month follows a DART move at once) for UAT 25; advisor updates B-258 (not deliberate: add the group check).
+40. SHELL-F-231 gaps are in UAT 25 (Muhammed 11-12): PS OFA-B-726 raised; advisor to mark B-258 not deliberate when next opened.
 
 ### On hold
 
@@ -53,6 +53,7 @@ Updated: 2026-12-11 11:32
 5. advisor (hub 11-12): ADVISOR-DASHBOARD-F-222 test a DART Adviser move end to end (OFA part
 6. advisor (hub 11-12): ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed
 7. advisor (hub 11-12): ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment
+8. ps2 (hub 11-12): OFA-B-726 a DART Adviser move takes the open month across
 
 ## Designer rows (out with the designer)
 
@@ -127,6 +128,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-B-726 | UAT 25: a DART Adviser move takes the open month across at once | Functional | 5 | ps2 / Raised 11-12 |
 
 ## Advisor (pointer: idle)
 
