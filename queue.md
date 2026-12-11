@@ -7,12 +7,11 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 16:03
+Updated: 2026-12-11 16:07
 
 ## Hub
 
 
-Onboarding test 1a on UAT 24, running now (helper, 11-12): refresh UAT test data first, then the onboarding test in 4 with ps2 new file (10 rows, X91/X94/X99). Before Luke starts.
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
@@ -29,6 +28,7 @@ Onboarding test 1a on UAT 24, running now (helper, 11-12): refresh UAT test data
 41. advisor (11-12, Muhammed): ADVISOR-DASHBOARD-B-260 parked (on its branch, cb805e9f4): bulk answer save 503 at 30 s on UAT, a 30 s lock wait after the Issue; not reproduced locally. Query Store now on in Misc (11-12); the next UAT load test reads it for the holder.
 42. UAT 24 load test re-run (11-12, Muhammed): catch the bulk-save blocker with Query Store; then fix it and the two slow spots.
 43. Later: raise a Portfolio Services item to speed up the ArrangementEvent writes (usp_Trail_Write, usp_Answers_Submit) for the UAT 24 load-test p95 (2.15 s, target 2 s), then re-run the load test. ADVISOR-DASHBOARD-B-260 (30 s stall) parked until it recurs.
+44. Onboarding 1a on UAT 24 passed (11-12). Possible PS gap: re-staging the file after a load shows loaded accounts ticked as new, not marked already onboarded (02-12 ruling); the load refuses them. Muhammed to decide whether to raise.
 
 ### On hold
 
@@ -46,11 +46,9 @@ Onboarding test 1a on UAT 24, running now (helper, 11-12): refresh UAT test data
 **UAT 24** (released 11-12 12:02; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 25**
-0. On main: ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed: deliberate?) (c4428b292); ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment where used (c4428b292).
-1. shell (hub 11-12): SHELL-F-273 shell audit log open only to the app identity and
-2. shell (hub 11-12): SHELL-F-274 test ties each manifest permission to its API
-3. shell (hub 11-12): SHELL-B-313 permission review gap (see)
-4. shell (hub 11-12): SHELL-B-314 permission review gap (see)
+0. On main: ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed: deliberate?) (c4428b292); ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment where used (c4428b292); SHELL-F-273 shell audit log open only to the app identity and; SHELL-F-274 test ties each manifest permission to its API allowed groups; SHELL-B-313 permission review gap (see SHELL-F-231 review); SHELL-B-314 permission review gap (see SHELL-F-231 review).
+3. shell (hub 11-12): (see)
+4. shell (hub 11-12): (see)
 5. advisor (hub 11-12): ADVISOR-DASHBOARD-F-222 test a DART Adviser move end to end (OFA part
 6. advisor (hub 11-12): (waits on Muhammed
 8. ps2 (hub 11-12): OFA-B-726 a DART Adviser move takes the open month across
@@ -97,14 +95,10 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: group 1: SHELL-F-273, SHELL-F-274, SHELL-B-313, SHELL-B-314 go given (hub 11-12))
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-273 | UAT 25: shell audit log open only to the app identity and developers (Ambiguous) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
-| >> | 1 | SHELL-F-274 | UAT 25: test ties each manifest permission to its API allowed groups | Functional | 1 | shell / go given (hub 11-12); tier: affected |
-| >> | 1 | SHELL-B-313 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
-| >> | 1 | SHELL-B-314 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
