@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 15:39
+Updated: 2026-12-11 15:46
 
 ## Hub
 
@@ -16,7 +16,7 @@ Updated: 2026-12-11 15:39
 6. Sync fees on UAT is left as it is (SQL refuses the GridPay job there); test Sync fees on production once deployed (go-live check).
 7. after compliance group B merges: docs/uat-runbook/compliance-officer.md 270-271 and 282 (12.6) to client-wordings-only; uat-20 copy untouched. After ps2 group 7 merges: uat-20/automation.md L105-108 wording (OFA-F-399)
 8. Shell owes the live proof of Compliance 2.11, 11.1 and month-cycle 1.2/8.5 and OFA-B-639 are on main
-20. Workers: none open (11-12); every worker queue is empty.
+20. Workers: shell, advisor, ps2 on UAT 25 (11-12); conservation mode, affected tests only, no full runs or parity checks.
 22. Stack windows: a stack for Muhammed from 11-12; it comes down before the UAT 24 release. Owed after the release: OFA-F-447 O140, OFA-F-308 O70 + @review-O70, OFA-F-445 O141, SHELL-F-270/F-269 board parity
 30. Rerun the UAT load test, ADVISOR-DASHBOARD-B-250, SHELL-B-309, COMPLIANCE-DASHBOARD-B-210 and OFA-B-711 are released to UAT (blocks go-live, Muhammed 10-12)
 33. Next designer round (rows to number, O147/B222 on): PS Audit log 13px over its card at 1440 with Keep open; Advisor Back Office Requests S-Account wraps 1440/1680 (Adviser and SM); O143 follow-up: spare 31px in Next Reference Date + Master status; shell board: Events Board setting still shows Log rows tab
@@ -96,19 +96,19 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 1: SHELL-F-273, SHELL-F-274, SHELL-B-313, SHELL-B-314 go given (hub 11-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL-F-273 | UAT 25: shell audit log open only to the app identity and developers (Ambiguous) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
+| >> | 1 | SHELL-F-274 | UAT 25: test ties each manifest permission to its API allowed groups | Functional | 1 | shell / go given (hub 11-12); tier: affected |
+| >> | 1 | SHELL-B-313 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
+| >> | 1 | SHELL-B-314 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-273 | UAT 25: shell audit log open only to the app identity and developers (Ambiguous) | Functional | 1 | shell / Raised 11-12 |
-| | X | SHELL-F-274 | UAT 25: test ties each manifest permission to its API allowed groups | Functional | 1 | shell / Raised 11-12 |
-| | X | SHELL-B-313 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / Raised 11-12 |
-| | X | SHELL-B-314 | UAT 25: permission review gap (see SHELL-F-231 review) | Functional | 1 | shell / Raised 11-12 |
 
 ## Portfolio Services (pointer: idle)
 
@@ -120,30 +120,30 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 1: OFA-B-728 go given (hub 11-12))
+## Portfolio Services 2 (pointer: group 1: OFA-B-728, OFA-B-726 go given (hub 11-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-B-728 | UAT 25: PS Audit log filters line up with the toolkit siblings and O140 | Functional | 1 | ps2 / go given (hub 11-12); tier: affected |
+| >> | 1 | OFA-B-726 | UAT 25: a DART Adviser move takes the open month across at once | Functional | 5 | ps2 / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-B-726 | UAT 25: a DART Adviser move takes the open month across at once | Functional | 5 | ps2 / Raised 11-12 |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-258, ADVISOR-DASHBOARD-B-259 go given (hub 11-12); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | ADVISOR-DASHBOARD-B-258 | UAT 25: Advisor API checks no group (waits on Muhammed: deliberate?) | Functional | 2 | advisor / go given (hub 11-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-B-259 | UAT 25: dev role groups setting checked by environment where used | Functional | 1 | advisor / go given (hub 11-12); tier: affected |
+| ready | 2 | ADVISOR-DASHBOARD-F-222 | UAT 25: test a DART Adviser move end to end (OFA part waits on PS) | Functional | 2 | advisor / ready, group 2 (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-F-222 | UAT 25: test a DART Adviser move end to end (OFA part waits on PS) | Functional | 2 | advisor / Raised 11-12 |
-| | X | ADVISOR-DASHBOARD-B-258 | UAT 25: Advisor API checks no group (waits on Muhammed: deliberate?) | Functional | 2 | advisor / Raised 11-12 |
-| | X | ADVISOR-DASHBOARD-B-259 | UAT 25: dev role groups setting checked by environment where used | Functional | 1 | advisor / Raised 11-12 |
 
 ## Compliance (pointer: idle)
 
