@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 15:31
+Updated: 2026-12-11 15:39
 
 ## Hub
 
@@ -28,6 +28,7 @@ Updated: 2026-12-11 15:31
 40. SHELL-F-231 gaps are in UAT 25 (Muhammed 11-12): PS OFA-B-726 raised; advisor to mark B-258 not deliberate when next opened.
 41. advisor (11-12, Muhammed): ADVISOR-DASHBOARD-B-260 parked (on its branch, cb805e9f4): bulk answer save 503 at 30 s on UAT, a 30 s lock wait after the Issue; not reproduced locally. Query Store now on in Misc (11-12); the next UAT load test reads it for the holder.
 42. UAT 24 load test re-run (11-12, Muhammed): catch the bulk-save blocker with Query Store; then fix it and the two slow spots.
+43. Later: raise a Portfolio Services item to speed up the ArrangementEvent writes (usp_Trail_Write, usp_Answers_Submit) for the UAT 24 load-test p95 (2.15 s, target 2 s), then re-run the load test. ADVISOR-DASHBOARD-B-260 (30 s stall) parked until it recurs.
 
 ### On hold
 
