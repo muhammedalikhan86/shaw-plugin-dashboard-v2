@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 11:34
+Updated: 2026-12-11 11:46
 
 ## Hub
 
@@ -26,6 +26,8 @@ Updated: 2026-12-11 11:34
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
 39. ps2 (11-12, Muhammed), go given: hide the PS Account lookup for UAT 24, same group as OFA-B-722; ID to be raised by ps2. Workers: targeted tests only.
 40. SHELL-F-231 gaps are in UAT 25 (Muhammed 11-12): PS OFA-B-726 raised; advisor to mark B-258 not deliberate when next opened.
+41. UAT 24 release: waiting on Muhammed push of main, then release_when_pushed runs it (stack down 11-12).
+42. ps2 (11-12, Muhammed), go given, tier affected: PS Audit log filter alignment, UAT 25; ID to be raised by ps2; merge after the UAT 24 release.
 
 ### On hold
 
