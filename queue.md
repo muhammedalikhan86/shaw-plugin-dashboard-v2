@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 21:20
+Updated: 2026-12-11 21:28
 
 ## Hub
 
@@ -45,14 +45,11 @@ Updated: 2026-12-11 21:20
 **UAT 24** (released 11-12 12:02; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 25**
-0. On main: ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed: deliberate?) (c4428b292); ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment where used (c4428b292); SHELL-F-273 shell audit log open only to the app identity and; SHELL-F-274 test ties each manifest permission to its API allowed groups; SHELL-B-313 permission review gap (see SHELL-F-231 review); SHELL-B-314 permission review gap (see SHELL-F-231 review).
+0. On main: ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed: deliberate?) (c4428b292); ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment where used (c4428b292); SHELL-F-273 shell audit log open only to the app identity and; SHELL-F-274 test ties each manifest permission to its API allowed groups; SHELL-B-313 permission review gap (see SHELL-F-231 review); SHELL-B-314 permission review gap (see SHELL-F-231 review); OFA-B-726 a DART Adviser move takes the open month across at once (56b9df86f); OFA-B-728 PS Audit log filters line up with the toolkit siblings and (56b9df86f); COMPLIANCE-DASHBOARD-B-213 Compliance API admits the developer group its manifest names (56b9df86f).
 3. shell (hub 11-12): (see)
 4. shell (hub 11-12): (see)
 5. advisor (hub 11-12): ADVISOR-DASHBOARD-F-222 test a DART Adviser move end to end (OFA part
 6. advisor (hub 11-12): (waits on Muhammed
-8. ps2 (hub 11-12): OFA-B-726 a DART Adviser move takes the open month across
-9. ps2 (hub 11-12): OFA-B-728 PS Audit log filters line up with the toolkit
-10. ps (hub 11-12): COMPLIANCE-DASHBOARD-B-213 Compliance API admits the developer group its
 11. ps2 (hub 11-12): OFA-B-732 re-staging the master spreadsheet after a load
 
 ## Designer rows (out with the designer)
@@ -114,26 +111,24 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | X | COMPLIANCE-DASHBOARD-B-213 | UAT 25: Compliance API admits the developer group its manifest names | Functional | 1 | ps / built, waiting merge 0c9079e13; tier: affected |
 
-## Portfolio Services 2 (pointer: group 1: OFA-B-728, OFA-B-726 Integration since 20:31 (affected))
+## Portfolio Services 2 (pointer: group 2: OFA-B-732 go given (hub 11-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-728 | UAT 25: PS Audit log filters line up with the toolkit siblings and O140 | Functional | 1 | ps2 / Integration since 20:31 (affected) |
-| >> | 1 | OFA-B-726 | UAT 25: a DART Adviser move takes the open month across at once | Functional | 5 | ps2 / Integration since 20:31 (affected) |
-| | 2 | OFA-B-732 | UAT 25: re-staging the master spreadsheet after a load marks loaded S-Accounts already onboarded | Functional | 2 | PMBook row with the code; ready, group 2; tier: affected |
+| >> | 2 | OFA-B-732 | UAT 25: re-staging the master spreadsheet after a load marks loaded S-Accounts already onboarded | Functional | 2 | ps2 / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-B-730 | Later: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | Held: depends on SHELL-F-275 (not raised; misalignment work parked, Muhammed 11-12) |
 
-## Advisor (pointer: ready: group 2 (ADVISOR-DASHBOARD-F-222))
+## Advisor (pointer: group 2: ADVISOR-DASHBOARD-F-222 go given (hub 11-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 2 | ADVISOR-DASHBOARD-F-222 | UAT 25: test a DART Adviser move end to end (OFA part waits on PS) | Functional | 2 | advisor / ready, group 2 (hub 11-12); tier: affected |
+| >> | 2 | ADVISOR-DASHBOARD-F-222 | UAT 25: test a DART Adviser move end to end (OFA part waits on PS) | Functional | 2 | advisor / go given (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
