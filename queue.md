@@ -26,7 +26,7 @@ Updated: 2026-12-11 13:57
 38. Route to shell (after 16-12, with the parity checks): toolkit filter chip outlined + neutral Clear filters, per board (found in OFA-F-451 parity)
 39. ps2 (11-12, Muhammed), go given: hide the PS Account lookup for UAT 24, same group as OFA-B-722; ID to be raised by ps2. Workers: targeted tests only.
 40. SHELL-F-231 gaps are in UAT 25 (Muhammed 11-12): PS OFA-B-726 raised; advisor to mark B-258 not deliberate when next opened.
-41. advisor (11-12, Muhammed): ADVISOR-DASHBOARD-B-260 parked (on its branch, 4c5bd8a1e): bulk answer save 503 at 30 s on UAT, a 30 s lock wait after the Issue; not reproduced locally; Query Store is off on Misc, so no holder found. Next UAT run: Query Store on first (Muhammed to rule), then capture.
+41. advisor (11-12, Muhammed): ADVISOR-DASHBOARD-B-260 parked (on its branch, cb805e9f4): bulk answer save 503 at 30 s on UAT, a 30 s lock wait after the Issue; not reproduced locally; Query Store is off on Misc, so no holder found. Next UAT run: Query Store on first (Muhammed to rule), then capture.
 
 ### On hold
 
