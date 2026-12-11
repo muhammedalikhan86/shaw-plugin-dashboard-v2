@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 15:53
+Updated: 2026-12-11 15:59
 
 ## Hub
 
@@ -55,6 +55,7 @@ Updated: 2026-12-11 15:53
 7. advisor (hub 11-12): ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment
 8. ps2 (hub 11-12): OFA-B-726 a DART Adviser move takes the open month across
 9. ps2 (hub 11-12): OFA-B-728 PS Audit log filters line up with the toolkit
+10. ps (hub 11-12): COMPLIANCE-DASHBOARD-B-213 Compliance API admits the developer group its
 
 ## Designer rows (out with the designer)
 
@@ -119,6 +120,7 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | COMPLIANCE-DASHBOARD-B-213 | UAT 25: Compliance API admits the developer group its manifest names | Functional | 1 | PMBook row with the code; tier: affected |
 
 ## Portfolio Services 2 (pointer: group 1: OFA-B-728, OFA-B-726 go given (hub 11-12))
 
