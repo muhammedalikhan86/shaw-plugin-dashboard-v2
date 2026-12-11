@@ -11025,7 +11025,7 @@
  ],
  "loadTestRuns": {
   "title": "UAT load test: each run against its targets",
-  "summary": "UAT 23: every bulk step stays well under 30 s and errors stay at 0; p95 is down from 2.35 s to 2.21 s (target 2 s) and the send tail was timed for the first time (about 43 notices a minute). It still fails: one burst held the adviser screen's small reads for about 10 s, so the slowest questionnaire load was 12.1 s.",
+  "summary": "UAT 24: the Adviser screen's 10 s stall is gone (its joined read is 2.2 s p95, slowest questionnaire load 5.2 s, was 12.1 s) and every bulk step stays well under 30 s. It still fails: p95 rose to 3.04 s (target 2 s), the slowest screen was Review the answers at 7.1 s, and the 20 held Advisers' bulk saves after the issue all timed out at about 30 s (20 errors). The send tail was not timed: e-signing was off for the run.",
   "unitNote": "Seconds, p95 (95 in 100 requests were this fast or faster) unless the row says otherwise. Red cells miss their target.",
   "runs": [
    {
@@ -11064,6 +11064,13 @@
     "month": "2027-01",
     "report": "dist/load-test/ofa-f-274/2026-12-10-uat23/report.md",
     "page": "loadtests/2026-12-10-uat23.html"
+   },
+   {
+    "release": "UAT 24",
+    "run": "11-12 13:16",
+    "month": "2027-01",
+    "report": "dist/load-test/ofa-f-274/2026-12-11-uat24/report.md",
+    "page": "loadtests/2026-12-11-uat24.html"
    }
   ],
   "rows": [
@@ -11078,7 +11085,8 @@
      36.5,
      54.34,
      7.0,
-     12.13
+     12.13,
+     31.12
     ],
     "calls": [
      "GET /cycles/{month}/answers",
@@ -11086,7 +11094,8 @@
      "GET /cycles/{month}/answers",
      "POST /cycles/{month}/publish",
      "POST /cycles/{month}/issue",
-     "GET /ofa/questionnaire"
+     "GET /ofa/questionnaire",
+     "POST /ofa/questionnaire/answers (bulk)"
     ],
     "group": "Overall"
    },
@@ -11102,7 +11111,8 @@
      4.36,
      4.24,
      3.54,
-     3.09
+     3.09,
+     3.11
     ],
     "group": "Requests"
    },
@@ -11118,10 +11128,12 @@
      5.84,
      2.89,
      1.8,
-     1.19
+     1.19,
+     3.09
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -11142,10 +11154,12 @@
      31.54,
      32.1,
      4.25,
-     1.89
+     1.89,
+     30.9
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -11166,10 +11180,12 @@
      4.54,
      2.43,
      1.84,
-     1.67
+     1.67,
+     1.63
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -11190,9 +11206,19 @@
      1.97,
      4.67,
      2.6,
-     10.23
+     10.23,
+     null
     ],
-    "group": "Requests"
+    "group": "Requests",
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "i"
+    ]
    },
    {
     "name": "GET /ofa/freshness",
@@ -11206,9 +11232,19 @@
      1.89,
      4.29,
      2.65,
-     10.02
+     10.02,
+     null
     ],
-    "group": "Requests"
+    "group": "Requests",
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "i"
+    ]
    },
    {
     "name": "GET /ofa/change-requests",
@@ -11222,9 +11258,19 @@
      1.93,
      4.25,
      2.47,
-     10.02
+     10.02,
+     null
     ],
-    "group": "Requests"
+    "group": "Requests",
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "i"
+    ]
    },
    {
     "name": "GET /ofa/missing-details-requests",
@@ -11238,7 +11284,43 @@
      1.94,
      4.3,
      2.3,
-     10.02
+     10.02,
+     null
+    ],
+    "group": "Requests",
+    "notes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "i"
+    ]
+   },
+   {
+    "name": "GET /ofa/screen-reads",
+    "target": "< 2 s",
+    "op": "lt",
+    "limit": 2,
+    "unit": "s",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     2.2
+    ],
+    "notes": [
+     "j",
+     "j",
+     "j",
+     "j",
+     "j",
+     "j",
+     null
     ],
     "group": "Requests"
    },
@@ -11254,7 +11336,8 @@
      2.15,
      4.51,
      3.52,
-     2.5
+     2.5,
+     2.98
     ],
     "group": "Requests"
    },
@@ -11270,7 +11353,8 @@
      36.5,
      11.92,
      4.89,
-     5.1
+     5.1,
+     7.1
     ],
     "group": "Requests"
    },
@@ -11286,7 +11370,8 @@
      1.52,
      29.5,
      3.36,
-     2.61
+     2.61,
+     3.14
     ],
     "group": "Requests"
    },
@@ -11302,7 +11387,8 @@
      0.05,
      0.1,
      0.15,
-     0.2
+     0.2,
+     2.98
     ],
     "group": "Requests"
    },
@@ -11318,7 +11404,8 @@
      4.13,
      0.22,
      0.34,
-     0.43
+     0.43,
+     0.04
     ],
     "group": "Requests"
    },
@@ -11334,7 +11421,8 @@
      36.51,
      30.23,
      5.41,
-     12.13
+     12.13,
+     7.11
     ],
     "group": "Screens"
    },
@@ -11350,7 +11438,8 @@
      4.24,
      5.39,
      4.1,
-     11.11
+     11.11,
+     3.7
     ],
     "group": "Screens"
    },
@@ -11366,10 +11455,12 @@
      5.38,
      1.32,
      1.08,
-     0.86
+     0.86,
+     1.08
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -11390,10 +11481,12 @@
      23.99,
      54.34,
      1.03,
-     0.51
+     0.51,
+     0.82
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -11414,10 +11507,12 @@
      67.46,
      75.6,
      4.88,
-     4.85
+     4.85,
+     5.19
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -11438,12 +11533,14 @@
      null,
      30.05,
      0.4,
-     1.93
+     1.93,
+     0.77
     ],
     "notes": [
      "b",
      null,
      "c",
+     null,
      null,
      null,
      null
@@ -11462,10 +11559,12 @@
      32.07,
      32.56,
      7.0,
-     5.12
+     5.12,
+     6.81
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -11486,6 +11585,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "notes": [
@@ -11494,7 +11594,8 @@
      "e",
      "e",
      "f",
-     "g"
+     "g",
+     "h"
     ],
     "group": "Bulk steps"
    },
@@ -11510,7 +11611,8 @@
      242,
      167,
      0,
-     0
+     0,
+     20
     ],
     "group": "Errors"
    }
@@ -11522,8 +11624,11 @@
    "d": "Not timed: no notice went out, because the month was issued with every accepted answer still to settle.",
    "e": "Not timed: the issue step failed (error 500), so no notice went out.",
    "f": "Not timed: the notices were still held. The approval hold was switched off minutes before the run, and a hold switched off keeps holding for its 10-minute grace, so no notice went out while the run timed the sends.",
-   "g": "Timed for the first time: about 43 notices a minute, held back by the document maker (Chromium). Only a batch of 20 fits the one-minute run, so 2,980 notices take about 70 minutes to go out."
+   "g": "Timed for the first time: about 43 notices a minute, held back by the document maker (Chromium). Only a batch of 20 fits the one-minute run, so 2,980 notices take about 70 minutes to go out.",
+   "h": "Not timed: e-signing was switched off on the test site for the run, so the notice sender took none of the 2,980 notices.",
+   "i": "From UAT 24 this read is one of four joined into GET /ofa/screen-reads.",
+   "j": "Not a request before UAT 24: the Adviser screen's four small reads were joined into this one at UAT 24."
   },
-  "where": "From the six report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
+  "where": "From the seven report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
  }
 }
