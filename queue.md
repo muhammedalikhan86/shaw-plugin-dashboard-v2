@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 16:01
+Updated: 2026-12-11 16:03
 
 ## Hub
 
@@ -46,13 +46,13 @@ Onboarding test 1a on UAT 24, running now (helper, 11-12): refresh UAT test data
 **UAT 24** (released 11-12 12:02; shell, Portfolio Services, Advisor Dashboard, Compliance Dashboard): see docs/releases.md.
 
 **UAT 25**
+0. On main: ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed: deliberate?) (c4428b292); ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment where used (c4428b292).
 1. shell (hub 11-12): SHELL-F-273 shell audit log open only to the app identity and
 2. shell (hub 11-12): SHELL-F-274 test ties each manifest permission to its API
 3. shell (hub 11-12): SHELL-B-313 permission review gap (see)
 4. shell (hub 11-12): SHELL-B-314 permission review gap (see)
 5. advisor (hub 11-12): ADVISOR-DASHBOARD-F-222 test a DART Adviser move end to end (OFA part
-6. advisor (hub 11-12): ADVISOR-DASHBOARD-B-258 Advisor API checks no group (waits on Muhammed
-7. advisor (hub 11-12): ADVISOR-DASHBOARD-B-259 dev role groups setting checked by environment
+6. advisor (hub 11-12): (waits on Muhammed
 8. ps2 (hub 11-12): OFA-B-726 a DART Adviser move takes the open month across
 9. ps2 (hub 11-12): OFA-B-728 PS Audit log filters line up with the toolkit
 10. ps (hub 11-12): COMPLIANCE-DASHBOARD-B-213 Compliance API admits the developer group its
@@ -134,18 +134,17 @@ Round 2026-12-10 (c) sent by Muhammed (10-12): O142, O143, O144, O145, B218, B21
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-258, ADVISOR-DASHBOARD-B-259 go given (hub 11-12); next: group 2)
+## Advisor (pointer: ready: group 2 (ADVISOR-DASHBOARD-F-222))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-B-258 | UAT 25: Advisor API checks no group (waits on Muhammed: deliberate?) | Functional | 2 | advisor / go given (hub 11-12); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-B-259 | UAT 25: dev role groups setting checked by environment where used | Functional | 1 | advisor / go given (hub 11-12); tier: affected |
 | ready | 2 | ADVISOR-DASHBOARD-F-222 | UAT 25: test a DART Adviser move end to end (OFA part waits on PS) | Functional | 2 | advisor / ready, group 2 (hub 11-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | ADVISOR-DASHBOARD-B-260 | Later: PERF: bulk answer save 503 at 30 s on UAT; parked until it recurs | Functional | 3 | Parked until it recurs (Muhammed 11-12) |
 
 ## Compliance (pointer: idle)
 
