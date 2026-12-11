@@ -7,7 +7,7 @@ What is left, in order. Forward view only: anything finished or settled leaves t
 **Backlog** (Muhammed 07-12): each worker section ends with a `### Backlog (unscheduled)` table holding its Grp X rows (waiting, Later, Wishlist, unagreed). The table above it holds only scheduled work (>>, ready, numbered groups). When a backlog row is scheduled, move it up into the main table with a group number; when a new item is raised unscheduled, it goes straight into the backlog table. The checker reads both tables as the worker's queue.
 
 **PERF** (Muhammed 07-12): every row about performance or speed (slow reads, locks, query plans, load tests, slow-procedure tracking) puts `PERF: ` straight after its `UAT <n>: `, `Later: ` or `Wishlist: ` tag, so the tag rule still holds. Add it when such a row is raised.
-Updated: 2026-12-11 14:13
+Updated: 2026-12-11 14:25
 
 ## Hub
 
@@ -27,6 +27,7 @@ Updated: 2026-12-11 14:13
 39. ps2 (11-12, Muhammed), go given: hide the PS Account lookup for UAT 24, same group as OFA-B-722; ID to be raised by ps2. Workers: targeted tests only.
 40. SHELL-F-231 gaps are in UAT 25 (Muhammed 11-12): PS OFA-B-726 raised; advisor to mark B-258 not deliberate when next opened.
 41. advisor (11-12, Muhammed): ADVISOR-DASHBOARD-B-260 parked (on its branch, cb805e9f4): bulk answer save 503 at 30 s on UAT, a 30 s lock wait after the Issue; not reproduced locally. Query Store now on in Misc (11-12); the next UAT load test reads it for the holder.
+42. UAT 24 load test re-run (11-12, Muhammed): catch the bulk-save blocker with Query Store; then fix it and the two slow spots.
 
 ### On hold
 
