@@ -89,7 +89,26 @@ li{margin:0 0 6px}
 <p>The sending rate was not measured this time: e-signing was switched off on the test site for the run, so no notice went out after the issue. UAT 23's figure (about 43 notices a minute) stands until the next run.</p>
 </div>
 
-<p class="where">From dist/load-test/ofa-f-274/2026-12-11-uat24/report.md and the UAT 23 report beside it, on the hub PC.</p>
+<h2 id="rerun">Re-run, 11-12-2026 from 14:38</h2>
+<p class="sub">The same test again on UAT 24, with e-signing switched on, to find what held up the Advisers' bulk saves.</p>
+<div class="card">
+<span class="chip"><i></i>Did not pass</span>
+<p>Only one target was missed, narrowly: the typical response time, 2.15 s against 2 s. The slowest screen was 4.42 s, every bulk step stayed well under 30 s, and there were no errors. The 30-second hold-up on the bulk saves did not come back (3.46 s this time).</p>
+<p>What caused the hold-up in the first run is not yet named: it happened only with e-signing off, and the database's own record of waits was switched on after that run.</p>
+</div>
+<div class="card tablewrap" style="margin-top:16px"><table>
+<thead><tr><th>Measure</th><th>Target</th><th class="num">UAT 24</th><th class="num">Re-run</th></tr></thead>
+<tbody>
+<tr><td>Typical response time, every request</td><td>under 2 s</td><td class="num miss">3.04 s</td><td class="num miss">2.15 s</td></tr>
+<tr><td>Slowest screen</td><td>5 s or less</td><td class="num miss">7.11 s</td><td class="num">4.42 s</td></tr>
+<tr><td>Slowest bulk step</td><td>under 30 s</td><td class="num">6.81 s</td><td class="num">5.71 s</td></tr>
+<tr><td>Errors</td><td>0</td><td class="num miss">20</td><td class="num">0</td></tr>
+</tbody></table></div>
+<div class="card" style="margin-top:16px">
+<p>Sending: about 20 notices a minute in batches of 20, 41 in batches of 100 and 32 in batches of 250, held back by the document maker. Batches above 250 are no longer tried.</p>
+</div>
+
+<p class="where">From dist/load-test/ofa-f-274/2026-12-11-uat24/report.md, the re-run beside it (2026-12-11-uat24-rerun) and the UAT 23 report, on the hub PC.</p>
 </main>
 </body>
 </html>
