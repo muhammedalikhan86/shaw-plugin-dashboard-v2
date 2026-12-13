@@ -143,7 +143,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 #backlog tr.grp th{color:var(--ink);font-size:15px;padding:18px 12px 8px;border-bottom:1px solid var(--line);white-space:normal}
 #backlog tr.grp:first-child th{padding-top:10px}
 #backlog .grp-meta{display:block;color:var(--muted);font-weight:400;font-size:13px;line-height:18px;margin-top:2px}
-#backlog tr.grp-total td,#goLiveTable tr.grp-total td{border-top:1px solid var(--line)}
+#backlog tr.grp-total td,#goLiveTable tr.grp-total td,#pathTable tr.grp-total td{border-top:1px solid var(--line)}
 #backlog tbody tr:has(+ tr.grp) td{border-bottom:0}
 </style>
 </head>
@@ -164,6 +164,15 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 <div class="tlwrap" id="tlwrap"><svg id="timelineLabels" class="tl-labels" aria-hidden="true"></svg><svg id="timeline" role="img" aria-label="Project timeline"></svg></div>
 </div>
 <div class="card" style="margin-top:16px;padding:0"><details class="acc"><summary>Timeline dates</summary><div class="tablewrap"><table id="dates"></table></div></details></div>
+
+<section id="pathSec" hidden>
+<h2 id="pathTitle">Pathway to Production</h2>
+<p class="sub">What must still happen before production is deployed. The production deploy itself is under Production/Go-Live.</p>
+<div class="card" style="padding:0"><details class="acc"><summary>Pathway to Production steps</summary><div class="accbody">
+<div class="row3" id="pathStats"></div>
+<div class="card tablewrap" style="margin-top:16px"><table id="pathTable"></table></div>
+</div></details></div>
+</section>
 
 <h2>Maintenance and Fixes</h2>
 <p class="sub">Every bug fix, discovery and new requirement or change after the build (from 23 Nov 2026), including every change from Luke. Production and go-live work has its own section below. Sizes are in points.<span id="mfClose"></span></p>
@@ -288,10 +297,15 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     var rd=0,rr=0,ri=0;relComps.forEach(function(c){rd+=c.pointsDone;rr+=c.pointsRemaining;ri+=c.itemsRemaining;});
     // Production/Go-Live rows (status-plan.json goLive) have their own section; their open points and items leave
     // the Maintenance and Fixes figures here. Done rows are deleted from the source, so the done points stay as counted.
-    var GL=S.goLive||{groups:[]},isGL=function(r){return GL.groups.indexOf(r.phase)>=0;};
-    var gl=(S.deploymentBacklog||[]).filter(isGL),glOpen=gl.filter(function(r){return !/^done/i.test(r.status);});
-    var glPts=glOpen.reduce(function(a,r){return a+(r.size||0);},0),glItems=glOpen.filter(function(r){return r.size!=null;}).length;
-    rr-=glPts;ri-=glItems;
+    // Pathway to Production (status-plan.json pathway) likewise.
+    var OWN=[(S.goLive||{}).groups||[],(S.pathway||{}).groups||[]].reduce(function(a,g){return a.concat(g);},[]);
+    var GL={groups:OWN},isGL=function(r){return OWN.indexOf(r.phase)>=0;};
+    function part(cfg){var g=(cfg&&cfg.groups)||[],rows=(S.deploymentBacklog||[]).filter(function(r){return g.indexOf(r.phase)>=0;}),
+      open=rows.filter(function(r){return !/^done/i.test(r.status);});
+      return {rows:rows,open:open,pts:open.reduce(function(a,r){return a+(r.size||0);},0),sized:open.filter(function(r){return r.size!=null;}).length,
+        uns:open.filter(function(r){return r.size==null;}).length};}
+    var pGL=part(S.goLive),pPW=part(S.pathway);
+    rr-=pGL.pts+pPW.pts;ri-=pGL.sized+pPW.sized;
     var rt=rd+rr,rp=rt?rd/rt*100:0,bl=(S.deploymentBacklog||[]).filter(function(r){return !isGL(r);});
     function stat(label,value,note){return '<div class="card stat"><div class="label">'+label+'</div><div class="value">'+value+'</div><div class="note">'+note+'</div></div>';}
     $("stats").innerHTML=
@@ -317,20 +331,23 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     if(!bl.length)bt+='<tr><td colspan="4" class="muted">No Maintenance and Fixes work listed yet.</td></tr>';
     else bt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(bs)+'</b></td><td colspan="2"></td></tr>';
     $("backlog").innerHTML=bt+"</tbody>";
-    if(gl.length){
-      $("goLiveSec").hidden=false;if(GL.title)$("goLiveTitle").textContent=GL.title;
-      var glUns=glOpen.filter(function(r){return r.size==null;}).length;
-      $("goLiveStats").innerHTML=stat("Points remaining",n(glPts),"across "+glItems+" sized "+(glItems===1?"item":"items"))+
-        stat("Items left",glOpen.length,glOpen.length===1?"item still to do":"items still to do")+
-        stat("Not sized yet",glUns,glUns===1?"item has no size yet":"items have no size yet");
-      var gt='<thead><tr><th>Work</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
-      gl.forEach(function(r){gt+="<tr><td>"+esc(r.item)+'</td><td class="num">'+sz(r)+"</td><td>"+esc(r.owner)+"</td><td>"+esc(r.status)+"</td></tr>";});
-      gt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(glPts)+'</b></td><td colspan="2"></td></tr>';
-      $("goLiveTable").innerHTML=gt+"</tbody>";
+    // A section of its own: three figures and the rows, in the source's order.
+    function ownSection(cfg,P,pre,head){
+      if(!P.rows.length)return;
+      $(pre+"Sec").hidden=false;if(cfg.title)$(pre+"Title").textContent=cfg.title;
+      $(pre+"Stats").innerHTML=stat("Points remaining",n(P.pts),"across "+P.sized+" sized "+(P.sized===1?"item":"items"))+
+        stat("Items left",P.open.length,P.open.length===1?"item still to do":"items still to do")+
+        stat("Not sized yet",P.uns,P.uns===1?"item has no size yet":"items have no size yet");
+      var gt='<thead><tr><th>'+head+'</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
+      P.rows.forEach(function(r){gt+="<tr><td>"+esc(r.item)+'</td><td class="num">'+sz(r)+"</td><td>"+esc(r.owner)+"</td><td>"+esc(r.status)+"</td></tr>";});
+      gt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(P.pts)+'</b></td><td colspan="2"></td></tr>';
+      $(pre+"Table").innerHTML=gt+"</tbody>";
     }
+    ownSection(S.pathway||{},pPW,"path","Step");
+    ownSection(S.goLive||{},pGL,"goLive","Work");
     var mfc=(S.milestones||[]).filter(function(m){return /^maintenance and fixes closes/i.test(m.name);})[0];
     if(mfc)$("mfClose").textContent=" Closes "+f(mfc.date)+"."+(mfc.note?" "+mfc.note.charAt(0).toUpperCase()+mfc.note.slice(1)+".":"");
-    $("backlogNote").textContent="Acceptance testing is Luke's own testing, so it carries no sized work here."+
+    $("backlogNote").textContent="Acceptance testing carries no sized work here."+
       (S.waitingOnOthers?" Waiting on others or on Muhammed: "+S.waitingOnOthers+(S.waitingOnOthers===1?" thing":" things")+", not sized.":"");
 
     var paceSec=$("paceSec"),paceW=0;

@@ -32,12 +32,12 @@
    ]
   },
   {
-   "name": "Acceptance testing (Luke)",
-   "status": "Done",
+   "name": "Acceptance testing",
+   "status": "In progress",
    "start": "2026-11-25",
-   "end": "2026-12-11",
+   "end": "2026-12-15",
    "isForecast": false,
-   "note": "Closed 2026-12-11; a fixed window with no points; feedback after 2026-12-09 waits until after the office closure"
+   "note": "Closes 2026-12-15; a fixed window with no points"
   },
   {
    "name": "Production: deploy, test (load test included), go live",
@@ -158,14 +158,12 @@
    "pointsDone": 1469.5,
    "pointsRemaining": 19.0,
    "pointsTotal": 1488.5,
-   "itemsRemaining": 13,
+   "itemsRemaining": 16,
    "itemsRemainingUnsized": [
+    "REL-040",
     "REL-024",
     "REL-039",
-    "REL-040",
-    "REL-047",
-    "REL-034",
-    "REL-041"
+    "REL-053"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -442,7 +440,7 @@
    "rateLast10": 113.0,
    "rateWhole": 287.07,
    "pointsRemaining": 19.0,
-   "itemsRemaining": 13
+   "itemsRemaining": 16
   }
  },
  "milestones": [
@@ -479,11 +477,6 @@
   {
    "name": "Maintenance and Fixes starts",
    "date": "2026-11-23",
-   "kind": "actual"
-  },
-  {
-   "name": "Luke's acceptance testing closes",
-   "date": "2026-12-11",
    "kind": "actual"
   },
   {
@@ -538,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T08:49:17+11:00",
+ "updatedAt": "2026-12-14T08:58:43+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10848,6 +10841,16 @@
    "at": "2026-12-14T08:49:17+11:00",
    "change": "auto: hub main f7583ad5a",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T08:57:20+11:00",
+   "change": "local preview",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T08:58:43+11:00",
+   "change": "auto: hub main 1ef5eb83b",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -10869,18 +10872,50 @@
    "status": "OFA-B-730 held: waits on SHELL-F-275 (not raised; Muhammed parked the misalignment work 11-12)"
   },
   {
-   "id": "REL-022",
-   "item": "Live site reads the warehouse only through the Portfolio Services database",
+   "id": "REL-052",
+   "item": "Function complete: every change due before production built and released to the test site (UAT 26)",
    "size": 0,
-   "phase": "Prod site",
+   "phase": "Pathway to Production",
    "owner": "Development team",
    "status": "Open"
+  },
+  {
+   "id": "REL-012",
+   "item": "Final tidy-up and checks before production",
+   "size": 3,
+   "phase": "Pathway to Production",
+   "owner": "Development team",
+   "status": "On hold: waits on Muhammed's picks for the Portfolio Services list"
+  },
+  {
+   "id": "REL-050",
+   "item": "Load tests run again on UAT 25 and their results accepted",
+   "size": 0,
+   "phase": "Pathway to Production",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-046",
+   "item": "Sign-off on the test site: exit criteria met and signed off by Nick and Luke",
+   "size": 0,
+   "phase": "Pathway to Production",
+   "owner": "Muhammed, with Nick and Luke",
+   "status": "Open"
+  },
+  {
+   "id": "REL-051",
+   "item": "Remaining risks accepted and signed off",
+   "size": 0,
+   "phase": "Pathway to Production",
+   "owner": "Muhammed",
+   "status": "Open: who signs, and which risk list, to be agreed"
   },
   {
    "id": "REL-030",
    "item": "Approved email and letter wordings carried to the live site",
    "size": 2,
-   "phase": "Prod site",
+   "phase": "Pathway to Production",
    "owner": "Development team",
    "status": "Open"
   },
@@ -10888,8 +10923,24 @@
    "id": "REL-013",
    "item": "Live settings filled in",
    "size": 2,
-   "phase": "Prod site",
+   "phase": "Pathway to Production",
    "owner": "Muhammed",
+   "status": "Open: waits on the DART document type and two addresses"
+  },
+  {
+   "id": "REL-040",
+   "item": "Test a database restore once and prepare the scheduled jobs for the standby server",
+   "size": null,
+   "phase": "Pathway to Production",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-022",
+   "item": "Live site reads the warehouse only through the Portfolio Services database",
+   "size": 0,
+   "phase": "Prod site",
+   "owner": "Development team",
    "status": "Open"
   },
   {
@@ -10965,51 +11016,11 @@
    "status": "Open"
   },
   {
-   "id": "REL-040",
-   "item": "Test a database restore once and prepare the scheduled jobs for the standby server",
-   "size": null,
-   "phase": "Prod site",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-046",
-   "item": "Agree the exit criteria for leaving testing, with sign-off from Nick and Luke",
-   "size": 0,
-   "phase": "Prod site",
-   "owner": "Muhammed, with Nick and Luke",
-   "status": "Open"
-  },
-  {
-   "id": "REL-047",
-   "item": "A Pathway to Production summary on this page: everything still to be done or fixed before the live release, with who owns it",
+   "id": "REL-053",
+   "item": "Full code review",
    "size": null,
    "phase": "Housekeeping",
    "owner": "Development team",
-   "status": "Open"
-  },
-  {
-   "id": "REL-012",
-   "item": "Final tidy-up and checks before go-live",
-   "size": 3,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Open"
-  },
-  {
-   "id": "REL-034",
-   "item": "Remove the unused database attachment store, after go-live",
-   "size": null,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Open"
-  },
-  {
-   "id": "REL-041",
-   "item": "Security review, starting with database passwords",
-   "size": null,
-   "phase": "Housekeeping",
-   "owner": "Muhammed",
    "status": "Open"
   }
  ],
@@ -11700,6 +11711,12 @@
   "title": "Production/Go-Live",
   "groups": [
    "Prod site"
+  ]
+ },
+ "pathway": {
+  "title": "Pathway to Production",
+  "groups": [
+   "Pathway to Production"
   ]
  }
 }

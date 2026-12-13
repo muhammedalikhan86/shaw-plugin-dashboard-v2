@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 08:47
+Updated: 2026-12-14 08:58
 
 ## Hub
 
@@ -73,6 +73,10 @@ Sync when the designer says done.
 | | X | REL-048 | Later: go-live check: Sync fees tested on production once deployed (UAT refuses the job, OFA-F-323) | Functional | 1 | Raised 07-12; after REL-016; Muhammed |
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
 | | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
+| | X | REL-052 | Later: Function complete: UAT 26 released | Functional | 0 | Raised 14-12 |
+| | X | REL-050 | Later: UAT 25 load test results accepted | Functional | 0 | Raised 14-12 |
+| | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
+| | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
 ## Shell (pointer: idle)
 
