@@ -3,21 +3,19 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 08:58
+Updated: 2026-12-14 09:12
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 1 | Release UAT 25 | hub | When Muhammed says go |
-| 2 | Load tests on UAT 25: the preliminary application load test, then the UAT load test | hub | After UAT 25; blocks go-live |
-| 3 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
-| 4 | Adviser business tests: flow-16 uses the new screen words; lift @skip 15.7 in flow-13-15 | hub, then a worker | To route |
-| 5 | Board parity: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269 | hub | Owed |
-| 6 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | After 16-12, with the parity checks |
-| 7 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
-| 8 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
-| 9 | Next designer round: PS Audit log 13px over its card at 1440; Advisor Back Office Requests S-Account wraps; O143 spare 31px; shell Events Board setting shows a Log rows tab; O140 shows 7 Action choices, the API gives only Changed | Muhammed, designer | Rows to number |
+| 1 | Load tests on UAT 25: the preliminary application load test, then the UAT load test | hub | Next, on the new account; blocks go-live |
+| 2 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
+| 3 | Adviser business tests: flow-16 uses the new screen words; lift @skip 15.7 in flow-13-15 | hub, then a worker | To route |
+| 4 | Board parity: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269 | hub | Owed |
+| 5 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | After 16-12, with the parity checks |
+| 6 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
+| 7 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 
 ### Backlog (unscheduled)
 
@@ -32,8 +30,8 @@ Updated: 2026-12-14 08:58
 
 ## Release plan
 
-**UAT 25**
-1. Release when Muhammed says go.
+**UAT 26**
+1. The last release before production (function complete); release when Muhammed says go.
 
 ## Designer rows (out with the designer)
 
@@ -45,6 +43,11 @@ Sync when the designer says done.
 | O143 | Arrangement record table is 35-79px wider than its card | ps | Open |
 | O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
 | O147 | PS send dialog keeps only a note (OFA-B-720) | ps2 | Open |
+| O148 | PS Audit log table fits its card at 1440 with Keep open | ps | Open |
+| O149 | PS arrangement record table gives up spare width (follows O143) | ps | Open |
+| O150 | PS Audit log Action reads Changed (fixes O140) | ps2 | Open |
+| B222 | Adviser Back Office Requests S-Account on one line | advisor | Open |
+| B223 | Shell Events Board setting opens the Events tab | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
