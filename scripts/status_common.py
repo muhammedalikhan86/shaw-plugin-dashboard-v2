@@ -270,6 +270,22 @@ def late_done(hub, files, since):
     return pts, ids
 
 
+def held_open(hub, files):
+    """[(id, status)] of the open rows in files whose status starts "Held": still to do, shown as held."""
+    pm, out, seen = _PM, [], set()
+    for f in files:
+        text = pm.git_show(hub, MAIN, f) or ''
+        for section, header, cells in pm.rows(text):
+            if 'status' not in header:
+                continue
+            row = dict(zip(header, cells))
+            rid = pm.clean(row.get('id', ''))
+            st = pm.clean(row.get('status', ''))
+            if rid and (rid, f) not in seen and st.lower().startswith('held'):
+                seen.add((rid, f)); out.append((rid, st))
+    return out
+
+
 def fold(counted, plan):
     """({statusName: expected page figures}, [work-table rows]). Every component in plan.buildDoneOn keeps the done
     points of its build rows (raised before plan.buildCompletedOn); the done points of rows raised on or after it,
@@ -294,10 +310,14 @@ def fold(counted, plan):
             tot['open'] += r['open']; tot['items'] += r['items']; tot['uns'] += uns
             if r['open'] or r['items'] or uns:
                 n = r['items'] + len(uns)
+                held = held_open(_HUB, files)
+                status = f'Open, {n} item{"s" if n != 1 else ""}' + (f' ({len(uns)} not sized yet)' if uns else '')
+                if held and len(held) == n:
+                    status = '; '.join(f'{i} {s[0].lower() + s[1:]}' for i, s in held)
+                elif held:
+                    status += '; held: ' + ', '.join(i for i, _ in held)
                 rows.append({'id': name, 'item': mt['item'].format(component=name), 'size': _num(r['open']),
-                             'phase': mt['group'], 'owner': mt['owner'],
-                             'status': f'Open, {n} item{"s" if n != 1 else ""}'
-                                       + (f' ({len(uns)} not sized yet)' if uns else '')})
+                             'phase': mt['group'], 'owner': mt['owner'], 'status': status})
         else:
             exp[name] = {'pointsDone': r['done'], 'pointsRemaining': r['open'], 'pointsTotal': r['done'] + r['open'],
                          'itemsRemaining': r['items'], 'itemsRemainingUnsized': uns}
