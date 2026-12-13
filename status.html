@@ -300,7 +300,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       stat("Points in total",n(rt),"across "+(ri+bl.filter(function(r){return /^done/i.test(r.status);}).length)+" items")+
       stat("Items left",ri,ri===1?"item still to do":"items still to do");
     // Grouped under three dividers, in this order. A row with no size is not counted (unsized, or counted in a component).
-    var GROUPS=["Fixes and changes","Test site","Prod site","Housekeeping"].filter(function(g){return GL.groups.indexOf(g)<0;}),bs=0;
+    var GROUPS=["Fixes and changes","Test site","Prod site","Housekeeping"].filter(function(g){return GL.groups.indexOf(g)<0&&(g!=="Test site"||bl.some(function(r){return r.phase===g;}));}),bs=0;
     var tsPhase=S.phases.filter(function(p){return /test site/i.test(p.name)&&/^done/i.test(p.status||"");})[0];
     function sz(r){return r.size==null?'<span class="muted">—</span>':n(r.size);}
     var bt='<thead><tr><th>Work</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
