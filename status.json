@@ -161,7 +161,6 @@
    "itemsRemaining": 13,
    "itemsRemainingUnsized": [
     "REL-024",
-    "REL-038",
     "REL-039",
     "REL-040",
     "REL-047",
@@ -494,9 +493,10 @@
    "note": "UAT 26 is expected to be the last release"
   },
   {
-   "name": "Function complete (UAT 24 cut after)",
-   "date": "2026-12-16",
-   "kind": "planned"
+   "name": "Function complete (UAT 26)",
+   "date": "2026-12-15",
+   "kind": "planned",
+   "note": "all functionality developed"
   },
   {
    "name": "Office closed",
@@ -538,7 +538,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T08:37:06+11:00",
+ "updatedAt": "2026-12-14T08:47:18+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10833,6 +10833,11 @@
    "at": "2026-12-14T08:37:06+11:00",
    "change": "auto: hub main 3db316e9b",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T08:47:18+11:00",
+   "change": "auto: hub main 4e63cd7a0",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -10851,7 +10856,7 @@
    "size": 1,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 1 item"
+   "status": "OFA-B-730 held: waits on SHELL-F-275 (not raised; Muhammed parked the misalignment work 11-12)"
   },
   {
    "id": "REL-022",
@@ -10942,16 +10947,8 @@
    "status": "Open"
   },
   {
-   "id": "REL-038",
-   "item": "A dress rehearsal on the test site with real data, behind the test site's safeguards",
-   "size": null,
-   "phase": "Prod site",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
    "id": "REL-039",
-   "item": "Check the portal's figures against the source system for a few real accounts",
+   "item": "Check the portal's figures against the source system for a few pilot accounts on the live site",
    "size": null,
    "phase": "Prod site",
    "owner": "Muhammed",

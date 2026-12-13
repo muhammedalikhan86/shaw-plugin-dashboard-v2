@@ -3,28 +3,32 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 08:27
+Updated: 2026-12-14 08:46
 
 ## Hub
 
-1. Release UAT 25 when Muhammed says go.
-2. Load tests on UAT 25: the preliminary application load test, then the UAT load test (blocks go-live).
-3. Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s).
-4. Route to a worker: adviser business tests flow-16 use the new screen words; lift @skip 15.7 in flow-13-15.
-5. Board parity owed: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269.
-6. Route to shell after 16-12: toolkit filter chip outlined, Clear filters neutral, per board.
-7. Runbook wording: compliance-officer.md steps 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording.
-8. Shell: live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5.
-9. Next designer round: PS Audit log 13px over its card at 1440; Advisor Back Office Requests S-Account wraps; O143 spare 31px; shell Events Board setting shows a Log rows tab; O140 shows 7 Action choices, the API gives only Changed.
+| # | Item | Owner | Status / depends on |
+|---|---|---|---|
+| 1 | Release UAT 25 | hub | When Muhammed says go |
+| 2 | Load tests on UAT 25: the preliminary application load test, then the UAT load test | hub | After UAT 25; blocks go-live |
+| 3 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
+| 4 | Adviser business tests: flow-16 uses the new screen words; lift @skip 15.7 in flow-13-15 | hub, then a worker | To route |
+| 5 | Board parity: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269 | hub | Owed |
+| 6 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | After 16-12, with the parity checks |
+| 7 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
+| 8 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
+| 9 | Next designer round: PS Audit log 13px over its card at 1440; Advisor Back Office Requests S-Account wraps; O143 spare 31px; shell Events Board setting shows a Log rows tab; O140 shows 7 Action choices, the API gives only Changed | Muhammed, designer | Rows to number |
 
 ### Backlog (unscheduled)
 
-1. Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s); target every query under 1 s at the peak; numbers in docs/hub/speed-log.md.
-2. Telemetry collector: plan in `docs/stash/telemetry/2026-12-02-telemetry-plan.md`; triage with Muhammed first.
-3. Production pilot = the first go-live (REL-016, REL-017, REL-018, REL-035); needs OFA-F-297's adviser select modal; Luke names the advisers.
-4. Parity findings of 03-12 (all five components): each owning worker runs Findings Intake.
-5. Onboarding 1a.
-6. Waiting on Lachlan: how to tell `OFACON` from `OFAREN` (Complii into DART group).
+| # | Item | Owner | Status / depends on |
+|---|---|---|---|
+| 1 | Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s); every query under 1 s at the peak (docs/hub/speed-log.md) | hub | On hold |
+| 2 | Telemetry collector (`docs/stash/telemetry/2026-12-02-telemetry-plan.md`) | Muhammed | On hold; triage first |
+| 3 | Production pilot: deploy to production at function complete (UAT 26), then onboard a few users and accounts (REL-016, REL-017, REL-018, REL-035) | Muhammed | Luke names the advisers |
+| 4 | Parity findings of 03-12, all five components: Findings Intake by each owner | workers | On hold |
+| 5 | Onboarding 1a | hub | On hold |
+| 6 | How to tell `OFACON` from `OFAREN` (Complii into DART group) | Lachlan | Waiting on Lachlan |
 
 ## Release plan
 
