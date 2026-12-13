@@ -11,6 +11,7 @@ show it. What comes from where:
   counts, velocity, forecast   the hub skill's status_patch.py, counted from the PMBooks on main (--rebase passes on)
   phases, milestones,          docs/hub/status-plan.json on main (the one hand-kept source of dates)
   buildCompletedOn, buildDoneOn
+  goLive                       status-plan.json goLive: the stack groups the page shows as Production/Go-Live
   deploymentBacklog            docs/leftovers.md on main ("The stack"), public wording from status-plan.json, plus one
                                row per build component holding its open points (status-plan.json maintenance)
   Maintenance and Fixes        the bucket's own rows (leftovers.md) plus every open point on the components in
@@ -114,6 +115,11 @@ def build(args, stamp, tmp):
         ms.append(m)
     d['milestones'] = ms
     d['deploymentBacklog'] = fix_rows + backlog
+    # Production/Go-Live: leftovers.md stack groups the page shows in their own section (status-plan.json goLive).
+    if plan.get('goLive'):
+        d['goLive'] = {k: v for k, v in plan['goLive'].items() if not k.startswith('_')}
+    else:
+        d.pop('goLive', None)
     d['waitingOnOthers'] = len(left['waiting'])
     d['waitingOnOthersRefs'] = left['waiting']
     src = {'number': 'phases, milestones and the work table wording', 'file': sc.PLAN_SRC}
