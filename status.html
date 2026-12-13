@@ -386,6 +386,16 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     }
     // ---- Load test runs side by side (data in status.json "loadTestRuns")
     var lr=S.loadTestRuns;
+    // Only runs from lr.drawFrom on are drawn (e.g. "UAT 23"); older runs stay in status.json as data.
+    if(lr&&lr.runs&&lr.drawFrom){
+      var uatN=function(s){var m=/UAT\s*(\d+)/i.exec(s||"");return m?+m[1]:-1;},from=uatN(lr.drawFrom),keep=[];
+      lr.runs.forEach(function(u,i){if(uatN(u.release)>=from)keep.push(i);});
+      var pick=function(a){return a?keep.map(function(i){return a[i];}):a;};
+      var used={},rows=lr.rows.map(function(r){var x=Object.assign({},r,{values:pick(r.values),calls:pick(r.calls),notes:pick(r.notes)});
+        (x.notes||[]).forEach(function(k){if(k)used[k]=1;});return x;});
+      var fns={};Object.keys(lr.footnotes||{}).forEach(function(k){if(used[k])fns[k]=lr.footnotes[k];});
+      lr=Object.assign({},lr,{runs:pick(lr.runs),rows:rows,footnotes:fns});
+    }
     if(lr&&lr.runs&&lr.runs.length){
       $("loadTests").hidden=false;
       var ltMiss=function(r,v){return r.op==="lt"?!(v<r.limit):r.op==="le"?!(v<=r.limit):false;};

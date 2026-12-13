@@ -11114,6 +11114,8 @@
  ],
  "loadTestRuns": {
   "unitNote": "Seconds, p95, unless the row says otherwise. Red cells miss their target.",
+  "drawFrom": "UAT 23",
+  "_drawFrom": "The page draws only runs from this release on (they have full reports); older runs stay here as data.",
   "runs": [
    {
     "release": "UAT 12",
