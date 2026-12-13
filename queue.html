@@ -67,8 +67,6 @@ tbody tr[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:
 .pill{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 14px;margin-right:14px;border-radius:999px;
   border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font:500 13px/18px Roboto,"Helvetica Neue",Arial,sans-serif;cursor:default;white-space:nowrap}
 .pill em{font-style:normal;font-weight:400;color:var(--muted)}
-.pill.done{border-color:var(--done);background:var(--done-soft);color:var(--done)}
-.pill.done em{color:var(--done)}
 .pill.now{border-color:var(--accent);background:var(--accent);color:#fff}
 .pill.now em{color:#fff;opacity:.85}
 .pill.wait{border-style:dashed;border-color:var(--wait);color:var(--muted)}
@@ -108,7 +106,7 @@ const col=(t,name)=>[...t.querySelectorAll('thead th')].findIndex(th=>th.textCon
 const nowCol=t=>{const i=col(t,'#');return i<0?0:i};
 const bodyRows=t=>t.tBodies[0]?[...t.tBodies[0].rows]:[];
 // Worker map: read each worker section (an h2 followed by a table with Grp, ID and Item columns), group its rows by Grp in table order,
-// and draw one pill per group. ">>" rows make their group the current one; the "Done <date>:" line under a table becomes a done pill.
+// and draw one pill per group. ">>" rows make their group the current one. Only what is still to do is drawn: no done pill.
 function cellText(c){return c?c.textContent.trim():''}
 function buildMap(){
   const lanes=[];
@@ -134,15 +132,12 @@ function buildMap(){
       if(ds.length){x.rows=x.rows.filter(r=>!ds.includes(r));const o={key:'SYNC',rows:ds,now:false};groups.push(o);if(!x.rows.length)groups.splice(groups.indexOf(x),1)}}
     // Waiting (X) groups always sit at the end of the lane.
     const rank=g=>g.key==='X'?2:g.key==='SYNC'?1:0;groups.sort((a,b)=>rank(a)-rank(b));
-    let done=null,p=t.nextElementSibling;
-    while(p&&p.tagName!=='H2'){const dm=p.tagName==='P'&&p.textContent.match(/^Done ([\d-]+):\s*(.*)$/);if(dm){done={date:dm[1],ids:dm[2].replace(/\.$/,'')};break}p=p.nextElementSibling}
-    lanes.push({name,pointer,groups,done});
+    lanes.push({name,pointer,groups});
   });
   if(!lanes.length)return;
   SYNC=null;out.querySelectorAll('p').forEach(p=>{const m=p.textContent.match(/^Design sync at (\d\d:\d\d)\s*([^:]*):\s*(.*)$/);if(m&&!SYNC)SYNC={time:m[1],when:m[2],text:m[3]}});
   const map=document.createElement('div');map.className='map';map.setAttribute('aria-label','Worker map');
-  map.innerHTML='<div class="legend"><span><i class="sw" style="background:var(--done-soft);border-color:var(--done)"></i>Done</span>'+
-    '<span><i class="sw" style="background:var(--accent);border-color:var(--accent)"></i>Being worked on</span>'+
+  map.innerHTML='<div class="legend"><span><i class="sw" style="background:var(--accent);border-color:var(--accent)"></i>Being worked on</span>'+
     '<span><i class="sw"></i>Next, in order</span><span><i class="sw" style="background:var(--ready-bg);border-color:var(--wait)"></i>Ready, starts on your go</span><span><i class="sw" style="border-style:dashed;border-color:var(--wait)"></i>Waiting (blocked or held)</span>'+
     '<span><i class="sw" style="border-style:dotted;border-width:2px;border-color:#7B5CD6"></i>Unblocked by the design sync</span>'+
     '<span><i class="sw" style="width:2px;border:0;border-radius:0;background:var(--accent)"></i>Where the worker is</span></div>';
@@ -158,7 +153,6 @@ function buildMap(){
     if(L.pointer){const s=document.createElement('small');s.textContent=L.pointer;who.appendChild(s)}
     const track=document.createElement('div');track.className='track';
     const cursor=label=>{const c=document.createElement('span');c.className='cursor';const b=document.createElement('b');b.textContent=label;c.appendChild(b);return c};
-    if(L.done){const d=pill('Done',items(L.done.ids.split(/,\s*/).length),'done');d._tip={title:'Done '+L.done.date,rows:L.done.ids.split(/,\s*/).map(id=>({id}))};track.appendChild(d)}
     const nowAt=L.groups.findIndex(g=>g.now),firstNext=L.groups.findIndex(g=>g.key!=='X'&&g.key!=='SYNC');
     let placed=false;
     L.groups.forEach((g,i)=>{

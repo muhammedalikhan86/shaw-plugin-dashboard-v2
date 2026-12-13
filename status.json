@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-14",
  "workingDays": {
   "rule": "Mon-Fri",
   "holidays": [],
@@ -33,11 +33,11 @@
   },
   {
    "name": "Acceptance testing (Luke)",
-   "status": "In progress",
+   "status": "Done",
    "start": "2026-11-25",
    "end": "2026-12-11",
    "isForecast": false,
-   "note": "A fixed window with no points; extended on 2026-12-04 from 2026-12-04 to 2026-12-09 (Muhammed); feedback after 2026-12-09 waits until after the office closure"
+   "note": "Closed 2026-12-11; a fixed window with no points; feedback after 2026-12-09 waits until after the office closure"
   },
   {
    "name": "Production: deploy, test (load test included), go live",
@@ -155,17 +155,17 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1478.5,
-   "pointsRemaining": 22.0,
-   "pointsTotal": 1500.5,
-   "itemsRemaining": 14,
+   "pointsDone": 1469.5,
+   "pointsRemaining": 19.0,
+   "pointsTotal": 1488.5,
+   "itemsRemaining": 13,
    "itemsRemainingUnsized": [
     "REL-024",
-    "REL-047",
-    "REL-034",
     "REL-038",
     "REL-039",
     "REL-040",
+    "REL-047",
+    "REL-034",
     "REL-041"
    ],
    "foundDuringBuild": {
@@ -180,7 +180,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 287.76,
+  "pointsPerWorkingDayWholePeriod": 287.07,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -387,6 +387,11 @@
     "date": "2026-12-11",
     "pointsDone": 3770.5,
     "pointsDoneThatDay": 23.0
+   },
+   {
+    "date": "2026-12-14",
+    "pointsDone": 3761.5,
+    "pointsDoneThatDay": -9.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -395,50 +400,50 @@
   "method": "optimistic = the 2026-11-11 to 2026-11-15 rate (points per calendar day, the pace with the new skills); likely = mean of the two rates; pessimistic = whole-period rate (since 2026-10-28). The forecast counts Mon-Fri working days only; weekend points count in the totals.",
   "perComponent": {
    "Shell & Landing Page": {
-    "optimistic": "2026-12-14",
-    "likely": "2026-12-14",
-    "pessimistic": "2026-12-14",
+    "optimistic": "2026-12-15",
+    "likely": "2026-12-15",
+    "pessimistic": "2026-12-15",
     "rateLast10": 35.55,
     "rateWhole": 46.89
    },
    "Portfolio Services": {
-    "optimistic": "2026-12-14",
-    "likely": "2026-12-14",
-    "pessimistic": "2026-12-14",
+    "optimistic": "2026-12-15",
+    "likely": "2026-12-15",
+    "pessimistic": "2026-12-15",
     "rateLast10": 38.95,
     "rateWhole": 90.92
    },
    "Adviser": {
-    "optimistic": "2026-12-14",
-    "likely": "2026-12-14",
-    "pessimistic": "2026-12-14",
+    "optimistic": "2026-12-15",
+    "likely": "2026-12-15",
+    "pessimistic": "2026-12-15",
     "rateLast10": 18.12,
     "rateWhole": 48.09
    },
    "Compliance": {
-    "optimistic": "2026-12-14",
-    "likely": "2026-12-14",
-    "pessimistic": "2026-12-14",
+    "optimistic": "2026-12-15",
+    "likely": "2026-12-15",
+    "pessimistic": "2026-12-15",
     "rateLast10": 20.38,
     "rateWhole": 23.92
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-14",
-    "likely": "2026-12-14",
+    "optimistic": "2026-12-15",
+    "likely": "2026-12-15",
     "pessimistic": "2026-12-15",
     "rateLast10": 21.5,
-    "rateWhole": 105.85
+    "rateWhole": 105.16
    }
   },
   "overall": {
-   "optimistic": "2026-12-14",
-   "likely": "2026-12-14",
+   "optimistic": "2026-12-15",
+   "likely": "2026-12-15",
    "pessimistic": "2026-12-15",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 287.76,
-   "pointsRemaining": 22.0,
-   "itemsRemaining": 14
+   "rateWhole": 287.07,
+   "pointsRemaining": 19.0,
+   "itemsRemaining": 13
   }
  },
  "milestones": [
@@ -480,7 +485,13 @@
   {
    "name": "Luke's acceptance testing closes",
    "date": "2026-12-11",
-   "kind": "planned"
+   "kind": "actual"
+  },
+  {
+   "name": "Maintenance and Fixes closes",
+   "date": "2026-12-15",
+   "kind": "planned",
+   "note": "UAT 26 is expected to be the last release"
   },
   {
    "name": "Function complete (UAT 24 cut after)",
@@ -527,7 +538,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-11T22:10:47+11:00",
+ "updatedAt": "2026-12-14T08:36:43+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10811,6 +10822,12 @@
    "at": "2026-12-11T22:10:47+11:00",
    "change": "auto: hub main 971a28031",
    "pointsDone": 2.0
+  },
+  {
+   "at": "2026-12-14T08:36:43+11:00",
+   "change": "auto: hub main 3db316e9b",
+   "pointsDone": -9.0,
+   "pointsRaised": -12.0
   }
  ],
  "foundDuringBuild": {
@@ -10827,14 +10844,6 @@
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
    "size": 1,
-   "phase": "Fixes and changes",
-   "owner": "Development team",
-   "status": "Open, 1 item"
-  },
-  {
-   "id": "Adviser",
-   "item": "Adviser: bug fixes, discoveries and changes raised after the build",
-   "size": 3,
    "phase": "Fixes and changes",
    "owner": "Development team",
    "status": "Open, 1 item"
@@ -10862,14 +10871,6 @@
    "phase": "Prod site",
    "owner": "Muhammed",
    "status": "Open"
-  },
-  {
-   "id": "REL-015",
-   "item": "Notice printing set up on the server (Chrome and the letterhead)",
-   "size": 0,
-   "phase": "Prod site",
-   "owner": "Muhammed",
-   "status": "Done"
   },
   {
    "id": "REL-016",
@@ -10936,6 +10937,38 @@
    "status": "Open"
   },
   {
+   "id": "REL-038",
+   "item": "A dress rehearsal on the test site with real data, behind the test site's safeguards",
+   "size": null,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-039",
+   "item": "Check the portal's figures against the source system for a few real accounts",
+   "size": null,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-040",
+   "item": "Test a database restore once and prepare the scheduled jobs for the standby server",
+   "size": null,
+   "phase": "Prod site",
+   "owner": "Muhammed",
+   "status": "Open"
+  },
+  {
+   "id": "REL-046",
+   "item": "Agree the exit criteria for leaving testing, with sign-off from Nick and Luke",
+   "size": 0,
+   "phase": "Prod site",
+   "owner": "Muhammed, with Nick and Luke",
+   "status": "Open"
+  },
+  {
    "id": "REL-047",
    "item": "A Pathway to Production summary on this page: everything still to be done or fixed before the live release, with who owns it",
    "size": null,
@@ -10952,22 +10985,6 @@
    "status": "Open"
   },
   {
-   "id": "REL-031",
-   "item": "Adviser spelling in the product brief and the state of play",
-   "size": 1,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "id": "REL-033",
-   "item": "Release runbook brought up to date: every live switch, and adding a pilot member",
-   "size": 2,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
    "id": "REL-034",
    "item": "Remove the unused database attachment store, after go-live",
    "size": null,
@@ -10976,67 +10993,11 @@
    "status": "Open"
   },
   {
-   "id": "REL-037",
-   "item": "Product brief: correcting a product settled; the tool is the record from go-live",
-   "size": 1,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "id": "OFA-F-062",
-   "item": "Load test at the February peak (counted in Portfolio Services' figures)",
-   "size": null,
-   "phase": "Housekeeping",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "id": "REL-038",
-   "item": "A dress rehearsal on the test site with real data, behind the test site's safeguards",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-039",
-   "item": "Check the portal's figures against the source system for a few real accounts",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-040",
-   "item": "Test a database restore once and prepare the scheduled jobs for the standby server",
-   "size": null,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
    "id": "REL-041",
    "item": "Security review, starting with database passwords",
    "size": null,
-   "phase": "UAT 20 plan",
+   "phase": "Housekeeping",
    "owner": "Muhammed",
-   "status": "Open"
-  },
-  {
-   "id": "REL-044",
-   "item": "New test scripts from UAT 19 and 20, run by Muhammed first, then the testers",
-   "size": 5,
-   "phase": "UAT 20 plan",
-   "owner": "Development team",
-   "status": "Done"
-  },
-  {
-   "id": "REL-046",
-   "item": "Agree the exit criteria for leaving testing, with sign-off from Nick and Luke",
-   "size": 0,
-   "phase": "UAT 20 plan",
-   "owner": "Muhammed, with Nick and Luke",
    "status": "Open"
   }
  ],
@@ -11052,7 +11013,7 @@
  "loadTests": [
   {
    "title": "Preliminary Application Load testing (Dev machine only)",
-   "what": "Simulates the OFA Team's busiest month, February, at twice its usual size: 3,400 accounts taken through release, reminders, issue and send.",
+   "what": "February's peak at twice its size: 3,400 accounts through release, reminders, issue and send.",
    "ref": "OFA-F-062",
    "result": "Passed",
    "date": "2026-11-30",
@@ -11079,118 +11040,47 @@
      "seconds": 8.0
     }
    ],
-   "totals": "Longest step 8.9 s. Peak memory 305 MB. No bugs found. Annature, email and the real database were not part of this test.",
+   "totals": "Longest step 8.9 s. No bugs found.",
    "sections": [
-    {
-     "heading": "Where it ran",
-     "items": [
-      "One developer machine, on 30-11-2026, with nothing else running on it.",
-      "The database was a small test database on that same machine, not the real SQL Server.",
-      "The test drove the tool's engine directly; the web site itself was not running."
-     ]
-    },
-    {
-     "heading": "Real and fake",
-     "items": [
-      "Real: the tool's own steps for building, releasing, reminding, issuing and sending, and its own database design.",
-      "Fake: Annature (a stand-in accepted every notice; nothing was sent for signing).",
-      "Fake: email (nothing left the machine; reminders were counted, not sent).",
-      "Fake: the real database, the warehouse, advisers' and clients' addresses, and the document maker (each notice was a placeholder file)."
-     ]
-    },
     {
      "heading": "Data",
      "items": [
-      "3,400 made-up accounts, twice February's peak of about 1,700. Every other month carries 170 to 330.",
-      "170 advisers, about 20 accounts each, as February's book spreads them."
-     ]
-    },
-    {
-     "heading": "The run",
-     "numbered": true,
-     "items": [
-      "The month is built and published with all 3,400 accounts.",
-      "The month is released: every account gets its answer deadline.",
-      "On the first due morning, each adviser gets one reminder covering every account due that day.",
-      "Every account is answered and accepted.",
-      "Notices are issued, one per account.",
-      "Every notice is sent for signing."
-     ]
-    },
-    {
-     "heading": "It held if",
-     "items": [
-      "Each step finishes in under 30 s.",
-      "Every account is accounted for: 3,400 in the month, 3,400 deadlines, 3,400 notices issued and 3,400 sent, none left waiting.",
-      "Every account due on the first morning is in a reminder."
+      "3,400 accounts (twice February's peak of about 1,700) across 170 Advisers."
      ]
     }
    ],
-   "where": "Run on a developer machine, not the test site"
+   "redo": "To be done again on UAT 25"
   },
   {
    "title": "UAT environment load test (OFA tool)",
-   "what": "The same busiest month, run on the real test site, with 20 advisers and the OFA Team using the tool at the same time.",
+   "what": "The same month with 20 Advisers and the OFA Team working at once.",
    "ref": "OFA-F-062",
    "result": "Failed",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "sections": [
-    {
-     "heading": "Where it runs",
-     "items": [
-      "App server: sic2iws1, the real server that hosts the test site.",
-      "Database server: idb_ag, the real SQL Server that also holds the warehouse, ShawCentral and the production databases.",
-      "Test data: a new load-test area in the MISC database on that same server, standing in for the warehouse.",
-      "The 20 advisers and the OFA Team are simulated from a developer PC over the office network.",
-      "IT watches both servers during the run. The test site is reset afterwards.",
-      "20 advisers sign in through Act As from one tester account."
-     ]
-    },
-    {
-     "heading": "Real and fake",
-     "items": [
-      "Real: the app server, the database server, and the document maker.",
-      "Emails are real for the first 1,000 notices, all going to the testers' mailbox; the rest are held back and counted. The OFA Team's approval hold is switched off for the run and back on after.",
-      "Fake: Annature (nothing is sent for signing). DART filing is switched off."
-     ]
-    },
     {
      "heading": "Data",
      "items": [
-      "3,400 accounts (twice February) across 170 advisers, with joint accounts and companies mixed in as they are in the real books."
+      "3,400 accounts (twice February) across 170 Advisers, joint accounts and companies included."
      ]
     },
     {
-     "heading": "The run",
-     "numbered": true,
+     "heading": "Targets",
      "items": [
-      "The OFA Team starts the monthly run.",
-      "20 advisers answer at the same time.",
-      "The OFA Team reviews the answers and adds answers themselves.",
-      "Some accounts go to quarantine, and their advisers answer them.",
-      "The OFA Team brings those accounts back into the month.",
-      "Notices are issued in bulk.",
-      "Advisers answer in bulk."
+      "p95 under 2 s; no screen over 5 s; each bulk step under 30 s; no errors; servers under 70% busy."
      ]
     },
     {
-     "heading": "It holds if",
+     "heading": "Latest run (UAT 24)",
      "items": [
-      "95 in 100 screens open in under 2 s, and none take over 5 s.",
-      "Each bulk step finishes in under 30 s.",
-      "No errors.",
-      "The app and database servers stay under 70% busy.",
-      "The production sites stay as fast as usual during the run."
+      "p95 2.15 s, just over the 2 s target. Slowest screen 4.4 s, bulk steps under 6 s, no errors."
      ]
     }
-   ],
-   "where": "Run after hours on the test site"
+   ]
   }
  ],
  "loadTestRuns": {
-  "title": "UAT load test: each run against its targets",
-  "summary": "UAT 24: everything but one target passes. The Adviser screen's 10 s stall is gone, the slowest screen is 4.4 s (target 5 s), every bulk step stays well under 30 s and there were no errors. Typical response time is 2.15 s, just over the 2 s target. Sending: about 41 notices a minute at most, held back by the document maker.",
-  "unitNote": "Seconds, p95 (95 in 100 requests were this fast or faster) unless the row says otherwise. Red cells miss their target.",
+  "unitNote": "Seconds, p95, unless the row says otherwise. Red cells miss their target.",
   "runs": [
    {
     "release": "UAT 12",
@@ -11792,7 +11682,6 @@
    "i": "From UAT 24 this read is one of four joined into GET /ofa/screen-reads.",
    "j": "Not a request before UAT 24: the Adviser screen's four small reads were joined into this one at UAT 24.",
    "k": "Timed: 20 notices a minute at a batch of 20, 41 at 100, 32 at 250, held back by the document maker (Chromium). 500 not run: batches above 250 are no longer tried."
-  },
-  "where": "From the seven report.md files under dist/load-test/ofa-f-274 on the hub PC. Each run is matched to the test-site release that was live when it ran (Sydney time)."
+  }
  }
 }
