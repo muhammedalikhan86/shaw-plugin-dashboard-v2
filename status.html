@@ -143,7 +143,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 #backlog tr.grp th{color:var(--ink);font-size:15px;padding:18px 12px 8px;border-bottom:1px solid var(--line);white-space:normal}
 #backlog tr.grp:first-child th{padding-top:10px}
 #backlog .grp-meta{display:block;color:var(--muted);font-weight:400;font-size:13px;line-height:18px;margin-top:2px}
-#backlog tr.grp-total td{border-top:1px solid var(--line)}
+#backlog tr.grp-total td,#goLiveTable tr.grp-total td{border-top:1px solid var(--line)}
 #backlog tbody tr:has(+ tr.grp) td{border-bottom:0}
 </style>
 </head>
@@ -166,12 +166,21 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
 <div class="card" style="margin-top:16px;padding:0"><details class="acc"><summary>Timeline dates</summary><div class="tablewrap"><table id="dates"></table></div></details></div>
 
 <h2>Maintenance and Fixes</h2>
-<p class="sub">Every bug fix, discovery and new requirement or change after the build (from 23 Nov 2026), including every change from Luke, with the test site, production and go-live work. Sizes are in points.<span id="mfClose"></span></p>
+<p class="sub">Every bug fix, discovery and new requirement or change after the build (from 23 Nov 2026), including every change from Luke. Production and go-live work has its own section below. Sizes are in points.<span id="mfClose"></span></p>
 <div class="card" style="padding:0"><details class="acc"><summary>Maintenance and Fixes work</summary><div class="accbody">
 <div class="row4" id="stats"></div>
 <div class="card tablewrap" style="margin-top:16px"><table id="backlog"></table></div>
 <p class="sub" id="backlogNote" style="margin:10px 0 0"></p>
 </div></details></div>
+
+<section id="goLiveSec" hidden>
+<h2 id="goLiveTitle">Production/Go-Live</h2>
+<p class="sub">Deploying to production, the pilot, the live checks and the go-live switch-on. Sizes are in points.</p>
+<div class="card" style="padding:0"><details class="acc"><summary>Production/Go-Live work</summary><div class="accbody">
+<div class="row3" id="goLiveStats"></div>
+<div class="card tablewrap" style="margin-top:16px"><table id="goLiveTable"></table></div>
+</div></details></div>
+</section>
 
 <section id="loadTests" hidden>
 <h2>Load test</h2>
@@ -277,7 +286,13 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     // ---- Maintenance and Fixes work (the staged bucket). The build figures (components, found during build, churn)
     // stay in status.json for the patcher; they are not drawn.
     var rd=0,rr=0,ri=0;relComps.forEach(function(c){rd+=c.pointsDone;rr+=c.pointsRemaining;ri+=c.itemsRemaining;});
-    var rt=rd+rr,rp=rt?rd/rt*100:0,bl=S.deploymentBacklog||[];
+    // Production/Go-Live rows (status-plan.json goLive) have their own section; their open points and items leave
+    // the Maintenance and Fixes figures here. Done rows are deleted from the source, so the done points stay as counted.
+    var GL=S.goLive||{groups:[]},isGL=function(r){return GL.groups.indexOf(r.phase)>=0;};
+    var gl=(S.deploymentBacklog||[]).filter(isGL),glOpen=gl.filter(function(r){return !/^done/i.test(r.status);});
+    var glPts=glOpen.reduce(function(a,r){return a+(r.size||0);},0),glItems=glOpen.filter(function(r){return r.size!=null;}).length;
+    rr-=glPts;ri-=glItems;
+    var rt=rd+rr,rp=rt?rd/rt*100:0,bl=(S.deploymentBacklog||[]).filter(function(r){return !isGL(r);});
     function stat(label,value,note){return '<div class="card stat"><div class="label">'+label+'</div><div class="value">'+value+'</div><div class="note">'+note+'</div></div>';}
     $("stats").innerHTML=
       stat("Done",n(rp)+"%",n(rd)+" of "+n(rt)+" points")+
@@ -285,7 +300,7 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
       stat("Points in total",n(rt),"across "+(ri+bl.filter(function(r){return /^done/i.test(r.status);}).length)+" items")+
       stat("Items left",ri,ri===1?"item still to do":"items still to do");
     // Grouped under three dividers, in this order. A row with no size is not counted (unsized, or counted in a component).
-    var GROUPS=["Fixes and changes","Test site","Prod site","Housekeeping"],bs=0;
+    var GROUPS=["Fixes and changes","Test site","Prod site","Housekeeping"].filter(function(g){return GL.groups.indexOf(g)<0;}),bs=0;
     var tsPhase=S.phases.filter(function(p){return /test site/i.test(p.name)&&/^done/i.test(p.status||"");})[0];
     function sz(r){return r.size==null?'<span class="muted">—</span>':n(r.size);}
     var bt='<thead><tr><th>Work</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
@@ -302,6 +317,17 @@ h3.minor{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 4px}
     if(!bl.length)bt+='<tr><td colspan="4" class="muted">No Maintenance and Fixes work listed yet.</td></tr>';
     else bt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(bs)+'</b></td><td colspan="2"></td></tr>';
     $("backlog").innerHTML=bt+"</tbody>";
+    if(gl.length){
+      $("goLiveSec").hidden=false;if(GL.title)$("goLiveTitle").textContent=GL.title;
+      var glUns=glOpen.filter(function(r){return r.size==null;}).length;
+      $("goLiveStats").innerHTML=stat("Points remaining",n(glPts),"across "+glItems+" sized "+(glItems===1?"item":"items"))+
+        stat("Items left",glOpen.length,glOpen.length===1?"item still to do":"items still to do")+
+        stat("Not sized yet",glUns,glUns===1?"item has no size yet":"items have no size yet");
+      var gt='<thead><tr><th>Work</th><th class="num">Size</th><th>Who</th><th>Status</th></tr></thead><tbody>';
+      gl.forEach(function(r){gt+="<tr><td>"+esc(r.item)+'</td><td class="num">'+sz(r)+"</td><td>"+esc(r.owner)+"</td><td>"+esc(r.status)+"</td></tr>";});
+      gt+='<tr class="grp-total"><td><b style="font-weight:500">All</b></td><td class="num"><b style="font-weight:500">'+n(glPts)+'</b></td><td colspan="2"></td></tr>';
+      $("goLiveTable").innerHTML=gt+"</tbody>";
+    }
     var mfc=(S.milestones||[]).filter(function(m){return /^maintenance and fixes closes/i.test(m.name);})[0];
     if(mfc)$("mfClose").textContent=" Closes "+f(mfc.date)+"."+(mfc.note?" "+mfc.note.charAt(0).toUpperCase()+mfc.note.slice(1)+".":"");
     $("backlogNote").textContent="Acceptance testing is Luke's own testing, so it carries no sized work here."+

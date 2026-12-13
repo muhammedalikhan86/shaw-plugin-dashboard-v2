@@ -538,7 +538,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T08:48:09+11:00",
+ "updatedAt": "2026-12-14T08:49:17+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10843,6 +10843,11 @@
    "at": "2026-12-14T08:48:09+11:00",
    "change": "auto: hub main 095dc38c6",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T08:49:17+11:00",
+   "change": "auto: hub main f7583ad5a",
+   "pointsDone": 0.0
   }
  ],
  "foundDuringBuild": {
@@ -11690,5 +11695,11 @@
    "j": "Not a request before UAT 24: the Adviser screen's four small reads were joined into this one at UAT 24.",
    "k": "Timed: 20 notices a minute at a batch of 20, 41 at 100, 32 at 250, held back by the document maker (Chromium). 500 not run: batches above 250 are no longer tried."
   }
+ },
+ "goLive": {
+  "title": "Production/Go-Live",
+  "groups": [
+   "Prod site"
+  ]
  }
 }
