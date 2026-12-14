@@ -96,9 +96,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1118.0,
+   "pointsDone": 1127.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1118.0,
+   "pointsTotal": 1127.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1481.5,
-   "pointsRemaining": 157.0,
-   "pointsTotal": 1638.5,
-   "itemsRemaining": 55,
+   "pointsRemaining": 148.0,
+   "pointsTotal": 1629.5,
+   "itemsRemaining": 53,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -177,7 +177,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 288.76,
+  "pointsPerWorkingDayWholePeriod": 289.45,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -392,8 +392,8 @@
    },
    {
     "date": "2026-12-15",
-    "pointsDone": 3783.5,
-    "pointsDoneThatDay": 0.0
+    "pointsDone": 3792.5,
+    "pointsDoneThatDay": 9.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -413,7 +413,7 @@
     "likely": "2026-12-16",
     "pessimistic": "2026-12-16",
     "rateLast10": 38.95,
-    "rateWhole": 91.69
+    "rateWhole": 92.38
    },
    "Adviser": {
     "optimistic": "2026-12-16",
@@ -432,7 +432,7 @@
    "Maintenance and Fixes": {
     "optimistic": "2026-12-17",
     "likely": "2026-12-18",
-    "pessimistic": "2026-12-25",
+    "pessimistic": "2026-12-24",
     "rateLast10": 21.5,
     "rateWhole": 106.08
    }
@@ -440,12 +440,12 @@
   "overall": {
    "optimistic": "2026-12-17",
    "likely": "2026-12-18",
-   "pessimistic": "2026-12-25",
+   "pessimistic": "2026-12-24",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 288.76,
-   "pointsRemaining": 157.0,
-   "itemsRemaining": 55
+   "rateWhole": 289.45,
+   "pointsRemaining": 148.0,
+   "itemsRemaining": 53
   }
  },
  "milestones": [
@@ -536,7 +536,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-15T03:32:10+11:00",
+ "updatedAt": "2026-12-15T03:33:58+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -11193,6 +11193,11 @@
    "at": "2026-12-15T03:32:10+11:00",
    "change": "auto: hub main 51d6f6ea0",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-15T03:33:58+11:00",
+   "change": "auto: hub main 7bf57196c",
+   "pointsDone": 9.0
   }
  ],
  "foundDuringBuild": {
@@ -11216,10 +11221,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 88,
+   "size": 79,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 25 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 23 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",

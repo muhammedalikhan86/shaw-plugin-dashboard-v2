@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:31
+Updated: 2026-12-15 03:33
 
 ## Hub
 
@@ -33,10 +33,9 @@ Updated: 2026-12-15 03:31
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e).
 1. The last release before production (function complete); release when Muhammed says go.
 2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
-3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
 4. ps (hub 14-12): OFA-F-461 delete the Account lookup page and its code
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
 6. shell (hub 14-12): SHELL-F-282, SHELL-F-283 Developer page activity card with three tabs
@@ -57,7 +56,6 @@ Updated: 2026-12-15 03:31
 25. ps (hub 14-12): (Adviser
 26. shell (hub 14-12): (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
-28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
 29. ps2 (hub 14-12): OFA-B-730 PS Audit log filter dialog adopts the shell
 30. shell (hub 14-12): SHELL-F-281 Home cards carry an optional min/max grid size
 31. shell (hub 14-12): LANDING-PAGE-F-005 Personalise Home: add, remove and move cards
@@ -138,12 +136,10 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 1/2: OFA-F-459, OFA-F-481, OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 built, waiting merge ffde39147; next: group 3; merge blocked: CONFLICT (4 PS docs, v215 pointer lines; worker merging main in))
+## Portfolio Services (pointer: group 2: OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 go given (hub 15-12); next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / built, waiting merge ffde39147 |
-| >> | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / built, waiting merge ffde39147 |
 | >> | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / go given (hub 15-12); tier: affected |
 | >> | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / go given (hub 15-12); tier: affected |
 | >> | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / go given (hub 15-12); tier: affected |
