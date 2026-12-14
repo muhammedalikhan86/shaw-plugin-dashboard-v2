@@ -1387,3 +1387,11 @@ mat-list[data-tl="true"] mat-list-item>mat-icon{position:relative;z-index:1;back
 .app-layer mat-card:is([data-sec="tl"],[data-sec="tr"]){margin-top:-8px;border-top:none;border-radius:0}
 .app-layer mat-card[data-sec="tl"]{border-bottom:none}
 .app-layer mat-card[data-sec="tr"]{margin-left:-8px;border-left:none;border-bottom:none}
+
+/* O165: with no Master status (a new Initial OFA), S-Account takes the left of the top row, as in the old window */
+mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="ms0"])) [data-a="sa"]{grid-column:1 / -1;margin:16px 104px 16px 24px}
+/* B227 (Adviser Dashboard): the OFA Notification Form keeps one height on every tab, tall enough for its Service questions and notes tab; on a shorter screen it stops 24px from each edge and scrolls inside */
+mat-dialog:is(.dlg,[classname~="dlg"]):is(.nfh,[classname~="nfh"]){max-height:calc(100vh - 48px)!important}
+
+/* B227: no padding under the OFA Notification Form content, so the last field sits 32px above the buttons */
+mat-dialog:is(.nfh,[classname~="nfh"]) mat-dialog-content{padding-bottom:0!important}

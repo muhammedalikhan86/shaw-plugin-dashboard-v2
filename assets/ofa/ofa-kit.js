@@ -116,7 +116,7 @@
       gearItems: (gear || []).map(g => Object.assign({}, g, { go: () => { comp.setState({ gearOpen: false }); g.go(); } })), gearCls: gear && gear.some(g => g.on) ? "on" : "",
       /* K5: the sidebar footer's account row opens the account menu, as Shell-FeatureSwitches draws it */
       acctOn: acctOpen, acctAe: acctOpen ? "true" : "false", toggleAcct: () => comp.setState({ acct: !acctOpen }), closeAcct: () => comp.setState({ acct: false }), isDev: (comp.props || {}).developer === true, acctLeft: (open ? 284 : 88) + "px",
-      goPrefs: () => { window.location.href = "../shell/shell.dc.html#preferences"; }, goSwitches: () => { window.location.href = "../shell/shell.dc.html#switches"; }, goDeveloper: () => { window.location.href = "../shell/shell.dc.html#developer"; }, /* B186 */ goPilots: () => { window.location.href = "../shell/shell.dc.html#pilots"; } /* B161 */,
+      goPrefs: () => { window.location.href = "shell.dc.html#preferences"; }, goSwitches: () => { window.location.href = "shell.dc.html#switches"; }, goDeveloper: () => { window.location.href = "shell.dc.html#developer"; }, /* B186 */ goPilots: () => { window.location.href = "shell.dc.html#pilots"; } /* B161 */,
     };
   }
 
