@@ -34,7 +34,8 @@
     const p = Object.assign(flags(PARTS, kind), { scroll: null, capped: null, title: null, rows: [], cols: [], items: [], entries: [], text: null, label: null, btns: [], fields: [], minW: "0px", ux: null, right: null, icon: null, color: null, lead: null, dots: [], ticks: [], axisH: "0px", foot: null, legendN: true, per: "10", lbtns: null, mt: "0px", fgCols: null, tw: "100%", lw: "1 1 320px", aria: "Filter by who the row is waiting on" }, o || {});
     if (kind === "Slot") { p.qs = p.qs && p.qs.length ? p.qs : null; p.qLabel = p.qLabel || null; p.noQs = !p.qs; }
     if (kind === "Toggle") p.items = (p.items || []).map(o => Object.assign({ pr: o.on ? "true" : "false", n: null }, o));
-    if (kind === "Table") p.rows = p.rows.map(r => Object.assign({ cls: "" }, r, { cells: r.cells.map(cell) }));
+    if (kind === "Table") p.rows = p.rows.map(r => Object.assign({ cls: "", go: null, ti: null, aria: null, key: null, goOn: null }, r, { cells: r.cells.map(cell) })) /* comment 14-12-2026: a row with go opens on click, Enter or Space */;
+    if (kind === "Chips") p.items = (p.items || []).map(c => Object.assign({ clear: null, rmName: null }, c));
     if (p.cols) p.cols = p.cols.map(c => typeof c === "string" ? { label: c } : c && c.label != null && c.label !== "" ? c : Object.assign({}, c, { label: "\u200b" }));
     if (p.cols) p.cols = p.cols.map(c => c ? Object.assign({ sortable: null, plainHd: "true", thGo: null, btnName: null }, c) : c);
     if (p.cols) p.cols = p.cols.map(c => c && /^ASF/.test(String(c.label || "")) ? Object.assign({}, c, { tip: c.tip ? "Adviser service fee. " + c.tip : "Adviser service fee" }) : c);
@@ -115,7 +116,7 @@
       gearItems: (gear || []).map(g => Object.assign({}, g, { go: () => { comp.setState({ gearOpen: false }); g.go(); } })), gearCls: gear && gear.some(g => g.on) ? "on" : "",
       /* K5: the sidebar footer's account row opens the account menu, as Shell-FeatureSwitches draws it */
       acctOn: acctOpen, acctAe: acctOpen ? "true" : "false", toggleAcct: () => comp.setState({ acct: !acctOpen }), closeAcct: () => comp.setState({ acct: false }), isDev: (comp.props || {}).developer === true, acctLeft: (open ? 284 : 88) + "px",
-      goPrefs: () => { window.location.href = "shell.dc.html#preferences"; }, goSwitches: () => { window.location.href = "shell.dc.html#switches"; }, goDeveloper: () => { window.location.href = "shell.dc.html#developer"; }, /* B186 */ goPilots: () => { window.location.href = "shell.dc.html#pilots"; } /* B161 */,
+      goPrefs: () => { window.location.href = "../shell/shell.dc.html#preferences"; }, goSwitches: () => { window.location.href = "../shell/shell.dc.html#switches"; }, goDeveloper: () => { window.location.href = "../shell/shell.dc.html#developer"; }, /* B186 */ goPilots: () => { window.location.href = "../shell/shell.dc.html#pilots"; } /* B161 */,
     };
   }
 

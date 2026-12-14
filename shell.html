@@ -2370,6 +2370,8 @@ mat-form-field:is(.of,[classname~="of"])[invalid]>mat-label{color:var(--mat-sys-
 mat-form-field:is(.of,[classname~="of"]) input[matInput]{font:400 13px/18px var(--f);color:var(--mat-sys-on-surface)}
 mat-form-field:is(.of,[classname~="of"]) mat-hint{padding:0 16px;font:400 11px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
 mat-form-field:is(.of,[classname~="of"]) mat-error{padding:0 16px;font:400 11px/16px var(--f);color:var(--mat-sys-error)}
+
+mat-card[data-focus="true"]{border-color:var(--mat-sys-primary)!important;box-shadow:0 0 0 1px var(--mat-sys-primary)}
 </style></helmet><section data-board="Shell-Pilots" aria-label="Shell-Pilots" style="min-height:100vh">
 
 
@@ -2469,7 +2471,7 @@ mat-form-field:is(.of,[classname~="of"]) mat-error{padding:0 16px;font:400 11px/
 
         <sc-if value="{{ bPilots.isLoaded }}" hint-placeholder-val="{{ true }}">
           <sc-for list="{{ bPilots.pilots }}" as="p" hint-placeholder-count="2">
-            <mat-card appearance="outlined" style="gap:0;padding:20px 12px 12px 16px">
+            <mat-card appearance="outlined" data-pilot="{{ p.name }}" data-focus="{{ p.focus }}" style="gap:0;padding:20px 12px 12px 16px">
               <div class="row" style="justify-content:space-between;align-items:flex-start;padding:0 4px 12px;flex-wrap:nowrap">
                 <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
                   <div class="row" style="gap:8px"><mat-card-title role="heading" aria-level="2" style="overflow-wrap:anywhere">{{ p.name }}</mat-card-title><mat-chip appearance="outlined" highlighted="{{ p.chipOn }}" aria-label="{{ p.stateLabel }}">{{ p.state }}</mat-chip></div>
@@ -2838,7 +2840,8 @@ table.dv-mx td[mat-cell]{overflow:visible;white-space:nowrap}
 table.dv-mx th.c,table.dv-mx td.c{text-align:center}
 .dv-hv{position:relative;display:inline-flex;align-items:center;gap:8px;outline:none;border-radius:6px;cursor:default}
 .dv-hv:focus-visible{box-shadow:0 0 0 2px var(--mat-sys-primary)}
-.dv-hv>.dv-pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);left:0;width:380px;white-space:normal;text-align:left;background:var(--mat-sys-surface);border-radius:8px;box-shadow:var(--mat-sys-level2);padding:12px 16px}
+.dv-hv:hover::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px} /* comment 14-12-2026: a bridge over the gap, so moving from the chip to its card keeps the card open */
+.dv-hv>.dv-pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);max-height:min(420px,55vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;left:0;width:380px;white-space:normal;text-align:left;background:var(--mat-sys-surface);border-radius:8px;box-shadow:var(--mat-sys-level2);padding:12px 16px}
 .dv-hv:hover>.dv-pop,.dv-hv:focus>.dv-pop,.dv-hv:focus-within>.dv-pop{display:block}
 .dv-hv.mid>.dv-pop{left:50%;transform:translateX(-50%);width:300px}
 .dv-pop .dv-ph{display:flex;align-items:center;gap:8px;font:500 14px/20px var(--f);margin-bottom:4px}
@@ -2857,6 +2860,20 @@ table.dv-mx th.c,table.dv-mx td.c{text-align:center}
 table.dv-lg{width:100%}
 table.dv-lg td[mat-cell]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 table.dv-lg td.dv-det{white-space:normal;background:var(--mat-sys-surface-container-low);padding:12px 24px 16px 56px}
+table.dv-au tr.dv-aur{cursor:pointer}table.dv-au tr.dv-aur:hover>td,table.dv-au tr.dv-aur:focus-visible>td{background:var(--mat-sys-surface-container-low)}table.dv-au tr.dv-aur:focus-visible{outline:2px solid var(--mat-sys-primary);outline-offset:-2px}
+.dv-split{flex:1 1 auto;min-height:600px;display:flex;flex-direction:column;gap:8px}
+mat-card:is(.dv-top,[classname~="dv-top"]){flex:0 0 auto;overflow:visible} /* the matrix keeps its natural height (half the area or less at 900px tall) so its hover cards are never clipped */
+mat-card:is(.dv-act,[classname~="dv-act"]){flex:1 1 0;min-height:calc(50% - 4px);display:flex;flex-direction:column;overflow:hidden}
+mat-card:is(.dv-act,[classname~="dv-act"])[data-full="true"]{position:fixed;inset:8px;z-index:85;box-shadow:var(--mat-sys-level3)}
+table:is(.dv-au,[classname~="dv-au"]){table-layout:fixed;width:100%}table:is(.dv-au,[classname~="dv-au"]) td:is(.dv-cut,[classname~="dv-cut"]){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+mat-chip:is(.dv-fchip,[classname~="dv-fchip"]){background:var(--mat-sys-surface)!important;border:1px solid var(--mat-sys-on-surface)!important;color:var(--mat-sys-on-surface)!important}
+mat-chip:is(.dv-fchip,[classname~="dv-fchip"]) button{color:var(--mat-sys-on-surface)}
+.dv-sc{flex:1 1 auto;min-height:0;overflow-x:auto;overflow-y:scroll}
+.dv-sc table thead th{position:sticky;top:0;z-index:2;background:var(--mat-sys-surface)}
+mat-tab-header:is(.dv-tabs2,[classname~="dv-tabs2"]){border-bottom:none;align-self:stretch;display:flex}
+mat-tab-header:is(.dv-tabs2,[classname~="dv-tabs2"]) mat-tab{height:auto;min-height:48px}
+.dv-aukv{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;margin:0}.dv-aukv dt{font:500 12px/18px var(--f);color:var(--mat-sys-on-surface-variant)}.dv-aukv dd{margin:0;font:400 14px/20px var(--f);color:var(--mat-sys-on-surface)}
+.dv-aujs{margin:8px 0 0;padding:12px 16px;border-radius:6px;background:var(--mat-sys-surface-container-low);border:1px solid var(--mat-sys-outline-variant);font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mat-sys-on-surface)}
 .dv-det pre{margin:8px 0 0;font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mat-sys-on-surface)}
 .dv-tl{position:relative;padding:8px 24px 16px 24px}
 .dv-ev{position:relative;display:grid;grid-template-columns:24px 128px 136px 160px 140px minmax(0,1fr) 40px;align-items:center;column-gap:12px;min-height:44px}
@@ -2967,7 +2984,7 @@ table.dv-au td[mat-cell]{overflow:hidden;text-overflow:ellipsis}
       </mat-menu>
     </sc-if>
     <div class="content">
-      <div class="page">
+      <div class="page" style="height:100%;min-height:0;box-sizing:border-box">
         <!-- B186 (SHELL-F-236): the developer page (/developer). Developers only; anyone else gets the shell's not-found card in its place -->
         <sc-if value="{{ bDeveloper.isDevPage }}" hint-placeholder-val="{{ true }}">
         <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:16px 4px 8px">
@@ -2977,8 +2994,12 @@ table.dv-au td[mat-cell]{overflow:hidden;text-overflow:ellipsis}
             <button matButton="outlined" onClick="{{ bDeveloper.goSwitches }}"><mat-icon>toggle_on</mat-icon>Feature switches</button>
           </div>
         </div>
+        <!-- comment 14-12-2026: the health matrix takes at most the top half; the activity card (Audit log, Log rows, Events) takes the rest. Each scrolls inside itself -->
+        <div class="dv-split">
         <!-- Option C (agreed 10-12-2026, sent to the build as the B218/B221 amendment): the health section is one check matrix, one row per plugin. Release is the commit and its build time, or "No API" / "Not reported". The plugin, its release and each check open their details on hover or focus -->
-        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:visible" aria-label="Health of the shell and each plugin">
+        <mat-card appearance="outlined" class="dv-top" style="padding:0;gap:0" aria-label="Health of the shell and each plugin">
+          <!-- comment 14-12-2026: the matrix reads as a card: a head row with its title and info tip, in the toolkit card's pattern -->
+          <div style="padding:16px 20px;display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--mat-sys-outline-variant)"><mat-card-title role="heading" aria-level="2">Plugin health</mat-card-title><mat-icon aria-label="The shell and each plugin: release, status and each health check. Point at a plugin, release or check for its details." title="The shell and each plugin: release, status and each health check. Point at a plugin, release or check for its details." style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
           <table mat-table class="dt dv-mx" aria-label="Health of the shell and each plugin">
             <colgroup><col style="width:220px"><col style="width:220px"><col style="width:170px"><col><col><col><col><col style="width:170px"></colgroup>
             <thead><tr><th mat-header-cell style="width:220px">Plugin</th><th mat-header-cell style="width:210px">Release</th><th mat-header-cell style="width:170px">Status</th><th mat-header-cell class="c">Service</th><th mat-header-cell class="c">Database</th><th mat-header-cell class="c">Shell</th><th mat-header-cell class="c">Background jobs</th><th mat-header-cell style="width:170px">Checked</th></tr></thead>
@@ -2995,85 +3016,92 @@ table.dv-au td[mat-cell]{overflow:hidden;text-overflow:ellipsis}
             </tbody>
           </table>
         </mat-card>
-        <!-- B202: the Audit log card, full width under the grid, in the table toolkit's pattern (head row, then the table) -->
-        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:hidden;margin-top:8px" aria-label="Audit log">
-          <div style="padding:8px 20px 8px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-            <div class="row" style="gap:4px;flex:1 1 240px;min-width:0;flex-wrap:nowrap"><mat-card-title role="heading" aria-level="2">Audit log</mat-card-title><mat-icon aria-label="Changes only: every change made on the Feature switches and Pilots pages" title="Changes only: every change made on the Feature switches and Pilots pages" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
-            <div class="row" style="gap:4px;flex-wrap:nowrap;align-items:center;flex:none">
-              <div class="of" style="width:320px;max-width:100%;gap:12px"><mat-icon aria-hidden="true" style="font-size:24px;width:24px;height:24px">search</mat-icon><input matInput type="search" aria-label="Search the audit log" placeholder="Search this table…"></div>
-              <!-- B205: the tools' names and order in every state -->
-              <button matIconButton aria-label="Filter the list" title="Filter the list" aria-haspopup="dialog" style="margin-left:8px"><mat-icon>filter_list</mat-icon></button>
-              <button matIconButton aria-label="Export" title="Export"><mat-icon>download</mat-icon></button>
-              <button matIconButton aria-label="Show or hide columns" title="Show or hide columns" aria-haspopup="menu"><mat-icon>view_column</mat-icon></button>
-            </div>
-          </div>
-          <sc-if value="{{ bDeveloper.auLoading }}" hint-placeholder-val="{{ false }}">
-            <mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading the audit log" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar>
-          </sc-if>
-          <sc-if value="{{ bDeveloper.auTable }}" hint-placeholder-val="{{ true }}">
-            <div style="overflow:auto;border-top:1px solid var(--mat-sys-outline-variant)">
-              <table mat-table class="dt dv-au" aria-label="Audit log">
-                <colgroup><col style="width:140px"><col style="width:100px"><col style="width:90px"><col style="width:150px"><col style="width:190px"><col style="width:170px"><col></colgroup>
-                <thead><tr><th mat-header-cell>When</th><th mat-header-cell>Person</th><th mat-header-cell>Acting as</th><th mat-header-cell>Plugin</th><th mat-header-cell>Action</th><th mat-header-cell>Subject</th><th mat-header-cell>Detail</th></tr></thead>
-                <tbody>
-                  <sc-for list="{{ bDeveloper.auRows }}" as="a" hint-placeholder-count="9">
-                    <tr><td mat-cell>{{ a.when }}</td><td mat-cell>{{ a.person }}</td><td mat-cell>{{ a.as }}</td><td mat-cell>{{ a.plugin }}</td><td mat-cell>{{ a.action }}</td><td mat-cell>{{ a.subject }}</td><td mat-cell>{{ a.detail }}</td></tr>
-                  </sc-for>
-                </tbody>
-              </table>
-            </div>
-          </sc-if>
-          <sc-if value="{{ bDeveloper.auNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.auNote }}</p></sc-if>
-        </mat-card>
-        <!-- B218 (SHELL-F-267): the Logs card, full width under the Audit log, in the table toolkit's pattern. B221 (SHELL-F-269): the Events timeline shares the card as a second tab; the head, search and tools serve whichever tab is open, and each tab keeps its own filter. Demo: Board › developerLogs -->
-        <mat-card appearance="outlined" style="padding:0;gap:0;overflow:hidden;margin-top:8px" aria-label="Logs">
-          <div style="padding:8px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-            <div class="row" style="gap:4px;flex:1 1 240px;min-width:0;flex-wrap:nowrap"><mat-card-title role="heading" aria-level="2">Logs</mat-card-title><mat-icon aria-label="Every API's log rows and request spans, newest first: an hour unless filtered, at most 7 days" title="Every API's log rows and request spans, newest first: an hour unless filtered, at most 7 days" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
-            <div class="row" style="gap:4px;flex-wrap:nowrap;align-items:center;flex:none">
-              <div class="of" style="width:320px;max-width:100%;gap:12px"><mat-icon aria-hidden="true" style="font-size:24px;width:24px;height:24px">search</mat-icon><input matInput type="search" aria-label="Search the logs" placeholder="Search this table…"></div>
+        <!-- comment 14-12-2026: the Audit log (B202) and the Logs card (B218, B221) are one card. Its tabs, Audit log, Log rows and Events, stand in the head row; the search and tools serve the open tab, and Full screen (open_in_full) fills the window with the card. Each tab's body scrolls inside the card with its scroll bar showing -->
+        <mat-card appearance="outlined" class="dv-act" data-full="{{ bDeveloper.full }}" style="padding:0;gap:0" aria-label="Audit log and logs">
+          <div style="padding:4px 12px 0 8px;display:flex;align-items:center;gap:16px;flex:none;border-bottom:1px solid var(--mat-sys-outline-variant)">
+            <div class="row" style="gap:4px;flex:1 1 auto;min-width:0;flex-wrap:nowrap;align-self:stretch"><mat-tab-header class="dv-tabs dv-tabs2" role="tablist" aria-label="Audit log and logs"><sc-for list="{{ bDeveloper.lgTabs }}" as="t" hint-placeholder-count="3"><mat-tab role="tab" tabindex="0" aria-selected="{{ t.sel }}" active="{{ t.act }}" onClick="{{ t.go }}">{{ t.label }}</mat-tab></sc-for></mat-tab-header><mat-icon aria-label="{{ bDeveloper.tabTip }}" title="{{ bDeveloper.tabTip }}" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant);margin-left:8px;align-self:center">info</mat-icon></div>
+            <div class="row" style="gap:4px;flex-wrap:nowrap;align-items:center;flex:none;padding:6px 0 8px">
+              <div class="of" style="width:320px;max-width:100%;gap:12px"><mat-icon aria-hidden="true" style="font-size:24px;width:24px;height:24px">search</mat-icon><input matInput type="search" aria-label="{{ bDeveloper.searchName }}" placeholder="Search this table…"></div>
               <button matIconButton aria-label="{{ bDeveloper.lgFName }}" title="{{ bDeveloper.lgFName }}" aria-haspopup="dialog" onClick="{{ bDeveloper.openF }}" style="margin-left:8px"><mat-icon>{{ bDeveloper.lgFIc }}</mat-icon></button>
               <button matIconButton aria-label="Export" title="Export"><mat-icon>download</mat-icon></button>
               <button matIconButton aria-label="Show or hide columns" title="Show or hide columns" aria-haspopup="menu"><mat-icon>view_column</mat-icon></button>
+              <button matIconButton aria-label="{{ bDeveloper.fullName }}" title="{{ bDeveloper.fullName }}" aria-pressed="{{ bDeveloper.fullAp }}" onClick="{{ bDeveloper.toggleFull }}"><mat-icon>{{ bDeveloper.fullIc }}</mat-icon></button>
             </div>
           </div>
-          <mat-tab-header class="dv-tabs" role="tablist" aria-label="Logs"><sc-for list="{{ bDeveloper.lgTabs }}" as="t" hint-placeholder-count="2"><mat-tab role="tab" tabindex="0" aria-selected="{{ t.sel }}" active="{{ t.act }}" onClick="{{ t.go }}">{{ t.label }}</mat-tab></sc-for></mat-tab-header>
-          <sc-if value="{{ bDeveloper.lgLoading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar></sc-if>
-          <sc-if value="{{ bDeveloper.isRows }}" hint-placeholder-val="{{ true }}">
-            <p role="status" style="margin:0;padding:12px 20px;font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.lgWin }}</p>
-            <sc-if value="{{ bDeveloper.lgTable }}" hint-placeholder-val="{{ true }}">
-              <div style="overflow:auto;border-top:1px solid var(--mat-sys-outline-variant)">
-                <table mat-table class="dt dv-lg" aria-label="Log rows">
-                  <colgroup><col style="width:156px"><col style="width:120px"><col style="width:160px"><col style="width:150px"><col style="width:200px"><col><col style="width:64px"></colgroup>
-                  <thead><tr><th mat-header-cell>When</th><th mat-header-cell>Level</th><th mat-header-cell>Plugin</th><th mat-header-cell>Person</th><th mat-header-cell>Method</th><th mat-header-cell>Message</th><th mat-header-cell aria-label="Details"></th></tr></thead>
+          <sc-if value="{{ bDeveloper.anyLoading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="Loading" style="display:block;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden;flex:none"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar></sc-if>
+          <!-- the Audit log tab (B202, B204, B205, B208): a row opens its entry in a dialog -->
+          <sc-if value="{{ bDeveloper.isAudit }}" hint-placeholder-val="{{ true }}">
+            <sc-if value="{{ bDeveloper.auTable }}" hint-placeholder-val="{{ true }}">
+              <div class="dv-sc">
+                <table mat-table class="dt dv-au" aria-label="Audit log">
+                  <colgroup><col style="width:160px"><col style="width:150px"><col style="width:120px"><col style="width:170px"><col style="width:96px"><col style="width:340px"><col></colgroup>
+                  <thead><tr><th mat-header-cell style="width:160px">When</th><th mat-header-cell style="width:150px">Person</th><th mat-header-cell style="width:120px">Acting as</th><th mat-header-cell style="width:170px">Plugin</th><th mat-header-cell style="width:96px">Action</th><th mat-header-cell style="width:340px">Subject</th><th mat-header-cell>Detail</th></tr></thead>
                   <tbody>
-                    <sc-for list="{{ bDeveloper.lgRows }}" as="l" hint-placeholder-count="6">
-                      <tr><td mat-cell>{{ l.when }}</td><td mat-cell><mat-chip class="dv-st" data-st="{{ l.tone }}">{{ l.level }}</mat-chip></td><td mat-cell>{{ l.plugin }}</td><td mat-cell>{{ l.person }}</td><td mat-cell title="{{ l.method }}">{{ l.method }}</td><td mat-cell title="{{ l.msg }}">{{ l.msg }}</td><td mat-cell><button matIconButton aria-label="{{ l.expName }}" title="{{ l.expName }}" aria-expanded="{{ l.ae }}" onClick="{{ l.toggle }}"><mat-icon>{{ l.expIc }}</mat-icon></button></td></tr>
-                      <sc-if value="{{ l.open }}" hint-placeholder-val="{{ false }}"><tr><td mat-cell colSpan="7" class="dv-det"><div class="row" style="gap:8px"><button matButton="text">Action {{ l.action }}</button><button matButton="text">Trace {{ l.trace }}</button></div><pre>{{ l.det }}</pre></td></tr></sc-if>
+                    <sc-for list="{{ bDeveloper.auRows }}" as="a" hint-placeholder-count="9">
+                      <tr class="dv-aur" tabindex="0" aria-label="{{ a.aria }}" aria-haspopup="dialog" onClick="{{ a.go }}" onKeyDown="{{ a.key }}"><td mat-cell>{{ a.when }}</td><td mat-cell>{{ a.person }}</td><td mat-cell>{{ a.as }}</td><td mat-cell>{{ a.plugin }}</td><td mat-cell>{{ a.action }}</td><td mat-cell>{{ a.subject }}</td><td mat-cell class="dv-cut" title="{{ a.detail }}">{{ a.detail }}</td></tr>
                     </sc-for>
                   </tbody>
                 </table>
               </div>
             </sc-if>
-            <sc-if value="{{ bDeveloper.lgNote }}" hint-placeholder-val="{{ false }}"><p role="{{ bDeveloper.lgNoteRole }}" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.lgNote }}</p></sc-if>
+            <sc-if value="{{ bDeveloper.auNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.auNote }}</p></sc-if>
           </sc-if>
+          <!-- the Log rows tab (B218): a row opens its entry in a dialog; a message or detail holding JSON shows it formatted -->
+          <sc-if value="{{ bDeveloper.isRows }}" hint-placeholder-val="{{ false }}">
+            <div class="row dv-fchips" role="group" aria-label="Filters on the log rows" style="gap:8px;padding:8px 20px;flex:none;flex-wrap:wrap;align-items:center;min-height:44px;box-sizing:border-box;border-bottom:1px solid var(--mat-sys-outline-variant)"><sc-for list="{{ bDeveloper.lgChips }}" as="c" hint-placeholder-count="2"><mat-chip class="dv-fchip" style="display:inline-flex;align-items:center;gap:4px">{{ c.label }}<sc-if value="{{ c.clear }}" hint-placeholder-val="{{ true }}"><button matIconButton aria-label="Remove {{ c.label }}" title="Remove this filter" onClick="{{ c.clear }}" style="width:24px;height:24px"><mat-icon style="font-size:18px;width:18px;height:18px">cancel</mat-icon></button></sc-if></mat-chip></sc-for></div>
+            <sc-if value="{{ bDeveloper.lgTable }}" hint-placeholder-val="{{ true }}">
+              <div class="dv-sc">
+                <table mat-table class="dt dv-lg" aria-label="Log rows">
+                  <colgroup><col style="width:160px"><col style="width:128px"><col style="width:170px"><col style="width:150px"><col style="width:280px"><col></colgroup>
+                  <thead><tr><th mat-header-cell>When</th><th mat-header-cell>Level</th><th mat-header-cell>Plugin</th><th mat-header-cell>Person</th><th mat-header-cell>Method</th><th mat-header-cell>Message</th></tr></thead>
+                  <tbody>
+                    <sc-for list="{{ bDeveloper.lgRows }}" as="l" hint-placeholder-count="7">
+                      <tr class="dv-aur" tabindex="0" aria-label="{{ l.aria }}" aria-haspopup="dialog" onClick="{{ l.go }}" onKeyDown="{{ l.key }}"><td mat-cell>{{ l.when }}</td><td mat-cell><mat-chip class="dv-st" data-st="{{ l.tone }}">{{ l.level }}</mat-chip></td><td mat-cell>{{ l.plugin }}</td><td mat-cell>{{ l.person }}</td><td mat-cell title="{{ l.method }}">{{ l.method }}</td><td mat-cell title="{{ l.msg }}">{{ l.msg }}</td></tr>
+                    </sc-for>
+                  </tbody>
+                </table>
+              </div>
+            </sc-if>
+            <sc-if value="{{ bDeveloper.lgNote }}" hint-placeholder-val="{{ false }}"><p role="{{ bDeveloper.lgNoteRole }}" style="margin:0;padding:16px 24px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.lgNote }}</p></sc-if>
+          </sc-if>
+          <!-- the Events tab (B221) -->
           <sc-if value="{{ bDeveloper.isEvents }}" hint-placeholder-val="{{ false }}">
-            <sc-if value="{{ bDeveloper.evChips }}" hint-placeholder-val="{{ false }}"><div class="dv-chips" style="padding-top:12px"><sc-for list="{{ bDeveloper.evChips }}" as="c" hint-placeholder-count="2"><mat-chip style="display:inline-flex;align-items:center;gap:4px">{{ c.label }}<button matIconButton aria-label="Remove {{ c.label }}" onClick="{{ c.clear }}" style="width:24px;height:24px"><mat-icon style="font-size:18px;width:18px;height:18px">cancel</mat-icon></button></mat-chip></sc-for><button matButton="text" onClick="{{ bDeveloper.evClear }}"><mat-icon>filter_alt_off</mat-icon>Clear filters</button></div></sc-if>
+            <sc-if value="{{ bDeveloper.evChips }}" hint-placeholder-val="{{ false }}"><div class="dv-chips" style="padding-top:12px;padding-bottom:12px;flex:none;border-bottom:1px solid var(--mat-sys-outline-variant)"><sc-for list="{{ bDeveloper.evChips }}" as="c" hint-placeholder-count="2"><mat-chip class="dv-fchip" style="display:inline-flex;align-items:center;gap:4px">{{ c.label }}<button matIconButton aria-label="Remove {{ c.label }}" onClick="{{ c.clear }}" style="width:24px;height:24px"><mat-icon style="font-size:18px;width:18px;height:18px">cancel</mat-icon></button></mat-chip></sc-for><button matButton="text" onClick="{{ bDeveloper.evClear }}"><mat-icon>filter_alt_off</mat-icon>Clear filters</button></div></sc-if>
             <sc-if value="{{ bDeveloper.evList }}" hint-placeholder-val="{{ true }}">
-              <div class="dv-tl" role="list" aria-label="Events, newest first" style="border-top:1px solid var(--mat-sys-outline-variant)">
+              <div class="dv-tl dv-sc" role="list" aria-label="Events, newest first">
                 <sc-for list="{{ bDeveloper.evRows }}" as="e" hint-placeholder-count="6">
                   <div role="listitem" class="dv-evi"><div class="dv-ev"><mat-icon aria-hidden="true">{{ e.icon }}</mat-icon><span>{{ e.when }}</span><span><mat-chip class="dv-st" data-st="{{ e.tone }}">{{ e.kind }}</mat-chip></span><span>{{ e.plugin }}</span><span>{{ e.person }}</span><span title="{{ e.sum }}" style="font-size:13px;line-height:20px">{{ e.sum }}</span><sc-if value="{{ e.toggle }}" hint-placeholder-val="{{ false }}"><button matIconButton aria-label="{{ e.expName }}" title="{{ e.expName }}" aria-expanded="{{ e.ae }}" onClick="{{ e.toggle }}"><mat-icon>{{ e.expIc }}</mat-icon></button></sc-if></div>
-                  <sc-if value="{{ e.open }}" hint-placeholder-val="{{ false }}"><div class="dv-evd"><div class="row" style="gap:8px"><button matButton="text">Action {{ e.action }}</button><button matButton="text">Trace {{ e.trace }}</button></div><pre style="margin:8px 0 0;font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere">{{ e.det }}</pre></div></sc-if></div>
+                  <sc-if value="{{ e.open }}" hint-placeholder-val="{{ false }}"><div class="dv-evd"><div class="row" style="gap:8px"><button matButton="text" aria-label="Filter the log rows by action {{ e.action }}" title="Filter the log rows by this action" onClick="{{ e.byAction }}"><mat-icon>filter_alt</mat-icon>Action {{ e.action }}</button><button matButton="text" aria-label="Filter the log rows by trace {{ e.trace }}" title="Filter the log rows by this trace" onClick="{{ e.byTrace }}"><mat-icon>filter_alt</mat-icon>Trace {{ e.trace }}</button></div><pre style="margin:8px 0 0;font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere">{{ e.det }}</pre></div></sc-if></div>
                 </sc-for>
               </div>
             </sc-if>
-            <sc-if value="{{ bDeveloper.evNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.evNote }}</p></sc-if>
+            <sc-if value="{{ bDeveloper.evNote }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:16px 24px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.evNote }}</p></sc-if>
           </sc-if>
-          <sc-if value="{{ bDeveloper.lgCap }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:12px 24px;border-top:1px solid var(--mat-sys-outline-variant);font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)">Showing the newest 500 entries. Narrow the filter to see the rest.</p></sc-if>
+          <sc-if value="{{ bDeveloper.lgCap }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;padding:12px 24px;flex:none;border-top:1px solid var(--mat-sys-outline-variant);font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)">Showing the newest 500 entries. Narrow the filter to see the rest.</p></sc-if>
         </mat-card>
+        </div>
+        <!-- comment 13-12-2026, 14-12-2026: an Audit log row or a log row opens its entry: its fields, then its detail; JSON shows formatted, other text as it is -->
+        <sc-if value="{{ bDeveloper.enDlg }}" hint-placeholder-val="{{ false }}">
+          <div class="overlay" style="position:fixed;z-index:90" onClick="{{ bDeveloper.enDlg.close }}"></div>
+          <mat-dialog role="dialog" aria-modal="true" aria-labelledby="dvEnT" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:91;width:720px;max-width:calc(100vw - 48px);max-height:calc(100vh - 48px);overflow:hidden;border-radius:12px;background:var(--mat-sys-surface);box-shadow:var(--mat-sys-level2);display:flex;flex-direction:column">
+            <div style="display:flex;align-items:flex-start;gap:8px;padding:20px 24px 4px"><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span id="dvEnT" mat-dialog-title style="font:var(--mat-sys-headline-small);overflow-wrap:anywhere">{{ bDeveloper.enDlg.title }}</span><span style="font:var(--mat-sys-body-medium);color:var(--mat-sys-on-surface-variant)">{{ bDeveloper.enDlg.sub }}</span></div><button matIconButton aria-label="Close" title="Close" onClick="{{ bDeveloper.enDlg.close }}"><mat-icon>close</mat-icon></button></div>
+            <mat-dialog-content class="dv-sc" style="flex:1 1 auto;min-height:0;padding:12px 24px 4px">
+              <dl class="dv-aukv"><sc-for list="{{ bDeveloper.enDlg.kv }}" as="r" hint-placeholder-count="7"><dt>{{ r.k }}</dt><dd><sc-if value="{{ r.chip }}" hint-placeholder-val="{{ false }}"><mat-chip class="dv-st" data-st="{{ r.tone }}">{{ r.chip }}</mat-chip></sc-if><sc-if value="{{ r.v }}" hint-placeholder-val="{{ true }}">{{ r.v }}</sc-if></dd></sc-for></dl>
+              <sc-if value="{{ bDeveloper.enDlg.ids }}" hint-placeholder-val="{{ false }}"><div class="row" style="gap:8px;margin-top:8px"><button matButton="text" aria-label="Filter the log rows by action {{ bDeveloper.enDlg.ids.action }}" title="Filter the log rows by this action" onClick="{{ bDeveloper.enDlg.ids.byAction }}"><mat-icon>filter_alt</mat-icon>Action {{ bDeveloper.enDlg.ids.action }}</button><button matButton="text" aria-label="Filter the log rows by trace {{ bDeveloper.enDlg.ids.trace }}" title="Filter the log rows by this trace" onClick="{{ bDeveloper.enDlg.ids.byTrace }}"><mat-icon>filter_alt</mat-icon>Trace {{ bDeveloper.enDlg.ids.trace }}</button></div></sc-if>
+              <sc-for list="{{ bDeveloper.enDlg.secs }}" as="x" hint-placeholder-count="1">
+                <div style="margin-top:16px;font:500 10px/14px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--mat-sys-on-surface-variant)">{{ x.label }}</div>
+                <sc-if value="{{ x.lead }}" hint-placeholder-val="{{ false }}"><p style="margin:8px 0 0;font:400 14px/20px var(--f);color:var(--mat-sys-on-surface);white-space:pre-wrap;overflow-wrap:anywhere">{{ x.lead }}</p></sc-if>
+                <sc-if value="{{ x.json }}" hint-placeholder-val="{{ true }}"><pre class="dv-aujs" aria-label="{{ x.label }}, JSON">{{ x.json }}</pre></sc-if>
+                <sc-if value="{{ x.text }}" hint-placeholder-val="{{ false }}"><p style="margin:8px 0 0;font:400 14px/20px var(--f);color:var(--mat-sys-on-surface);white-space:pre-wrap;overflow-wrap:anywhere">{{ x.text }}</p></sc-if>
+              </sc-for>
+            </mat-dialog-content>
+            <div style="display:flex;justify-content:flex-end;gap:8px;padding:12px 24px 20px"><button matButton="text" onClick="{{ bDeveloper.enDlg.close }}">Close</button></div>
+          </mat-dialog>
+        </sc-if>
         <!-- B218 (5): "Filter · Logs"; B221: "Filter · Events"; in the toolkit filter dialog's look -->
         <sc-if value="{{ bDeveloper.fOn }}" hint-placeholder-val="{{ false }}">
-          <div class="overlay" style="position:fixed;z-index:80" onClick="{{ bDeveloper.closeF }}"></div>
-          <mat-dialog role="dialog" aria-labelledby="dvFltT" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:81;width:640px;max-height:calc(100vh - 48px);overflow:auto;border-radius:12px;background:var(--mat-sys-surface);box-shadow:var(--mat-sys-level2);display:flex;flex-direction:column">
+          <div class="overlay" style="position:fixed;z-index:90" onClick="{{ bDeveloper.closeF }}"></div>
+          <mat-dialog role="dialog" aria-labelledby="dvFltT" style="position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:91;width:640px;max-height:calc(100vh - 48px);overflow:auto;border-radius:12px;background:var(--mat-sys-surface);box-shadow:var(--mat-sys-level2);display:flex;flex-direction:column">
             <div style="display:flex;align-items:center;gap:8px;padding:20px 24px 4px"><span id="dvFltT" mat-dialog-title style="flex:1;font:var(--mat-sys-headline-small)">{{ bDeveloper.fTitle }}</span><button matIconButton aria-label="Close" title="Close" onClick="{{ bDeveloper.closeF }}"><mat-icon>close</mat-icon></button></div>
             <sc-if value="{{ bDeveloper.fLogs }}" hint-placeholder-val="{{ false }}"><div class="dv-fl"><div class="dv-ff"><div class="box"><span class="lab">From</span><input matInput aria-label="From" placeholder="DD-MM-YYYY HH:mm" value="{{ bDeveloper.fl.from }}" onChange="{{ bDeveloper.fl.onFrom }}"></input></div><span class="hint">Empty: an hour before To</span></div><div class="dv-ff"><div class="box"><span class="lab">To</span><input matInput aria-label="To" placeholder="DD-MM-YYYY HH:mm" value="{{ bDeveloper.fl.to }}" onChange="{{ bDeveloper.fl.onTo }}"></input></div><span class="hint">Empty: now</span></div><div class="dv-ff"><div class="box"><span class="lab">Action or trace ID</span><input matInput aria-label="Action or trace ID" placeholder="" value="{{ bDeveloper.fl.id }}" onChange="{{ bDeveloper.fl.onId }}"></input></div></div><div class="dv-ff"><div class="box"><span class="lab">Person</span><input matInput aria-label="Person" placeholder="" value="{{ bDeveloper.fl.person }}" onChange="{{ bDeveloper.fl.onPerson }}"></input></div></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Plugin" aria-expanded="{{ bDeveloper.fl.plugin.ae }}" onClick="{{ bDeveloper.fl.plugin.go }}" style="cursor:pointer"><span class="lab">Plugin</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fl.plugin.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fl.plugin.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Plugin"><sc-for list="{{ bDeveloper.fl.plugin.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Level" aria-expanded="{{ bDeveloper.fl.level.ae }}" onClick="{{ bDeveloper.fl.level.go }}" style="cursor:pointer"><span class="lab">Level</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fl.level.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fl.level.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Level"><sc-for list="{{ bDeveloper.fl.level.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div style="grid-column:1 / -1"><div class="dv-ff"><div class="box"><span class="lab">Text</span><input matInput aria-label="Text" placeholder="" value="{{ bDeveloper.fl.text }}" onChange="{{ bDeveloper.fl.onText }}"></input></div><span class="hint">Part of the method or the details</span></div></div></div></sc-if>
             <sc-if value="{{ bDeveloper.fEvents }}" hint-placeholder-val="{{ false }}"><div class="dv-fl"><div role="group" aria-label="Kind" style="grid-column:1 / -1;display:flex;flex-direction:column"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><span style="font:500 10px/14px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--mat-sys-on-surface-variant)">Kind</span><span class="row" style="gap:4px"><button matButton="text" onClick="{{ bDeveloper.fe.all }}">All</button><button matButton="text" onClick="{{ bDeveloper.fe.none }}">None</button></span></div><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr))"><sc-for list="{{ bDeveloper.fe.kinds }}" as="k" hint-placeholder-count="4"><mat-checkbox class="dv-ck2" role="checkbox" tabindex="0" aria-checked="{{ k.ac }}" onClick="{{ k.go }}"><span class="bx"><sc-if value="{{ k.on }}" hint-placeholder-val="{{ false }}"><mat-icon>check</mat-icon></sc-if></span><span style="font:400 13px/20px var(--f)">{{ k.label }}</span></mat-checkbox></sc-for></div></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Person" aria-expanded="{{ bDeveloper.fe.person.ae }}" onClick="{{ bDeveloper.fe.person.go }}" style="cursor:pointer"><span class="lab">Person</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fe.person.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fe.person.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Person"><sc-for list="{{ bDeveloper.fe.person.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box" role="combobox" tabindex="0" aria-haspopup="listbox" aria-label="Plugin" aria-expanded="{{ bDeveloper.fe.plugin.ae }}" onClick="{{ bDeveloper.fe.plugin.go }}" style="cursor:pointer"><span class="lab">Plugin</span><span style="flex:1;font:400 13px/20px var(--f)">{{ bDeveloper.fe.plugin.v }}</span><mat-icon aria-hidden="true" style="color:var(--mat-sys-on-surface-variant)">arrow_drop_down</mat-icon></div><sc-if value="{{ bDeveloper.fe.plugin.open }}" hint-placeholder-val="{{ false }}"><mat-select-panel role="listbox" aria-label="Plugin"><sc-for list="{{ bDeveloper.fe.plugin.opts }}" as="op" hint-placeholder-count="3"><mat-option role="option" aria-selected="{{ op.sel }}" onClick="{{ op.pick }}">{{ op.label }}</mat-option></sc-for></mat-select-panel></sc-if></div><div class="dv-ff"><div class="box"><span class="lab">From</span><input matInput aria-label="From" placeholder="DD-MM-YYYY" value="{{ bDeveloper.fe.from }}" onChange="{{ bDeveloper.fe.onFrom }}"></input></div></div><div class="dv-ff"><div class="box"><span class="lab">To</span><input matInput aria-label="To" placeholder="DD-MM-YYYY" value="{{ bDeveloper.fe.to }}" onChange="{{ bDeveloper.fe.onTo }}"></input></div></div></div></sc-if>
@@ -3310,6 +3338,72 @@ mat-accordion:is(.da,[classname~="da"]) mat-expansion-panel>.body{padding:0 24px
 .rolebox{max-height:156px;overflow-y:auto;padding-right:8px}
 body{min-width:1280px;min-height:720px}
 .page{min-width:0} /* B147: fits 1440px with the rail open; the three cards share the width */
+
+/* comment 14-12-2026: the Plugin health card, as on the developer page */
+@keyframes dvInd{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+table.dv-mx{width:100%;table-layout:fixed}
+table.dv-mx td[mat-cell]{overflow:visible;white-space:nowrap}
+table.dv-mx th.c,table.dv-mx td.c{text-align:center}
+.dv-hv{position:relative;display:inline-flex;align-items:center;gap:8px;outline:none;border-radius:6px;cursor:default}
+.dv-hv:focus-visible{box-shadow:0 0 0 2px var(--mat-sys-primary)}
+.dv-hv:hover::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px} /* comment 14-12-2026: a bridge over the gap, so moving from the chip to its card keeps the card open */
+.dv-hv>.dv-pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);max-height:min(420px,55vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;left:0;width:380px;white-space:normal;text-align:left;background:var(--mat-sys-surface);border-radius:8px;box-shadow:var(--mat-sys-level2);padding:12px 16px}
+.dv-hv:hover>.dv-pop,.dv-hv:focus>.dv-pop,.dv-hv:focus-within>.dv-pop{display:block}
+.dv-hv.mid>.dv-pop{left:50%;transform:translateX(-50%);width:300px}
+.dv-pop .dv-ph{display:flex;align-items:center;gap:8px;font:500 14px/20px var(--f);margin-bottom:4px}
+.dv-pop .dv-ck{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:2px;padding:8px 0;border-bottom:1px solid var(--mat-sys-surface-container-high)}
+.dv-pop .dv-ck:last-child{border-bottom:none}
+.dv-cell{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 8px;border-radius:6px;font:500 12px/16px var(--f);letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.dv-cell mat-icon{font-size:16px;width:16px;height:16px;color:inherit}
+.dv-cell[data-st="ok"]{background:color-mix(in srgb,var(--shaw-teal) 10%,var(--mat-sys-surface));color:var(--shaw-teal)}
+.dv-cell[data-st="bad"]{background:color-mix(in srgb,var(--shaw-orange) 12%,var(--mat-sys-surface));color:var(--mat-sys-error)}
+.dv-cell[data-st="skip"]{background:var(--mat-sys-surface-container-high);color:var(--mat-sys-on-surface-variant)}
+.dv-na{font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.dv-n{font:500 13px/20px var(--f);overflow-wrap:anywhere}
+.dv-d{font:400 11px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.dv-ms{font:400 11px/16px var(--f);color:var(--mat-sys-on-surface-variant);text-align:right;white-space:nowrap}
+.dv-kv{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:12px;row-gap:4px;padding-top:12px;margin-top:4px;border-top:1px solid var(--mat-sys-surface-container-high)}
+.dv-kv .k{font:400 11px/18px var(--f);color:var(--mat-sys-on-surface-variant)}
+.dv-kv .v{font:400 13px/18px var(--f);overflow-wrap:anywhere}
+.app-layer mat-chip:is(.dv-st,[classname~="dv-st"]){color:#FFFFFF}
+.app-layer mat-chip:is(.dv-st,[classname~="dv-st"])[data-st="ok"]{background:var(--shaw-teal)!important;border-color:var(--shaw-teal)!important;color:#FFFFFF!important}
+.app-layer mat-chip:is(.dv-st,[classname~="dv-st"])[data-st="bad"]{background:var(--shaw-orange)!important;border-color:var(--shaw-orange)!important;color:#FFFFFF!important}
+.app-layer mat-chip:is(.dv-st,[classname~="dv-st"])[data-st="wait"]{background:var(--shaw-amber)!important;border-color:var(--shaw-amber)!important;color:#FFFFFF!important}
+.app-layer mat-chip:is(.dv-st,[classname~="dv-st"])[data-st="none"]{background:var(--mat-sys-surface);border-color:var(--mat-sys-outline-variant);color:var(--mat-sys-on-surface)}
+
+/* comment 14-12-2026: Log activity card. Error --mat-sys-error, Warning --shaw-amber, Information --mat-sys-outline (a neutral: status colours, each with its icon and name) */
+.la-body{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;padding:16px 20px 20px}
+.la-tiles{display:flex;flex-direction:column;gap:8px}
+.la-tile{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:12px;padding:10px 12px;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;border-left-width:4px}
+.la-tile[data-k="err"]{border-left-color:var(--mat-sys-error)}.la-tile[data-k="warn"]{border-left-color:var(--shaw-amber)}.la-tile[data-k="info"]{border-left-color:var(--mat-sys-outline)}
+.la-tl{display:inline-flex;align-items:center;gap:6px;font:500 13px/20px var(--f);color:var(--mat-sys-on-surface)}
+.la-tl mat-icon{font-size:18px;width:18px;height:18px;color:var(--mat-sys-on-surface-variant)}
+.la-n{grid-row:1 / span 2;grid-column:2;align-self:center;font:400 28px/32px var(--f);font-variant-numeric:tabular-nums;color:var(--mat-sys-on-surface)}
+.la-r{font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.la-chart{display:flex;flex-direction:column;gap:8px;min-width:0}
+.la-legend{display:flex;gap:16px;font:400 12px/16px var(--f);color:var(--mat-sys-on-surface-variant)}
+.la-legend span{display:inline-flex;align-items:center;gap:6px}
+.la-legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+:is(.la-legend,.la-stack) i[data-k="err"]{background:var(--mat-sys-error)}:is(.la-legend,.la-stack) i[data-k="warn"]{background:var(--shaw-amber)}:is(.la-legend,.la-stack) i[data-k="info"]{background:var(--mat-sys-outline)}
+.la-plot{position:relative;height:164px;padding-left:36px}
+.la-y{position:absolute;left:0;top:0;width:28px;height:140px}
+.la-y span{position:absolute;right:0;transform:translateY(-50%);font:400 11px/14px var(--f);color:var(--mat-sys-on-surface-variant);font-variant-numeric:tabular-nums}
+.la-grid{position:absolute;left:36px;right:0;top:0;height:140px;pointer-events:none}
+.la-grid i{position:absolute;left:0;right:0;border-top:1px solid var(--mat-sys-surface-container-high)}
+.la-bars{position:relative;height:164px;display:flex;align-items:flex-start;gap:6px}
+.la-col{position:relative;flex:1 1 0;height:164px;outline:none;cursor:default}
+.la-col:focus-visible{box-shadow:0 0 0 2px var(--mat-sys-primary);border-radius:4px}
+.la-stack{position:absolute;left:12%;right:12%;bottom:24px;display:flex;flex-direction:column;gap:2px}
+.la-stack i{display:block;width:100%;flex:none}
+.la-stack i:first-child{border-radius:4px 4px 0 0}
+.la-col:hover .la-stack,.la-col:focus .la-stack{opacity:.85}
+.la-x{position:absolute;left:0;bottom:0;font:400 11px/14px var(--f);color:var(--mat-sys-on-surface-variant);white-space:nowrap}
+.la-tip{display:none;position:absolute;z-index:30;bottom:calc(100% - 12px);left:50%;transform:translateX(-50%);min-width:180px;padding:10px 12px;background:var(--mat-sys-surface);border-radius:8px;box-shadow:var(--mat-sys-level2);font:400 12px/18px var(--f);color:var(--mat-sys-on-surface)}
+.la-col:hover .la-tip,.la-col:focus .la-tip{display:flex;flex-direction:column;gap:2px}
+.la-tip b{font-weight:500;margin-bottom:4px}
+.la-tip span{display:flex;align-items:center;gap:6px}.la-tip span em{margin-left:auto;font-style:normal;font-variant-numeric:tabular-nums}
+.la-tip mat-icon{font-size:16px;width:16px;height:16px;color:var(--mat-sys-on-surface-variant)}
+.la-tip .la-er{margin-top:4px;padding-top:4px;border-top:1px solid var(--mat-sys-surface-container-high);color:var(--mat-sys-on-surface-variant)}
 </style></helmet><section data-board="LandingPagePlugin" aria-label="LandingPagePlugin" style="min-height:100vh">
 
 
@@ -3429,31 +3523,57 @@ body{min-width:1280px;min-height:720px}
         <sc-if value="{{ bHome.hasCards }}" hint-placeholder-val="{{ true }}">
         <div style="display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:8px;align-items:stretch">
           <sc-if value="{{ bHome.devOn }}" hint-placeholder-val="{{ false }}">
-          <mat-card appearance="outlined" style="grid-column:span 8;display:flex;flex-direction:column;gap:0;padding:20px 16px 16px">
-            <div class="row" style="gap:16px;flex-wrap:nowrap;align-items:center">
-              <mat-icon style="font-size:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--mat-sys-primary);flex:none">widgets</mat-icon>
-              <div style="display:flex;flex-direction:column;gap:0;min-width:0;flex:1"><span style="font:500 16px/20px var(--f);color:var(--mat-sys-on-surface)">Component Portal</span><span style="font:400 11px/14px var(--f);letter-spacing:.02em;color:var(--mat-sys-on-surface-variant)">plugin0-fixture</span></div>
-              
+          <!-- comment 14-12-2026: the development team's landing page shows the Plugin health card (as on the developer page) in place of the three Plugin0 cards -->
+          <mat-card appearance="outlined" style="grid-column:1 / -1;padding:0;gap:0;overflow:visible" aria-label="Health of the shell and each plugin">
+          <!-- comment 14-12-2026: the matrix reads as a card: a head row with its title and info tip, in the toolkit card's pattern -->
+          <div style="padding:16px 20px;display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--mat-sys-outline-variant)"><mat-card-title role="heading" aria-level="2">Plugin health</mat-card-title><mat-icon aria-label="The shell and each plugin: release, status and each health check. Point at a plugin, release or check for its details." title="The shell and each plugin: release, status and each health check. Point at a plugin, release or check for its details." style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon></div>
+          <table mat-table class="dt dv-mx" aria-label="Health of the shell and each plugin">
+            <colgroup><col style="width:220px"><col style="width:220px"><col style="width:170px"><col><col><col><col><col style="width:170px"></colgroup>
+            <thead><tr><th mat-header-cell style="width:220px">Plugin</th><th mat-header-cell style="width:210px">Release</th><th mat-header-cell style="width:170px">Status</th><th mat-header-cell class="c">Service</th><th mat-header-cell class="c">Database</th><th mat-header-cell class="c">Shell</th><th mat-header-cell class="c">Background jobs</th><th mat-header-cell style="width:170px">Checked</th></tr></thead>
+            <tbody>
+              <sc-for list="{{ bHome.mx }}" as="m" hint-placeholder-count="6">
+                <tr aria-busy="{{ m.busy }}">
+                  <td mat-cell><span class="dv-hv" tabindex="0" aria-label="{{ m.aria }}"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">{{ m.icon }}</mat-icon><span style="font:500 13px/20px var(--f)">{{ m.name }}</span><div class="dv-pop" role="tooltip"><div class="dv-ph"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">{{ m.icon }}</mat-icon>{{ m.name }}<sc-if value="{{ m.chip }}" hint-placeholder-val="{{ true }}"><mat-chip class="dv-st" data-st="{{ m.tone }}">{{ m.chip }}</mat-chip></sc-if></div><sc-if value="{{ m.note }}" hint-placeholder-val="{{ false }}"><p class="dv-d" style="margin:0 0 4px;font-size:13px;line-height:20px">{{ m.note }}</p></sc-if><sc-for list="{{ m.checks }}" as="k" hint-placeholder-count="2"><div class="dv-ck"><span class="row" style="gap:8px;min-width:0;flex-wrap:nowrap"><span class="dv-n">{{ k.name }}</span><mat-chip class="dv-st" data-st="{{ k.tone }}">{{ k.st }}</mat-chip></span><span class="dv-ms">{{ k.ms }}</span><span class="dv-d" style="grid-column:1 / -1">{{ k.detail }}</span><sc-if value="{{ k.run }}" hint-placeholder-val="{{ false }}"><span class="dv-d" style="grid-column:1 / -1">{{ k.run }}</span></sc-if></div></sc-for><sc-if value="{{ m.hasKv }}" hint-placeholder-val="{{ true }}"><div class="dv-kv"><sc-for list="{{ m.kv }}" as="r" hint-placeholder-count="4"><span class="k">{{ r.k }}</span><span class="v">{{ r.v }}</span></sc-for></div></sc-if></div></span></td>
+                  <td mat-cell><sc-if value="{{ m.rel }}" hint-placeholder-val="{{ true }}"><span class="dv-hv" tabindex="0" aria-label="Release of {{ m.name }}" style="font-variant-numeric:tabular-nums">{{ m.rel.text }}<div class="dv-pop" role="tooltip" style="width:420px"><div class="dv-ph"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">deployed_code</mat-icon>Release</div><div class="dv-kv" style="border-top:none;margin-top:0;padding-top:0"><span class="k">Deploy tag</span><span class="v">{{ m.rel.tag }}</span><span class="k">Commit</span><span class="v">{{ m.rel.commit }}</span><span class="k">Built</span><span class="v">{{ m.rel.built }}</span></div></div></span></sc-if><sc-if value="{{ m.relNa }}" hint-placeholder-val="{{ false }}"><span class="dv-na">{{ m.relNa }}</span></sc-if></td>
+                  <td mat-cell><sc-if value="{{ m.loading }}" hint-placeholder-val="{{ false }}"><mat-progress-bar mode="indeterminate" role="progressbar" aria-label="{{ m.loadLabel }}" style="display:block;width:96px;height:4px;background:var(--mat-sys-outline-variant);overflow:hidden"><span style="display:block;height:100%;width:40%;background:var(--mat-sys-primary);animation:dvInd 1.4s cubic-bezier(.4,0,.2,1) infinite"></span></mat-progress-bar></sc-if><sc-if value="{{ m.chip }}" hint-placeholder-val="{{ false }}"><mat-chip class="dv-st" data-st="{{ m.tone }}">{{ m.chip }}</mat-chip></sc-if></td>
+                  <sc-for list="{{ m.cells }}" as="c" hint-placeholder-count="4"><td mat-cell class="c"><sc-if value="{{ c.on }}" hint-placeholder-val="{{ true }}"><span class="dv-hv mid" tabindex="0" aria-label="{{ c.aria }}"><span class="dv-cell" data-st="{{ c.tone }}"><mat-icon aria-hidden="true">{{ c.icon }}</mat-icon>{{ c.label }}</span><div class="dv-pop" role="tooltip"><sc-for list="{{ c.checks }}" as="k" hint-placeholder-count="2"><div class="dv-ck"><span class="row" style="gap:8px;min-width:0;flex-wrap:nowrap"><span class="dv-n">{{ k.name }}</span><mat-chip class="dv-st" data-st="{{ k.tone }}">{{ k.st }}</mat-chip></span><span class="dv-ms">{{ k.ms }}</span><span class="dv-d" style="grid-column:1 / -1">{{ k.detail }}</span><sc-if value="{{ k.run }}" hint-placeholder-val="{{ false }}"><span class="dv-d" style="grid-column:1 / -1">{{ k.run }}</span></sc-if></div></sc-for></div></span></sc-if><sc-if value="{{ c.na }}" hint-placeholder-val="{{ false }}"><span class="dv-na">{{ c.na }}</span></sc-if></td></sc-for>
+                  <td mat-cell><span class="dv-na">{{ m.checked }}</span></td>
+                </tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </mat-card>
+          </sc-if>
+          <sc-if value="{{ bHome.devOn }}" hint-placeholder-val="{{ false }}">
+          <!-- comment 14-12-2026: Log activity: the log rows of the last hour by level. Three tiles (count and share of rows) and a stacked bar per 5 minutes; each bar's tooltip gives its counts and error rate. Error, Warning and Information keep their own icon and name, never colour alone -->
+          <mat-card appearance="outlined" style="grid-column:1 / -1;padding:0;gap:0;overflow:visible" aria-label="Log activity">
+            <div style="padding:8px 12px 8px 20px;min-height:56px;box-sizing:border-box;display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--mat-sys-outline-variant)"><mat-card-title role="heading" aria-level="2">Log activity</mat-card-title><mat-icon aria-label="Every API's log rows in the last hour, by level, in 5-minute steps" title="Every API's log rows in the last hour, by level, in 5-minute steps" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon><span style="margin-left:8px;flex:1;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bHome.la.total }}</span><button matButton="text" onClick="{{ bHome.la.goLogs }}"><mat-icon>open_in_new</mat-icon>Open the log rows</button></div>
+            <div class="la-body">
+              <div class="la-tiles" role="list" aria-label="Log rows by level, last hour"><sc-for list="{{ bHome.la.tiles }}" as="t" hint-placeholder-count="3"><div role="listitem" class="la-tile" data-k="{{ t.k }}"><span class="la-tl"><mat-icon aria-hidden="true">{{ t.icon }}</mat-icon>{{ t.label }}</span><span class="la-n">{{ t.n }}</span><span class="la-r">{{ t.rate }}</span></div></sc-for></div>
+              <div class="la-chart" role="img" aria-label="Log rows per 5 minutes, last hour, stacked by level">
+                <div class="la-legend" aria-hidden="true"><span><i data-k="err"></i>Error</span><span><i data-k="warn"></i>Warning</span><span><i data-k="info"></i>Information</span></div>
+                <div class="la-plot">
+                  <div class="la-y"><sc-for list="{{ bHome.la.yTicks }}" as="y" hint-placeholder-count="3"><span style="top:{{ y.y }}">{{ y.v }}</span></sc-for></div>
+                  <div class="la-grid"><sc-for list="{{ bHome.la.yTicks }}" as="y" hint-placeholder-count="3"><i style="top:{{ y.y }}"></i></sc-for></div>
+                  <div class="la-bars"><sc-for list="{{ bHome.la.bars }}" as="b" hint-placeholder-count="12"><div class="la-col" tabindex="0" aria-label="{{ b.aria }}"><div class="la-stack"><sc-for list="{{ b.segs }}" as="g" hint-placeholder-count="3"><i data-k="{{ g.k }}" style="height:{{ g.h }}"></i></sc-for></div><span class="la-x">{{ b.lab }}</span><div class="la-tip" role="tooltip"><b>{{ b.tip }}</b><span><mat-icon aria-hidden="true">error</mat-icon>Error<em>{{ b.e }}</em></span><span><mat-icon aria-hidden="true">warning</mat-icon>Warning<em>{{ b.w }}</em></span><span><mat-icon aria-hidden="true">info</mat-icon>Information<em>{{ b.n }}</em></span><span class="la-er">{{ b.errRate }}</span></div></div></sc-for></div>
+                </div>
+              </div>
             </div>
-            <p style="margin:0;font:400 13px/18px var(--f);color:var(--mat-sys-on-surface)">Every themed Angular Material component the design system covers, in one reference screen.</p>
-            <div style="display:flex;padding:12px 0 0px"><button matButton="text" style="background:transparent">Open charts</button></div>
-            <span style="margin-top:auto;padding-top:16px;font:500 10px/14px var(--f);color:var(--mat-sys-on-surface)">Reference plugin</span>
           </mat-card>
-          <mat-card appearance="outlined" style="grid-column:span 8;display:flex;flex-direction:column;gap:0;padding:20px 16px 16px">
-            <div class="row" style="gap:16px;flex-wrap:nowrap;align-items:center">
-              <mat-icon style="font-size:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--mat-sys-primary);flex:none">lightbulb</mat-icon>
-              <div style="display:flex;flex-direction:column;gap:0;min-width:0;flex:1"><span style="font:500 16px/20px var(--f);color:var(--mat-sys-on-surface)">Random fact</span><span style="font:400 11px/14px var(--f);letter-spacing:.02em;color:var(--mat-sys-on-surface-variant)">plugin0-fixture</span></div>
-              
-            </div>
-            <p style="margin:0;font:400 13px/18px var(--f);color:var(--mat-sys-on-surface)">Plugin0 has its own backend, separate from the platform API.</p>
-            <div style="display:flex;padding:12px 0 46px"><button matButton="text" style="background:transparent">Open Plugin0</button></div>
-          </mat-card>
-          <mat-card appearance="outlined" style="grid-column:span 8;display:flex;flex-direction:column;gap:0;padding:20px 16px 16px">
-            <div class="row" style="gap:16px;flex-wrap:nowrap;align-items:center">
-              
-              <div style="display:flex;flex-direction:column;gap:0;min-width:0;flex:1"><span style="font:500 16px/20px var(--f);color:var(--mat-sys-on-surface)">A card with nothing optional set</span><span style="font:400 11px/14px var(--f);letter-spacing:.02em;color:var(--mat-sys-on-surface-variant)">plugin0-fixture</span></div>
-              
-            </div>
+          </sc-if>
+          <sc-if value="{{ bHome.devOn }}" hint-placeholder-val="{{ false }}">
+          <!-- comment 14-12-2026: Pilot configuration: every pilot, the plugins it covers, and Configure, which opens the Pilots page on that pilot. Development team only -->
+          <mat-card appearance="outlined" style="grid-column:1 / -1;padding:0;gap:0" aria-label="Pilot configuration">
+            <div style="padding:16px 20px;display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--mat-sys-outline-variant)"><mat-card-title role="heading" aria-level="2">Pilot configuration</mat-card-title><mat-icon aria-label="Every pilot and the plugins it covers. Configure opens the pilot on the Pilots page." title="Every pilot and the plugins it covers. Configure opens the pilot on the Pilots page." style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">info</mat-icon><span style="margin-left:8px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)">{{ bHome.pilotCount }}</span></div>
+            <mat-list role="list" style="padding:0">
+              <sc-for list="{{ bHome.pilots }}" as="pl" hint-placeholder-count="2">
+                <mat-list-item role="listitem" style="display:grid;grid-template-columns:220px minmax(0,1fr) auto;align-items:center;gap:16px;min-height:56px;padding:8px 12px 8px 20px;border-bottom:1px solid var(--mat-sys-surface-container-high)">
+                  <span class="row" style="gap:8px;flex-wrap:nowrap;min-width:0"><mat-icon aria-hidden="true" style="font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)">science</mat-icon><span style="font:500 14px/20px var(--f);overflow-wrap:anywhere">{{ pl.name }}</span><mat-chip appearance="outlined" highlighted="{{ pl.chipOn }}" aria-label="Switch {{ pl.state }}">{{ pl.state }}</mat-chip></span>
+                  <span class="row" style="gap:8px;flex-wrap:wrap;min-width:0" aria-label="Plugins in {{ pl.name }}"><sc-for list="{{ pl.plugins }}" as="g" hint-placeholder-count="3"><mat-chip appearance="outlined">{{ g }}</mat-chip></sc-for><sc-if value="{{ pl.none }}" hint-placeholder-val="{{ false }}"><span class="mut">No plugins</span></sc-if></span>
+                  <button matButton="outlined" aria-label="Configure {{ pl.name }}" onClick="{{ pl.go }}"><mat-icon>tune</mat-icon>Configure</button>
+                </mat-list-item>
+              </sc-for>
+            </mat-list>
           </mat-card>
           </sc-if>
           <!-- B176 (ADVISOR-DASHBOARD-F-149): the Adviser Dashboard sends the landing page no cards -->
@@ -3483,7 +3603,7 @@ body{min-width:1280px;min-height:720px}
 </div>
 </section></sc-if>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 900}, "board": {"editor": "enum", "default": "Shell-Plugin0", "options": ["Shell-Plugin0", "Shell-Preferences", "Shell-ActAs", "Shell-FeatureSwitches", "Shell-Pilots", "Shell-Developer", "Launcher", "LandingPagePlugin"], "section": "Board"}, "plugin0NoAccess": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0NotificationsOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Notifications": {"editor": "enum", "options": ["Empty", "Two unread", "After Mark all as read"], "default": "Two unread", "tsType": "string", "section": "Shell-Plugin0"}, "plugin0AccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Developer": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Plugin0"}, "preferencesPluginCount": {"editor": "range", "default": 3, "min": 0, "max": 3, "step": 1, "tsType": "number", "section": "Shell-Preferences"}, "preferencesSavedDefaultUnavailable": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesReleaseState": {"editor": "enum", "options": ["Test site", "Development"], "default": "Test site", "tsType": "string", "section": "Shell-Preferences"}, "preferencesState": {"editor": "enum", "default": "As drawn", "options": ["As drawn", "Preferences could not be read", "Save fails", "One section fails", "Directory knew nothing"], "section": "Shell-Preferences"}, "preferencesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Preferences"}, "actasState": {"editor": "enum", "options": ["idle", "open", "acting", "actingOpen", "list", "listLoading", "listEmpty", "refreshButton", "refreshConfirm", "refreshRunning", "refreshDone", "refreshFailed", "clockIdle", "clockPinned", "clockDiffer", "clockOpen", "clockError", "clockRun", "clockRunRefused", "noAccount"], "default": "open", "tsType": "string", "section": "Shell-ActAs"}, "actasRecent": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-ActAs"}, "actasRefreshStep": {"editor": "enum", "options": ["Starting… (no percentage yet)", "Seeding the OFA register · 40%"], "default": "Starting… (no percentage yet)", "tsType": "string", "section": "Shell-ActAs"}, "actasRefreshError": {"editor": "enum", "options": ["The refresh failed.", "The refresh could not start.", "The refresh was interrupted; try again.", "You are not allowed to refresh the test data.", "Lost contact with the refresh; it may still be running. Wait a few minutes, then reload the portal."], "default": "The refresh failed.", "tsType": "string", "section": "Shell-ActAs"}, "switchesPageState": {"editor": "enum", "options": ["Loaded", "Loading", "No switches", "Page failed"], "default": "Loaded", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesHistory": {"editor": "enum", "options": ["Closed", "Populated", "No history yet", "Could not be read"], "default": "Closed", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesSaveResult": {"editor": "enum", "options": ["Saved", "Refused", "Failed"], "default": "Saved", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "switchesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "pilotsPageState": {"editor": "enum", "options": ["Populated", "Empty", "Loading", "Could not be loaded"], "default": "Populated", "tsType": "string", "section": "Shell-Pilots"}, "pilotsDialog": {"editor": "enum", "options": ["None", "Edit plugins", "Add member", "Add member · searching", "Add member · picked", "Add member · no one found", "Add member · loading", "History", "History · no history yet", "History · could not be read", "New pilot", "New pilot · invalid name"], "default": "None", "tsType": "string", "section": "Shell-Pilots"}, "pilotsAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Pilots"}, "developerViewer": {"editor": "enum", "options": ["Developer", "Outside the developer group"], "default": "Developer", "tsType": "string", "section": "Shell-Developer"}, "developerAuditState": {"editor": "enum", "options": ["Loaded", "Empty", "Loading", "Error", "Plugin unreadable"], "default": "Loaded", "tsType": "string", "section": "Shell-Developer"}, "developerLogs": {"editor": "enum", "default": "Log rows · Loaded", "options": ["Log rows · Loaded", "Log rows · One row opened", "Log rows · Loading", "Log rows · Empty", "Log rows · Error", "Log rows · Capped", "Log rows · Filter open", "Events · Loaded", "Events · Filtered", "Events · Empty", "Events · Loading", "Events · Filter open"], "tsType": "string", "section": "Shell-Developer"}, "developerAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Developer"}, "launcherRunAnimation": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Launcher"}, "homeRole": {"editor": "enum", "options": ["Development team", "Advisor", "No plugins"], "default": "Development team", "tsType": "string", "section": "LandingPagePlugin"}, "homeNamed": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeKeepOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeShellState": {"editor": "enum", "options": ["As drawn", "Search · results", "Search · no matches", "Search · loading", "Notifications open", "Plugin fails to load", "Plugin list unavailable", "Sign-in check fails", "No plugins assigned", "No access to this plugin", "Page not found", "Not in pilot", "Shell too old for cards"], "default": "As drawn", "tsType": "string", "section": "LandingPagePlugin"}, "homePhoto": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 900}, "board": {"editor": "enum", "default": "Shell-Plugin0", "options": ["Shell-Plugin0", "Shell-Preferences", "Shell-ActAs", "Shell-FeatureSwitches", "Shell-Pilots", "Shell-Developer", "Launcher", "LandingPagePlugin"], "section": "Board"}, "plugin0NoAccess": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0NotificationsOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Notifications": {"editor": "enum", "options": ["Empty", "Two unread", "After Mark all as read"], "default": "Two unread", "tsType": "string", "section": "Shell-Plugin0"}, "plugin0AccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Plugin0"}, "plugin0Developer": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Plugin0"}, "preferencesPluginCount": {"editor": "range", "default": 3, "min": 0, "max": 3, "step": 1, "tsType": "number", "section": "Shell-Preferences"}, "preferencesSavedDefaultUnavailable": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesReleaseState": {"editor": "enum", "options": ["Test site", "Development"], "default": "Test site", "tsType": "string", "section": "Shell-Preferences"}, "preferencesState": {"editor": "enum", "default": "As drawn", "options": ["As drawn", "Preferences could not be read", "Save fails", "One section fails", "Directory knew nothing"], "section": "Shell-Preferences"}, "preferencesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Preferences"}, "preferencesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-Preferences"}, "actasState": {"editor": "enum", "options": ["idle", "open", "acting", "actingOpen", "list", "listLoading", "listEmpty", "refreshButton", "refreshConfirm", "refreshRunning", "refreshDone", "refreshFailed", "clockIdle", "clockPinned", "clockDiffer", "clockOpen", "clockError", "clockRun", "clockRunRefused", "noAccount"], "default": "open", "tsType": "string", "section": "Shell-ActAs"}, "actasRecent": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-ActAs"}, "actasRefreshStep": {"editor": "enum", "options": ["Starting… (no percentage yet)", "Seeding the OFA register · 40%"], "default": "Starting… (no percentage yet)", "tsType": "string", "section": "Shell-ActAs"}, "actasRefreshError": {"editor": "enum", "options": ["The refresh failed.", "The refresh could not start.", "The refresh was interrupted; try again.", "You are not allowed to refresh the test data.", "Lost contact with the refresh; it may still be running. Wait a few minutes, then reload the portal."], "default": "The refresh failed.", "tsType": "string", "section": "Shell-ActAs"}, "switchesPageState": {"editor": "enum", "options": ["Loaded", "Loading", "No switches", "Page failed"], "default": "Loaded", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesHistory": {"editor": "enum", "options": ["Closed", "Populated", "No history yet", "Could not be read"], "default": "Closed", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesSaveResult": {"editor": "enum", "options": ["Saved", "Refused", "Failed"], "default": "Saved", "tsType": "string", "section": "Shell-FeatureSwitches"}, "switchesDeveloper": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "switchesAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-FeatureSwitches"}, "pilotsPageState": {"editor": "enum", "options": ["Populated", "Empty", "Loading", "Could not be loaded"], "default": "Populated", "tsType": "string", "section": "Shell-Pilots"}, "pilotsDialog": {"editor": "enum", "options": ["None", "Edit plugins", "Add member", "Add member · searching", "Add member · picked", "Add member · no one found", "Add member · loading", "History", "History · no history yet", "History · could not be read", "New pilot", "New pilot · invalid name"], "default": "None", "tsType": "string", "section": "Shell-Pilots"}, "pilotsAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Pilots"}, "developerViewer": {"editor": "enum", "options": ["Developer", "Outside the developer group"], "default": "Developer", "tsType": "string", "section": "Shell-Developer"}, "developerAuditState": {"editor": "enum", "options": ["Loaded", "Loaded · Entry opened", "Empty", "Loading", "Error", "Plugin unreadable"], "default": "Loaded", "tsType": "string", "section": "Shell-Developer"}, "developerLogs": {"editor": "enum", "default": "Log rows · Loaded", "options": ["Log rows · Loaded", "Log rows · One row opened", "Log rows · Loading", "Log rows · Empty", "Log rows · Error", "Log rows · Capped", "Log rows · Filter open", "Log rows · Filtered by trace", "Events · Loaded", "Events · Filtered", "Events · Empty", "Events · Loading", "Events · Filter open"], "tsType": "string", "section": "Shell-Developer"}, "developerAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Shell-Developer"}, "launcherRunAnimation": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "Launcher"}, "homeRole": {"editor": "enum", "options": ["Development team", "Advisor", "No plugins"], "default": "Development team", "tsType": "string", "section": "LandingPagePlugin"}, "homeNamed": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeKeepOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeShellState": {"editor": "enum", "options": ["As drawn", "Search · results", "Search · no matches", "Search · loading", "Notifications open", "Plugin fails to load", "Plugin list unavailable", "Sign-in check fails", "No plugins assigned", "No access to this plugin", "Page not found", "Not in pilot", "Shell too old for cards"], "default": "As drawn", "tsType": "string", "section": "LandingPagePlugin"}, "homePhoto": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}, "homeAccountMenuOpen": {"editor": "boolean", "default": false, "tsType": "boolean", "section": "LandingPagePlugin"}}'>
 /* B194: each board keeps its own logic. ShellBoard stands in for DCLogic so a board's code runs unchanged inside this one page: its state lives on its own instance, and setState redraws the page. */
 class ShellBoard {
   constructor(props) { this.props = props || {}; }
@@ -3814,7 +3934,15 @@ const SEED = () => [{
     { what: "Added member Luke Hoffmann" /* B206 */, who: ME, as: null, at: "01-12-2026 9:30 am" },
     { what: "Set plugins to Adviser dashboard, Compliance Dashboard, OFA Dashboard", who: ME, as: null, at: "01-12-2026 9:20 am" },
     { what: "Created pilot ofa", who: ME, as: null, at: "01-12-2026 9:15 am" },
+  ] }, /* comment 14-12-2026: a second sample pilot, so the landing page's Pilot configuration card shows two */ {
+  name: "book-of-business", on: false, plugins: ["Adviser dashboard"],
+  members: [{ name: "Ada Marchetti", login: "amarchetti", by: ME, at: "11-12-2026 2:05 pm" }],
+  hist: [
+    { what: "Added member Ada Marchetti", who: ME, as: null, at: "11-12-2026 2:05 pm" },
+    { what: "Set plugins to Adviser dashboard", who: ME, as: null, at: "11-12-2026 2:00 pm" },
+    { what: "Created pilot book-of-business", who: ME, as: null, at: "11-12-2026 1:58 pm" },
   ] }];
+globalThis.__shellPilotSeed = SEED;
 const pad2 = (n) => String(n).padStart(2, "0");
 const stamp = () => { const d = new Date(), h = d.getHours(); return pad2(d.getDate()) + "-" + pad2(d.getMonth() + 1) + "-" + d.getFullYear() + " " + ((h % 12) || 12) + ":" + pad2(d.getMinutes()) + (h < 12 ? " am" : " pm"); };
 const at = (s) => s.replace(" ", ", ");
@@ -3839,7 +3967,10 @@ class Component extends ShellBoard {
     const close = () => this.setState({ dlg: "None", target: null, draft: null, query: null, pick: null, newName: null });
     const openFor = (name, d) => () => this.setState({ dlg: d, target: name, draft: null, query: null, pick: null });
 
+    /* comment 14-12-2026: Configure on the landing page opens this page on that pilot: its card is outlined and scrolled into view */
+    if (this._focusRead === undefined) { this._focusRead = true; try { const f = sessionStorage.getItem("shaw.pilotFocus"); if (f) { sessionStorage.removeItem("shaw.pilotFocus"); this.state.focus = f; setTimeout(() => { const el = document.querySelector('[data-pilot="' + f + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: "center" }); }, 300); } } catch (e) {} }
     const cards = pilots.map(x => ({
+      focus: x.name === s.focus ? "true" : "false",
       name: x.name, state: x.on ? "On" : "Off", chipOn: x.on ? "true" : null, stateLabel: "Switch " + (x.on ? "on" : "off"),
       plugins: x.plugins, noPlugins: x.plugins.length === 0, noMembers: x.members.length === 0,
       openHist: openFor(x.name, "History"), openPlugins: openFor(x.name, "Edit plugins"), openAdd: openFor(x.name, "Add member"),
@@ -3914,7 +4045,7 @@ const T = { Healthy: "ok", Unhealthy: "bad", Unreachable: "bad", "No health chec
 const chk = (name, st, detail, ms, run) => ({ name, st, tone: T[st] || "none", detail, ms, run: run || null });
 const CARDS = [
   { name: "Shaw Portal", icon: "dashboard", st: "Healthy",
-    checks: [chk("Service", "Healthy", "Responding", "4 ms"), chk("Database", "Healthy", "Connected to the shell database", "18 ms"), chk("Background job notifications.digest", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 06:00:02 · Succeeded")],
+    checks: [chk("Service", "Healthy", "Responding", "4 ms"), chk("Database", "Healthy", "Connected to the shell database", "18 ms"), chk("Background job notifications.digest", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 06:00:02 · Succeeded"), chk("Background job notifications.retry", "Healthy", "Ran on schedule", "2 ms", "Last run 08-12-2026 09:10:00 · Succeeded"), chk("Background job audit.retention", "Healthy", "Ran on schedule", "5 ms", "Last run 08-12-2026 02:00:11 · Succeeded"), chk("Background job audit.export", "Healthy", "Ran on schedule", "4 ms", "Last run 08-12-2026 02:30:04 · Succeeded"), chk("Background job feature-switches.sync", "Healthy", "Ran on schedule", "2 ms", "Last run 08-12-2026 09:00:00 · Succeeded"), chk("Background job pilots.sync", "Healthy", "Ran on schedule", "2 ms", "Last run 08-12-2026 09:00:01 · Succeeded"), chk("Background job sessions.cleanup", "Healthy", "Ran on schedule", "6 ms", "Last run 08-12-2026 03:00:09 · Succeeded"), chk("Background job tokens.refresh", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 09:13:00 · Succeeded"), chk("Background job plugins.health-poll", "Healthy", "Ran on schedule", "2 ms", "Last run 08-12-2026 09:14:00 · Succeeded"), chk("Background job plugins.release-poll", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 09:00:05 · Succeeded"), chk("Background job reports.nightly", "Healthy", "Ran on schedule", "7 ms", "Last run 08-12-2026 01:00:27 · Succeeded"), chk("Background job cache.warm", "Healthy", "Ran on schedule", "4 ms", "Last run 08-12-2026 05:45:00 · Succeeded"), chk("Background job logs.rollup", "Healthy", "Ran on schedule", "3 ms", "Last run 08-12-2026 09:05:00 · Succeeded"), chk("Background job search.reindex", "Healthy", "Ran on schedule", "5 ms", "Last run 08-12-2026 04:00:14 · Succeeded")] /* comment 14-12-2026: 14 background jobs, as a real plugin has, so the hover card scrolls */,
     kv: [["Release", "deploy/uat/shell-api-20261208-083910 · 15616065e"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "62 ms"]] },
   { name: "Home", icon: "home", st: "No API", note: "This plugin has no API, so there is nothing to check.",
     kv: [["Release", "—"], ["Environment", "Test"], ["Checked", "08-12-2026 09:14:05"], ["Response time", "—"]] },
@@ -3928,19 +4059,39 @@ const CARDS = [
     kv: [["Release", "Not known"], ["Environment", "Not known"], ["Checked", "08-12-2026 09:14:15"], ["Response time", "No answer after 10 seconds"]] },
 ];
 
+/* comment 14-12-2026: the Plugin health matrix, built once here, also drawn on the landing page for the development team */
+globalThis.__shellHealthMx = (s) => {
+    const cards = CARDS.map(c => { const load = !!c.loading || s.refreshing; return {
+      name: c.name, icon: c.icon || "extension" /* a plugin with no icon of its own */, busy: load ? "true" : "false",
+      chip: load ? null : c.st, tone: T[c.st] || "none", loading: load, loadLabel: "Checking " + c.name,
+      note: load ? null : (c.note || null), hasChecks: !load && !!(c.checks && c.checks.length), checks: c.checks || [], checksLabel: "Checks for " + c.name,
+      hasKv: !load && !!c.kv, kv: (c.kv || []).map(([k, v]) => ({ k, v })) }; });
+    /* Option C: the check matrix, built from the same cards */
+    const KIND = (k) => /^Background job/.test(k.name) ? "Background jobs" : /^Database/.test(k.name) ? "Database" : k.name, COLS = ["Service", "Database", "Shell", "Background jobs"];
+    const relOf = (c) => { const r = ((c.kv || []).find(x => x[0] === "Release") || [])[1]; const m = r ? /^(deploy\/[a-z]+\/.+-(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)\d\d) · (\w+)$/.exec(r) : null; if (!m) return null; const built = m[4] + "-" + m[3] + "-" + m[2] + " " + m[5] + ":" + m[6]; return { text: m[7] + " · " + built, tag: m[1], commit: m[7], built }; };
+    const mx = cards.map((c, i) => { const c0 = CARDS[i], load = c.loading, rel = load ? null : relOf(c0), ks = (c0.checks || []).map(k => Object.assign({}, k, { tone: T[k.st] || "none" }));
+      return Object.assign({}, c, { aria: c0.name + (c.chip ? ": " + c.chip : ""), rel, relNa: rel ? null : load ? null : c0.st === "No API" ? "No API" : "Not reported", checked: load ? "—" : (((c0.kv || []).find(x => x[0] === "Checked") || [])[1] || "—"), checks: ks,
+        cells: COLS.map(col => { const g = ks.filter(k => KIND(k) === col); if (load || !g.length) return { on: null, na: load ? "—" : c0.st === "No API" ? "No API" : "—" }; const bad = g.find(k => k.tone === "bad"), skip = g.every(k => k.st === "Skipped"); return { on: "true", na: null, tone: bad ? "bad" : skip ? "skip" : "ok", icon: bad ? "error" : skip ? "remove" : "check", label: bad ? bad.st : skip ? "Skipped" : g.length > 1 ? g.length + " healthy" : g[0].ms, aria: c0.name + " · " + col, checks: g }; }) }); });
+    return mx;
+};
 /* B202: the audit log, changes only, newest first. Fictional people and accounts */
-const ar = (when, person, as, plugin, action, subject, detail) => ({ when, person, as, plugin, action, subject, detail });
+const ar = (when, person, as, plugin, action, subject, detail) => ({ when, person, as, plugin, action, subject, detail }) /* comment 14-12-2026: detail is the entry's detail as the API gives it: JSON or plain text */;
 /* B204: the shell's own rows read Shaw Portal. B208: names, never a login, in Acting as and Detail */
 const AUDIT = [
-  ar("08-12-2026 09:02:41", "Jordan Lee", "—", "Portfolio Services", "Master spreadsheet uploaded", "OFA master spreadsheet", "master-2026-12.xlsx · 1,204 rows"),
-  ar("08-12-2026 08:47:10", "Sam Patel", "—", "Shaw Portal", "Pilot member added", "Early access pilot", "Ada Marchetti added"),
-  ar("07-12-2026 16:20:55", "Jordan Lee", "—", "Shaw Portal", "Pilot plugins set", "Early access pilot", "Adviser Dashboard, OFA Dashboard"),
-  ar("07-12-2026 15:58:03", "Jordan Lee", "—", "Shaw Portal", "Pilot group created", "Early access pilot", "Created with no members"),
-  ar("07-12-2026 11:31:26", "Sam Patel", "Luke Hoffmann", "Shaw Portal", "Feature switch set", "refresh-test-data", "Off to On · Test"),
-  ar("06-12-2026 14:12:09", "Jordan Lee", "—", "Shaw Portal", "Pilot member removed", "Early access pilot", "Luke Hoffmann removed"),
-  ar("05-12-2026 10:05:44", "Sam Patel", "—", "Compliance Dashboard", "Feature switch set", "audit-export", "On to Off · Test"),
-  ar("04-12-2026 17:40:12", "Jordan Lee", "—", "Portfolio Services", "Master spreadsheet uploaded", "OFA master spreadsheet", "master-2026-11.xlsx · 1,187 rows"),
-  ar("04-12-2026 09:18:30", "Sam Patel", "Ada Marchetti", "Shaw Portal", "Feature switch set", "sidebar-delay-seconds", "3 to 5 · Test"),
+  /* comment 14-12-2026: modelled on the real Audit log: every Action reads "Changed", the Subject says what changed, and Detail holds the API's JSON or, for some entries, plain text. Values past what the example showed are sample values */
+  ar("14-12-2026 08:10:58", "MuhammedAli Khan", "—", "Compliance Dashboard", "Changed", "Wording version loaded", '{"status":"attempted","slotKey":"InitialOfaPrintFixed","new":{"file":"Initial OFA, print and sign, fixed fee.docx","version":4},"old":{"file":"Initial OFA, print and sign, fixed fee.docx","version":3}}'),
+  ar("14-12-2026 08:10:19", "MuhammedAli Khan", "—", "Compliance Dashboard", "Changed", "Wording version loaded", '{"status":"attempted","slotKey":"InitialOfaPrintEstimate","new":{"file":"Initial OFA, print and sign, estimate.docx","version":2},"old":null}'),
+  ar("14-12-2026 08:09:41", "MuhammedAli Khan", "—", "Compliance Dashboard", "Changed", "Wording version loaded", '{"status":"attempted","slotKey":"InitialOfaElectronicFixed","new":{"file":"Initial OFA, electronic, fixed fee.docx","version":4},"old":{"file":"Initial OFA, electronic, fixed fee.docx","version":3}}'),
+  ar("12-12-2026 09:41:03", "Sam Patel", "Luke Hoffmann", "Compliance Dashboard", "Changed", "Exceptions report exported", "exceptions-2026-12.xlsx · 38 rows"),
+  ar("11-12-2026 16:06:27", "MuhammedAli Khan", "—", "OFA Dashboard", "Changed", "Master spreadsheet uploaded and staged", '{"status":"attempted","fileName":"uat-pilot-preview.xlsx","rows":10}'),
+  ar("11-12-2026 16:04:49", "MuhammedAli Khan", "—", "OFA Dashboard", "Changed", "Test site data refreshed to day one", '{"status":"done","runId":"d34a4327-1a77-486c-b94f-47eeb7cfa392"}'),
+  ar("11-12-2026 16:03:11", "MuhammedAli Khan", "—", "Shaw Portal", "Changed", "Feature switch portfolio-services.jobs.build-on-the-first", '{"change":"value","oldValue":"true","newValue":"false"}'),
+  ar("11-12-2026 15:57:21", "MuhammedAli Khan", "—", "Shaw Portal", "Changed", "Feature switch portfolio-services.signing.annature", '{"change":"value","oldValue":"true","newValue":"false"}'),
+  ar("11-12-2026 14:20:36", "Luke Hoffmann", "—", "Shaw Portal", "Changed", "Pilot member added", "Ada Marchetti added to Early access pilot"),
+  ar("11-12-2026 13:15:06", "MuhammedAli Khan", "—", "Shaw Portal", "Changed", "Feature switch portfolio-services.signing.annature.clientrenewalreminder", '{"change":"value","oldValue":"true","newValue":"false"}'),
+  ar("11-12-2026 10:23:49", "Luke Hoffmann", "—", "Shaw Portal", "Changed", "Feature switch portfolio-services.jobs.month-end", '{"change":"value","oldValue":"false","newValue":"true"}'),
+  ar("10-12-2026 17:02:15", "Sam Patel", "—", "OFA Dashboard", "Changed", "S20131 moved to quarantine", "Moved to quarantine by hand. Reason: the adviser asked for more time to confirm the client's address."),
+  ar("10-12-2026 11:31:26", "Sam Patel", "—", "Shaw Portal", "Changed", "Pilot plugins set", "Adviser Dashboard, OFA Dashboard"),
 ];
 
 class Component extends ShellBoard {
@@ -3951,7 +4102,8 @@ class Component extends ShellBoard {
     const dev = (p.viewer || "Developer") === "Developer";
     const acctOn = s.acct === null ? !!p.accountMenuOpen : s.acct;
     const q0 = s.query || "";
-    const au = p.auditState || "Loaded";
+    const au0 = p.auditState || "Loaded", au = au0 === "Loaded · Entry opened" ? "Loaded" : au0;
+    if (this._auK !== au0) { const first = this._auK === undefined; this._auK = au0; this.state.auOpen = au0 === "Loaded · Entry opened" ? 0 : null; if (!first) this.state.lgTab = "au"; }
     const cards = CARDS.map(c => { const load = !!c.loading || s.refreshing; return {
       name: c.name, icon: c.icon || "extension" /* a plugin with no icon of its own */, busy: load ? "true" : "false",
       chip: load ? null : c.st, tone: T[c.st] || "none", loading: load, loadLabel: "Checking " + c.name,
@@ -3964,14 +4116,21 @@ class Component extends ShellBoard {
       return Object.assign({}, c, { aria: c0.name + (c.chip ? ": " + c.chip : ""), rel, relNa: rel ? null : load ? null : c0.st === "No API" ? "No API" : "Not reported", checked: load ? "—" : (((c0.kv || []).find(x => x[0] === "Checked") || [])[1] || "—"), checks: ks,
         cells: COLS.map(col => { const g = ks.filter(k => KIND(k) === col); if (load || !g.length) return { on: null, na: load ? "—" : c0.st === "No API" ? "No API" : "—" }; const bad = g.find(k => k.tone === "bad"), skip = g.every(k => k.st === "Skipped"); return { on: "true", na: null, tone: bad ? "bad" : skip ? "skip" : "ok", icon: bad ? "error" : skip ? "remove" : "check", label: bad ? bad.st : skip ? "Skipped" : g.length > 1 ? g.length + " healthy" : g[0].ms, aria: c0.name + " · " + col, checks: g }; }) }); });
     /* B218 (SHELL-F-267), B221 (SHELL-F-269): the Logs card's log rows and Events timeline. Sample rows; IDs, methods and details are sample values */
-    const LS = p.logs || "Log rows · Loaded", evTab = (s.lgTab || (/^Events/.test(LS) ? "ev" : "rows")) === "ev";
-    if (this._lsK !== LS) { this._lsK = LS; Object.assign(this.state, { lgTab: /^Events/.test(LS) ? "ev" : "rows", lgOpen: LS === "Log rows · One row opened" ? { l0: true } : {}, evOpen: {}, fOn: /Filter open$/.test(LS), evF: LS === "Events · Filtered" ? { kinds: ["Account event", "Error"], person: "All", plugin: "OFA Dashboard", from: "08-12-2026", to: "" } : null, lgF: null, fd: null, selOpen: null }); }
-    const st = this.state, lw = (k, v) => ({ k, v });
+    const LS = p.logs || "Log rows · Loaded";
+    if (this._lsK !== LS) { const first = this._lsK === undefined; this._lsK = LS; Object.assign(this.state, { lgTab: /^Events/.test(LS) ? "ev" : first && LS === "Log rows · Loaded" ? "au" : "rows" /* comment 14-12-2026: the card opens on the Audit log tab; a Board option for Log rows or Events opens that tab */, lgSel: LS === "Log rows · One row opened" ? "l0" : null, evOpen: {}, fOn: /Filter open$/.test(LS), evF: LS === "Events · Filtered" ? { kinds: ["Account event", "Error"], person: "All", plugin: "OFA Dashboard", from: "08-12-2026", to: "" } : null, lgF: LS === "Log rows · Filtered by trace" ? { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "", action: "", trace: "4be1d07a9c55" } : null, fd: null, selOpen: null }); }
+    try { const dt = sessionStorage.getItem("shaw.devTab"); if (dt) { sessionStorage.removeItem("shaw.devTab"); this.state.lgTab = dt; } } catch (e) {} /* comment 14-12-2026: "Open the log rows" on the landing page opens this card on Log rows */
+    const st = this.state, lw = (k, v) => ({ k, v }), TAB = st.lgTab || (/^Events/.test(LS) ? "ev" : "rows"), evTab = TAB === "ev", auTab = TAB === "au" /* B223 (SHELL-F-269): the tab is read after the Board setting is applied, so an "Events · …" option opens the Events tab at once */;
+    /* comment 14-12-2026: text that is JSON, or ends in JSON, shows its JSON formatted; other text shows as it is */
+    const FMT = (t) => { const x = String(t == null ? "" : t).trim(); const tryP = (v) => { try { const o = JSON.parse(v); return o && typeof o === "object" ? JSON.stringify(o, null, 2) : null; } catch (e) { return null; } }; const whole = tryP(x); if (whole) return { lead: null, json: whole, text: null }; const k = x.search(/[\[{]/); if (k > 0) { const j = tryP(x.slice(k)); if (j) return { lead: x.slice(0, k).trim(), json: j, text: null }; } return { lead: null, json: null, text: x || "—" }; };
     const LOGS = [
-      { id: "l0", when: "08-12-2026 09:58:12", level: "Error", plugin: "OFA Dashboard", person: "Corinne Abbott", method: "POST /api/cycle/issue", msg: "The month could not be issued: a signing request failed to send.", action: "7f3a91c2", trace: "4be1d07a9c55", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nSed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+      { id: "l0", when: "08-12-2026 09:58:12", level: "Error", plugin: "OFA Dashboard", person: "Corinne Abbott", method: "POST /api/cycle/issue", msg: "The month could not be issued: a signing request failed to send.", action: "7f3a91c2", trace: "4be1d07a9c55", det: '{"error":"SigningRequestFailed","account":"S20131","provider":"Annature","status":502,"retryable":true,"attempts":3}' /* comment 14-12-2026: a detail that is JSON shows formatted */ },
+      { id: "l7", when: "08-12-2026 09:58:11", level: "Error", plugin: "OFA Dashboard", person: "Corinne Abbott", method: "POST https://api.annature.com.au/v1/envelopes", msg: 'Annature answered 502: {"code":"upstream_unavailable","message":"Bad gateway"}', action: "7f3a91c2", trace: "4be1d07a9c55", det: "Lorem ipsum dolor sit amet." } /* comment 14-12-2026: the same request (action and trace) as the row above, so a filter by either shows both */,
+      { id: "l8", when: "08-12-2026 09:58:10", level: "Information", plugin: "OFA Dashboard", person: "Corinne Abbott", method: "GET /api/cycle/S20131/envelope", msg: "Envelope built for S20131.", action: "e0d6c27a", trace: "4be1d07a9c55", det: "Lorem ipsum dolor sit amet." } /* the same trace, another action */,
       { id: "l1", when: "08-12-2026 09:51:40", level: "Warning", plugin: "Adviser Dashboard", person: "Hannah Ilves", method: "GET /api/questionnaire", msg: "The warehouse answered slowly (5,004 ms).", action: "2c8e4b10", trace: "9d0f61a2e3b4", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
       { id: "l2", when: "08-12-2026 09:44:03", level: "Information", plugin: "Shaw Portal", person: "MuhammedAli Khan", method: "PUT /api/feature-switches/exceptions-report", msg: "Feature switch turned on.", action: "b61d2f07", trace: "e1a7c3d95f20", det: "Lorem ipsum dolor sit amet." },
       { id: "l3", when: "08-12-2026 09:31:27", level: "Information", plugin: "OFA Dashboard", person: "—", method: "JOB monthly-cycle", msg: "The monthly cycle job ran: 412 accounts.", action: "0a4c8e3f", trace: "53b9e2a1c7d6", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { id: "l5", when: "08-12-2026 09:20:48", level: "Warning", plugin: "OFA Dashboard", person: "Owen Pritchard", method: "POST /api/accounts/S20167/quarantine", msg: 'Validation failed: {"field":"reason","rule":"required","value":null}', action: "5e2b9d61", trace: "a8c4f0e2d917", det: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." } /* comment 14-12-2026: a message holding JSON shows its JSON formatted */,
+      { id: "l6", when: "08-12-2026 09:16:02", level: "Information", plugin: "Adviser Dashboard", person: "Hannah Ilves", method: "GET /api/book-of-business", msg: "Book of business read: 1,186 rows.", action: "9b17e4c0", trace: "c2d5a9f381e6", det: "Lorem ipsum dolor sit amet." },
       { id: "l4", when: "08-12-2026 09:12:55", level: "Information", plugin: "Compliance Dashboard", person: "Dervla Keane", method: "GET /api/compliance-review", msg: "Compliance review read.", action: "c3e0a7b4", trace: "71f2d8b0a6e9", det: "Lorem ipsum dolor sit amet." },
     ];
     const LVT = { Error: "bad", Warning: "wait", Information: "none" };
@@ -3989,22 +4148,32 @@ class Component extends ShellBoard {
     const dk = (d) => /^\d\d-\d\d-\d{4}/.test(d || "") ? d.slice(6, 10) + d.slice(3, 5) + d.slice(0, 2) : null;
     const EF = st.evF, evHit = EV.filter(e => !EF || ((EF.kinds == null || EF.kinds.includes(e.kind)) && (EF.person === "All" || !EF.person || EF.person === e.person) && (EF.plugin === "All" || !EF.plugin || EF.plugin === e.plugin) && (!dk(EF.from) || dk(e.when) >= dk(EF.from)) && (!dk(EF.to) || dk(e.when) <= dk(EF.to))));
     const evChips = !EF ? [] : [].concat(EF.kinds ? [{ label: "Kind: " + (EF.kinds.length ? EF.kinds.join(", ") : "None"), k: "kinds", v: null }] : []).concat(EF.person && EF.person !== "All" ? [{ label: "Person: " + EF.person, k: "person", v: "All" }] : []).concat(EF.plugin && EF.plugin !== "All" ? [{ label: "Plugin: " + EF.plugin, k: "plugin", v: "All" }] : []).concat(EF.from || EF.to ? [{ label: "When: " + (EF.from || "…") + " – " + (EF.to || "…"), k: "dates", v: null }] : []).map(c => ({ label: c.label, clear: () => this.setState({ evF: Object.assign({}, this.state.evF, c.k === "dates" ? { from: "", to: "" } : { [c.k]: c.v }) }) }));
-    const lgLoading = LS === "Log rows · Loading" || LS === "Events · Loading", lgRowsOn = LS === "Log rows · Loaded" || LS === "Log rows · One row opened" || LS === "Log rows · Capped" || LS === "Log rows · Filter open";
-    const fl = st.lgF || { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" }, fd = st.fd || (evTab ? Object.assign({ kinds: null, person: "All", plugin: "All", from: "", to: "" }, st.evF || {}) : Object.assign({}, fl));
+    const lgLoading = LS === "Log rows · Loading" || LS === "Events · Loading", lgRowsOn = LS === "Log rows · Loaded" || LS === "Log rows · One row opened" || LS === "Log rows · Capped" || LS === "Log rows · Filter open" || LS === "Log rows · Filtered by trace" || /^Events · (Loaded|Filtered)/.test(LS) /* comment 14-12-2026: an Events option leaves the log rows loaded, so an event's Action or Trace can filter them */;
+    /* comment 14-12-2026: an entry's Action and Trace buttons add a filter to the log rows (Action: <ID>, Trace: <ID>), shown as chips beside the window line; they join the other filters, count in "Filter the list · N on" and clear with Reset */
+    const addF = (k, v) => this.setState({ lgF: Object.assign({ from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" }, this.state.lgF || {}, { [k]: v }), lgTab: "rows", lgSel: null, auOpen: null });
+    const fl = Object.assign({ action: "", trace: "" }, st.lgF || { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" }), fd = st.fd || (evTab ? Object.assign({ kinds: null, person: "All", plugin: "All", from: "", to: "" }, st.evF || {}) : Object.assign({}, fl));
     const setD = (o) => this.setState({ fd: Object.assign({}, fd, o) }), sel = (key, lab, opts) => { const op = st.selOpen === key; return { v: fd[key] || "All", ae: op ? "true" : "false", open: op ? "true" : null, go: () => this.setState({ selOpen: op ? null : key }), opts: opts.map(o => ({ label: o, sel: o === (fd[key] || "All") ? "true" : "false", pick: () => this.setState({ fd: Object.assign({}, fd, { [key]: o }), selOpen: null }) })) }; };
-    const lgN = ["from", "to", "id", "person", "text"].filter(k => (fl[k] || "").trim()).length + (fl.plugin !== "All" ? 1 : 0) + (fl.level !== "All" ? 1 : 0), evN = evChips.length, nF = evTab ? evN : lgN;
+    const lgN = ["from", "to", "id", "person", "text", "action", "trace"].filter(k => (fl[k] || "").trim()).length + (fl.plugin !== "All" ? 1 : 0) + (fl.level !== "All" ? 1 : 0), evN = evChips.length, nF = evTab ? evN : lgN;
     const logsVals = {
-      lgTabs: [["rows", "Log rows"], ["ev", "Events"]].map(([k, l]) => ({ label: l, sel: (k === "ev") === evTab ? "true" : "false", act: (k === "ev") === evTab ? "true" : null, go: () => this.setState({ lgTab: k }) })),
-      isRows: !evTab, isEvents: evTab, lgLoading,
+      lgTabs: [["au", "Audit log"], ["rows", "Log rows"], ["ev", "Events"]].map(([k, l]) => ({ label: l, sel: k === TAB ? "true" : "false", act: k === TAB ? "true" : null, go: () => this.setState({ lgTab: k }) })),
+      isAudit: auTab, isRows: TAB === "rows", isEvents: evTab, lgLoading, anyLoading: auTab ? au === "Loading" : lgLoading,
+      tabTip: auTab ? "Changes only: every change made on the Feature switches and Pilots pages" : evTab ? "Feature switches, job runs, account events and errors, newest first" : "Every API's log rows and request spans, newest first: an hour unless filtered, at most 7 days", searchName: auTab ? "Search the audit log" : evTab ? "Search the events" : "Search the logs",
+      full: st.full ? "true" : "false", fullAp: st.full ? "true" : "false", fullIc: st.full ? "close_fullscreen" : "open_in_full", fullName: st.full ? "Exit full screen" : "Full screen", toggleFull: () => this.setState({ full: !this.state.full }),
+      enDlg: (() => { const close = () => this.setState({ auOpen: null, lgSel: null }); const a = (au === "Loaded" || au === "Plugin unreadable") && st.auOpen != null ? AUDIT[st.auOpen] : null; if (a) return { title: a.subject, sub: a.when + " · " + a.plugin, kv: [["When", a.when], ["Person", a.person], ["Acting as", a.as], ["Plugin", a.plugin], ["Action", a.action], ["Subject", a.subject]].map(([k, v]) => ({ k, v })), ids: null, secs: [Object.assign({ label: "Detail" }, FMT(a.detail))], close }; const l = st.lgSel && lgRowsOn ? LOGS.find(x => x.id === st.lgSel) : null; if (l) { const m = FMT(l.msg); return { title: l.method, sub: l.when + " · " + l.plugin, kv: [{ k: "When", v: l.when }, { k: "Level", chip: l.level, tone: LVT[l.level] }, { k: "Plugin", v: l.plugin }, { k: "Person", v: l.person }, { k: "Method", v: l.method }].concat(m.json ? [] : [{ k: "Message", v: l.msg }]), ids: { action: l.action, trace: l.trace, byAction: () => addF("action", l.action), byTrace: () => addF("trace", l.trace) }, secs: (m.json ? [Object.assign({ label: "Message" }, m)] : []).concat([Object.assign({ label: "Details" }, FMT(l.det))]), close }; } return null; })(),
       lgWin: (fl.from || "08-12-2026 09:00") + " to " + (fl.to || "08-12-2026 10:00") + (fl.level !== "All" ? " · Level: " + fl.level : "") + (fl.plugin !== "All" ? " · Plugin: " + fl.plugin : "") + ((fl.person || "").trim() ? " · Person: " + fl.person.trim() : "") + ((fl.id || "").trim() ? " · ID: " + fl.id.trim() : "") + ((fl.text || "").trim() ? " · Text: " + fl.text.trim() : ""),
-      lgTable: lgRowsOn, lgRows: (lgRowsOn ? LOGS : []).filter(l => fl.level === "All" || l.level === fl.level).filter(l => fl.plugin === "All" || l.plugin === fl.plugin).map(l => { const o = !!(st.lgOpen || {})[l.id]; return Object.assign({}, l, { tone: LVT[l.level], open: o, ae: o ? "true" : "false", expIc: o ? "expand_less" : "expand_more", expName: o ? "Hide the details" : "Show the details", toggle: () => this.setState({ lgOpen: Object.assign({}, this.state.lgOpen, { [l.id]: !o }) }) }); }),
-      lgNote: LS === "Log rows · Empty" ? "No log entries in this window." : LS === "Log rows · Error" ? "The logs could not be read." : null, lgNoteRole: LS === "Log rows · Error" ? "alert" : "status",
-      lgCap: !evTab && LS === "Log rows · Capped",
+      lgChips: (() => { /* comment 14-12-2026: every log-row filter, the time window first, shows as an outlined chip; its remove button clears that filter. The default window (the last hour) has no remove button */ const D = { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "", action: "", trace: "" }, clr = (ks) => () => this.setState({ lgF: Object.assign({}, D, this.state.lgF || {}, ks.reduce((o, k) => (o[k] = D[k], o), {})) }); const dflt = !fl.from && !fl.to;
+        return [{ label: "When: " + (fl.from || (dflt ? "08-12-2026 09:00" : "…")) + " – " + (fl.to || (dflt ? "08-12-2026 10:00" : "now")), clear: dflt ? null : clr(["from", "to"]) }]
+          .concat(fl.level !== "All" ? [{ label: "Level: " + fl.level, clear: clr(["level"]) }] : []).concat(fl.plugin !== "All" ? [{ label: "Plugin: " + fl.plugin, clear: clr(["plugin"]) }] : [])
+          .concat((fl.person || "").trim() ? [{ label: "Person: " + fl.person.trim(), clear: clr(["person"]) }] : []).concat((fl.id || "").trim() ? [{ label: "ID: " + fl.id.trim(), clear: clr(["id"]) }] : [])
+          .concat(fl.action ? [{ label: "Action: " + fl.action, clear: clr(["action"]) }] : []).concat(fl.trace ? [{ label: "Trace: " + fl.trace, clear: clr(["trace"]) }] : []).concat((fl.text || "").trim() ? [{ label: "Text: " + fl.text.trim(), clear: clr(["text"]) }] : []); })(),
+      lgTable: lgRowsOn, lgRows: (lgRowsOn ? LOGS : []).filter(l => fl.level === "All" || l.level === fl.level).filter(l => fl.plugin === "All" || l.plugin === fl.plugin).filter(l => !fl.action || l.action === fl.action).filter(l => !fl.trace || l.trace === fl.trace).filter(l => !(fl.id || "").trim() || l.action === fl.id.trim() || l.trace === fl.id.trim()).map(l => Object.assign({}, l, { tone: LVT[l.level], aria: "Open the entry: " + l.level + ", " + l.when + ", " + l.method, go: () => this.setState({ lgSel: l.id, auOpen: null }), key: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.setState({ lgSel: l.id, auOpen: null }); } } })) /* comment 14-12-2026: a log row opens its entry in a dialog */,
+      lgNote: LS === "Log rows · Empty" || (lgRowsOn && TAB === "rows" && !LOGS.some(l => (fl.level === "All" || l.level === fl.level) && (fl.plugin === "All" || l.plugin === fl.plugin) && (!fl.action || l.action === fl.action) && (!fl.trace || l.trace === fl.trace))) ? "No log entries in this window." : LS === "Log rows · Error" ? "The logs could not be read." : null, lgNoteRole: LS === "Log rows · Error" ? "alert" : "status",
+      lgCap: TAB === "rows" && LS === "Log rows · Capped",
       evChips: evTab && evChips.length ? evChips : null, evClear: () => this.setState({ evF: null }),
-      evList: evTab && !lgLoading && LS !== "Events · Empty" && evHit.length > 0, evRows: (LS === "Events · Empty" ? [] : evHit).map(e => { const o = !!(st.evOpen || {})[e.id], err = e.kind === "Error"; return Object.assign({}, e, { icon: KICON[e.kind], tone: KT[e.kind] || "none", open: err && o, ae: o ? "true" : "false", expIc: o ? "expand_less" : "expand_more", expName: o ? "Hide the details" : "Show the details", toggle: err ? () => this.setState({ evOpen: Object.assign({}, this.state.evOpen, { [e.id]: !o }) }) : null }); }),
+      evList: evTab && !lgLoading && LS !== "Events · Empty" && evHit.length > 0, evRows: (LS === "Events · Empty" ? [] : evHit).map(e => { const o = !!(st.evOpen || {})[e.id], err = e.kind === "Error"; return Object.assign({}, e, { icon: KICON[e.kind], tone: KT[e.kind] || "none", open: err && o, ae: o ? "true" : "false", expIc: o ? "expand_less" : "expand_more", expName: o ? "Hide the details" : "Show the details", byAction: () => addF("action", e.action), byTrace: () => addF("trace", e.trace), toggle: err ? () => this.setState({ evOpen: Object.assign({}, this.state.evOpen, { [e.id]: !o }) }) : null }); }),
       evNote: evTab && !lgLoading && (LS === "Events · Empty" || !evHit.length) ? "No events in this window." : null,
       lgFName: nF ? "Filter the list · " + nF + " on" : "Filter the list", lgFIc: nF ? "filter_alt" : "filter_list",
-      openF: () => this.setState({ fOn: true, fd: null, selOpen: null }), closeF: () => this.setState({ fOn: false, fd: null, selOpen: null }),
+      openF: auTab ? null : () => this.setState({ fOn: true, fd: null, selOpen: null }), closeF: () => this.setState({ fOn: false, fd: null, selOpen: null }),
       fOn: !!st.fOn, fTitle: evTab ? "Filter · Events" : "Filter · Logs", fLogs: !evTab, fEvents: evTab,
       resetF: () => this.setState({ fd: evTab ? { kinds: null, person: "All", plugin: "All", from: "", to: "" } : { from: "", to: "", id: "", person: "", plugin: "All", level: "All", text: "" } }),
       applyF: () => this.setState(evTab ? { evF: Object.assign({}, fd), fOn: false, fd: null, selOpen: null } : { lgF: Object.assign({}, fd), fOn: false, fd: null, selOpen: null }),
@@ -4030,8 +4199,8 @@ class Component extends ShellBoard {
       goPrefs: () => { window.location.href = "shell.html#preferences"; },
       isLoading: false,
       isDevPage: dev, notDev: !dev, cards,
-      auLoading: au === "Loading", auTable: au === "Loaded" || au === "Empty" || au === "Loading" || au === "Plugin unreadable",
-      auRows: (au === "Loaded" || au === "Plugin unreadable") ? AUDIT : [],
+      auLoading: false, auTable: au === "Loaded" || au === "Empty" || au === "Loading" || au === "Plugin unreadable",
+      auRows: ((au === "Loaded" || au === "Plugin unreadable") ? AUDIT : []).map((a, i) => Object.assign({}, a, { aria: "Open the entry: " + a.subject + ", " + a.when, go: () => this.setState({ auOpen: i, lgSel: null }), key: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.setState({ auOpen: i, lgSel: null }); } } })) /* comment 13-12-2026: a row opens its entry in a dialog */,
       auNote: au === "Empty" ? "No audit entries match." : au === "Error" ? "The audit log could not be read." : au === "Plugin unreadable" ? "Portfolio Services's entries could not be read." : null,
       refreshAll: () => { this.setState({ refreshing: true }); clearTimeout(this._rf); this._rf = setTimeout(() => this.setState({ refreshing: false }), 900); },
       toggleBell: () => this.setState({ bell: !s.bell }), closeBell: () => this.setState({ bell: false }), bellOn: s.bell,
@@ -4476,6 +4645,26 @@ return Component;
 // ---- LandingPagePlugin (moved in: its own script, unchanged, in its own scope) ----
 const BOARD_home = (() => {
 
+/* comment 14-12-2026: the landing page's Log activity card. Sample counts of log rows in the last hour, in 5-minute buckets, by level */
+const LOGBK = [[0, 3, 48], [1, 2, 51], [0, 4, 47], [0, 2, 53], [1, 3, 49], [0, 5, 55], [2, 4, 52], [6, 7, 58], [4, 5, 50], [1, 2, 54], [0, 3, 46], [0, 1, 21]];
+const logActivity = () => {
+  const LV = [["err", "Error", "error"], ["warn", "Warning", "warning"], ["info", "Information", "info"]];
+  const tot = [0, 1, 2].map(i => LOGBK.reduce((n, b) => n + b[i], 0)), all = tot[0] + tot[1] + tot[2], max = Math.max(...LOGBK.map(b => b[0] + b[1] + b[2]));
+  const top = Math.ceil(max / 20) * 20, H = 140, pct = (n) => all ? (Math.round(n / all * 1000) / 10).toFixed(1) + "%" : "0%";
+  const t0 = 9 * 60, hm = (m) => String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+  return {
+    tiles: LV.map(([k, l, ic], i) => ({ k, label: l, icon: ic, n: tot[i].toLocaleString("en-AU"), rate: pct(tot[i]) + " of rows" })),
+    total: all.toLocaleString("en-AU") + " log rows from 08-12-2026 09:00 to 10:00",
+    yTicks: [top, top / 2, 0].map(v => ({ v: String(v), y: (H - v / top * H) + "px" })),
+    bars: LOGBK.map((b, i) => { const sum = b[0] + b[1] + b[2], seg = (n) => n ? Math.max(2, Math.round(n / top * H)) + "px" : "0px"; return {
+      x: hm(t0 + i * 5), lab: i % 3 === 0 ? hm(t0 + i * 5) : "", h: Math.round(sum / top * H) + "px",
+      segs: [{ k: "info", h: seg(b[2]) }, { k: "warn", h: seg(b[1]) }, { k: "err", h: seg(b[0]) }],
+      tip: hm(t0 + i * 5) + " – " + hm(t0 + i * 5 + 5), e: String(b[0]), w: String(b[1]), n: String(b[2]), errRate: "Error rate " + (sum ? (Math.round(b[0] / sum * 1000) / 10).toFixed(1) : "0") + "%",
+      aria: hm(t0 + i * 5) + " to " + hm(t0 + i * 5 + 5) + ": " + b[0] + " errors, " + b[1] + " warnings, " + b[2] + " information" }; }),
+    goLogs: () => { try { sessionStorage.setItem("shaw.devTab", "rows"); } catch (e) {} window.location.href = "shell.html#developer"; },
+  };
+};
+
 const P = ["#e84810", "#1f225e", "#007b84", "#a9b819", "#ffcc00", "#ee7601"];
 const N = { onSurface: "#000000", onSurfaceVariant: "#404040", outlineVariant: "#e6e6e6", surface: "#ffffff", fontFamily: 'Roboto, "Helvetica Neue", sans-serif' };
 function shawTheme() {
@@ -4539,7 +4728,9 @@ class Component extends ShellBoard {
       notes: [{ title: "Three arrangements expire this week", line: "9 minutes ago", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20' }, { title: "Monthly fee run completed", line: "Yesterday, 6:02 pm", icon: "real_estate_agent", fvs: '"FILL" 0,"wght" 250,"GRAD" 0,"opsz" 20' }] /* B141: each row its plugin's icon (the Adviser Dashboard's) */.map(n => Object.assign({}, n, { fw: s.read ? "400" : "500" })),
       snackOn: false, closeSnack: () => {},
       greeting: ss === "Sign-in check fails" ? "Good afternoon" : (this.props.named ?? true) ? "Good afternoon, MuhammedAli" : "Good afternoon", /* B146 (LANDING-PAGE-B-001): the greeting follows the clock: Good morning before 12:00, Good afternoon 12:00 to 18:00, Good evening from 18:00; drawn in the afternoon */
-      hasCards: !empty && !noSent && !ST && ss !== "Shell too old for cards", noCards: (empty || (noSent && ss !== "Shell too old for cards")) && !ST && ss !== "Plugin list unavailable", devOn: dev,
+      hasCards: !empty && !noSent && !ST && ss !== "Shell too old for cards", noCards: (empty || (noSent && ss !== "Shell too old for cards")) && !ST && ss !== "Plugin list unavailable", pilots: (dev && globalThis.__shellPilotSeed ? globalThis.__shellPilotSeed() : []).map(x => ({ name: x.name, state: x.on ? "On" : "Off", chipOn: x.on ? "true" : null, plugins: x.plugins, none: !x.plugins.length, go: () => { try { sessionStorage.setItem("shaw.pilotFocus", x.name); } catch (e) {} window.location.href = "shell.html#pilots"; } })), pilotCount: (() => { const n = dev && globalThis.__shellPilotSeed ? globalThis.__shellPilotSeed().length : 0; return n + (n === 1 ? " pilot" : " pilots"); })(),
+      la: dev ? logActivity() : null,
+      devOn: dev, mx: dev && globalThis.__shellHealthMx ? globalThis.__shellHealthMx({ refreshing: false }) : [],
       srOn: !!srQ, srLoading: srLoad, srHits: !srLoad && hits.length > 0, srList: hits, srCount: String(hits.length), srNone: !srLoad && !!srQ && !hits.length, srNoneText: "No matches for “" + srQ + "”",
       badge: s.read ? null : "3", allRead: s.read ? "true" : null, markRead: () => this.setState({ read: true }),
       plUnav: ss === "Plugin list unavailable" || ss === "Sign-in check fails" /* B175 */, pad0: open ? "8px" : "0px", whoOk: ss !== "Sign-in check fails", whoBad: ss === "Sign-in check fails", photo: ss !== "Sign-in check fails" && this.props.photo === true /* B214 */, initials: ss !== "Sign-in check fails" && this.props.photo !== true,

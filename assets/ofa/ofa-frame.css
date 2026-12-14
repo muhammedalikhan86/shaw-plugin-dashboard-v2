@@ -1348,3 +1348,42 @@ mat-list[data-tl="true"] mat-list-item::before{content:"";position:absolute;left
 mat-list[data-tl="true"] mat-list-item:first-child::before{top:50%}
 mat-list[data-tl="true"] mat-list-item:last-child::before{bottom:50%}
 mat-list[data-tl="true"] mat-list-item>mat-icon{position:relative;z-index:1;background:var(--mat-sys-surface);border-radius:9999px}
+
+/* O148 (OFA-F-437, OFA-F-443): the Audit log keeps When, Who, Action, Subject and S-Account at the widths their cells need; Detail takes the rest and wraps */
+.app-layer table.ot:has(> tbody > tr > td.alD){table-layout:fixed!important;width:100%!important;min-width:0!important}
+.app-layer table.ot:has(> tbody > tr > td.alD) :is(th,td).alD{width:auto!important}
+/* designer request 14-12-2026: the Audit log. A row opens its entry; the filters sit inside the card as outlined chips under a line below the heading; a JSON detail shows formatted */
+.app-layer tr[data-go="true"]{cursor:pointer}
+.app-layer tr[data-go="true"]:hover>td,.app-layer tr[data-go="true"]:focus-visible>td{background:var(--mat-sys-surface-container-low)}
+.app-layer tr[data-go="true"]:focus-visible{outline:2px solid var(--mat-sys-primary);outline-offset:-2px}
+.app-layer .pp[data-flt="true"]{border-top:1px solid var(--mat-sys-outline-variant);border-bottom:1px solid var(--mat-sys-outline-variant);padding:8px 20px 8px 36px!important;margin:0 -16px;min-height:44px;box-sizing:border-box;justify-content:center}
+.app-layer mat-chip[data-f="true"]{background:var(--mat-sys-surface)!important;border:1px solid var(--mat-sys-on-surface)!important;color:var(--mat-sys-on-surface)!important;font-weight:400!important;padding-right:4px!important}
+.app-layer mat-chip[data-f="true"] button{color:var(--mat-sys-on-surface)}
+.app-layer pre.audjs{margin:0;padding:12px 16px;border-radius:6px;background:var(--mat-sys-surface-container-low);border:1px solid var(--mat-sys-outline-variant);font:400 12px/18px var(--f);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--mat-sys-on-surface);max-height:360px;overflow:auto}
+/* designer request 14-12-2026: the Audit log filter's drop-downs */
+.app-layer .msel-p{display:flex;flex-direction:column;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;background:var(--mat-sys-surface);box-shadow:var(--mat-sys-level2);overflow:hidden}
+.app-layer .msel-s{display:flex;align-items:center;gap:8px;padding:0 12px;height:44px;border-bottom:1px solid var(--mat-sys-outline-variant)}
+.app-layer .msel-s mat-icon{font-size:20px;width:20px;height:20px;color:var(--mat-sys-on-surface-variant)}
+.app-layer .msel-s input{flex:1;min-width:0;border:none;outline:none;background:none;font:400 14px/20px var(--f);color:var(--mat-sys-on-surface)}
+.app-layer .msel-l{display:flex;flex-direction:column;max-height:220px;overflow-y:auto}
+.app-layer :is(.msel-o,[classname~="msel-o"]){display:flex!important;align-items:center;gap:12px;min-height:40px;padding:0 12px;cursor:pointer;font:400 14px/20px var(--f)}
+.app-layer :is(.msel-o,[classname~="msel-o"]):hover{background:var(--mat-sys-surface-container-low)}
+.app-layer :is(.msel-all,[classname~="msel-all"]){border-bottom:1px solid var(--mat-sys-outline-variant);font-weight:500}
+.app-layer :is(.msel-o,[classname~="msel-o"]) .bx{box-sizing:border-box;flex:none;width:18px;height:18px;border-radius:2px;border:2px solid;display:inline-flex;align-items:center;justify-content:center}
+.app-layer :is(.msel-o,[classname~="msel-o"]) .bx mat-icon{font-size:16px;width:16px;height:16px;color:var(--mat-sys-on-primary)}
+.app-layer .msel-e{padding:10px 12px;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface-variant)}
+/* designer request 14-12-2026: Settings is one card: the tabs are its head, and the open tab's sections join under them, a divider between each */
+.app-layer mat-tab-group[data-sec="top"]{background:var(--mat-sys-surface);border:1px solid var(--mat-sys-outline-variant);border-bottom:none;border-radius:6px 6px 0 0;padding:0 12px}
+.app-layer mat-tab-group[data-sec="top"] mat-tab-header{border-bottom:1px solid var(--mat-sys-outline-variant)}
+.app-layer mat-card[data-sec]:is([data-sec="first"],[data-sec="mid"],[data-sec="last"],[data-sec="only"]){margin-top:-8px;border-radius:0}
+.app-layer mat-card[data-sec]:is([data-sec="first"],[data-sec="only"]){border-top:none}
+.app-layer mat-card[data-sec="last"],.app-layer mat-card[data-sec="only"]{border-radius:0 0 6px 6px}
+.app-layer mat-card[data-sec="first"],.app-layer mat-card[data-sec="mid"]{border-bottom:none}
+/* designer request 14-12-2026: Settings › Cycle rules: two equal columns filling the page, How long a row stays fixed along the bottom */
+.page:has(>.g24[data-fill="r3"]){height:100%;min-height:0;box-sizing:border-box}
+.g24[data-fill="r3"]{flex:1;min-height:0;align-items:stretch;grid-template-rows:max-content minmax(240px,1fr) max-content}
+.g24[data-fill="r3"]>div:has(>mat-card[data-fix="true"][style*="100%"]){position:relative;min-height:240px}
+.g24[data-fill="r3"]>div>mat-card[data-fix="true"][style*="100%"]{position:absolute;inset:0;height:auto!important}
+.app-layer mat-card:is([data-sec="tl"],[data-sec="tr"]){margin-top:-8px;border-top:none;border-radius:0}
+.app-layer mat-card[data-sec="tl"]{border-bottom:none}
+.app-layer mat-card[data-sec="tr"]{margin-left:-8px;border-left:none;border-bottom:none}
