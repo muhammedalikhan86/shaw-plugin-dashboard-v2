@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:29
+Updated: 2026-12-15 03:31
 
 ## Hub
 
@@ -138,7 +138,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 1/2: OFA-F-459, OFA-F-481, OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 built, waiting merge ffde39147; next: group 3)
+## Portfolio Services (pointer: group 1/2: OFA-F-459, OFA-F-481, OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 built, waiting merge ffde39147; next: group 3; merge blocked: CONFLICT (4 PS docs, v215 pointer lines; worker merging main in))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
