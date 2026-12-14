@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:12
+Updated: 2026-12-15 10:13
 
 ## Hub
 
@@ -56,6 +56,11 @@ Updated: 2026-12-15 10:12
 48. shell (hub 15-12): SHELL-F-289 Held test lines after
 49. ps2 (hub 15-12): OFA-B-734 Outbox tick box name and filled bulk buttons
 50. ps2 (hub 15-12): OFA-B-736 Adviser tracker cancelled renewal read (database)
+51. ps (hub 15-12): OFA-B-733 Record links keep the sidebar item and page on
+52. ps (hub 15-12): OFA-F-495 Page search says Import data, plus clean-ups
+53. ps (hub 15-12): OFA-F-497 Exceptions Terminated chips and texts
+54. ps (hub 15-12): OFA-F-499 No OFA Send to the adviser shows the real email
+55. ps (hub 15-12): OFA-F-501 Drop the 11 email switches a job switch already
 
 ## Designer rows (out with the designer)
 
@@ -129,6 +134,11 @@ Sync when the designer says done.
 | >> | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / go given (hub 15-12); tier: affected |
 | >> | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / go given (hub 15-12); tier: affected |
 | >> | 3 | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| | 3 | OFA-B-733 | UAT 26: Record links keep the sidebar item and page on refresh | Functional | 2 | ps / Raised 15-12 |
+| | 4 | OFA-F-495 | UAT 26: Page search says Import data, plus clean-ups | Functional | 1 | ps / Raised 15-12 |
+| | 4 | OFA-F-497 | UAT 26: Exceptions Terminated chips and texts, Master dialog layout (O172) | Functional | 2 | ps / Raised 15-12 |
+| | 4 | OFA-F-499 | UAT 26: No OFA Send to the adviser shows the real email (O173) | Functional | 3 | ps / Raised 15-12 |
+| | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
