@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:10
+Updated: 2026-12-14 13:12
 
 ## Hub
 
@@ -107,73 +107,73 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: ready: group 1/2 (SHELL-F-280, SHELL-F-279, SHELL-F-278, SHELL-F-277, SHELL-F-276, LANDING-PAGE-F-004))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / ready, group 1 (hub 14-12); tier: component |
+| ready | 1 | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / ready, group 1 (hub 14-12); tier: component |
+| ready | 1 | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / ready, group 1 (hub 14-12); tier: component |
+| ready | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / Raised 14-12 |
-| | X | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / Raised 14-12 |
-| | X | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / Raised 14-12 |
-| | X | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / Raised 14-12 |
-| | X | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / Raised 14-12 |
-| | X | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / Raised 14-12 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: ready: group 2/3/4/1 (OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465, OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-459, OFA-F-481))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / released from hold (hub 14-12): grouped with OFA-F-467, OFA-F-469, OFA-F-471 (ps group 2) |
+| ready | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 4 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / ready, group 1 (hub 14-12); tier: affected |
+| ready | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / ready, group 1 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / Raised 14-12 |
-| | X | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps / Raised 14-12 |
-| | X | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps / Raised 14-12 |
-| | X | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / Raised 14-12 |
-| | X | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps / Raised 14-12 |
-| | X | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / Raised 14-12 |
-| | X | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps / Raised 14-12 |
-| held | X | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / held (hub 14-12): waits on OFA-F-467, OFA-F-469, OFA-F-471 |
-| | X | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / Raised 14-12 |
-| | X | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / Raised 14-12 |
-| | X | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps / Raised 14-12 |
-| | X | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / Raised 14-12 |
-| | X | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / Raised 14-12 |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: ready: group 1/2 (OFA-F-464, OFA-B-731, OFA-F-457, OFA-B-729, OFA-F-461))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / ready, group 1 (hub 14-12); tier: affected |
+| ready | 1 | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps2 / ready, group 1 (hub 14-12); tier: affected |
+| ready | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-B-730 | Later: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | Held: depends on SHELL-F-275 (not raised; misalignment work parked, Muhammed 11-12) |
-| | X | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / Raised 14-12 |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: ready: group 1 (ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| ready | 1 | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / ready, group 1 (hub 14-12); tier: affected |
+| ready | 1 | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / ready, group 1 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / Raised 14-12 |
-| | X | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / Raised 14-12 |
 
 ## Compliance (pointer: idle)
 
