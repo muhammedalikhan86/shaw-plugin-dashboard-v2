@@ -3,14 +3,14 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 09:09
+Updated: 2026-12-15 09:14
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
 | 4 | Page Clear filters neutral: the rest, inside OFA-F-485 (chip SHELL-B-315 and OFA-F-457 are on main) | ps2 | With ps2 G3 (in Integration) |
-| 5 | Two held test lines after merges: layout.spec.ts:258 (after OFA-F-467, ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
+| 5 | Two held test lines after merges: layout.spec.ts:258 (ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
 | 7 | Impacted areas list for Muhammed's own parity (hub writes it); the complete test run and the detailed parity are deferred until token conservation ends (Muhammed 15-12) | hub | After ps G2 and ps2 G3 merge |
 | 9 | Triage and switch-cut batch (Muhammed 15-12), raised by each worker at its next go: ps: OFA-B-733 record links keep sidebar and page on refresh (2), page search 'Import' wording plus clean-ups 5-7 (1), drop the 11 emailsender children a job switch already guards (pairs checked in code), No OFA 'Send to the adviser' shows the real email (subject and body) from a new preview read in place of the fixed sentence (3, with a design row); ps2: Outbox tick box accessible name (1), Outbox 'Don't send selected' and 'Change To and CC' filled as the board draws them, not outlined (1, with the tick box), cancelled renewal not Expired on the Adviser tracker, database (2), Audit log 'Filter · Audit log' dialog built exactly as the board draws it (O140, O146: Who, Action, From, To, S-Account drop-down with search, Select all and No S-Account; Muhammed's screenshot docs/design/screenshots/2026-12-15-ps-audit-filter.png), app still shows the old design (size at raise); advisor: ADVISOR-DASHBOARD-F-228 SOA eye, disabled with tip when no SOA (2), tracker Cancelled label (1, after ps2's), corrected notice in record history (1, after ps2 G3), signer email pick-list read (2), signatory test S20114 re-run investigation (1), drop alwaysoneditors, remove the unreachable 'This view is on its way' card; compliance: History 'ExceptionsReport' wording (1, after ps G2), drop Wording:ClientWordingsOnly; shell: Later (backlog, not critical): every table's value filter becomes a multi-pick drop-down by default (Renewal tracker Status shows single select today; screenshot docs/design/screenshots/2026-12-15-ps-ren-filter.png), with a design row so the boards draw it; actas.testaccounts becomes a not-Production check, release runbook 5.1.4 gets the 9 missing switches, plus the stale comment (#11) with its two held lines; ps2 also fixes the stale PMBook note (#10) at its next finish and raises a Later clean-up for the unused old tracker routes (#19); flaky tests (#13, #21): re-run once and watch; leftover S20077 test data (#20): left as is | hub | ps and ps2 after G2/G3 merge; shell, advisor, compliance when reopened |
 | 10 | Fresh start: once ps G2 and ps2 G3 merge, Muhammed closes ps and ps2; the hub then opens fresh ps, ps2, shell, advisor and compliance and gives each its next go with row 9's items | hub | After ps G2 and ps2 G3 merge |
@@ -33,16 +33,13 @@ Updated: 2026-12-15 09:09
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17); ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2 questions by (HEAD); ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line (HEAD); SHELL-F-285 Toolkit multi-pick drop-down with search, Select all, Add (06fe2e3dd); ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window layout with all (e2e0a5808).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17); ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2 questions by (HEAD); ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line (HEAD); SHELL-F-285 Toolkit multi-pick drop-down with search, Select all, Add (06fe2e3dd); ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window layout with all (e2e0a5808); OFA-F-467 Exceptions report wording, Status column (960b217ba); OFA-F-469 Add or Update Master dialog (960b217ba); OFA-F-471 Terminated tab lists only accounts charged after termination (960b217ba); OFA-F-465 prior months exceptions test data in the day-one seed (960b217ba).
 1. The last release before production (function complete); release when Muhammed says go.
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
-16. ps (hub 14-12): OFA-F-465 prior months exceptions test data in the day-one
-17. ps (hub 14-12): OFA-F-467 Exceptions report wording, Status column
-18. ps (hub 14-12): OFA-F-469 Add or Update Master dialog
-19. ps (hub 14-12): OFA-F-471 Terminated tab lists only accounts charged after
+17. ps (hub 14-12): Status column
 20. ps (hub 14-12): OFA-F-473 Outbox: edit an email subject and body before
 21. ps (hub 14-12): OFA-F-475 Renewal tracker: preview signed and paper copies
 22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
@@ -119,14 +116,10 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 2: OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 Integration since 08:39 (affected); next: group 3)
+## Portfolio Services (pointer: ready: group 3 (OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / Integration since 08:39 (affected) |
-| >> | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / Integration since 08:39 (affected) |
-| >> | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / Integration since 08:39 (affected) |
-| >> | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / Integration since 08:39 (affected) |
 | ready | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
