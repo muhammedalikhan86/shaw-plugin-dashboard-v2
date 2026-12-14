@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 11:41
+Updated: 2026-12-14 12:18
 
 ## Hub
 
@@ -16,7 +16,7 @@ Updated: 2026-12-14 11:41
 | 6 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
 | 7 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 
-1. Design sync (round 2026-12-14), then triage the design changes with Muhammed into items
+1. Triage the 2026-12-14 design changes with Muhammed into items (sync done, 21e90b4a1)
 2. Triage the 2026-12-14 PS demo feedback and bugs with Muhammed into items
 
 ### Backlog (unscheduled)
@@ -43,15 +43,9 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O128 | Stage the master spreadsheet dialog: filter by category and search (OFA-F-434) | ps2 | ps2 to mark it Done |
-| O143 | Arrangement record table is 35-79px wider than its card | ps | Open |
 | O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
 | O147 | PS send dialog keeps only a note (OFA-B-720) | ps2 | Open |
-| O148 | PS Audit log table fits its card at 1440 with Keep open | ps | Open |
-| O149 | PS arrangement record table gives up spare width (follows O143) | ps | Open |
-| O150 | PS Audit log Action reads Changed (fixes O140) | ps2 | Open |
 | B222 | Adviser Back Office Requests S-Account on one line | advisor | Open |
-| B223 | Shell Events Board setting opens the Events tab | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
