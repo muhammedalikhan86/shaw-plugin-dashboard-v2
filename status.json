@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1481.5,
-   "pointsRemaining": 128.0,
-   "pointsTotal": 1609.5,
-   "itemsRemaining": 45,
+   "pointsRemaining": 140.0,
+   "pointsTotal": 1621.5,
+   "itemsRemaining": 49,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -427,7 +427,7 @@
    "Maintenance and Fixes": {
     "optimistic": "2026-12-16",
     "likely": "2026-12-17",
-    "pessimistic": "2026-12-22",
+    "pessimistic": "2026-12-23",
     "rateLast10": 21.5,
     "rateWhole": 106.08
    }
@@ -435,12 +435,12 @@
   "overall": {
    "optimistic": "2026-12-16",
    "likely": "2026-12-17",
-   "pessimistic": "2026-12-22",
+   "pessimistic": "2026-12-23",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 287.99,
-   "pointsRemaining": 128.0,
-   "itemsRemaining": 45
+   "pointsRemaining": 140.0,
+   "itemsRemaining": 49
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T15:19:43+11:00",
+ "updatedAt": "2026-12-14T15:25:24+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -11017,6 +11017,11 @@
    "at": "2026-12-14T15:19:43+11:00",
    "change": "auto: hub main c241e3279",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T15:25:24+11:00",
+   "change": "auto: hub main fccde6da2",
+   "pointsRaised": 12.0
   }
  ],
  "foundDuringBuild": {
@@ -11032,18 +11037,18 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 31,
+   "size": 34,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 8 items"
+   "status": "Open, 9 items"
   },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 73,
+   "size": 82,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 20 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 23 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",

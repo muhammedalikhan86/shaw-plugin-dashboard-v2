@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:18
+Updated: 2026-12-14 15:24
 
 ## Hub
 
@@ -67,6 +67,10 @@ Updated: 2026-12-14 15:18
 30. shell (hub 14-12): SHELL-F-281 Home cards carry an optional min/max grid size
 31. shell (hub 14-12): LANDING-PAGE-F-005 Personalise Home: add, remove and move cards
 32. shell (hub 14-12): LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max
+33. shell (hub 14-12): SHELL-F-284 Developer page tabs: Feature switches and Pilots
+34. ps (hub 14-12): OFA-F-483 Overview bar bands: expired fee not confirmed off
+35. ps (hub 14-12): OFA-F-485 Applied filters as chips inside the table card
+36. ps (hub 14-12): OFA-F-487 Settings: PS amends the insurance platform list
 
 ## Designer rows (out with the designer)
 
@@ -109,7 +113,7 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 3/4 (SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006))
+## Shell (pointer: ready: group 3/4 (SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006, SHELL-F-284))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -121,13 +125,14 @@ Sync when the designer says done.
 | ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
+| ready | 3 | SHELL-F-284 | UAT 26: Developer page tabs: Feature switches and Pilots; account menu Developer only | Functional | 3 | shell / ready, group 3 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: ready: group 2/3/4/1 (OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465, OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-459, OFA-F-481))
+## Portfolio Services (pointer: ready: group 2/3/4/1 (OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465, OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-459, OFA-F-481, OFA-F-483, OFA-F-485))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -145,11 +150,14 @@ Sync when the designer says done.
 | ready | 4 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 4 (hub 14-12); tier: affected |
 | ready | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / ready, group 1 (hub 14-12); tier: affected |
 | ready | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / ready, group 1 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
 
 ## Portfolio Services 2 (pointer: group 1: OFA-F-464, OFA-B-731 Integration since 15:00 (affected); next: group 2)
 
