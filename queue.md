@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:29
+Updated: 2026-12-14 13:34
 
 ## Hub
 
@@ -20,6 +20,7 @@ Updated: 2026-12-14 13:29
 2. Triage the 2026-12-14 PS demo feedback and bugs with Muhammed into items
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
+5. Last overnight step: local-machine load test, every other stack down first
 
 ### Backlog (unscheduled)
 
@@ -65,6 +66,7 @@ Updated: 2026-12-14 13:29
 26. shell (hub 14-12): SHELL-F-280 Refresh keeps the plugin page you were on (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
 28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
+29. ps2 (hub 14-12): OFA-B-730 PS Audit log filter dialog adopts the shell
 
 ## Designer rows (out with the designer)
 
@@ -127,8 +129,8 @@ Sync when the designer says done.
 | >> | 1 | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / go given (hub 14-12); tier: component |
 | >> | 1 | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / go given (hub 14-12); tier: component |
 | ready | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
+| ready | 3 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -168,12 +170,12 @@ Sync when the designer says done.
 | ready | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
+| ready | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-B-730 | Later: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | Held: depends on SHELL-F-275 (not raised; misalignment work parked, Muhammed 11-12) |
 
 ## Advisor (pointer: ready: group 1 (ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261))
 
