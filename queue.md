@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:46
+Updated: 2026-12-14 14:11
 
 ## Hub
 
@@ -38,6 +38,7 @@ Updated: 2026-12-14 13:46
 ## Release plan
 
 **UAT 26**
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143).
 1. The last release before production (function complete); release when Muhammed says go.
 2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
 3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
@@ -46,9 +47,7 @@ Updated: 2026-12-14 13:46
 6. shell (hub 14-12): SHELL-F-276 Developer page activity card with three tabs
 7. shell (hub 14-12): SHELL-F-277 Plugin health card with scrolling hover cards
 8. shell (hub 14-12): LANDING-PAGE-F-004 landing page for the development team
-9. shell (hub 14-12): SHELL-F-278 Events Board setting opens the Events tab
 10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
-11. shell (hub 14-12): SHELL-F-279 status cards open expanded and keep each user's
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
@@ -63,7 +62,7 @@ Updated: 2026-12-14 13:46
 23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
 24. ps2 (hub 14-12): OFA-F-464 OFA notification form CAT questions
 25. ps (hub 14-12): OFA-B-731 salutation changes show on both sides (Adviser
-26. shell (hub 14-12): SHELL-F-280 Refresh keeps the plugin page you were on (every
+26. shell (hub 14-12): (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
 28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
 29. ps2 (hub 14-12): OFA-B-730 PS Audit log filter dialog adopts the shell
@@ -121,14 +120,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 1: SHELL-F-280, SHELL-F-279, SHELL-F-278 Integration since 14:19 (component); next: group 2)
+## Shell (pointer: group 2: SHELL-F-277 go given (hub 14-12); next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / Integration since 14:19 (component) |
-| >> | 1 | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / Integration since 14:19 (component) |
-| >> | 1 | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / Integration since 14:19 (component) |
-| ready | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / ready, group 2 (hub 14-12); tier: affected |
+| >> | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / go given (hub 14-12); tier: affected |
 | ready | 3 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
 
