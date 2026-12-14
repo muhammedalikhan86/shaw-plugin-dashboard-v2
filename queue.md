@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:45
+Updated: 2026-12-15 10:49
 
 ## Hub
 
@@ -165,7 +165,7 @@ Sync when the designer says done.
 | | X | OFA-B-740 | Later: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
 | | X | OFA-B-742 | Later: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
 
-## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-262, ADVISOR-DASHBOARD-B-263, ADVISOR-DASHBOARD-F-230, ADVISOR-DASHBOARD-F-231 Integration since 10:30 (affected); next: group 4)
+## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-262, ADVISOR-DASHBOARD-B-263, ADVISOR-DASHBOARD-F-230, ADVISOR-DASHBOARD-F-231 Integration since 10:30 (affected); next: group 4; merge blocked: CONFLICT (docs/advisor-dashboard/project-management.md, test-cases.md (shell v217 sweep)))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
