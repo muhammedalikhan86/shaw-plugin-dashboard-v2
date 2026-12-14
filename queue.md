@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 06:49
+Updated: 2026-12-15 07:03
 
 ## Hub
 
@@ -156,11 +156,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 2: ADVISOR-DASHBOARD-F-226 go given (hub 15-12))
+## Advisor (pointer: group 2: ADVISOR-DASHBOARD-F-226 Integration since 07:03 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / go given (hub 15-12); tier: affected |
+| >> | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / Integration since 07:03 (affected) |
 
 ### Backlog (unscheduled)
 
