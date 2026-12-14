@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:33
+Updated: 2026-12-15 03:51
 
 ## Hub
 
@@ -114,18 +114,18 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 3: SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-284, SHELL-B-315, SHELL-F-286 go given (hub 15-12); next: group 4)
+## Shell (pointer: group 3: SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-284, SHELL-B-315, SHELL-F-286 Integration since 04:50 (affected); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | SHELL-F-282 | UAT 26: Developer page activity card with three tabs | Functional | 5 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | SHELL-F-283 | UAT 26: Developer page activity card with three tabs | Functional | 3 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | LANDING-PAGE-F-007 | UAT 26: landing page for the development team | Functional | 2 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | LANDING-PAGE-F-008 | UAT 26: landing page for the development team | Functional | 3 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | LANDING-PAGE-F-009 | UAT 26: landing page for the development team | Functional | 5 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | SHELL-F-284 | UAT 26: Developer page tabs: Feature switches and Pilots; account menu Developer only | Functional | 3 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | SHELL-B-315 | UAT 26: Toolkit filter chip outlined, Clear filters neutral, per board | Functional | 1 | shell / go given (hub 15-12); tier: affected |
-| >> | 3 | SHELL-F-286 | UAT 26: Plugin Context: optional navigateToShellPage, so a plugin opens a shell page | Functional | 2 | shell / go given (hub 15-12); tier: affected |
+| >> | 3 | SHELL-F-282 | UAT 26: Developer page activity card with three tabs | Functional | 5 | shell / Integration since 04:50 (affected) |
+| >> | 3 | SHELL-F-283 | UAT 26: Developer page activity card with three tabs | Functional | 3 | shell / Integration since 04:50 (affected) |
+| >> | 3 | LANDING-PAGE-F-007 | UAT 26: landing page for the development team | Functional | 2 | shell / Integration since 04:50 (affected) |
+| >> | 3 | LANDING-PAGE-F-008 | UAT 26: landing page for the development team | Functional | 3 | shell / Integration since 04:50 (affected) |
+| >> | 3 | LANDING-PAGE-F-009 | UAT 26: landing page for the development team | Functional | 5 | shell / Integration since 04:50 (affected) |
+| >> | 3 | SHELL-F-284 | UAT 26: Developer page tabs: Feature switches and Pilots; account menu Developer only | Functional | 3 | shell / Integration since 04:50 (affected) |
+| >> | 3 | SHELL-B-315 | UAT 26: Toolkit filter chip outlined, Clear filters neutral, per board | Functional | 1 | shell / Integration since 04:50 (affected) |
+| >> | 3 | SHELL-F-286 | UAT 26: Plugin Context: optional navigateToShellPage, so a plugin opens a shell page | Functional | 2 | shell / Integration since 04:50 (affected) |
 | ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
