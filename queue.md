@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 06:33
+Updated: 2026-12-15 06:49
 
 ## Hub
 
@@ -69,6 +69,7 @@ Sync when the designer says done.
 | B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
 | O166 | Settings, Import data: pilot load dialog has no body (board defect) | ps | Open |
 | O167 | Settings, Reports and recipients: Reporting Configurations card clipped; Add a note below the card foot (board defect, against O79) | ps | Open |
+| O168 | Download to print and sign: Signers, Salutation and per-signer format lost at the 14-12 sync, Download always greyed (board defect, against O147) | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
