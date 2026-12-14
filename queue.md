@@ -3,19 +3,21 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 09:12
+Updated: 2026-12-14 11:41
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 1 | Load tests on UAT 25: the preliminary application load test, then the UAT load test | hub | Next, on the new account; blocks go-live |
 | 2 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
 | 3 | Adviser business tests: flow-16 uses the new screen words; lift @skip 15.7 in flow-13-15 | hub, then a worker | To route |
 | 4 | Board parity: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269 | hub | Owed |
 | 5 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | After 16-12, with the parity checks |
 | 6 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
 | 7 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
+
+1. Design sync (round 2026-12-14), then triage the design changes with Muhammed into items
+2. Triage the 2026-12-14 PS demo feedback and bugs with Muhammed into items
 
 ### Backlog (unscheduled)
 
@@ -27,6 +29,8 @@ Updated: 2026-12-14 09:12
 | 4 | Parity findings of 03-12, all five components: Findings Intake by each owner | workers | On hold |
 | 5 | Onboarding 1a | hub | On hold |
 | 6 | How to tell `OFACON` from `OFAREN` (Complii into DART group) | Lachlan | Waiting on Lachlan |
+
+1. Load tests on UAT 25: the preliminary application load test, then the UAT load test (cancelled by Muhammed 14-12; blocks go-live)
 
 ## Release plan
 
