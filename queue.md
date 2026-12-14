@@ -3,22 +3,21 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:24
+Updated: 2026-12-14 15:27
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
 | 2 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
-| 3 | Adviser business tests: flow-16 uses the new screen words; lift @skip 15.7 in flow-13-15 | hub, then a worker | To route |
-| 4 | Board parity: OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269 | hub | Owed |
-| 5 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | After 16-12, with the parity checks |
-| 6 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
+Adviser business tests adjusted to todays changes: flow-16 new screen words; lift @skip 15.7 in flow-13-15 (with advisor G1)
+Board parity OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269, tests adjusted to todays changes (overnight parity run)
+Toolkit filter chip outlined, Clear filters neutral, per board (shell G3)
+Runbook wording (compliance-officer.md 12.6; uat-20/automation.md OFA-F-399) and runbooks updated for the 14-12 changes (overnight, hub)
 | 7 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
-5. Last overnight step: local-machine load test, every other stack down first
 6. Design sync of round 2026-12-14c (B225 + Muhammed direct asks) in a helper; fold the asks into worker queues
 
 ### Backlog (unscheduled)
