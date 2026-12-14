@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 02:09
+Updated: 2026-12-15 02:11
 
 ## Hub
 
@@ -73,6 +73,7 @@ Updated: 2026-12-15 02:09
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
 40. advisor (hub 14-12): ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window
 41. shell (hub 15-12): SHELL-B-315 Toolkit filter chip outlined
+42. shell (hub 15-12): SHELL-F-285 Toolkit multi-pick drop-down with search
 
 ## Designer rows (out with the designer)
 
@@ -134,6 +135,7 @@ Sync when the designer says done.
 | ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
+| ready | 4 | SHELL-F-285 | UAT 26: Toolkit multi-pick drop-down with search, Select all, Add; optional fixed chip (opt-in) | Functional | 3 | shell / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
