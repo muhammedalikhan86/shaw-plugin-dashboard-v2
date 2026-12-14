@@ -3,13 +3,12 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 04:13
+Updated: 2026-12-15 04:14
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 3 | Adviser business tests adjusted to the 14-12 changes: flow-16 new screen words; lift @skip 15.7 in flow-13-15 | advisor | With advisor G1 |
 | 4 | Toolkit filter chip outlined (SHELL-B-315, shell G3); page Clear filters neutral (ps2, inside OFA-F-457 and OFA-F-485) | shell, ps2 | With shell G3 |
 | 5 | Board parity tests adjusted to the 14-12 changes (OFA-F-447 O140, OFA-F-308 O70, OFA-F-445 O141, SHELL-F-270, SHELL-F-269); runbooks updated for the 14-12 changes (with compliance-officer.md 12.6 and uat-20/automation.md OFA-F-399 wording) | hub | Before the complete run |
 | 7 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12); the parity report lists every place app and board go sideways, first what was built ahead of the board in the function-first window from 10-12 (e.g. ADVISOR-DASHBOARD-F-220), for Muhammed to rule which side is right, delivered as the parity resolver page (built vs board pair and breadcrumb per finding; pick Keep the app or Keep the board; comment; rank to build or fix first; copy all; template: artifact "Parity findings") | hub | After every UAT 26 group is merged and 3-6 are done |
