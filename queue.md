@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 02:59
+Updated: 2026-12-15 03:07
 
 ## Hub
 
@@ -81,6 +81,8 @@ Sync when the designer says done.
 | Row | Item | For | Status |
 |---|---|---|---|
 | B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
+| O166 | Settings, Import data: pilot load dialog has no body (board defect) | ps | Open |
+| O167 | Settings, Reports and recipients: Reporting Configurations card clipped; Add a note below the card foot (board defect, against O79) | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
