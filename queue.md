@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 16:25
+Updated: 2026-12-14 16:57
 
 ## Hub
 
@@ -70,6 +70,7 @@ Updated: 2026-12-14 16:25
 35. ps (hub 14-12): OFA-F-485 Applied filters as chips inside the table card
 36. ps (hub 14-12): OFA-F-487 Settings: PS amends the insurance platform list
 37. ps2 (hub 14-12): OFA-F-466 Send refuses incomplete service answers (after
+38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
 
 ## Designer rows (out with the designer)
 
@@ -81,6 +82,7 @@ Sync when the designer says done.
 | O161 | Settings: Platforms counted as insurance editable by PS (add/remove); change-request link removed | ps | Open |
 | O162 | Initial OFAs: category and service answers display (OFA-F-464) | ps2 | Open |
 | O163 | Review: the account Salutation row (OFA-B-731) | ps2 | Open |
+| O164 | Overview: Add an OFA by hand (+), DART account, status details, no Adviser flow | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -155,7 +157,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
 
-## Portfolio Services 2 (pointer: ready: group 3/4 (OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-485, OFA-F-466))
+## Portfolio Services 2 (pointer: ready: group 3/4 (OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-485, OFA-F-466, OFA-F-489))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -169,6 +171,7 @@ Sync when the designer says done.
 | ready | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps2 / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps2 / ready, group 3 (hub 14-12); tier: affected |
 | ready | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 4 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 

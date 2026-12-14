@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1481.5,
-   "pointsRemaining": 131.0,
-   "pointsTotal": 1612.5,
-   "itemsRemaining": 48,
+   "pointsRemaining": 136.0,
+   "pointsTotal": 1617.5,
+   "itemsRemaining": 49,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -439,8 +439,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 288.76,
-   "pointsRemaining": 131.0,
-   "itemsRemaining": 48
+   "pointsRemaining": 136.0,
+   "itemsRemaining": 49
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T16:26:11+11:00",
+ "updatedAt": "2026-12-14T16:57:48+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -11063,6 +11063,11 @@
    "at": "2026-12-14T16:26:11+11:00",
    "change": "auto: hub main c22dc88e2",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T16:57:48+11:00",
+   "change": "auto: hub main b39d81608",
+   "pointsRaised": 5.0
   }
  ],
  "foundDuringBuild": {
@@ -11086,10 +11091,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 73,
+   "size": 78,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 22 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 23 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",
