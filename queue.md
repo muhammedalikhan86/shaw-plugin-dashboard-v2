@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:51
+Updated: 2026-12-15 03:54
 
 ## Hub
 
@@ -33,10 +33,8 @@ Updated: 2026-12-15 03:51
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD).
 1. The last release before production (function complete); release when Muhammed says go.
-2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
-4. ps (hub 14-12): OFA-F-461 delete the Account lookup page and its code
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
 6. shell (hub 14-12): SHELL-F-282, SHELL-F-283 Developer page activity card with three tabs
 8. shell (hub 14-12): LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009 landing page for the development team
@@ -44,7 +42,6 @@ Updated: 2026-12-15 03:51
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
-15. ps (hub 14-12): OFA-B-729 Outbox selects and counts only emails that will go
 16. ps (hub 14-12): OFA-F-465 prior months exceptions test data in the day-one
 17. ps (hub 14-12): OFA-F-467 Exceptions report wording, Status column
 18. ps (hub 14-12): OFA-F-469 Add or Update Master dialog
@@ -56,7 +53,6 @@ Updated: 2026-12-15 03:51
 25. ps (hub 14-12): (Adviser
 26. shell (hub 14-12): (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
-29. ps2 (hub 14-12): OFA-B-730 PS Audit log filter dialog adopts the shell
 30. shell (hub 14-12): SHELL-F-281 Home cards carry an optional min/max grid size
 31. shell (hub 14-12): LANDING-PAGE-F-005 Personalise Home: add, remove and move cards
 32. shell (hub 14-12): LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max
@@ -71,6 +67,7 @@ Updated: 2026-12-15 03:51
 41. shell (hub 15-12): SHELL-B-315 Toolkit filter chip outlined
 42. shell (hub 15-12): SHELL-F-285 Toolkit multi-pick drop-down with search
 43. shell (hub 15-12): SHELL-F-286 Plugin Context: optional navigateToShellPage
+44. ps2 (hub 15-12): OFA-F-468 Audit log multi-pick drop-downs with search
 
 ## Designer rows (out with the designer)
 
@@ -157,19 +154,15 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 
-## Portfolio Services 2 (pointer: group 2: OFA-F-457, OFA-B-729, OFA-F-461, OFA-B-730 Integration since 03:10 (affected); next: group 3)
+## Portfolio Services 2 (pointer: group 3: OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-485 go given (hub 15-12); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / Integration since 03:10 (affected) |
-| >> | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / Integration since 03:10 (affected) |
-| >> | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / Integration since 03:10 (affected) |
-| >> | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / Integration since 03:10 (affected) |
-| ready | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps2 / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps2 / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps2 / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps2 / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| >> | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps2 / go given (hub 15-12); tier: affected |
 | ready | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 | ready | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 | ready | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
@@ -178,6 +171,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search (after SHELL-F-285) | Functional | 2 | ps2 / held (hub 15-12): waits on SHELL-F-285 |
 
 ## Advisor (pointer: group 1: ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261 go given (hub 15-12); next: group 2)
 
