@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:54
+Updated: 2026-12-15 03:56
 
 ## Hub
 
@@ -173,12 +173,12 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search (after SHELL-F-285) | Functional | 2 | ps2 / held (hub 15-12): waits on SHELL-F-285 |
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261 go given (hub 15-12); next: group 2)
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261 Integration since 03:55 (affected); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / go given (hub 15-12); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / Integration since 03:55 (affected) |
+| >> | 1 | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / Integration since 03:55 (affected) |
 | ready | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / ready, group 2 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
