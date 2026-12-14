@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:23
+Updated: 2026-12-15 10:25
 
 ## Hub
 
@@ -63,6 +63,7 @@ Updated: 2026-12-15 10:23
 55. ps (hub 15-12): OFA-F-501 Drop the 11 email switches a job switch already
 56. ps2 (hub 15-12): OFA-F-476 Adviser read: latest DART SOA per S-Account
 57. ps2 (hub 15-12): OFA-F-478 Adviser read: signer emails per S-Account
+58. ps2 (hub 15-12): OFA-F-480 Audit log filter in the board layout
 
 ## Designer rows (out with the designer)
 
@@ -153,6 +154,7 @@ Sync when the designer says done.
 | | 4 | OFA-B-736 | UAT 26: Adviser tracker cancelled renewal read (database) | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-476 | UAT 26: Adviser read: latest DART SOA per S-Account | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-478 | UAT 26: Adviser read: signer emails per S-Account | Functional | 2 | ps2 / Raised 15-12 |
+| | 4 | OFA-F-480 | UAT 26: Audit log filter in the board layout, on shell toolkit options | Functional | 1 | ps2 / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
