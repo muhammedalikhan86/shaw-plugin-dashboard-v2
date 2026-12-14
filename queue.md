@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 17:31
+Updated: 2026-12-14 17:39
 
 ## Hub
 
@@ -72,6 +72,7 @@ Updated: 2026-12-14 17:31
 37. ps2 (hub 14-12): OFA-F-466 Send refuses incomplete service answers (after
 38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
+40. advisor (hub 14-12): ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window
 
 ## Designer rows (out with the designer)
 
@@ -85,6 +86,7 @@ Sync when the designer says done.
 | O163 | Review: the account Salutation row (OFA-B-731) | ps2 | Open |
 | O164 | Overview +: same window plus Master status and its required follow-on fields, no Adviser flow | ps2 | Open |
 | O165 | Separate Initial OFAs: one by-hand window from the board (several platforms, signing, salutation; no status, no commencement date) | ps2 | Open |
+| B227 | Adviser OFA Notification Form: by-hand window layout + all its fields + service questions | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -181,12 +183,13 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: ready: group 1 (ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261))
+## Advisor (pointer: ready: group 1/2 (ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261, ADVISOR-DASHBOARD-F-226))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 1 | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / ready, group 1 (hub 14-12); tier: affected |
 | ready | 1 | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / ready, group 1 (hub 14-12); tier: affected |
+| ready | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / ready, group 2 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
