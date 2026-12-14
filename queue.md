@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 14:36
+Updated: 2026-12-14 14:39
 
 ## Hub
 
@@ -21,7 +21,6 @@ Updated: 2026-12-14 14:36
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
 5. Last overnight step: local-machine load test, every other stack down first
-6. Design sync of round 2026-12-14b (O146, O147, O151-O160, B222, B224) in a helper; designer asks O160 editor and O152 Since contents
 
 ### Backlog (unscheduled)
 
@@ -39,14 +38,13 @@ Updated: 2026-12-14 14:36
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards.
 1. The last release before production (function complete); release when Muhammed says go.
 2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
 3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
 4. ps (hub 14-12): OFA-F-461 delete the Account lookup page and its code
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
 6. shell (hub 14-12): SHELL-F-276 Developer page activity card with three tabs
-7. shell (hub 14-12): SHELL-F-277 Plugin health card with scrolling hover cards
 8. shell (hub 14-12): LANDING-PAGE-F-004 landing page for the development team
 10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
@@ -74,20 +72,6 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
-| O147 | PS send dialog keeps only a note (OFA-B-720) | ps2 | Open |
-| B222 | Adviser Back Office Requests S-Account on one line | advisor | Open |
-| O151 | PS Overview cards open by default (user ask, OFA-F-463) | ps | Open |
-| O152 | PS Exceptions report: Add or Update Master, Status column, no Since, shorter menus (OFA-F-467) | ps | Open |
-| O153 | PS Add or Update Master dialog fields by master status (OFA-F-469) | ps | Open |
-| O154 | PS Terminated tab only accounts charged after termination (OFA-F-471) | ps | Open |
-| O155 | PS Renewal tracker cancelled request reads Cancelled (OFA-B-725) | ps | Open |
-| O156 | PS Renewal tracker preview signed and paper copies, Acceptance date column (OFA-F-475) | ps | Open |
-| O157 | PS Renewal tracker one Correct an issue item (OFA-F-477) | ps | Open |
-| O158 | PS Expired report lists expired OFAs only (OFA-B-727) | ps | Open |
-| O159 | PS Overview closures fee marked off, to confirm (OFA-F-479) | ps | Open |
-| O160 | PS Outbox edit an email subject and body (OFA-F-473) | ps | Open |
-| B224 | Adviser OFA notification form service questions (ADVISOR-DASHBOARD-F-223) | advisor | Open |
 | B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
@@ -122,11 +106,10 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 2: SHELL-F-277 Integration since 14:32 (affected); next: group 3)
+## Shell (pointer: ready: group 3 (SHELL-F-276, LANDING-PAGE-F-004))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / Integration since 14:32 (affected) |
 | ready | 3 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
 
