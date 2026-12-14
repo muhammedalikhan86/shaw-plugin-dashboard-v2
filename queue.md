@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 02:12
+Updated: 2026-12-15 02:14
 
 ## Hub
 
@@ -82,12 +82,6 @@ Sync when the designer says done.
 | Row | Item | For | Status |
 |---|---|---|---|
 | B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
-| O161 | Settings: Platforms counted as insurance editable by PS (add/remove); change-request link removed | ps | Open |
-| O162 | Initial OFAs: category and service answers display (OFA-F-464) | ps2 | Open |
-| O163 | Review: the account Salutation row (OFA-B-731) | ps2 | Open |
-| O164 | Overview +: same window plus Master status and its required follow-on fields, no Adviser flow | ps2 | Open |
-| O165 | Separate Initial OFAs: one by-hand window from the board (several platforms, signing, salutation; no status, no commencement date) | ps2 | Open |
-| B227 | Adviser OFA Notification Form: by-hand window layout + all its fields + service questions | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -157,12 +151,12 @@ Sync when the designer says done.
 | ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / ready, group 3 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 
 ## Portfolio Services 2 (pointer: group 2: OFA-F-457, OFA-B-729, OFA-F-461, OFA-B-730 go given (hub 15-12); next: group 3)
