@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 08:27
+Updated: 2026-12-15 08:33
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-15 08:27
 |---|---|---|---|
 | 4 | Page Clear filters neutral: the rest, inside OFA-F-485 (chip SHELL-B-315 and OFA-F-457 are on main) | ps2 | With ps2 G3 (in Integration) |
 | 5 | Two held test lines after merges: layout.spec.ts:258 (after OFA-F-467, ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
-| 7 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12); the parity report lists every place app and board go sideways, first what was built ahead of the board in the function-first window from 10-12 (e.g. ADVISOR-DASHBOARD-F-220), for Muhammed to rule which side is right, delivered as the parity resolver page (built vs board pair and breadcrumb per finding; pick Keep the app or Keep the board; comment; rank to build or fix first; copy all; template: artifact "Parity findings") | hub | After every UAT 26 group is merged and 3-6 are done |
+| 7 | Impacted areas list for Muhammed's own parity (hub writes it); the complete test run and the detailed parity are deferred until token conservation ends (Muhammed 15-12) | hub | After ps G2 and ps2 G3 merge |
 | 9 | Self-triage, once every bug and issue from the run is piled up: triage them together, queue one only with concrete evidence it is a bug and not intended behaviour (else leave it for Muhammed's morning triage), then group the taken ones into the best groups per worker with the hub setting Developer/Reviewer, test tier, Integration and Review | hub | After 7, when the run has finished |
 
 
