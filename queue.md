@@ -3,13 +3,13 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 07:41
+Updated: 2026-12-15 08:27
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 4 | Toolkit filter chip outlined (SHELL-B-315, shell G3); page Clear filters neutral (ps2, inside OFA-F-457 and OFA-F-485) | shell, ps2 | With shell G3 |
+| 4 | Page Clear filters neutral: the rest, inside OFA-F-485 (chip SHELL-B-315 and OFA-F-457 are on main) | ps2 | With ps2 G3 (in Integration) |
 | 5 | Two held test lines after merges: layout.spec.ts:258 (after OFA-F-467, ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
 | 7 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12); the parity report lists every place app and board go sideways, first what was built ahead of the board in the function-first window from 10-12 (e.g. ADVISOR-DASHBOARD-F-220), for Muhammed to rule which side is right, delivered as the parity resolver page (built vs board pair and breadcrumb per finding; pick Keep the app or Keep the board; comment; rank to build or fix first; copy all; template: artifact "Parity findings") | hub | After every UAT 26 group is merged and 3-6 are done |
 | 9 | Self-triage, once every bug and issue from the run is piled up: triage them together, queue one only with concrete evidence it is a bug and not intended behaviour (else leave it for Muhammed's morning triage), then group the taken ones into the best groups per worker with the hub setting Developer/Reviewer, test tier, Integration and Review | hub | After 7, when the run has finished |
@@ -57,6 +57,7 @@ Updated: 2026-12-15 07:41
 38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
 44. ps2 (hub 15-12): OFA-F-468 Audit log multi-pick drop-downs with search
+45. ps2 (hub 15-12): OFA-F-470 Adviser form Save/Send with several platform accounts
 
 ## Designer rows (out with the designer)
 
@@ -101,13 +102,13 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 4 (SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006))
+## Shell (pointer: idle; group 4 waits on B225)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
-| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
-| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
+| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / waits on design row B225 (not drawn yet); tier: component |
+| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / waits on design row B225 (not drawn yet); tier: component |
+| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / waits on design row B225 (not drawn yet); tier: component |
 
 ### Backlog (unscheduled)
 
@@ -148,6 +149,7 @@ Sync when the designer says done.
 | ready | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 | ready | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 | ready | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / ready, group 4 (hub 15-12); tier: affected |
+| ready | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
