@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 16:14
+Updated: 2026-12-14 16:25
 
 ## Hub
 
@@ -17,7 +17,7 @@ Updated: 2026-12-14 16:14
 | 6 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | Before the complete run |
 | 7 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12) | hub | After every UAT 26 group is merged and 3-6 are done |
 | 8 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
-| 9 | Self-triage of the bugs and issues the run raises: queue one to a worker only with concrete evidence it is a bug and not intended behaviour; otherwise leave it for Muhammed's morning triage | hub | After 7 |
+| 9 | Self-triage, once every bug and issue from the run is piled up: triage them together, queue one only with concrete evidence it is a bug and not intended behaviour (else leave it for Muhammed's morning triage), then group the taken ones into the best groups per worker with the hub setting Developer/Reviewer, test tier, Integration and Review | hub | After 7, when the run has finished |
 
 
 ### Backlog (unscheduled)
