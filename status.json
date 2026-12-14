@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1469.5,
-   "pointsRemaining": 115.0,
-   "pointsTotal": 1584.5,
-   "itemsRemaining": 40,
+   "pointsRemaining": 122.0,
+   "pointsTotal": 1591.5,
+   "itemsRemaining": 43,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -439,8 +439,8 @@
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 287.07,
-   "pointsRemaining": 115.0,
-   "itemsRemaining": 40
+   "pointsRemaining": 122.0,
+   "itemsRemaining": 43
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T13:07:29+11:00",
+ "updatedAt": "2026-12-14T13:11:06+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10916,6 +10916,11 @@
    "at": "2026-12-14T13:07:29+11:00",
    "change": "auto: hub main 8b8d20957",
    "pointsRaised": 5.0
+  },
+  {
+   "at": "2026-12-14T13:11:06+11:00",
+   "change": "auto: hub main 6c9eb737b",
+   "pointsRaised": 7.0
   }
  ],
  "foundDuringBuild": {
@@ -10931,18 +10936,18 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 22,
+   "size": 25,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 5 items"
+   "status": "Open, 6 items"
   },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 69,
+   "size": 73,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 18 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 20 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",

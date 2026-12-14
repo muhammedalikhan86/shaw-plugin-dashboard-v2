@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:07
+Updated: 2026-12-14 13:10
 
 ## Hub
 
@@ -60,6 +60,9 @@ Updated: 2026-12-14 13:07
 23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
 24. ps2 (hub 14-12): OFA-F-464 OFA notification form CAT questions
 25. ps (hub 14-12): OFA-B-731 salutation changes show on both sides (Adviser
+26. shell (hub 14-12): SHELL-F-280 Refresh keeps the plugin page you were on (every
+27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
+28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
 
 ## Designer rows (out with the designer)
 
@@ -118,6 +121,7 @@ Sync when the designer says done.
 | | X | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / Raised 14-12 |
 | | X | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / Raised 14-12 |
 | | X | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / Raised 14-12 |
+| | X | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / Raised 14-12 |
 
 ## Portfolio Services (pointer: idle)
 
@@ -144,6 +148,8 @@ Sync when the designer says done.
 | | X | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / Raised 14-12 |
 | | X | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / Raised 14-12 |
 | | X | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / Raised 14-12 |
+| | X | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / Raised 14-12 |
 
 ## Portfolio Services 2 (pointer: idle)
 
