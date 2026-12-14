@@ -3,14 +3,14 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:58
+Updated: 2026-12-14 16:11
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
 | 1 | Resume at 02:05 on 15-12 (weekly reset): open the workers, wait a few minutes, brief them, run the queued groups | hub | Timer set |
-| 2 | Sync O161 and its change-request option follow-up, then unhold OFA-F-487 into ps G4 | hub | After the 02:00 reset |
+| 2 | Sync ALL boards (O161 and its change-request follow-up, and Muhammed's later board changes), fold the changes into worker queues, unhold OFA-F-487 into ps G4 | hub | After the 02:00 reset |
 | 3 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12) | hub | After every UAT 26 group is merged |
 | 4 | Board parity OFA-F-447 (O140), OFA-F-308 (O70), OFA-F-445 (O141), SHELL-F-270, SHELL-F-269; tests adjusted to the 14-12 changes | hub | In the overnight parity run |
 | 5 | Runbook wording (compliance-officer.md 12.6; uat-20/automation.md OFA-F-399) and runbooks updated for the 14-12 changes | hub | Overnight |
@@ -133,7 +133,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: ready: group 2/3/4/1 (OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465, OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-459, OFA-F-481, OFA-F-483, OFA-F-485))
+## Portfolio Services (pointer: ready: group 2/1/3 (OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465, OFA-F-459, OFA-F-481, OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -141,18 +141,13 @@ Sync when the designer says done.
 | ready | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / released from hold (hub 14-12): grouped with OFA-F-467, OFA-F-469, OFA-F-471 (ps group 2) |
-| ready | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 4 (hub 14-12); tier: affected |
 | ready | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / ready, group 1 (hub 14-12); tier: affected |
 | ready | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / ready, group 1 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps / ready, group 4 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -160,7 +155,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
 
-## Portfolio Services 2 (pointer: ready: group 3 (OFA-F-466))
+## Portfolio Services 2 (pointer: ready: group 3/4 (OFA-B-725, OFA-F-475, OFA-F-477, OFA-B-723, OFA-F-485, OFA-F-466))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -168,7 +163,12 @@ Sync when the designer says done.
 | held | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 | held | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 | held | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
-| ready | 3 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | OFA-F-485 | UAT 26: Applied filters as chips inside the table card (Overview, Renewal tracker) | Functional | 3 | ps2 / ready, group 3 (hub 14-12); tier: affected |
+| ready | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 4 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 
