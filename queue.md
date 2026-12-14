@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:27
+Updated: 2026-12-14 15:31
 
 ## Hub
 
@@ -18,7 +18,7 @@ Runbook wording (compliance-officer.md 12.6; uat-20/automation.md OFA-F-399) and
 
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
-6. Design sync of round 2026-12-14c (B225 + Muhammed direct asks) in a helper; fold the asks into worker queues
+6. After the 02:00 reset: sync O161 (+ its change-request option follow-up), then unhold OFA-F-487 into ps G4
 
 ### Backlog (unscheduled)
 
