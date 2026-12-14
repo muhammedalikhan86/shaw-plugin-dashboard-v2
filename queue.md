@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 02:06
+Updated: 2026-12-15 02:08
 
 ## Hub
 
@@ -14,7 +14,6 @@ Updated: 2026-12-15 02:06
 | 3 | Adviser business tests adjusted to the 14-12 changes: flow-16 new screen words; lift @skip 15.7 in flow-13-15 | advisor | With advisor G1 |
 | 4 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | With shell G3 |
 | 5 | Board parity tests adjusted to the 14-12 changes (OFA-F-447 O140, OFA-F-308 O70, OFA-F-445 O141, SHELL-F-270, SHELL-F-269); runbooks updated for the 14-12 changes (with compliance-officer.md 12.6 and uat-20/automation.md OFA-F-399 wording) | hub | Before the complete run |
-| 6 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | Before the complete run |
 | 7 | Complete test run and parity checks, with REL-012's automatic checks (authorised by Muhammed 14-12); the parity report lists every place app and board go sideways, first what was built ahead of the board in the function-first window from 10-12 (e.g. ADVISOR-DASHBOARD-F-220), for Muhammed to rule which side is right, delivered as the parity resolver page (built vs board pair and breadcrumb per finding; pick Keep the app or Keep the board; comment; rank to build or fix first; copy all; template: artifact "Parity findings") | hub | After every UAT 26 group is merged and 3-6 are done |
 | 8 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 | 9 | Self-triage, once every bug and issue from the run is piled up: triage them together, queue one only with concrete evidence it is a bug and not intended behaviour (else leave it for Muhammed's morning triage), then group the taken ones into the best groups per worker with the hub setting Developer/Reviewer, test tier, Integration and Review | hub | After 7, when the run has finished |
@@ -160,6 +159,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
+| | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 
 ## Portfolio Services 2 (pointer: group 2: OFA-F-457, OFA-B-729, OFA-F-461, OFA-B-730 go given (hub 15-12); next: group 3)
 
