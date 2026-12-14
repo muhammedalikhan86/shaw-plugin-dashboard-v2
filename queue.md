@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 04:12
+Updated: 2026-12-15 04:13
 
 ## Hub
 
@@ -33,10 +33,9 @@ Updated: 2026-12-15 04:12
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17); ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2 questions by (HEAD); ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line (HEAD).
 1. The last release before production (function complete); release when Muhammed says go.
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
-10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
@@ -47,7 +46,6 @@ Updated: 2026-12-15 04:12
 20. ps (hub 14-12): OFA-F-473 Outbox: edit an email subject and body before
 21. ps (hub 14-12): OFA-F-475 Renewal tracker: preview signed and paper copies
 22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
-23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
 25. ps (hub 14-12): (Adviser
 26. shell (hub 14-12): (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
@@ -160,13 +158,11 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search (after SHELL-F-285) | Functional | 2 | ps2 / held (hub 15-12): waits on SHELL-F-285 |
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-F-223, ADVISOR-DASHBOARD-B-261 Integration since 03:55 (affected); next: group 2)
+## Advisor (pointer: group 2: ADVISOR-DASHBOARD-F-226 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / Integration since 03:55 (affected) |
-| >> | 1 | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / Integration since 03:55 (affected) |
-| ready | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / ready, group 2 (hub 14-12); tier: affected |
+| >> | 2 | ADVISOR-DASHBOARD-F-226 | UAT 26: OFA Notification Form in the by-hand window layout with all its fields and the questions | Functional | 5 | advisor / go given (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
