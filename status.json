@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1469.5,
-   "pointsRemaining": 55.0,
-   "pointsTotal": 1524.5,
-   "itemsRemaining": 25,
+   "pointsRemaining": 69.0,
+   "pointsTotal": 1538.5,
+   "itemsRemaining": 31,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -426,21 +426,21 @@
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-15",
-    "likely": "2026-12-15",
-    "pessimistic": "2026-12-17",
+    "likely": "2026-12-16",
+    "pessimistic": "2026-12-18",
     "rateLast10": 21.5,
     "rateWhole": 105.16
    }
   },
   "overall": {
    "optimistic": "2026-12-15",
-   "likely": "2026-12-15",
-   "pessimistic": "2026-12-17",
+   "likely": "2026-12-16",
+   "pessimistic": "2026-12-18",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 287.07,
-   "pointsRemaining": 55.0,
-   "itemsRemaining": 25
+   "pointsRemaining": 69.0,
+   "itemsRemaining": 31
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T12:30:41+11:00",
+ "updatedAt": "2026-12-14T12:43:06+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10886,6 +10886,11 @@
    "at": "2026-12-14T12:30:41+11:00",
    "change": "auto: hub main 2c208ccc2",
    "pointsRaised": 36.0
+  },
+  {
+   "at": "2026-12-14T12:43:06+11:00",
+   "change": "auto: hub main ea382084e",
+   "pointsRaised": 14.0
   }
  ],
  "foundDuringBuild": {
@@ -10901,18 +10906,18 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 19,
+   "size": 22,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 4 items"
+   "status": "Open, 5 items"
   },
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 17,
+   "size": 28,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 5 items; held: OFA-B-730"
+   "status": "Open, 10 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",

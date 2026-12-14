@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 12:30
+Updated: 2026-12-14 12:42
 
 ## Hub
 
@@ -45,6 +45,12 @@ Updated: 2026-12-14 12:30
 8. shell (hub 14-12): LANDING-PAGE-F-004 landing page for the development team
 9. shell (hub 14-12): SHELL-F-278 Events Board setting opens the Events tab
 10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
+11. shell (hub 14-12): SHELL-F-279 status cards open expanded and keep each user's
+12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
+13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
+14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
+15. ps (hub 14-12): OFA-B-729 Outbox selects and counts only emails that will go
+16. ps (hub 14-12): OFA-F-465 prior months exceptions test data in the day-one
 
 ## Designer rows (out with the designer)
 
@@ -101,6 +107,7 @@ Sync when the designer says done.
 | | X | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / Raised 14-12 |
 | | X | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / Raised 14-12 |
 | | X | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / Raised 14-12 |
+| | X | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / Raised 14-12 |
 
 ## Portfolio Services (pointer: idle)
 
@@ -115,6 +122,11 @@ Sync when the designer says done.
 | | X | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / Raised 14-12 |
 | | X | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps / Raised 14-12 |
 | | X | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps / Raised 14-12 |
+| | X | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / Raised 14-12 |
+| | X | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps / Raised 14-12 |
+| | X | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / Raised 14-12 |
+| | X | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps / Raised 14-12 |
+| held | X | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / held (hub 14-12): waits on the Exceptions report amendment |
 
 ## Portfolio Services 2 (pointer: idle)
 
