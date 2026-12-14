@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:39
+Updated: 2026-12-14 15:58
 
 ## Hub
 
@@ -36,7 +36,7 @@ Updated: 2026-12-14 15:39
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b).
 1. The last release before production (function complete); release when Muhammed says go.
 2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
 3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
@@ -57,8 +57,7 @@ Updated: 2026-12-14 15:39
 21. ps (hub 14-12): OFA-F-475 Renewal tracker: preview signed and paper copies
 22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
 23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
-24. ps2 (hub 14-12): OFA-F-464 OFA notification form CAT questions
-25. ps (hub 14-12): OFA-B-731 salutation changes show on both sides (Adviser
+25. ps (hub 14-12): (Adviser
 26. shell (hub 14-12): (every
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
 28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
@@ -70,6 +69,7 @@ Updated: 2026-12-14 15:39
 34. ps (hub 14-12): OFA-F-483 Overview bar bands: expired fee not confirmed off
 35. ps (hub 14-12): OFA-F-485 Applied filters as chips inside the table card
 36. ps (hub 14-12): OFA-F-487 Settings: PS amends the insurance platform list
+37. ps2 (hub 14-12): OFA-F-466 Send refuses incomplete service answers (after
 
 ## Designer rows (out with the designer)
 
@@ -79,6 +79,8 @@ Sync when the designer says done.
 |---|---|---|---|
 | B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
 | O161 | Settings: Platforms counted as insurance editable by PS (add/remove); change-request link removed | ps | Open |
+| O162 | Initial OFAs: category and service answers display (OFA-F-464) | ps2 | Open |
+| O163 | Review: the account Salutation row (OFA-B-731) | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -158,16 +160,15 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / held (hub 14-12): waits on design row O161 |
 
-## Portfolio Services 2 (pointer: group 1: OFA-F-464, OFA-B-731 Integration since 15:00 (affected); next: group 2)
+## Portfolio Services 2 (pointer: ready: group 3 (OFA-F-466))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / Integration since 15:00 (affected) |
-| >> | 1 | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps2 / Integration since 15:00 (affected) |
 | held | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 | held | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 | held | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 | held | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
+| ready | 3 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 3 (hub 14-12); tier: affected |
 
 ### Backlog (unscheduled)
 

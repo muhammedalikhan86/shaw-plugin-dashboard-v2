@@ -96,9 +96,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1108.0,
+   "pointsDone": 1118.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1108.0,
+   "pointsTotal": 1118.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1481.5,
-   "pointsRemaining": 140.0,
-   "pointsTotal": 1621.5,
-   "itemsRemaining": 49,
+   "pointsRemaining": 131.0,
+   "pointsTotal": 1612.5,
+   "itemsRemaining": 48,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -177,7 +177,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 287.99,
+  "pointsPerWorkingDayWholePeriod": 288.76,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -387,8 +387,8 @@
    },
    {
     "date": "2026-12-14",
-    "pointsDone": 3773.5,
-    "pointsDoneThatDay": 3.0
+    "pointsDone": 3783.5,
+    "pointsDoneThatDay": 13.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -408,7 +408,7 @@
     "likely": "2026-12-15",
     "pessimistic": "2026-12-15",
     "rateLast10": 38.95,
-    "rateWhole": 90.92
+    "rateWhole": 91.69
    },
    "Adviser": {
     "optimistic": "2026-12-15",
@@ -438,9 +438,9 @@
    "pessimistic": "2026-12-23",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 287.99,
-   "pointsRemaining": 140.0,
-   "itemsRemaining": 49
+   "rateWhole": 288.76,
+   "pointsRemaining": 131.0,
+   "itemsRemaining": 48
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T15:39:51+11:00",
+ "updatedAt": "2026-12-14T15:59:41+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -11042,6 +11042,12 @@
    "at": "2026-12-14T15:39:51+11:00",
    "change": "auto: hub main 54229f609",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T15:59:41+11:00",
+   "change": "auto: hub main 367c9194f",
+   "pointsDone": 10.0,
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
@@ -11065,10 +11071,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 82,
+   "size": 73,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 23 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 22 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",
