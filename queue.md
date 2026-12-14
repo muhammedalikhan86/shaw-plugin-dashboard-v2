@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 02:08
+Updated: 2026-12-15 02:09
 
 ## Hub
 
@@ -72,6 +72,7 @@ Updated: 2026-12-15 02:08
 38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
 40. advisor (hub 14-12): ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window
+41. shell (hub 15-12): SHELL-B-315 Toolkit filter chip outlined
 
 ## Designer rows (out with the designer)
 
@@ -119,7 +120,7 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 3: SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-284 go given (hub 15-12); next: group 4)
+## Shell (pointer: group 3: SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-284, SHELL-B-315 go given (hub 15-12); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -129,6 +130,7 @@ Sync when the designer says done.
 | >> | 3 | LANDING-PAGE-F-008 | UAT 26: landing page for the development team | Functional | 3 | shell / go given (hub 15-12); tier: affected |
 | >> | 3 | LANDING-PAGE-F-009 | UAT 26: landing page for the development team | Functional | 5 | shell / go given (hub 15-12); tier: affected |
 | >> | 3 | SHELL-F-284 | UAT 26: Developer page tabs: Feature switches and Pilots; account menu Developer only | Functional | 3 | shell / go given (hub 15-12); tier: affected |
+| >> | 3 | SHELL-B-315 | UAT 26: Toolkit filter chip outlined, Clear filters neutral, per board | Functional | 1 | shell / go given (hub 15-12); tier: affected |
 | ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
