@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 08:38
+Updated: 2026-12-15 08:39
 
 ## Hub
 
@@ -114,14 +114,14 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 2: OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 go given (hub 15-12); next: group 3)
+## Portfolio Services (pointer: group 2: OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 Integration since 08:39 (affected); next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| >> | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / Integration since 08:39 (affected) |
+| >> | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / Integration since 08:39 (affected) |
+| >> | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / Integration since 08:39 (affected) |
+| >> | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / Integration since 08:39 (affected) |
 | ready | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
