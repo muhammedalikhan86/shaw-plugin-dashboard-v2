@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:17
+Updated: 2026-12-14 13:28
 
 ## Hub
 
@@ -74,6 +74,16 @@ Sync when the designer says done.
 | O147 | PS send dialog keeps only a note (OFA-B-720) | ps2 | Open |
 | B222 | Adviser Back Office Requests S-Account on one line | advisor | Open |
 | O151 | PS Overview cards open by default (user ask, OFA-F-463) | ps | Open |
+| O152 | PS Exceptions report: Add or Update Master, Status column, no Since, shorter menus (OFA-F-467) | ps | Open |
+| O153 | PS Add or Update Master dialog fields by master status (OFA-F-469) | ps | Open |
+| O154 | PS Terminated tab only accounts charged after termination (OFA-F-471) | ps | Open |
+| O155 | PS Renewal tracker cancelled request reads Cancelled (OFA-B-725) | ps | Open |
+| O156 | PS Renewal tracker preview signed and paper copies, Acceptance date column (OFA-F-475) | ps | Open |
+| O157 | PS Renewal tracker one Correct an issue item (OFA-F-477) | ps | Open |
+| O158 | PS Expired report lists expired OFAs only (OFA-B-727) | ps | Open |
+| O159 | PS Overview closures fee marked off, to confirm (OFA-F-479) | ps | Open |
+| O160 | PS Outbox edit an email subject and body (OFA-F-473) | ps | Open |
+| B224 | Adviser OFA notification form service questions (ADVISOR-DASHBOARD-F-223) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
