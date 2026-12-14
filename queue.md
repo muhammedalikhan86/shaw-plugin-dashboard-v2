@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:07
+Updated: 2026-12-15 03:10
 
 ## Hub
 
@@ -161,14 +161,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 
-## Portfolio Services 2 (pointer: group 2: OFA-F-457, OFA-B-729, OFA-F-461, OFA-B-730 go given (hub 15-12); next: group 3)
+## Portfolio Services 2 (pointer: group 2: OFA-F-457, OFA-B-729, OFA-F-461, OFA-B-730 Integration since 03:10 (affected); next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / Integration since 03:10 (affected) |
+| >> | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / Integration since 03:10 (affected) |
+| >> | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / Integration since 03:10 (affected) |
+| >> | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / Integration since 03:10 (affected) |
 | ready | 3 | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps2 / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps2 / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps2 / ready, group 3 (hub 14-12); tier: affected |
