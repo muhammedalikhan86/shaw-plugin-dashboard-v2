@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 14:11
+Updated: 2026-12-14 14:16
 
 ## Hub
 
@@ -21,6 +21,7 @@ Updated: 2026-12-14 14:11
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
 5. Last overnight step: local-machine load test, every other stack down first
+6. Design sync of round 2026-12-14b (O146, O147, O151-O160, B222, B224) in a helper; designer asks O160 editor and O152 Since contents
 
 ### Backlog (unscheduled)
 
