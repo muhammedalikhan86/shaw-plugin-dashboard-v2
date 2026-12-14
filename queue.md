@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 14:32
+Updated: 2026-12-14 14:36
 
 ## Hub
 
@@ -165,10 +165,10 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / go given (hub 14-12); tier: affected |
 | >> | 1 | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps2 / go given (hub 14-12); tier: affected |
-| ready | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / ready, group 2 (hub 14-12); tier: affected |
+| held | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
+| held | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
+| held | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
+| held | 2 | OFA-B-730 | UAT 26: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | ps2 / held (hub 14-12): after the 02:00 reset (tokens) |
 
 ### Backlog (unscheduled)
 
