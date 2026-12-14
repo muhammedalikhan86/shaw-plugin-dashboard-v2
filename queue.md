@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:25
+Updated: 2026-12-15 10:26
 
 ## Hub
 
@@ -64,6 +64,7 @@ Updated: 2026-12-15 10:25
 56. ps2 (hub 15-12): OFA-F-476 Adviser read: latest DART SOA per S-Account
 57. ps2 (hub 15-12): OFA-F-478 Adviser read: signer emails per S-Account
 58. ps2 (hub 15-12): OFA-F-480 Audit log filter in the board layout
+59. shell (hub 15-12): SHELL-F-292 Table filter dialog: full-row drop-down and
 
 ## Designer rows (out with the designer)
 
@@ -111,6 +112,7 @@ Sync when the designer says done.
 | | 4 | SHELL-F-287 | UAT 26: Act As test accounts off in Production by code, switch removed | Functional | 2 | shell / Raised 15-12 |
 | | 4 | SHELL-F-288 | UAT 26: Release runbook 5.1.4 lists the nine missing switches | Functional | 1 | shell / Raised 15-12 |
 | | 4 | SHELL-F-289 | UAT 26: Held test lines and ps2 G3 | Functional | 1 | shell / Raised 15-12 |
+| | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
