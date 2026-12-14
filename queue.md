@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:37
+Updated: 2026-12-14 15:39
 
 ## Hub
 
@@ -17,7 +17,7 @@ Updated: 2026-12-14 15:37
 | 6 | Adviser business tests adjusted to the 14-12 changes: flow-16 new screen words; lift @skip 15.7 in flow-13-15 | advisor | With advisor G1 |
 | 7 | Toolkit filter chip outlined, Clear filters neutral, per board | shell | With shell G3 |
 | 8 | Raise a Portfolio Services item: faster ArrangementEvent writes (typical response 2.15 s, target 2 s) | hub | To raise |
-Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5
+| 9 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 
 
 ### Backlog (unscheduled)
