@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 12:22
+Updated: 2026-12-14 12:30
 
 ## Hub
 
@@ -36,6 +36,15 @@ Updated: 2026-12-14 12:22
 
 **UAT 26**
 1. The last release before production (function complete); release when Muhammed says go.
+2. ps (hub 14-12): OFA-F-457 Audit log rework with entry dialog and searchable
+3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
+4. ps (hub 14-12): OFA-F-461 delete the Account lookup page and its code
+5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
+6. shell (hub 14-12): SHELL-F-276 Developer page activity card with three tabs
+7. shell (hub 14-12): SHELL-F-277 Plugin health card with scrolling hover cards
+8. shell (hub 14-12): LANDING-PAGE-F-004 landing page for the development team
+9. shell (hub 14-12): SHELL-F-278 Events Board setting opens the Events tab
+10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
 
 ## Designer rows (out with the designer)
 
@@ -88,6 +97,10 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / Raised 14-12 |
+| | X | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / Raised 14-12 |
+| | X | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / Raised 14-12 |
+| | X | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / Raised 14-12 |
 
 ## Portfolio Services (pointer: idle)
 
@@ -98,6 +111,10 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / Raised 14-12 |
+| | X | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps / Raised 14-12 |
+| | X | OFA-B-723 | UAT 26: arrangement record widths and folded Renewal tracker band | Functional | 1 | ps / Raised 14-12 |
 
 ## Portfolio Services 2 (pointer: idle)
 
@@ -119,6 +136,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / Raised 14-12 |
 
 ## Compliance (pointer: idle)
 
