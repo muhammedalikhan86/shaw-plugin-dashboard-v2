@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 08:33
+Updated: 2026-12-15 08:35
 
 ## Hub
 
@@ -65,7 +65,6 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| B225 | Home: Personalise (add, remove, move, resize cards within min/max grid; saved per user) | shell | Open |
 | O166 | Settings, Import data: pilot load dialog has no body (board defect) | ps | Open |
 | O167 | Settings, Reports and recipients: Reporting Configurations card clipped; Add a note below the card foot (board defect, against O79) | ps | Open |
 | O168 | Download to print and sign: Signers, Salutation and per-signer format lost at the 14-12 sync, Download always greyed (board defect, against O147) | ps | Open |
@@ -102,13 +101,13 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle; group 4 waits on B225)
+## Shell (pointer: ready: group 4 (SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / waits on design row B225 (not drawn yet); tier: component |
-| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / waits on design row B225 (not drawn yet); tier: component |
-| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / waits on design row B225 (not drawn yet); tier: component |
+| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
+| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
+| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
 
 ### Backlog (unscheduled)
 
