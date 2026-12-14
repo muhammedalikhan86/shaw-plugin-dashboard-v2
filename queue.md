@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:13
+Updated: 2026-12-15 10:21
 
 ## Hub
 
@@ -61,6 +61,8 @@ Updated: 2026-12-15 10:13
 53. ps (hub 15-12): OFA-F-497 Exceptions Terminated chips and texts
 54. ps (hub 15-12): OFA-F-499 No OFA Send to the adviser shows the real email
 55. ps (hub 15-12): OFA-F-501 Drop the 11 email switches a job switch already
+56. ps2 (hub 15-12): OFA-F-476 Adviser read: latest DART SOA per S-Account
+57. ps2 (hub 15-12): OFA-F-478 Adviser read: signer emails per S-Account
 
 ## Designer rows (out with the designer)
 
@@ -68,14 +70,6 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O166 | Settings, Import data: pilot load dialog has no body (board defect) | ps | Open |
-| O167 | Settings, Reports and recipients: Reporting Configurations card clipped; Add a note below the card foot (board defect, against O79) | ps | Open |
-| O168 | Download to print and sign: Signers, Salutation and per-signer format lost at the 14-12 sync, Download always greyed (board defect, against O147) | ps | Open |
-| O169 | PS board: restore O106 Master rows that differ step (lost 14-12) | ps | Open |
-| O170 | PS board: restore O72 document preview dialog (lost 14-12) | ps | Open |
-| O171 | PS board: restore the preview dialog free text area (lost 14-12) | ps | Open |
-| O172 | PS board: Exceptions report drops Charged after termination / after the Expiry Date texts; Add or Update Master puts Reference Date below Master status | ps | Open |
-| O173 | PS board: No OFA Send to the adviser shows the real email (subject and body) in place of the dashed slot | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -157,6 +151,8 @@ Sync when the designer says done.
 | >> | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
 | | 4 | OFA-B-734 | UAT 26: Outbox tick box name and filled bulk buttons | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-B-736 | UAT 26: Adviser tracker cancelled renewal read (database) | Functional | 2 | ps2 / Raised 15-12 |
+| | 4 | OFA-F-476 | UAT 26: Adviser read: latest DART SOA per S-Account | Functional | 2 | ps2 / Raised 15-12 |
+| | 4 | OFA-F-478 | UAT 26: Adviser read: signer emails per S-Account | Functional | 2 | ps2 / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
