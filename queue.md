@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 09:58
+Updated: 2026-12-15 10:12
 
 ## Hub
 
@@ -12,7 +12,6 @@ Updated: 2026-12-15 09:58
 | 4 | Page Clear filters neutral: the rest, inside OFA-F-485 (chip SHELL-B-315 and OFA-F-457 are on main) | ps2 | With ps2 G3 (in Integration) |
 | 5 | Two held test lines after merges: layout.spec.ts:258 (ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
 | 9 | Triage and switch-cut batch (Muhammed 15-12), raised by each worker at its next go: ps: OFA-B-733 record links keep sidebar and page on refresh (2), page search 'Import' wording plus clean-ups 5-7 (1), Exceptions report: Terminated 'Form requested' becomes a green chip like 'Reviewed', drop the 'Charged after termination' and 'Charged after the Expiry Date' texts; Add or Update Master: Reference Date below Master status (as Termination date is) and the dialog's alignment as the board draws it (width 640, header, Note position, S-Account field; screenshot 2026-12-15-add-update.png) (2, with design row O172), drop the 11 emailsender children a job switch already guards (pairs checked in code), No OFA 'Send to the adviser' shows the real email (subject and body) from a new preview read in place of the fixed sentence (3, with a design row); ps2: Outbox tick box accessible name (1), Outbox 'Don't send selected' and 'Change To and CC' filled as the board draws them, not outlined (1, with the tick box), cancelled renewal not Expired on the Adviser tracker, database (2), Renewal tracker 'Correct an issue' gets O157's 'Add attachments (optional)' with the API storing the files (ruled out of OFA-F-477 15-12; size at raise), Audit log 'Filter · Audit log' dialog built exactly as the board draws it (O140, O146: Who, Action, From, To, S-Account drop-down with search, Select all and No S-Account; Muhammed's screenshot docs/design/screenshots/2026-12-15-ps-audit-filter.png), app still shows the old design (size at raise); advisor: OFA Notification Form as the board (B227): Platform accounts tab's Reference Date and Payment frequency line up with the fields above (screenshot 2026-12-15-adv-ini-ofa-1.png), Service questions and notes tab fits with no inner scrollbar (2026-12-15-adv-ini-ofa-2.png) (1 together); ADVISOR-DASHBOARD-F-228 SOA eye, disabled with tip when no SOA (2), tracker Cancelled label (1, after ps2's), corrected notice in record history (1, after ps2 G3), signer email pick-list read (2), signatory test S20114 re-run investigation (1), drop alwaysoneditors, remove the unreachable 'This view is on its way' card; compliance: History 'ExceptionsReport' wording (1, after ps G2), drop Wording:ClientWordingsOnly; shell: Later (backlog, not critical): every table's value filter becomes a multi-pick drop-down by default (Renewal tracker Status shows single select today; screenshot docs/design/screenshots/2026-12-15-ps-ren-filter.png), with a design row so the boards draw it; actas.testaccounts becomes a not-Production check, release runbook 5.1.4 gets the 9 missing switches, plus the stale comment (#11) with its two held lines; ps2 also fixes the stale PMBook note (#10) at its next finish and raises a Later clean-up for the unused old tracker routes (#19); flaky tests (#13, #21): re-run once and watch; leftover S20077 test data (#20): left as is | hub | ps and ps2 after G2/G3 merge; shell, advisor, compliance when reopened |
-| 10 | Fresh start: once ps G2 and ps2 G3 merge, Muhammed closes ps and ps2; the hub then opens fresh ps, ps2, shell, advisor and compliance and gives each its next go with row 9's items | hub | After ps G2 and ps2 G3 merge |
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks; restart it after each merge so the merged screens show | hub | Up since 15-12 morning; down when Muhammed is done |
 | 12 | Muhammed's test bucket: PS 'Add an Initial OFA by hand' (OFA-F-491) and Overview 'Add an OFA by hand' (OFA-F-489); tell him with screen paths when they merge | hub | After ps2 G4 merges |
 
@@ -52,6 +51,11 @@ Updated: 2026-12-15 09:58
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
 44. ps2 (hub 15-12): OFA-F-468 Audit log multi-pick drop-downs with search
 45. ps2 (hub 15-12): OFA-F-470 Adviser form Save/Send with several platform accounts
+46. shell (hub 15-12): SHELL-F-287 Act As test accounts off in Production by code
+47. shell (hub 15-12): SHELL-F-288 Release runbook 5.1.4 lists the nine missing
+48. shell (hub 15-12): SHELL-F-289 Held test lines after
+49. ps2 (hub 15-12): OFA-B-734 Outbox tick box name and filled bulk buttons
+50. ps2 (hub 15-12): OFA-B-736 Adviser tracker cancelled renewal read (database)
 
 ## Designer rows (out with the designer)
 
@@ -89,40 +93,42 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | REL-039 | Later: plan item 15: during the dry run, portal figures checked against the source system for 3 to 5 production accounts | Functional | ?? | Raised 07-12 |
 | | X | REL-040 | Later: plan item 19: backups: one restore test; the SQL Agent jobs scripted for DB2 | Functional | ?? | Raised 07-12 |
-| | X | REL-041 | Later: plan item 24: security review and secrets, starting with database credentials. Ambiguous: after go-live or sooner | Functional | ?? | Raised 07-12 |
 | | X | REL-046 | Later: plan item 32: UAT exit criteria: all UAT 20 test cases pass, no open critical or high bugs, a sign-off period with Nick's and Luke's sign-off. Ambiguous: the period's length | Functional | 0 | Raised 07-12 |
-| | X | REL-047 | Later: Pathway to Production section on the hub status page: every open critical, high and medium item blocking the production release, plus the go-live activities, each with owner and status (replaces SHELL-F-240). Ambiguous: how each PMBook marks critical, high and medium | Functional | ?? | Raised 07-12; hub-owned; severity source first |
 | | X | REL-048 | Later: go-live check: Sync fees tested on production once deployed (UAT refuses the job, OFA-F-323) | Functional | 1 | Raised 07-12; after REL-016; Muhammed |
 | | X | REL-024 | HK: Handover: training, user documents, sign-off | Functional | ?? | Unsized |
-| | X | REL-034 | HK: Remove the unused database attachment store (PS, Adviser, Compliance APIs; OFA-F-032 retired) | Functional | ?? | After go-live |
 | | X | REL-052 | Later: Function complete: UAT 26 released | Functional | 0 | Raised 14-12 |
 | | X | REL-050 | Later: UAT 25 load test results accepted | Functional | 0 | Raised 14-12 |
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 4 (SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006))
+## Shell (pointer: group 4: SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
-| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
-| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12; B225 drawn 14-12); tier: component |
+| >> | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / go given (hub 15-12); tier: affected |
+| >> | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / go given (hub 15-12); tier: affected |
+| >> | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / go given (hub 15-12); tier: affected |
+| | 4 | SHELL-F-287 | UAT 26: Act As test accounts off in Production by code, switch removed | Functional | 2 | shell / Raised 15-12 |
+| | 4 | SHELL-F-288 | UAT 26: Release runbook 5.1.4 lists the nine missing switches | Functional | 1 | shell / Raised 15-12 |
+| | 4 | SHELL-F-289 | UAT 26: Held test lines and ps2 G3 | Functional | 1 | shell / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | SHELL-F-290 | Later: Table value filters multi-pick by default | Functional | 3 | shell / Raised 15-12 |
+| | X | SHELL-F-291 | Later: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / Raised 15-12 |
 
-## Portfolio Services (pointer: ready: group 3 (OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487))
+## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / ready, group 3 (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| >> | 3 | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / go given (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -130,20 +136,27 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 
-## Portfolio Services 2 (pointer: ready: group 4 (OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470))
+## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / ready, group 4 (hub 14-12); tier: affected |
-| ready | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / ready, group 4 (hub 15-12); tier: affected |
-| ready | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / ready, group 4 (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| | 4 | OFA-B-734 | UAT 26: Outbox tick box name and filled bulk buttons | Functional | 2 | ps2 / Raised 15-12 |
+| | 4 | OFA-B-736 | UAT 26: Adviser tracker cancelled renewal read (database) | Functional | 2 | ps2 / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | OFA-F-472 | Later: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / Raised 15-12 |
+| | X | OFA-F-474 | Later: Retire the old tracker correction routes | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-738 | Later: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-740 | Later: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-742 | Later: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
 
 ## Advisor (pointer: idle)
 
