@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:05
+Updated: 2026-12-14 13:07
 
 ## Hub
 
@@ -59,6 +59,7 @@ Updated: 2026-12-14 13:05
 22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
 23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
 24. ps2 (hub 14-12): OFA-F-464 OFA notification form CAT questions
+25. ps (hub 14-12): OFA-B-731 salutation changes show on both sides (Adviser
 
 ## Designer rows (out with the designer)
 
@@ -142,6 +143,7 @@ Sync when the designer says done.
 | | X | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / Raised 14-12 |
 | | X | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / Raised 14-12 |
 | | X | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / Raised 14-12 |
+| | X | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps / Raised 14-12 |
 
 ## Portfolio Services 2 (pointer: idle)
 
