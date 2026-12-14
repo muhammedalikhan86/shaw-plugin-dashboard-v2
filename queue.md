@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:02
+Updated: 2026-12-14 13:05
 
 ## Hub
 
@@ -58,6 +58,7 @@ Updated: 2026-12-14 13:02
 21. ps (hub 14-12): OFA-F-475 Renewal tracker: preview signed and paper copies
 22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
 23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
+24. ps2 (hub 14-12): OFA-F-464 OFA notification form CAT questions
 
 ## Designer rows (out with the designer)
 
@@ -152,6 +153,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-B-730 | Later: PS Audit log filter dialog adopts the shell table-tools fix | Functional | 1 | Held: depends on SHELL-F-275 (not raised; misalignment work parked, Muhammed 11-12) |
+| | X | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / Raised 14-12 |
 
 ## Advisor (pointer: idle)
 

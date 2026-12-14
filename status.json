@@ -156,9 +156,9 @@
    "stage": "deploy",
    "start": "2026-11-23",
    "pointsDone": 1469.5,
-   "pointsRemaining": 105.0,
-   "pointsTotal": 1574.5,
-   "itemsRemaining": 38,
+   "pointsRemaining": 110.0,
+   "pointsTotal": 1579.5,
+   "itemsRemaining": 39,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -425,22 +425,22 @@
     "rateWhole": 23.92
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-15",
+    "optimistic": "2026-12-16",
     "likely": "2026-12-16",
-    "pessimistic": "2026-12-21",
+    "pessimistic": "2026-12-22",
     "rateLast10": 21.5,
     "rateWhole": 105.16
    }
   },
   "overall": {
-   "optimistic": "2026-12-15",
+   "optimistic": "2026-12-16",
    "likely": "2026-12-16",
-   "pessimistic": "2026-12-21",
+   "pessimistic": "2026-12-22",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 287.07,
-   "pointsRemaining": 105.0,
-   "itemsRemaining": 38
+   "pointsRemaining": 110.0,
+   "itemsRemaining": 39
   }
  },
  "milestones": [
@@ -531,7 +531,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-14T13:02:49+11:00",
+ "updatedAt": "2026-12-14T13:05:22+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -10906,6 +10906,11 @@
    "at": "2026-12-14T13:02:49+11:00",
    "change": "auto: hub main 354ad42f8",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-14T13:05:22+11:00",
+   "change": "auto: hub main 69638d365",
+   "pointsRaised": 5.0
   }
  ],
  "foundDuringBuild": {
@@ -10929,10 +10934,10 @@
   {
    "id": "Portfolio Services",
    "item": "Portfolio Services: bug fixes, discoveries and changes raised after the build",
-   "size": 59,
+   "size": 64,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 16 items; held: OFA-F-465, OFA-B-730"
+   "status": "Open, 17 items; held: OFA-F-465, OFA-B-730"
   },
   {
    "id": "Adviser",
