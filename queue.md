@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 12:42
+Updated: 2026-12-14 12:43
 
 ## Hub
 
@@ -61,6 +61,7 @@ Sync when the designer says done.
 | O146 | PS Audit log: the S-Account filter box for rows with no S-Account reads No S-Account (OFA-F-447) | ps2 | Open |
 | O147 | PS send dialog keeps only a note (OFA-B-720) | ps2 | Open |
 | B222 | Adviser Back Office Requests S-Account on one line | advisor | Open |
+| O151 | PS Overview cards open by default (user ask, OFA-F-463) | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
