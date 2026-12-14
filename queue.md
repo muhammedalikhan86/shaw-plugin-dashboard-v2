@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:28
+Updated: 2026-12-14 13:29
 
 ## Hub
 
@@ -18,6 +18,8 @@ Updated: 2026-12-14 13:28
 
 1. Triage the 2026-12-14 design changes with Muhammed into items (sync done, 21e90b4a1)
 2. Triage the 2026-12-14 PS demo feedback and bugs with Muhammed into items
+3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
+4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
 
 ### Backlog (unscheduled)
 
