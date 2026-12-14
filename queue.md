@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 12:43
+Updated: 2026-12-14 12:59
 
 ## Hub
 
@@ -51,6 +51,13 @@ Updated: 2026-12-14 12:43
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
 15. ps (hub 14-12): OFA-B-729 Outbox selects and counts only emails that will go
 16. ps (hub 14-12): OFA-F-465 prior months exceptions test data in the day-one
+17. ps (hub 14-12): OFA-F-467 Exceptions report wording, Status column
+18. ps (hub 14-12): OFA-F-469 Add or Update Master dialog
+19. ps (hub 14-12): OFA-F-471 Terminated tab lists only accounts charged after
+20. ps (hub 14-12): OFA-F-473 Outbox: edit an email subject and body before
+21. ps (hub 14-12): OFA-F-475 Renewal tracker: preview signed and paper copies
+22. ps (hub 14-12): OFA-F-477 Renewal tracker: one correction screen for every
+23. advisor (hub 14-12): ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2
 
 ## Designer rows (out with the designer)
 
@@ -127,7 +134,13 @@ Sync when the designer says done.
 | | X | OFA-B-725 | UAT 26: Renewal tracker cancelled request shows Cancelled, not Expired | Functional | 2 | ps / Raised 14-12 |
 | | X | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / Raised 14-12 |
 | | X | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps / Raised 14-12 |
-| held | X | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / held (hub 14-12): waits on the Exceptions report amendment |
+| held | X | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / held (hub 14-12): waits on OFA-F-467, OFA-F-469, OFA-F-471 |
+| | X | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / Raised 14-12 |
+| | X | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-475 | UAT 26: Renewal tracker: preview signed and paper copies; Acceptance date column | Functional | 5 | ps / Raised 14-12 |
+| | X | OFA-F-477 | UAT 26: Renewal tracker: one correction screen for every renewal form field | Functional | 8 | ps / Raised 14-12 |
 
 ## Portfolio Services 2 (pointer: idle)
 
@@ -150,6 +163,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-B-261 | UAT 26: Back Office Requests S-Account on one line; waits on the designer B222 fix | Functional | 1 | advisor / Raised 14-12 |
+| | X | ADVISOR-DASHBOARD-F-223 | UAT 26: OFA notification form asks the CAT 1 or CAT 2 questions by the Adviser category | Functional | 5 | advisor / Raised 14-12 |
 
 ## Compliance (pointer: idle)
 
