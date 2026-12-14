@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 08:39
+Updated: 2026-12-15 08:44
 
 ## Hub
 
@@ -12,7 +12,7 @@ Updated: 2026-12-15 08:39
 | 4 | Page Clear filters neutral: the rest, inside OFA-F-485 (chip SHELL-B-315 and OFA-F-457 are on main) | ps2 | With ps2 G3 (in Integration) |
 | 5 | Two held test lines after merges: layout.spec.ts:258 (after OFA-F-467, ps G2) and ofa-team.steps.ts:238 (after ps2 G3); the rest of the parity and runbook sweep is on main (e132accc7) | shell | After ps G2 and ps2 G3 merge |
 | 7 | Impacted areas list for Muhammed's own parity (hub writes it); the complete test run and the detailed parity are deferred until token conservation ends (Muhammed 15-12) | hub | After ps G2 and ps2 G3 merge |
-| 9 | Self-triage, once every bug and issue from the run is piled up: triage them together, queue one only with concrete evidence it is a bug and not intended behaviour (else leave it for Muhammed's morning triage), then group the taken ones into the best groups per worker with the hub setting Developer/Reviewer, test tier, Integration and Review | hub | After 7, when the run has finished |
+| 9 | Triage and switch-cut batch (Muhammed 15-12), raised by each worker at its next go: ps: OFA-B-733 record links keep sidebar and page on refresh (2), page search 'Import' wording plus clean-ups 5-7 (1), drop the 11 emailsender children a job switch already guards (pairs checked in code); ps2: Outbox tick box accessible name (1), cancelled renewal not Expired on the Adviser tracker, database (2); advisor: ADVISOR-DASHBOARD-F-228 SOA eye, disabled with tip when no SOA (2), tracker Cancelled label (1, after ps2's), corrected notice in record history (1, after ps2 G3), signer email pick-list read (2), signatory test S20114 re-run investigation (1), drop alwaysoneditors; compliance: History 'ExceptionsReport' wording (1, after ps G2), drop Wording:ClientWordingsOnly; shell: actas.testaccounts becomes a not-Production check, release runbook 5.1.4 gets the 9 missing switches | hub | ps and ps2 after G2/G3 merge; shell, advisor, compliance when reopened |
 
 
 ### Backlog (unscheduled)
