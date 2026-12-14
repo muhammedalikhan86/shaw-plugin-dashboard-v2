@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 13:12
+Updated: 2026-12-14 13:17
 
 ## Hub
 
@@ -107,13 +107,13 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 1/2 (SHELL-F-280, SHELL-F-279, SHELL-F-278, SHELL-F-277, SHELL-F-276, LANDING-PAGE-F-004))
+## Shell (pointer: group 1: SHELL-F-280, SHELL-F-279, SHELL-F-278 go given (hub 14-12); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 1 | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / ready, group 1 (hub 14-12); tier: component |
-| ready | 1 | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / ready, group 1 (hub 14-12); tier: component |
-| ready | 1 | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / ready, group 1 (hub 14-12); tier: component |
+| >> | 1 | SHELL-F-280 | UAT 26: Refresh keeps the plugin page you were on (every plugin) | Functional | 3 | shell / go given (hub 14-12); tier: component |
+| >> | 1 | SHELL-F-279 | UAT 26: status cards open expanded and keep each user's fold | Functional | 3 | shell / go given (hub 14-12); tier: component |
+| >> | 1 | SHELL-F-278 | UAT 26: Events Board setting opens the Events tab | Functional | 1 | shell / go given (hub 14-12); tier: component |
 | ready | 2 | SHELL-F-277 | UAT 26: Plugin health card with scrolling hover cards | Functional | 2 | shell / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 2 (hub 14-12); tier: affected |
@@ -147,12 +147,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: ready: group 1/2 (OFA-F-464, OFA-B-731, OFA-F-457, OFA-B-729, OFA-F-461))
+## Portfolio Services 2 (pointer: group 1: OFA-F-464, OFA-B-731 go given (hub 14-12); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 1 | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / ready, group 1 (hub 14-12); tier: affected |
-| ready | 1 | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps2 / ready, group 1 (hub 14-12); tier: affected |
+| >> | 1 | OFA-F-464 | UAT 26: OFA notification form CAT questions, PS side (category and stored answers) | Functional | 5 | ps2 / go given (hub 14-12); tier: affected |
+| >> | 1 | OFA-B-731 | UAT 26: salutation changes show on both sides (Adviser greeting in the OFA Team review and changes view, and back) | Functional | 5 | ps2 / go given (hub 14-12); tier: affected |
 | ready | 2 | OFA-F-457 | UAT 26: Audit log rework with entry dialog and searchable filters | Functional | 5 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-B-729 | UAT 26: Outbox selects and counts only emails that will go | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
 | ready | 2 | OFA-F-461 | UAT 26: delete the Account lookup page and its code | Functional | 2 | ps2 / ready, group 2 (hub 14-12); tier: affected |
