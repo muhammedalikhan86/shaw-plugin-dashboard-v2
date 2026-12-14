@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 14:40
+Updated: 2026-12-14 14:43
 
 ## Hub
 
@@ -44,8 +44,8 @@ Updated: 2026-12-14 14:40
 3. ps (hub 14-12): OFA-F-459 Settings as one card with four tabs
 4. ps (hub 14-12): OFA-F-461 delete the Account lookup page and its code
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
-6. shell (hub 14-12): SHELL-F-276 Developer page activity card with three tabs
-8. shell (hub 14-12): LANDING-PAGE-F-004 landing page for the development team
+6. shell (hub 14-12): SHELL-F-282, SHELL-F-283 Developer page activity card with three tabs
+8. shell (hub 14-12): LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009 landing page for the development team
 10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
@@ -65,6 +65,9 @@ Updated: 2026-12-14 14:40
 27. ps (hub 14-12): OFA-F-479 confirm a client closure fee off from the
 28. ps (hub 14-12): OFA-F-481 a refresh keeps the counter list and Settings tab
 29. ps2 (hub 14-12): OFA-B-730 PS Audit log filter dialog adopts the shell
+30. shell (hub 14-12): SHELL-F-281 Home cards carry an optional min/max grid size
+31. shell (hub 14-12): LANDING-PAGE-F-005 Personalise Home: add, remove and move cards
+32. shell (hub 14-12): LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max
 
 ## Designer rows (out with the designer)
 
@@ -106,12 +109,18 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 3 (SHELL-F-276, LANDING-PAGE-F-004))
+## Shell (pointer: ready: group 3/4 (SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-281, LANDING-PAGE-F-005, LANDING-PAGE-F-006))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 3 | SHELL-F-276 | UAT 26: Developer page activity card with three tabs | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
-| ready | 3 | LANDING-PAGE-F-004 | UAT 26: landing page for the development team | Functional | 8 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | SHELL-F-282 | UAT 26: Developer page activity card with three tabs | Functional | 5 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | SHELL-F-283 | UAT 26: Developer page activity card with three tabs | Functional | 3 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | LANDING-PAGE-F-007 | UAT 26: landing page for the development team | Functional | 2 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | LANDING-PAGE-F-008 | UAT 26: landing page for the development team | Functional | 3 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 3 | LANDING-PAGE-F-009 | UAT 26: landing page for the development team | Functional | 5 | shell / ready, group 3 (hub 14-12); tier: affected |
+| ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
+| ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
+| ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
 
 ### Backlog (unscheduled)
 
