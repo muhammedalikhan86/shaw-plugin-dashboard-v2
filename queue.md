@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:58
+Updated: 2026-12-15 04:09
 
 ## Hub
 
@@ -33,11 +33,9 @@ Updated: 2026-12-15 03:58
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17).
 1. The last release before production (function complete); release when Muhammed says go.
 5. ps (hub 14-12): OFA-B-723 arrangement record widths and folded Renewal
-6. shell (hub 14-12): SHELL-F-282, SHELL-F-283 Developer page activity card with three tabs
-8. shell (hub 14-12): LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009 landing page for the development team
 10. advisor (hub 14-12): ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 13. ps (hub 14-12): OFA-B-725 Renewal tracker cancelled request shows Cancelled
@@ -56,7 +54,6 @@ Updated: 2026-12-15 03:58
 30. shell (hub 14-12): SHELL-F-281 Home cards carry an optional min/max grid size
 31. shell (hub 14-12): LANDING-PAGE-F-005 Personalise Home: add, remove and move cards
 32. shell (hub 14-12): LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max
-33. shell (hub 14-12): SHELL-F-284 Developer page tabs: Feature switches and Pilots
 34. ps (hub 14-12): OFA-F-483 Overview bar bands: expired fee not confirmed off
 35. ps (hub 14-12): OFA-F-485 Applied filters as chips inside the table card
 36. ps (hub 14-12): OFA-F-487 Settings: PS amends the insurance platform list
@@ -64,9 +61,7 @@ Updated: 2026-12-15 03:58
 38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
 39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
 40. advisor (hub 14-12): ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window
-41. shell (hub 15-12): SHELL-B-315 Toolkit filter chip outlined
 42. shell (hub 15-12): SHELL-F-285 Toolkit multi-pick drop-down with search
-43. shell (hub 15-12): SHELL-F-286 Plugin Context: optional navigateToShellPage
 44. ps2 (hub 15-12): OFA-F-468 Audit log multi-pick drop-downs with search
 
 ## Designer rows (out with the designer)
@@ -111,22 +106,14 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 3: SHELL-F-282, SHELL-F-283, LANDING-PAGE-F-007, LANDING-PAGE-F-008, LANDING-PAGE-F-009, SHELL-F-284, SHELL-B-315, SHELL-F-286 Integration since 04:50 (affected); next: group 4)
+## Shell (pointer: group 4: SHELL-F-285 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | SHELL-F-282 | UAT 26: Developer page activity card with three tabs | Functional | 5 | shell / Integration since 04:50 (affected) |
-| >> | 3 | SHELL-F-283 | UAT 26: Developer page activity card with three tabs | Functional | 3 | shell / Integration since 04:50 (affected) |
-| >> | 3 | LANDING-PAGE-F-007 | UAT 26: landing page for the development team | Functional | 2 | shell / Integration since 04:50 (affected) |
-| >> | 3 | LANDING-PAGE-F-008 | UAT 26: landing page for the development team | Functional | 3 | shell / Integration since 04:50 (affected) |
-| >> | 3 | LANDING-PAGE-F-009 | UAT 26: landing page for the development team | Functional | 5 | shell / Integration since 04:50 (affected) |
-| >> | 3 | SHELL-F-284 | UAT 26: Developer page tabs: Feature switches and Pilots; account menu Developer only | Functional | 3 | shell / Integration since 04:50 (affected) |
-| >> | 3 | SHELL-B-315 | UAT 26: Toolkit filter chip outlined, Clear filters neutral, per board | Functional | 1 | shell / Integration since 04:50 (affected) |
-| >> | 3 | SHELL-F-286 | UAT 26: Plugin Context: optional navigateToShellPage, so a plugin opens a shell page | Functional | 2 | shell / Integration since 04:50 (affected) |
+| >> | 4 | SHELL-F-285 | UAT 26: Toolkit multi-pick drop-down with search, Select all, Add; optional fixed chip (opt-in) | Functional | 3 | shell / go given (hub 15-12); tier: affected |
 | ready | 4 | SHELL-F-281 | UAT 26: Home cards carry an optional min/max grid size; each user Home layout is saved | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-005 | UAT 26: Personalise Home: add, remove and move cards, saved per user | Functional | 5 | shell / ready, group 4 (hub 14-12); tier: component |
 | ready | 4 | LANDING-PAGE-F-006 | UAT 26: Personalise Home: resize a card within its min/max | Functional | 3 | shell / ready, group 4 (hub 14-12); tier: component |
-| ready | 4 | SHELL-F-285 | UAT 26: Toolkit multi-pick drop-down with search, Select all, Add; optional fixed chip (opt-in) | Functional | 3 | shell / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
