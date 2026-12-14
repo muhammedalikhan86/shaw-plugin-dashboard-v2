@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-14 15:15
+Updated: 2026-12-14 15:18
 
 ## Hub
 
@@ -16,8 +16,6 @@ Updated: 2026-12-14 15:15
 | 6 | Runbook wording: compliance-officer.md 12.6 to client wordings only; uat-20/automation.md OFA-F-399 wording | hub | Owed |
 | 7 | Live proof of Compliance 2.11, 11.1 and month cycle 1.2 and 8.5 | shell | Owed |
 
-1. Triage the 2026-12-14 design changes with Muhammed into items (sync done, 21e90b4a1)
-2. Triage the 2026-12-14 PS demo feedback and bugs with Muhammed into items
 3. Resume at 02:05 on 15-12 (weekly reset): design sync if back, then the queued groups
 4. After every UAT 26 group is merged (post-reset): complete test run and parity checks (authorised by Muhammed 14-12)
 5. Last overnight step: local-machine load test, every other stack down first
