@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 03:15
+Updated: 2026-12-15 03:29
 
 ## Hub
 
@@ -138,16 +138,16 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 1: OFA-F-459, OFA-F-481 Integration since 03:16 (affected); next: group 2)
+## Portfolio Services (pointer: group 1/2: OFA-F-459, OFA-F-481, OFA-F-467, OFA-F-469, OFA-F-471, OFA-F-465 built, waiting merge ffde39147; next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / Integration since 03:16 (affected) |
-| >> | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / Integration since 03:16 (affected) |
-| ready | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / ready, group 2 (hub 14-12); tier: affected |
-| ready | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / released from hold (hub 14-12): grouped with OFA-F-467, OFA-F-469, OFA-F-471 (ps group 2) |
+| >> | 1 | OFA-F-459 | UAT 26: Settings as one card with four tabs | Functional | 8 | ps / built, waiting merge ffde39147 |
+| >> | 1 | OFA-F-481 | UAT 26: a refresh keeps the counter list and Settings tab (with SHELL-F-280) | Functional | 1 | ps / built, waiting merge ffde39147 |
+| >> | 2 | OFA-F-467 | UAT 26: Exceptions report wording, Status column, no Notes/Open record, no Since column | Functional | 5 | ps / go given (hub 15-12); tier: affected |
+| >> | 2 | OFA-F-469 | UAT 26: Add or Update Master dialog: reference date, product, payment frequency, Terminated can go Active | Functional | 5 | ps / go given (hub 15-12); tier: affected |
+| >> | 2 | OFA-F-471 | UAT 26: Terminated tab lists only accounts charged after termination | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| >> | 2 | OFA-F-465 | UAT 26: prior months exceptions test data in the day-one seed | Functional | 3 | ps / go given (hub 15-12); tier: affected |
 | ready | 3 | OFA-F-463 | UAT 26: Overview cards open expanded and keep each user's fold | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-B-727 | UAT 26: Expired report lists expired OFAs only | Functional | 2 | ps / ready, group 3 (hub 14-12); tier: affected |
 | ready | 3 | OFA-F-479 | UAT 26: confirm a client closure fee off from the Overview closures and the arrangement record | Functional | 3 | ps / ready, group 3 (hub 14-12); tier: affected |
