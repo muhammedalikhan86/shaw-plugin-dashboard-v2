@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:28
+Updated: 2026-12-16 10:32
 
 ## Hub
 
@@ -75,6 +75,7 @@ Sync when the designer says done.
 | O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Open |
 | O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Open |
 | O190 | Correct an issue redrawn, only six things change | ps | Open |
+| O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
