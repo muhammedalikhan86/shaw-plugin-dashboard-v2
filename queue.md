@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:07
+Updated: 2026-12-16 10:09
 
 ## Hub
 
@@ -57,6 +57,7 @@ Updated: 2026-12-16 10:07
 77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
 78. ps (hub 16-12): OFA-B-739 Overview Days to Expiry card built to the board
 79. ps (hub 16-12): OFA-B-741 Exceptions chips: who and when in the tooltip
+80. advisor (hub 16-12): ADVISOR-DASHBOARD-B-266 Notification form: each signer offered only their
 
 ## Designer rows (out with the designer)
 
@@ -136,10 +137,11 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 6: ADVISOR-DASHBOARD-B-266 go given (hub 16-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 2 | advisor / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
