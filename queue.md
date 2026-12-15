@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:38
+Updated: 2026-12-15 12:42
 
 ## Hub
 
@@ -76,6 +76,7 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
+| O176 | PS Overview: Expired band shows the existing Expired report in place of the master table, with its title line; band again or another band returns | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
