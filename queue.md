@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:19
+Updated: 2026-12-15 12:21
 
 ## Hub
 
@@ -68,6 +68,7 @@ Updated: 2026-12-15 12:19
 69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
 70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
 71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
+72. ps (hub 15-12): OFA-F-503 Expired report becomes an Overview filter
 
 ## Designer rows (out with the designer)
 
@@ -75,6 +76,7 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
+| O175 | PS Overview master: expired platform-account rows get the Confirm fee turned off button (as O159), no Confirmed on the expired report text | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -134,6 +136,7 @@ Sync when the designer says done.
 | | 4 | OFA-F-499 | UAT 26: No OFA Send to the adviser shows the real email (O173) | Functional | 3 | ps / Raised 15-12 |
 | | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
+| | 3 | OFA-F-503 | UAT 26: Expired report becomes an Overview filter; confirm expired fee off from the master rows | Functional | 5 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
