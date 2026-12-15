@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 11:15
+Updated: 2026-12-15 11:22
 
 ## Hub
 
@@ -65,6 +65,7 @@ Updated: 2026-12-15 11:15
 65. advisor (hub 15-12): ADVISOR-DASHBOARD-F-229 Signer email pick-list
 66. ps2 (hub 15-12): OFA-F-482 Initial OFA read returns the platform accounts
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
+69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
 
 ## Designer rows (out with the designer)
 
@@ -130,6 +131,7 @@ Sync when the designer says done.
 | | 4 | OFA-F-497 | UAT 26: Exceptions Terminated chips and texts, Master dialog layout (O172) | Functional | 2 | ps / Raised 15-12 |
 | | 4 | OFA-F-499 | UAT 26: No OFA Send to the adviser shows the real email (O173) | Functional | 3 | ps / Raised 15-12 |
 | | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
+| | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
