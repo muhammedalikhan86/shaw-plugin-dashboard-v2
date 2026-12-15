@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:19
+Updated: 2026-12-16 10:21
 
 ## Hub
 
@@ -144,7 +144,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 5 | advisor / go given (hub 16-12); tier: affected |
+| >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 3 | advisor / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
