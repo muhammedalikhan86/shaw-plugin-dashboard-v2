@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:52
+Updated: 2026-12-15 12:56
 
 ## Hub
 
@@ -86,7 +86,6 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O176 | PS Overview: Expired band shows the existing Expired report in place of the master table, with its title line; band again or another band returns | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -117,18 +116,18 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 5: SHELL-F-290, SHELL-F-291 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 5 | SHELL-F-290 | UAT 26: Table value filters multi-pick by default | Functional | 3 | shell / go given (hub 15-12); tier: component |
+| >> | 5 | SHELL-F-291 | UAT 26: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / go given (hub 15-12); tier: component |
 | | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / Raised 15-12 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-290 | UAT 26: Table value filters multi-pick by default | Functional | 3 | shell / Raised 15-12 |
-| | X | SHELL-F-291 | UAT 26: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / Raised 15-12 |
 
 ## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12); next: group 4)
 
@@ -153,7 +152,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board first: design row O176 |
+| held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board has withdrawn O175 changes; waits on Muhammed |
 
 ## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12); next: group 5)
 
