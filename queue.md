@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 15:06
+Updated: 2026-12-15 15:10
 
 ## Hub
 
@@ -66,6 +66,7 @@ Updated: 2026-12-15 15:06
 91. ps2 (hub 15-12): OFA-F-494 PS add dialogs fixed size
 92. shell (hub 15-12): SHELL-F-295 Status cards open closed on a first visit
 93. advisor (hub 15-12): ADVISOR-DASHBOARD-F-233 Adviser status cards open closed on a first visit
+94. ps2 (hub 15-12): OFA-B-746 Renewal tracker expanded rows line up with their
 
 ## Designer rows (out with the designer)
 
@@ -145,10 +146,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: held: OFA-F-474)
+## Portfolio Services 2 (pointer: group 6: OFA-B-746 go given (hub 15-12); next: group 5)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 6 | OFA-B-746 | UAT 26: Renewal tracker expanded rows line up with their columns | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | held | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / held (hub 15-12): waits on the Correct an issue rework (O178) |
 
 ### Backlog (unscheduled)
