@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:00
+Updated: 2026-12-16 10:03
 
 ## Hub
 
@@ -62,6 +62,11 @@ Sync when the designer says done.
 | Row | Item | For | Status |
 |---|---|---|---|
 | O182 | Overview foldable cards drawn closed on a first visit (OFA-F-463) | ps | Open |
+| O183 | No text under any table chip, every app; line into the tooltip | ps | Open |
+| O184 | Every table value filter is the Adviser picker, every app | shell | Open |
+| O185 | Add an Initial OFA by hand text matches the window | ps | Open |
+| O186 | Notification form greeting follows the build | advisor | Open |
+| O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
