@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 14:40
+Updated: 2026-12-15 14:43
 
 ## Hub
 
@@ -75,6 +75,7 @@ Sync when the designer says done.
 | Row | Item | For | Status |
 |---|---|---|---|
 | O178 | PS Renewal tracker: Correct an issue becomes edit-and-re-issue (prefilled notice details, locked warehouse fields, Preview, Re-issue, required note) | ps2 | Open |
+| O179 | PS add dialogs (Overview Add an OFA by hand, Initial OFAs Add an Initial OFA by hand): remove How the client signs and Salutation | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
