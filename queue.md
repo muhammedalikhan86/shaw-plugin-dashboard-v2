@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 13:00
+Updated: 2026-12-15 13:07
 
 ## Hub
 
@@ -68,7 +68,6 @@ Updated: 2026-12-15 13:00
 69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
 70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
 71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
-73. ps (hub 15-12): OFA-F-505 Overview master table carries every column the
 74. ps (hub 15-12): OFA-F-509 Expired band shows the Expired report in place of
 75. shell (hub 15-12): SHELL-F-290 Table value filters multi-pick by default
 76. shell (hub 15-12): SHELL-F-291 Filter chip says its filter and value count to
@@ -87,6 +86,7 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
+| O177 | Undo O175 entirely on the PS board; keep O176 | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -147,14 +147,13 @@ Sync when the designer says done.
 | | 4 | OFA-F-499 | UAT 26: No OFA Send to the adviser shows the real email (O173) | Functional | 3 | ps / Raised 15-12 |
 | | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
-| | 3 | OFA-F-505 | UAT 26: Overview master table carries every column the board draws | Functional | 3 | PMBook row with the code |
 | ready | 4 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board has withdrawn O175 changes; waits on Muhammed |
+| held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board first: design row O177 (undo O175) |
 
 ## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12); next: group 5)
 
