@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 14:45
+Updated: 2026-12-15 14:48
 
 ## Hub
 
@@ -77,6 +77,7 @@ Sync when the designer says done.
 |---|---|---|---|
 | O178 | PS Renewal tracker: Correct an issue becomes edit-and-re-issue (prefilled notice details, locked warehouse fields, Preview, Re-issue, required note) | ps2 | Open |
 | O179 | PS add dialogs (Overview Add an OFA by hand, Initial OFAs Add an Initial OFA by hand): remove How the client signs and Salutation | ps2 | Open |
+| O180 | Adviser Initial OFA form, Account tab: no signer tick boxes (read-only list); signer email is a DART pick-list (preferred default), no text field; no email blocks sending | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -162,12 +163,12 @@ Sync when the designer says done.
 | held | X | OFA-F-490 | UAT 26: Correct an issue becomes an edit-and-re-issue dialog | Functional | 5 | ps2 / held (hub 15-12): board first: design row O178 |
 | held | X | OFA-F-492 | UAT 26: PS add dialogs lose How the client signs and Salutation | Functional | 2 | ps2 / held (hub 15-12): board first: design row O179 |
 
-## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232 go given (hub 15-12))
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
-| >> | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
+| held | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / held (hub 15-12): board first: design row O180 |
 | >> | 4 | ADVISOR-DASHBOARD-B-264 | UAT 26: Service questions card scrolls: tighten padding | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-F-232 | UAT 26: Advisor tables switch on multi-pick value filters | Functional | 3 | advisor / go given (hub 15-12); tier: affected |
 | ready | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / released from hold (hub 15-12): go with advisor G4 (queue_check misreads merge e2e0a5808 as done) |
