@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:30
+Updated: 2026-12-15 12:32
 
 ## Hub
 
@@ -70,6 +70,7 @@ Updated: 2026-12-15 12:30
 71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
 72. ps (hub 15-12): OFA-F-503 Expired report becomes an Overview filter
 73. ps (hub 15-12): OFA-F-505 Overview master table carries every column the
+74. ps (hub 15-12): OFA-F-507 Retire the Confirmed fee turned off setting
 
 ## Designer rows (out with the designer)
 
@@ -139,6 +140,7 @@ Sync when the designer says done.
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
 | | 3 | OFA-F-503 | UAT 26: Expired report becomes an Overview filter; confirm expired fee off from the master rows | Functional | 5 | PMBook row with the code |
 | | 3 | OFA-F-505 | UAT 26: Overview master table carries every column the board draws | Functional | 3 | PMBook row with the code |
+| | 3 | OFA-F-507 | UAT 26: Retire the Confirmed fee turned off setting | Functional | 3 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
