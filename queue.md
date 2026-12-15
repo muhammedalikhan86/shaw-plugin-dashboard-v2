@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 13:20
+Updated: 2026-12-15 13:22
 
 ## Hub
 
@@ -87,7 +87,6 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O177 | Undo O175 entirely on the PS board; keep O176 | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -149,7 +148,7 @@ Sync when the designer says done.
 | | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
 | ready | 4 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / ready, group 4 (hub 15-12); tier: affected |
-| ready | 4 | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / ready, group 4 (hub 15-12); tier: affected |
+| ready | 4 | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / released from hold (hub 15-12): O177 back; ps G4 |
 | ready | 4 | OFA-F-511 | UAT 26: PS tables switch on multi-pick value filters | Functional | 1 | ps / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
