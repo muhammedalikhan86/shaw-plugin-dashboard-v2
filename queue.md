@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 13:17
+Updated: 2026-12-15 13:20
 
 ## Hub
 
@@ -157,15 +157,15 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12); next: group 5)
+## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 Integration since 13:19 (affected); next: group 5)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / Integration since 13:19 (affected) |
+| >> | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / Integration since 13:19 (affected) |
+| >> | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / Integration since 13:19 (affected) |
+| >> | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / Integration since 13:19 (affected) |
+| >> | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / Integration since 13:19 (affected) |
 | | 4 | OFA-B-734 | UAT 26: Outbox tick box name and filled bulk buttons | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-B-736 | UAT 26: Adviser tracker cancelled renewal read (database) | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-476 | UAT 26: Adviser read: latest DART SOA per S-Account | Functional | 2 | ps2 / Raised 15-12 |
