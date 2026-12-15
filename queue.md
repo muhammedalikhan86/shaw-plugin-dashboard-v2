@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:35
+Updated: 2026-12-16 10:37
 
 ## Hub
 
@@ -77,6 +77,7 @@ Sync when the designer says done.
 | O190 | Correct an issue redrawn, only six things change | ps | Open |
 | O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Open |
 | O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Open |
+| O193 | Note box labelled Note everywhere, every app | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
