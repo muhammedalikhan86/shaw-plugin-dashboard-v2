@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 14:16
+Updated: 2026-12-15 14:34
 
 ## Hub
 
@@ -140,11 +140,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 5: OFA-F-472, OFA-F-474, OFA-B-738, OFA-B-742, OFA-F-488, OFA-B-744 go given (hub 15-12))
+## Portfolio Services 2 (pointer: group 5: OFA-F-474, OFA-B-738, OFA-B-742, OFA-F-488, OFA-B-744 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / go given (hub 15-12); tier: affected |
+| held | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / held (hub 15-12): withdrawn by Muhammed; ps2 marks it in the PMBook |
 | >> | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
