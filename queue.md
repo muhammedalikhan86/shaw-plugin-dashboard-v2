@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 16:23
+Updated: 2026-12-15 16:25
 
 ## Hub
 
@@ -152,6 +152,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
 ## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232, ADVISOR-DASHBOARD-F-233, ADVISOR-DASHBOARD-F-229 go given (hub 15-12))
 
