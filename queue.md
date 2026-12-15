@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 17:26
+Updated: 2026-12-15 17:31
 
 ## Hub
 
@@ -49,6 +49,7 @@ Updated: 2026-12-15 17:26
 89. ps2 (hub 15-12): OFA-F-490 Correct an issue becomes an edit-and-re-issue
 90. ps2 (hub 15-12): OFA-F-492 PS add dialogs lose How the client signs and
 91. ps2 (hub 15-12): OFA-F-494 PS add dialogs fixed size
+92. ps2 (hub 15-12): OFA-B-750 Initial OFA prepare dialog shows the greeting the
 
 ## Designer rows (out with the designer)
 
@@ -111,7 +112,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7/8: OFA-F-493, OFA-F-490, OFA-F-492, OFA-F-494, OFA-F-474 building since 15:33)
+## Portfolio Services 2 (pointer: group 7/8: OFA-F-493, OFA-F-490, OFA-F-492, OFA-F-494, OFA-F-474, OFA-B-750 building since 15:33)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -120,6 +121,7 @@ Sync when the designer says done.
 | >> | 8 | OFA-F-492 | UAT 26: PS add dialogs lose How the client signs and Salutation | Functional | 2 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 8 | OFA-F-494 | UAT 26: PS add dialogs fixed size; only the platform accounts box scrolls | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 8 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 8 | OFA-B-750 | UAT 26: Initial OFA prepare dialog shows the greeting the API sends | Functional | ?? | ps2 / go given (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
