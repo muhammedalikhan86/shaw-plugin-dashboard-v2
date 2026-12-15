@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:51
+Updated: 2026-12-15 12:52
 
 ## Hub
 
@@ -130,7 +130,7 @@ Sync when the designer says done.
 | | X | SHELL-F-290 | UAT 26: Table value filters multi-pick by default | Functional | 3 | shell / Raised 15-12 |
 | | X | SHELL-F-291 | UAT 26: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / Raised 15-12 |
 
-## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12))
+## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -147,15 +147,15 @@ Sync when the designer says done.
 | | 4 | OFA-F-501 | UAT 26: Drop the 11 email switches a job switch already guards | Functional | 3 | ps / Raised 15-12 |
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
 | | 3 | OFA-F-505 | UAT 26: Overview master table carries every column the board draws | Functional | 3 | PMBook row with the code |
+| ready | 4 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / ready, group 4 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 | held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board first: design row O176 |
 
-## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12))
+## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12); next: group 5)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -171,18 +171,18 @@ Sync when the designer says done.
 | | 4 | OFA-F-480 | UAT 26: Audit log filter in the board layout, on shell toolkit options | Functional | 1 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-482 | UAT 26: Initial OFA read returns the platform accounts list | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-484 | UAT 26: Correct an issue: Client Information and Account Information only | Functional | 2 | PMBook row with the code |
+| ready | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / ready, group 5 (hub 15-12); tier: affected |
+| ready | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
+| ready | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
+| ready | 5 | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
+| ready | 5 | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
+| ready | 5 | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / Raised 15-12 |
-| | X | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
 | ready | X | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / released from hold (hub 15-12): Muhammed: keep on the master |
-| | X | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | PMBook row with the code |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229)
 
