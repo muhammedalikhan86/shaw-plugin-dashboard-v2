@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 10:51
+Updated: 2026-12-15 11:15
 
 ## Hub
 
@@ -64,6 +64,7 @@ Updated: 2026-12-15 10:51
 64. advisor (hub 15-12): ADVISOR-DASHBOARD-F-228 SOA eye on the Initial OFA form
 65. advisor (hub 15-12): ADVISOR-DASHBOARD-F-229 Signer email pick-list
 66. ps2 (hub 15-12): OFA-F-482 Initial OFA read returns the platform accounts
+68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 
 ## Designer rows (out with the designer)
 
@@ -168,12 +169,12 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-476 (ps2 G4) |
 | held | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-478 (ps2 G4) |
+| held | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-470 (ps2 G4) |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | ADVISOR-DASHBOARD-F-227 | Later: Initial OFAs: multi-account send on the Adviser side | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-470 (ps2 G4) |
 
 ## Compliance (pointer: idle)
 
