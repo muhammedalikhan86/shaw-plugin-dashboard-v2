@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:49
+Updated: 2026-12-15 12:51
 
 ## Hub
 
@@ -72,6 +72,13 @@ Updated: 2026-12-15 12:49
 74. ps (hub 15-12): OFA-F-509 Expired band shows the Expired report in place of
 75. shell (hub 15-12): SHELL-F-290 Table value filters multi-pick by default
 76. shell (hub 15-12): SHELL-F-291 Filter chip says its filter and value count to
+77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
+78. ps2 (hub 15-12): OFA-F-472 Correct an issue: Add attachments with file
+79. ps2 (hub 15-12): OFA-F-474 Retire the old tracker correction routes
+80. ps2 (hub 15-12): OFA-B-738 Tracker overflow with a signatory row open
+81. ps2 (hub 15-12): OFA-B-740 Correct an issue dollar prefix wraps
+82. ps2 (hub 15-12): OFA-B-742 Audit log duplicate styles
+83. ps2 (hub 15-12): OFA-F-488 Retire the old add-by-hand endpoint
 
 ## Designer rows (out with the designer)
 
@@ -145,7 +152,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
+| | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
 | held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board first: design row O176 |
 
 ## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12))
@@ -169,13 +176,13 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | OFA-F-472 | Later: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / Raised 15-12 |
-| | X | OFA-F-474 | Later: Retire the old tracker correction routes | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-738 | Later: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-740 | Later: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
-| | X | OFA-B-742 | Later: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / Raised 15-12 |
+| | X | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
+| | X | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
 | ready | X | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / released from hold (hub 15-12): Muhammed: keep on the master |
-| | X | OFA-F-488 | Later: Retire the old add-by-hand endpoint | Functional | 1 | PMBook row with the code |
+| | X | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | PMBook row with the code |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229)
 
