@@ -96,9 +96,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1224.0,
+   "pointsDone": 1232.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1224.0,
+   "pointsTotal": 1232.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -164,7 +164,8 @@
     "REL-024",
     "REL-039",
     "REL-053",
-    "SHELL-F-292"
+    "SHELL-F-292",
+    "OFA-B-748"
    ],
    "foundDuringBuild": {
     "pointsDone": 0.0,
@@ -178,7 +179,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 302.92,
+  "pointsPerWorkingDayWholePeriod": 303.54,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -393,8 +394,8 @@
    },
    {
     "date": "2026-12-15",
-    "pointsDone": 3967.5,
-    "pointsDoneThatDay": 184.0
+    "pointsDone": 3975.5,
+    "pointsDoneThatDay": 192.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -414,7 +415,7 @@
     "likely": "2026-12-16",
     "pessimistic": "2026-12-16",
     "rateLast10": 38.95,
-    "rateWhole": 99.85
+    "rateWhole": 100.47
    },
    "Adviser": {
     "optimistic": "2026-12-16",
@@ -444,7 +445,7 @@
    "pessimistic": "2026-12-17",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 302.92,
+   "rateWhole": 303.54,
    "pointsRemaining": 43.0,
    "itemsRemaining": 26
   }
@@ -537,7 +538,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-15T17:03:52+11:00",
+ "updatedAt": "2026-12-15T17:11:34+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -11804,6 +11805,12 @@
    "change": "auto: hub main 141391018",
    "pointsDone": 23.0,
    "pointsRaised": 9.0
+  },
+  {
+   "at": "2026-12-15T17:11:34+11:00",
+   "change": "auto: hub main 82781809e",
+   "pointsDone": 8.0,
+   "pointsRaised": 8.0
   }
  ],
  "foundDuringBuild": {
@@ -11830,7 +11837,7 @@
    "size": 19,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 8 items"
+   "status": "Open, 9 items (1 not sized yet)"
   },
   {
    "id": "Adviser",
