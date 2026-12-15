@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:11
+Updated: 2026-12-16 10:12
 
 ## Hub
 
@@ -58,6 +58,7 @@ Updated: 2026-12-16 10:11
 78. ps (hub 16-12): OFA-B-739 Overview Days to Expiry card built to the board
 79. ps (hub 16-12): OFA-B-741 Exceptions chips: who and when in the tooltip
 80. advisor (hub 16-12): ADVISOR-DASHBOARD-B-266 Notification form: each signer offered only their
+81. ps (hub 16-12): OFA-B-743 Signer emails: own DART email only
 
 ## Designer rows (out with the designer)
 
@@ -113,11 +114,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-741 go given (hub 16-12))
+## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-743, OFA-B-741 go given (hub 16-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 5 | OFA-B-739 | UAT 26: Overview Days to Expiry card built to the board, no left link | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 5 | OFA-B-743 | UAT 26: Signer emails: own DART email only, no account fallback (procs and answer review) | Functional | 5 | ps / go given (hub 16-12); tier: affected |
 | >> | 5 | OFA-B-741 | UAT 26: Exceptions chips: who and when in the tooltip, not under the chip | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
@@ -141,7 +143,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 2 | advisor / go given (hub 16-12); tier: affected |
+| >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 5 | advisor / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
