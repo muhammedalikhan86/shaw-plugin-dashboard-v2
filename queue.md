@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:42
+Updated: 2026-12-15 12:45
 
 ## Hub
 
@@ -69,6 +69,7 @@ Updated: 2026-12-15 12:42
 70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
 71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
 73. ps (hub 15-12): OFA-F-505 Overview master table carries every column the
+74. ps (hub 15-12): OFA-F-509 Expired band shows the Expired report in place of
 
 ## Designer rows (out with the designer)
 
@@ -143,6 +144,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps / Raised 15-12 |
+| held | X | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / held (hub 15-12): board first: design row O176 |
 
 ## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 go given (hub 15-12))
 
