@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 15:04
+Updated: 2026-12-15 15:06
 
 ## Hub
 
@@ -64,6 +64,8 @@ Updated: 2026-12-15 15:04
 89. ps2 (hub 15-12): OFA-F-490 Correct an issue becomes an edit-and-re-issue
 90. ps2 (hub 15-12): OFA-F-492 PS add dialogs lose How the client signs and
 91. ps2 (hub 15-12): OFA-F-494 PS add dialogs fixed size
+92. shell (hub 15-12): SHELL-F-295 Status cards open closed on a first visit
+93. advisor (hub 15-12): ADVISOR-DASHBOARD-F-233 Adviser status cards open closed on a first visit
 
 ## Designer rows (out with the designer)
 
@@ -105,10 +107,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 5 (SHELL-F-294))
+## Shell (pointer: group 6: SHELL-F-295 go given (hub 15-12); next: group 5)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 6 | SHELL-F-295 | UAT 26: Status cards open closed on a first visit | Functional | 1 | shell / go given (hub 15-12); tier: affected |
 | | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / Raised 15-12 |
 | ready | 5 | SHELL-F-294 | UAT 26: e2e Overview count mock gets expired and feeMarkedOff | Functional | 1 | shell / ready, group 5 (hub 15-12); tier: component |
 
@@ -156,7 +159,7 @@ Sync when the designer says done.
 | held | X | OFA-F-492 | UAT 26: PS add dialogs lose How the client signs and Salutation | Functional | 2 | ps2 / held (hub 15-12): board first: design row O179 |
 | held | X | OFA-F-494 | UAT 26: PS add dialogs fixed size; only the platform accounts box scrolls | Functional | 1 | ps2 / held (hub 15-12): board first: design row O181; with F-492 |
 
-## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232 go given (hub 15-12))
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232, ADVISOR-DASHBOARD-F-233 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -164,6 +167,7 @@ Sync when the designer says done.
 | held | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / held (hub 15-12): board first: design row O180 |
 | >> | 4 | ADVISOR-DASHBOARD-B-264 | UAT 26: Service questions card scrolls: tighten padding | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-F-232 | UAT 26: Advisor tables switch on multi-pick value filters | Functional | 3 | advisor / go given (hub 15-12); tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-F-233 | UAT 26: Adviser status cards open closed on a first visit | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
 | ready | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / released from hold (hub 15-12): go with advisor G4 (queue_check misreads merge e2e0a5808 as done) |
 
 ### Backlog (unscheduled)
