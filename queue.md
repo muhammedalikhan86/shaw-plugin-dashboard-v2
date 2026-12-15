@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:21
+Updated: 2026-12-16 10:28
 
 ## Hub
 
@@ -13,7 +13,7 @@ Updated: 2026-12-16 10:21
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 14 | Triage with Muhammed, item by item: no worker starts until it is over (Muhammed 16-12) | hub | In progress |
-| 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note, ASF on the platforms named in the renewal; may add other platforms of that S-Account (their fee not adjustable). Whole modal a mess (docs/design/screenshots/2026-12-16-correct-an-issue.png): designer redraws, then build | hub, then ps | Readback with Muhammed, then designer row, then ps |
+| 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | hub, then ps | Designer O190 (round 2026-12-16 (2), not yet sent), then ps builds |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 17 | Designer row: Add an Initial OFA by hand window text still names how the client signs and the salutation (O179) | hub | Agreed 16-12; goes out with the item 15 round |
 | 18 | Shell item: move the morning reminder and end of day Production switches to their job switches, drop the parent | shell | Agreed 16-12; after UAT 26; raise at intake |
@@ -74,6 +74,7 @@ Sync when the designer says done.
 | O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Open |
 | O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Open |
 | O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Open |
+| O190 | Correct an issue redrawn, only six things change | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
