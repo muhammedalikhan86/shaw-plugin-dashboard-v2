@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 09:19
+Updated: 2026-12-16 09:26
 
 ## Hub
 
@@ -19,7 +19,7 @@ Updated: 2026-12-16 09:19
 | 18 | Shell item: move the morning reminder and end of day Production switches to their job switches, drop the parent | shell | Agreed 16-12; after UAT 26; raise at intake |
 | 19 | Designer row: O180 board greeting addresses every signer; redraw it to match the build (the draft chosen signers, else the first three holders) | hub | Agreed 16-12; goes out with the item 15 round |
 | 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | Triage with Muhammed |
-| 21 | Value filters on every table in every app look like the Adviser picker (Advisor Dashboard Portfolio page): search box, Select all with count, tick list, scroll. Designer, then build in the shared table toolkit. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png | hub, then shell | Triage with Muhammed |
+| 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png | hub, then shell, then advisor | Settled 16-12; designer row next |
 
 
 ### Backlog (unscheduled)
