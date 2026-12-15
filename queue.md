@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:44
+Updated: 2026-12-16 10:45
 
 ## Hub
 
@@ -60,6 +60,8 @@ Updated: 2026-12-16 10:44
 79. ps (hub 16-12): OFA-B-741 Exceptions chips: who and when in the tooltip
 80. advisor (hub 16-12): ADVISOR-DASHBOARD-B-266 Notification form: each signer offered only their
 81. ps (hub 16-12): OFA-B-743 Signer emails: own DART email only
+82. ps (hub 16-12): OFA-B-745 Server refuses send and accept when a signer has
+83. ps (hub 16-12): OFA-B-747 Resend offers only the signer own email
 
 ## Designer rows (out with the designer)
 
@@ -132,6 +134,8 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
+| held | X | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
 
 ## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12))
 
