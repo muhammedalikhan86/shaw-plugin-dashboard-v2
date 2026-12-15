@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 15:10
+Updated: 2026-12-15 15:13
 
 ## Hub
 
@@ -67,6 +67,7 @@ Updated: 2026-12-15 15:10
 92. shell (hub 15-12): SHELL-F-295 Status cards open closed on a first visit
 93. advisor (hub 15-12): ADVISOR-DASHBOARD-F-233 Adviser status cards open closed on a first visit
 94. ps2 (hub 15-12): OFA-B-746 Renewal tracker expanded rows line up with their
+95. shell (hub 15-12): SHELL-F-296 Shared test step drives the multi-pick list
 
 ## Designer rows (out with the designer)
 
@@ -108,11 +109,12 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 6: SHELL-F-295 go given (hub 15-12); next: group 5)
+## Shell (pointer: group 6: SHELL-F-295, SHELL-F-296 go given (hub 15-12); next: group 5)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 6 | SHELL-F-295 | UAT 26: Status cards open closed on a first visit | Functional | 1 | shell / go given (hub 15-12); tier: affected |
+| >> | 6 | SHELL-F-296 | UAT 26: Shared test step drives the multi-pick list | Functional | 2 | shell / go given (hub 15-12); tier: affected |
 | | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / Raised 15-12 |
 | ready | 5 | SHELL-F-294 | UAT 26: e2e Overview count mock gets expired and feeMarkedOff | Functional | 1 | shell / ready, group 5 (hub 15-12); tier: component |
 
