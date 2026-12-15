@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 13:58
+Updated: 2026-12-15 14:00
 
 ## Hub
 
@@ -29,7 +29,7 @@ Updated: 2026-12-15 13:58
 ## Release plan
 
 **UAT 26**
-0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17); ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2 questions by (HEAD); ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line (HEAD); SHELL-F-285 Toolkit multi-pick drop-down with search, Select all, Add (06fe2e3dd); ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window layout with all (e2e0a5808); OFA-F-467 Exceptions report wording, Status column (960b217ba); OFA-F-469 Add or Update Master dialog (960b217ba); OFA-F-471 Terminated tab lists only accounts charged after termination (960b217ba); OFA-F-465 prior months exceptions test data in the day-one seed (960b217ba); OFA-B-723 arrangement record widths and folded Renewal tracker band (ed52e8ccb); OFA-B-725 Renewal tracker cancelled request shows Cancelled (ed52e8ccb); OFA-F-485 Applied filters as chips inside the table card (Overview (ed52e8ccb); OFA-F-475 Renewal tracker: preview signed and paper copies (ed52e8ccb); OFA-F-477 Renewal tracker: one correction screen for every renewal (ed52e8ccb); COMPLIANCE-DASHBOARD-F-078 (498cfcd74); COMPLIANCE-DASHBOARD-F-079 (498cfcd74); SHELL-F-281 Home cards carry an optional min/max grid size; LANDING-PAGE-F-005 Personalise Home: add, remove and move cards, saved per user; LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max; SHELL-F-287 Act As test accounts off in Production by code; SHELL-F-288 Release runbook 5.1.4 lists the nine missing switches; SHELL-F-289 Held test lines and ps2 G3; ADVISOR-DASHBOARD-B-262 Initial OFA form: Reference Date and Payment frequency (5b83dbab3); ADVISOR-DASHBOARD-B-263 S20114 greeting test steps read input values (5b83dbab3); ADVISOR-DASHBOARD-F-230 History title for a corrected renewal notice (5b83dbab3); ADVISOR-DASHBOARD-F-231 Housekeeping: always-on switch removed, dead card (5b83dbab3); SHELL-F-290 Table value filters multi-pick by default (127cb026b); SHELL-F-291 Filter chip says its filter and value count to screen (127cb026b); SHELL-F-293 (127cb026b).
+0. On main: SHELL-F-280 Refresh keeps the plugin page you were on (every plugin) (6919ac143); SHELL-F-279 status cards open expanded and keep each user's fold (6919ac143); SHELL-F-278 Events Board setting opens the Events tab (6919ac143); SHELL-F-277 Plugin health card with scrolling hover cards; SHELL-F-275 (8ab97e519); OFA-F-464 OFA notification form CAT questions (c54b38d3b); OFA-B-731 salutation changes show on both sides (Adviser greeting in (c54b38d3b); OFA-F-459 Settings as one card with four tabs (aacfe6a7e); OFA-F-481 a refresh keeps the counter list and Settings tab (with (aacfe6a7e); OFA-B-729 Outbox selects and counts only emails that will go (HEAD); OFA-F-461 delete the Account lookup page and its code (HEAD); OFA-F-457 Audit log rework with entry dialog and searchable filters (HEAD); OFA-B-730 PS Audit log filter dialog adopts the shell table-tools fix (HEAD); SHELL-F-284 Developer page tabs: Feature switches and Pilots (bed563c17); SHELL-B-315 Toolkit filter chip outlined, Clear filters neutral (bed563c17); SHELL-F-282 Developer page activity card with three tabs (bed563c17); SHELL-F-283 Developer page activity card with three tabs (bed563c17); SHELL-F-286 Plugin Context: optional navigateToShellPage (bed563c17); LANDING-PAGE-F-007 landing page for the development team (bed563c17); LANDING-PAGE-F-008 landing page for the development team (bed563c17); LANDING-PAGE-F-009 landing page for the development team (bed563c17); ADVISOR-DASHBOARD-F-223 OFA notification form asks the CAT 1 or CAT 2 questions by (HEAD); ADVISOR-DASHBOARD-B-261 Back Office Requests S-Account on one line (HEAD); SHELL-F-285 Toolkit multi-pick drop-down with search, Select all, Add (06fe2e3dd); ADVISOR-DASHBOARD-F-226 OFA Notification Form in the by-hand window layout with all (e2e0a5808); OFA-F-467 Exceptions report wording, Status column (960b217ba); OFA-F-469 Add or Update Master dialog (960b217ba); OFA-F-471 Terminated tab lists only accounts charged after termination (960b217ba); OFA-F-465 prior months exceptions test data in the day-one seed (960b217ba); OFA-B-723 arrangement record widths and folded Renewal tracker band (ed52e8ccb); OFA-B-725 Renewal tracker cancelled request shows Cancelled (ed52e8ccb); OFA-F-485 Applied filters as chips inside the table card (Overview (ed52e8ccb); OFA-F-475 Renewal tracker: preview signed and paper copies (ed52e8ccb); OFA-F-477 Renewal tracker: one correction screen for every renewal (ed52e8ccb); COMPLIANCE-DASHBOARD-F-078 (498cfcd74); COMPLIANCE-DASHBOARD-F-079 (498cfcd74); SHELL-F-281 Home cards carry an optional min/max grid size; LANDING-PAGE-F-005 Personalise Home: add, remove and move cards, saved per user; LANDING-PAGE-F-006 Personalise Home: resize a card within its min/max; SHELL-F-287 Act As test accounts off in Production by code; SHELL-F-288 Release runbook 5.1.4 lists the nine missing switches; SHELL-F-289 Held test lines and ps2 G3; ADVISOR-DASHBOARD-B-262 Initial OFA form: Reference Date and Payment frequency (5b83dbab3); ADVISOR-DASHBOARD-B-263 S20114 greeting test steps read input values (5b83dbab3); ADVISOR-DASHBOARD-F-230 History title for a corrected renewal notice (5b83dbab3); ADVISOR-DASHBOARD-F-231 Housekeeping: always-on switch removed, dead card (5b83dbab3); SHELL-F-290 Table value filters multi-pick by default (127cb026b); SHELL-F-291 Filter chip says its filter and value count to screen (127cb026b); SHELL-F-293 (127cb026b); OFA-F-470 Adviser form Save/Send with several platform accounts (row (c6914b9d8); OFA-F-466 Send refuses incomplete service answers (after the Adviser (c6914b9d8); OFA-F-468 Audit log multi-pick drop-downs with search (c6914b9d8); OFA-B-734 Outbox tick box name and filled bulk buttons (c6914b9d8); OFA-B-736 Adviser tracker cancelled renewal read (database) (c6914b9d8); OFA-F-476 Adviser read: latest DART SOA per S-Account (c6914b9d8); OFA-F-478 Adviser read: signer emails per S-Account (c6914b9d8); OFA-F-482 Initial OFA read returns the platform accounts list (c6914b9d8); OFA-F-491 Separate Initial OFAs (c6914b9d8); OFA-F-489 Overview: add an OFA by hand with its master status (c6914b9d8); OFA-F-480 Audit log filter in the board layout (c6914b9d8); OFA-F-484 Correct an issue: Client Information and Account (c6914b9d8); OFA-F-486 Keep How the client signs and Salutation on the master for (c6914b9d8).
 1. The last release before production (function complete); release when Muhammed says go.
 12. ps (hub 14-12): OFA-F-463 Overview cards open expanded and keep each user's
 14. ps (hub 14-12): OFA-B-727 Expired report lists expired OFAs only
@@ -41,30 +41,19 @@ Updated: 2026-12-15 13:58
 31. shell (hub 14-12): remove and move cards
 34. ps (hub 14-12): OFA-F-483 Overview bar bands: expired fee not confirmed off
 36. ps (hub 14-12): OFA-F-487 Settings: PS amends the insurance platform list
-37. ps2 (hub 14-12): OFA-F-466 Send refuses incomplete service answers (after
-38. ps2 (hub 14-12): OFA-F-489 Overview: add an OFA by hand with its master
-39. ps2 (hub 14-12): OFA-F-491 Separate Initial OFAs
-44. ps2 (hub 15-12): OFA-F-468 Audit log multi-pick drop-downs with search
-45. ps2 (hub 15-12): OFA-F-470 Adviser form Save/Send with several platform accounts
-49. ps2 (hub 15-12): OFA-B-734 Outbox tick box name and filled bulk buttons
-50. ps2 (hub 15-12): OFA-B-736 Adviser tracker cancelled renewal read (database)
+37. ps2 (hub 14-12): (after
+50. ps2 (hub 15-12): (database)
 51. ps (hub 15-12): OFA-B-733 Record links keep the sidebar item and page on
 52. ps (hub 15-12): OFA-F-495 Page search says Import data, plus clean-ups
 53. ps (hub 15-12): OFA-F-497 Exceptions Terminated chips and texts
 54. ps (hub 15-12): OFA-F-499 No OFA Send to the adviser shows the real email
 55. ps (hub 15-12): OFA-F-501 Drop the 11 email switches a job switch already
-56. ps2 (hub 15-12): OFA-F-476 Adviser read: latest DART SOA per S-Account
-57. ps2 (hub 15-12): OFA-F-478 Adviser read: signer emails per S-Account
-58. ps2 (hub 15-12): OFA-F-480 Audit log filter in the board layout
 59. shell (hub 15-12): SHELL-F-292 Table filter dialog: full-row drop-down and
 63. advisor (hub 15-12): dead card
 64. advisor (hub 15-12): ADVISOR-DASHBOARD-F-228 SOA eye on the Initial OFA form
 65. advisor (hub 15-12): ADVISOR-DASHBOARD-F-229 Signer email pick-list
-66. ps2 (hub 15-12): OFA-F-482 Initial OFA read returns the platform accounts
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
-70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
-71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
 74. ps (hub 15-12): OFA-F-509 Expired band shows the Expired report in place of
 77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
 78. ps2 (hub 15-12): OFA-F-472 Correct an issue: Add attachments with file
@@ -149,42 +138,29 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 Integration since 13:19 (affected); next: group 5; merge blocked: CONFLICT (4 PS docs vs shell v218 sweep))
+## Portfolio Services 2 (pointer: group 5: OFA-F-472, OFA-F-474, OFA-B-738, OFA-B-740, OFA-B-742, OFA-F-488 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 4 | OFA-F-466 | UAT 26: Send refuses incomplete service answers (after the Adviser form ships) | Functional | 1 | ps2 / Integration since 13:19 (affected) |
-| >> | 4 | OFA-F-491 | UAT 26: Separate Initial OFAs: one by-hand window from the board, several platforms, signing and salutation | Functional | 5 | ps2 / Integration since 13:19 (affected) |
-| >> | 4 | OFA-F-489 | UAT 26: Overview: add an OFA by hand with its master status, no Adviser action | Functional | 5 | ps2 / Integration since 13:19 (affected) |
-| >> | 4 | OFA-F-468 | UAT 26: Audit log multi-pick drop-downs with search | Functional | 2 | ps2 / Integration since 13:19 (affected) |
-| >> | 4 | OFA-F-470 | UAT 26: Adviser form Save/Send with several platform accounts (row joins once ps2 G3 merges its PMBook row) | Functional | 5 | ps2 / Integration since 13:19 (affected) |
-| | 4 | OFA-B-734 | UAT 26: Outbox tick box name and filled bulk buttons | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-B-736 | UAT 26: Adviser tracker cancelled renewal read (database) | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-476 | UAT 26: Adviser read: latest DART SOA per S-Account | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-478 | UAT 26: Adviser read: signer emails per S-Account | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-480 | UAT 26: Audit log filter in the board layout, on shell toolkit options | Functional | 1 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-482 | UAT 26: Initial OFA read returns the platform accounts list | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-484 | UAT 26: Correct an issue: Client Information and Account Information only | Functional | 3 | PMBook row with the code |
-| ready | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 5 | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 5 | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 5 | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
-| ready | 4 | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / ready, group 4 (hub 15-12); tier: affected |
+| >> | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 5 | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 5 | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 5 | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: held: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229)
+## Advisor (pointer: ready: group 4 (ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-476 (ps2 G4) |
-| held | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-478 (ps2 G4) |
-| held | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / held (hub 15-12): waits on OFA-F-470 (ps2 G4) |
+| ready | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / released from hold (hub 15-12): OFA-F-476 on main |
+| ready | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / released from hold (hub 15-12): OFA-F-478 on main |
+| held | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / held (hub 15-12): (ps2 G4) |
 
 ### Backlog (unscheduled)
 
