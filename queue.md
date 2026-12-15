@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 14:43
+Updated: 2026-12-15 14:45
 
 ## Hub
 
@@ -67,6 +67,7 @@ Updated: 2026-12-15 14:43
 87. advisor (hub 15-12): ADVISOR-DASHBOARD-F-232 Advisor tables switch on multi-pick value filters
 88. ps2 (hub 15-12): OFA-B-744 Renewal tracker soon date lost its error colour
 89. ps2 (hub 15-12): OFA-F-490 Correct an issue becomes an edit-and-re-issue
+90. ps2 (hub 15-12): OFA-F-492 PS add dialogs lose How the client signs and
 
 ## Designer rows (out with the designer)
 
@@ -159,6 +160,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-490 | UAT 26: Correct an issue becomes an edit-and-re-issue dialog | Functional | 5 | ps2 / held (hub 15-12): board first: design row O178 |
+| held | X | OFA-F-492 | UAT 26: PS add dialogs lose How the client signs and Salutation | Functional | 2 | ps2 / held (hub 15-12): board first: design row O179 |
 
 ## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232 go given (hub 15-12))
 
