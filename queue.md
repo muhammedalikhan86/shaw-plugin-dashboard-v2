@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 14:03
+Updated: 2026-12-15 14:05
 
 ## Hub
 
@@ -59,11 +59,12 @@ Updated: 2026-12-15 14:03
 78. ps2 (hub 15-12): OFA-F-472 Correct an issue: Add attachments with file
 79. ps2 (hub 15-12): OFA-F-474 Retire the old tracker correction routes
 80. ps2 (hub 15-12): OFA-B-738 Tracker overflow with a signatory row open
-81. ps2 (hub 15-12): OFA-B-740 Correct an issue dollar prefix wraps
 82. ps2 (hub 15-12): OFA-B-742 Audit log duplicate styles
 83. ps2 (hub 15-12): OFA-F-488 Retire the old add-by-hand endpoint
 84. shell (hub 15-12): SHELL-F-294 e2e Overview count mock gets expired and
 85. ps (hub 15-12): OFA-F-511 PS tables switch on multi-pick value filters
+86. advisor (hub 15-12): ADVISOR-DASHBOARD-B-264 Service questions card scrolls: tighten padding
+87. advisor (hub 15-12): ADVISOR-DASHBOARD-F-232 Advisor tables switch on multi-pick value filters
 
 ## Designer rows (out with the designer)
 
@@ -138,14 +139,13 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 5: OFA-F-472, OFA-F-474, OFA-B-738, OFA-B-740, OFA-B-742, OFA-F-488 go given (hub 15-12))
+## Portfolio Services 2 (pointer: group 5: OFA-F-472, OFA-F-474, OFA-B-738, OFA-B-742, OFA-F-488 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
-| >> | 5 | OFA-B-740 | UAT 26: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-B-742 | UAT 26: Audit log duplicate styles | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 | >> | 5 | OFA-F-488 | UAT 26: Retire the old add-by-hand endpoint | Functional | 1 | ps2 / go given (hub 15-12); tier: affected |
 
@@ -154,12 +154,14 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229 go given (hub 15-12))
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-B-264 | UAT 26: Service questions card scrolls: tighten padding | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-F-232 | UAT 26: Advisor tables switch on multi-pick value filters | Functional | 3 | advisor / go given (hub 15-12); tier: affected |
 | ready | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / released from hold (hub 15-12): go with advisor G4 (queue_check misreads merge e2e0a5808 as done) |
 
 ### Backlog (unscheduled)
