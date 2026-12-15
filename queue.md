@@ -3,14 +3,15 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 16:36
+Updated: 2026-12-15 16:42
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 11 | Stack in the hub checkout (main) for Muhammed's own checks; restart it after each merge so the merged screens show | hub | Up since 15-12 morning; down when Muhammed is done |
-| 12 | Muhammed's test bucket: PS 'Add an Initial OFA by hand' (OFA-F-491) and Overview 'Add an OFA by hand' (OFA-F-489); tell him with screen paths when they merge | hub | After ps2 G4 merges |
+| 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Down overnight (Muhammed 15-12): no restarts after merges; up again when he asks |
+| 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
+| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 
 
 ### Backlog (unscheduled)
