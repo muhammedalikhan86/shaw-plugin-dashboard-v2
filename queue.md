@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:09
+Updated: 2026-12-16 10:11
 
 ## Hub
 
@@ -23,7 +23,7 @@ Updated: 2026-12-16 10:09
 | 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | Go given 16-12 (ps G5); OFA-B-739 and OFA-B-741 (Exceptions chips); merge waits for Muhammed testing |
 | 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
 | 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
-| 25 | PS test 16-12: No OFA Send to the adviser dialog: wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188), then ps | Readback with Muhammed |
+| 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188, then a row for the other dialogs next round), then each owner | Settled 16-12 |
 
 
 ### Backlog (unscheduled)
