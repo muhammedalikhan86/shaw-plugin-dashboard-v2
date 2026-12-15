@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 15:47
+Updated: 2026-12-15 16:23
 
 ## Hub
 
@@ -153,15 +153,15 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232, ADVISOR-DASHBOARD-F-233 go given (hub 15-12))
+## Advisor (pointer: group 4: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-B-264, ADVISOR-DASHBOARD-F-232, ADVISOR-DASHBOARD-F-233, ADVISOR-DASHBOARD-F-229 go given (hub 15-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 4 | ADVISOR-DASHBOARD-F-228 | UAT 26: SOA eye on the Initial OFA form, greyed when no SOA | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
-| ready | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / released from hold (hub 15-12): O180 back |
 | >> | 4 | ADVISOR-DASHBOARD-B-264 | UAT 26: Service questions card scrolls: tighten padding | Functional | 1 | advisor / go given (hub 15-12); tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-F-232 | UAT 26: Advisor tables switch on multi-pick value filters | Functional | 3 | advisor / go given (hub 15-12); tier: affected |
 | >> | 4 | ADVISOR-DASHBOARD-F-233 | UAT 26: Adviser status cards open closed on a first visit | Functional | 1 | advisor / building since 15:33; tier: affected |
+| >> | 4 | ADVISOR-DASHBOARD-F-229 | UAT 26: Signer email pick-list | Functional | 2 | advisor / go given (hub 15-12); tier: affected |
 | ready | 4 | ADVISOR-DASHBOARD-F-227 | Later: ships in UAT 26 with advisor G4 (queue_check misreads merge e2e0a5808 as done). Initial OFA form: Add a platform account, several accounts (board) | Functional | 2 | advisor / released from hold (hub 15-12): go with advisor G4 (queue_check misreads merge e2e0a5808 as done) |
 
 ### Backlog (unscheduled)
