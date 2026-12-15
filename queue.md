@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:56
+Updated: 2026-12-15 13:00
 
 ## Hub
 
@@ -79,6 +79,7 @@ Updated: 2026-12-15 12:56
 81. ps2 (hub 15-12): OFA-B-740 Correct an issue dollar prefix wraps
 82. ps2 (hub 15-12): OFA-B-742 Audit log duplicate styles
 83. ps2 (hub 15-12): OFA-F-488 Retire the old add-by-hand endpoint
+84. shell (hub 15-12): SHELL-F-294 e2e Overview count mock gets expired and
 
 ## Designer rows (out with the designer)
 
@@ -128,6 +129,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | SHELL-F-294 | UAT 26: e2e Overview count mock gets expired and feeMarkedOff | Functional | 1 | shell / held (hub 15-12): waits on ps G3 (OFA-F-483) on main; folds into shell G5 if it lands first |
 
 ## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12); next: group 4)
 
