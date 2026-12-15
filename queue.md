@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:37
+Updated: 2026-12-16 10:44
 
 ## Hub
 
@@ -24,6 +24,7 @@ Updated: 2026-12-16 10:37
 | 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
 | 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
 | 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188, then a row for the other dialogs next round), then each owner | Settled 16-12 |
+| 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell, after Muhammed finishes testing on 4200 | Queued |
 
 
 ### Backlog (unscheduled)
