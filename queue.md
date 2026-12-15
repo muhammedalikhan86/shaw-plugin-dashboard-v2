@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:45
+Updated: 2026-12-15 12:49
 
 ## Hub
 
@@ -70,6 +70,8 @@ Updated: 2026-12-15 12:45
 71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
 73. ps (hub 15-12): OFA-F-505 Overview master table carries every column the
 74. ps (hub 15-12): OFA-F-509 Expired band shows the Expired report in place of
+75. shell (hub 15-12): SHELL-F-290 Table value filters multi-pick by default
+76. shell (hub 15-12): SHELL-F-291 Filter chip says its filter and value count to
 
 ## Designer rows (out with the designer)
 
@@ -118,8 +120,8 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-290 | Later: Table value filters multi-pick by default | Functional | 3 | shell / Raised 15-12 |
-| | X | SHELL-F-291 | Later: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / Raised 15-12 |
+| | X | SHELL-F-290 | UAT 26: Table value filters multi-pick by default | Functional | 3 | shell / Raised 15-12 |
+| | X | SHELL-F-291 | UAT 26: Filter chip says its filter and value count to screen readers | Functional | 1 | shell / Raised 15-12 |
 
 ## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 go given (hub 15-12))
 
