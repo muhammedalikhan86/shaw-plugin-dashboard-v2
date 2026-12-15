@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 11:23
+Updated: 2026-12-15 11:24
 
 ## Hub
 
@@ -66,6 +66,7 @@ Updated: 2026-12-15 11:23
 66. ps2 (hub 15-12): OFA-F-482 Initial OFA read returns the platform accounts
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
+70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
 
 ## Designer rows (out with the designer)
 
@@ -155,6 +156,7 @@ Sync when the designer says done.
 | | 4 | OFA-F-478 | UAT 26: Adviser read: signer emails per S-Account | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-480 | UAT 26: Audit log filter in the board layout, on shell toolkit options | Functional | 1 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-482 | UAT 26: Initial OFA read returns the platform accounts list | Functional | 2 | ps2 / Raised 15-12 |
+| | 4 | OFA-F-484 | UAT 26: Correct an issue: Client Information and Account Information only | Functional | 2 | PMBook row with the code |
 
 ### Backlog (unscheduled)
 
