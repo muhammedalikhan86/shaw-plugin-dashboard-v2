@@ -20,7 +20,7 @@ Updated: 2026-12-16 10:07
 | 19 | Designer row: O180 board greeting addresses every signer; redraw it to match the build (the draft chosen signers, else the first three holders) | hub | Agreed 16-12; goes out with the item 15 round |
 | 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | Go given 16-12 (advisor G6); ID to come; merge waits for Muhammed testing |
 | 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png At test hand-back, list every screen and table where the picker appears (Muhammed 16-12). | hub, then shell, then advisor | Settled 16-12; designer row next |
-| 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | Go given 16-12 (ps G5); ID to come; merge waits for Muhammed testing |
+| 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | Go given 16-12 (ps G5); OFA-B-739 and OFA-B-741 (Exceptions chips); merge waits for Muhammed testing |
 | 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
 | 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
 | 25 | PS test 16-12: No OFA Send to the adviser dialog: wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188), then ps | Readback with Muhammed |
@@ -55,6 +55,8 @@ Updated: 2026-12-16 10:07
 63. advisor (hub 15-12): dead card
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
+78. ps (hub 16-12): OFA-B-739 Overview Days to Expiry card built to the board
+79. ps (hub 16-12): OFA-B-741 Exceptions chips: who and when in the tooltip
 
 ## Designer rows (out with the designer)
 
@@ -110,10 +112,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-741 go given (hub 16-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 5 | OFA-B-739 | UAT 26: Overview Days to Expiry card built to the board, no left link | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 5 | OFA-B-741 | UAT 26: Exceptions chips: who and when in the tooltip, not under the chip | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
