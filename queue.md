@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 11:22
+Updated: 2026-12-15 11:23
 
 ## Hub
 
@@ -73,6 +73,7 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
+| O174 | Correct an issue: two tick boxes, Client Information and Account Information, plus notes; record history uses the same two | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
