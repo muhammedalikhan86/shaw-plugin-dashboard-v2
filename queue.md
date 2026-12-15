@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 12:06
+Updated: 2026-12-15 12:08
 
 ## Hub
 
@@ -168,7 +168,7 @@ Sync when the designer says done.
 | | X | OFA-B-738 | Later: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
 | | X | OFA-B-740 | Later: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
 | | X | OFA-B-742 | Later: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
-| held | X | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / held (hub 15-12): waiting on Muhammed: master or audit only |
+| ready | X | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / released from hold (hub 15-12): Muhammed: keep on the master |
 | | X | OFA-F-488 | Later: Retire the old add-by-hand endpoint | Functional | 1 | PMBook row with the code |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229)
