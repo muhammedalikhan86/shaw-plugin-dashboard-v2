@@ -73,6 +73,7 @@ Sync when the designer says done.
 | O186 | Notification form greeting follows the build | advisor | Open |
 | O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Open |
 | O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Open |
+| O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
