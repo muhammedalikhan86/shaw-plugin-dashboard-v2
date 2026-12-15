@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 11:43
+Updated: 2026-12-15 12:06
 
 ## Hub
 
@@ -67,6 +67,7 @@ Updated: 2026-12-15 11:43
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 69. ps (hub 15-12): OFA-B-735 Confirming an expired account fee off keeps it in
 70. ps2 (hub 15-12): OFA-F-484 Correct an issue: Client Information and Account
+71. ps2 (hub 15-12): OFA-F-486 Keep How the client signs and Salutation on the
 
 ## Designer rows (out with the designer)
 
@@ -167,6 +168,8 @@ Sync when the designer says done.
 | | X | OFA-B-738 | Later: Tracker overflow with a signatory row open | Functional | 1 | ps2 / Raised 15-12 |
 | | X | OFA-B-740 | Later: Correct an issue dollar prefix wraps | Functional | 1 | ps2 / Raised 15-12 |
 | | X | OFA-B-742 | Later: Audit log duplicate styles | Functional | 1 | ps2 / Raised 15-12 |
+| held | X | OFA-F-486 | UAT 26: Keep How the client signs and Salutation on the master for an OFA added by hand | Functional | 2 | ps2 / held (hub 15-12): waiting on Muhammed: master or audit only |
+| | X | OFA-F-488 | Later: Retire the old add-by-hand endpoint | Functional | 1 | PMBook row with the code |
 
 ## Advisor (pointer: held: ADVISOR-DASHBOARD-F-228, ADVISOR-DASHBOARD-F-229)
 
