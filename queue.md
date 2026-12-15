@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 13:37
+Updated: 2026-12-15 13:58
 
 ## Hub
 
@@ -149,7 +149,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 Integration since 13:19 (affected); next: group 5)
+## Portfolio Services 2 (pointer: group 4: OFA-F-466, OFA-F-491, OFA-F-489, OFA-F-468, OFA-F-470 Integration since 13:19 (affected); next: group 5; merge blocked: CONFLICT (4 PS docs vs shell v218 sweep))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -164,7 +164,7 @@ Sync when the designer says done.
 | | 4 | OFA-F-478 | UAT 26: Adviser read: signer emails per S-Account | Functional | 2 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-480 | UAT 26: Audit log filter in the board layout, on shell toolkit options | Functional | 1 | ps2 / Raised 15-12 |
 | | 4 | OFA-F-482 | UAT 26: Initial OFA read returns the platform accounts list | Functional | 2 | ps2 / Raised 15-12 |
-| | 4 | OFA-F-484 | UAT 26: Correct an issue: Client Information and Account Information only | Functional | 2 | PMBook row with the code |
+| | 4 | OFA-F-484 | UAT 26: Correct an issue: Client Information and Account Information only | Functional | 3 | PMBook row with the code |
 | ready | 5 | OFA-F-472 | UAT 26: Correct an issue: Add attachments with file storage | Functional | 3 | ps2 / ready, group 5 (hub 15-12); tier: affected |
 | ready | 5 | OFA-F-474 | UAT 26: Retire the old tracker correction routes | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
 | ready | 5 | OFA-B-738 | UAT 26: Tracker overflow with a signatory row open | Functional | 1 | ps2 / ready, group 5 (hub 15-12); tier: affected |
