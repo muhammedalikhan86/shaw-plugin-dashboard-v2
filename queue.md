@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 16:42
+Updated: 2026-12-15 16:53
 
 ## Hub
 
@@ -116,7 +116,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 Integration since 14:50 (affected); next: group 4)
+## Portfolio Services (pointer: group 3: OFA-F-463, OFA-B-727, OFA-F-479, OFA-F-473, OFA-F-483, OFA-F-487 Integration since 14:50 (affected); next: group 4; merge blocked: CONFLICT (5 PS docs; merge main in))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -126,11 +126,11 @@ Sync when the designer says done.
 | >> | 3 | OFA-F-473 | UAT 26: Outbox: edit an email subject and body before sending | Functional | 5 | ps / Integration since 14:50 (affected) |
 | >> | 3 | OFA-F-483 | UAT 26: Overview bar bands: expired fee not confirmed off, Overdue closures | Functional | 3 | ps / Integration since 14:50 (affected) |
 | >> | 3 | OFA-F-487 | UAT 26: Settings: PS amends the insurance platform list | Functional | 3 | ps / Integration since 14:50 (affected) |
+| >> | 4 | OFA-F-495 | UAT 26: Page search says Import data, plus clean-ups | Functional | 1 | ps / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / go given (hub 15-12); tier: affected |
+| >> | 4 | OFA-F-511 | UAT 26: PS tables switch on multi-pick value filters | Functional | 1 | ps / go given (hub 15-12); tier: affected |
 | | 3 | OFA-B-733 | UAT 26: Record links keep the sidebar item and page on refresh | Functional | 2 | ps / Raised 15-12 |
-| | 4 | OFA-F-495 | UAT 26: Page search says Import data, plus clean-ups | Functional | 1 | ps / Raised 15-12 |
 | | 3 | OFA-B-735 | UAT 26: Confirming an expired account fee off keeps it in Confirmed off | Functional | 2 | PMBook row with the code |
-| ready | 4 | OFA-F-509 | UAT 26: Expired band shows the Expired report in place of the master table | Functional | 3 | ps / released from hold (hub 15-12): O177 back; ps G4 |
-| ready | 4 | OFA-F-511 | UAT 26: PS tables switch on multi-pick value filters | Functional | 1 | ps / released from hold (hub 15-12): SHELL-F-290 on main; ps G4 |
 
 ### Backlog (unscheduled)
 
