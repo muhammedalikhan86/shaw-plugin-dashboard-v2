@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 08:58
+Updated: 2026-12-16 09:10
 
 ## Hub
 
@@ -17,6 +17,7 @@ Updated: 2026-12-16 08:58
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 17 | Designer row: Add an Initial OFA by hand window text still names how the client signs and the salutation (O179) | hub | Agreed 16-12; goes out with the item 15 round |
 | 18 | Shell item: move the morning reminder and end of day Production switches to their job switches, drop the parent | shell | Agreed 16-12; after UAT 26; raise at intake |
+| 19 | Designer row: O180 board greeting addresses every signer; redraw it to match the build (the draft chosen signers, else the first three holders) | hub | Agreed 16-12; goes out with the item 15 round |
 
 
 ### Backlog (unscheduled)
