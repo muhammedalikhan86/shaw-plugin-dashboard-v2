@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 09:58
+Updated: 2026-12-16 10:00
 
 ## Hub
 
@@ -22,7 +22,7 @@ Updated: 2026-12-16 09:58
 | 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png At test hand-back, list every screen and table where the picker appears (Muhammed 16-12). | hub, then shell, then advisor | Settled 16-12; designer row next |
 | 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | Readback with Muhammed |
 | 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
-| 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet... | hub (designer), then ps | Settled 16-12; in the designer round |
+| 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
 
 
 ### Backlog (unscheduled)
