@@ -3,15 +3,20 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-15 18:41
+Updated: 2026-12-16 08:58
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Down overnight (Muhammed 15-12): no restarts after merges; up again when he asks |
+| 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
+| 14 | Triage with Muhammed, item by item: no worker starts until it is over (Muhammed 16-12) | hub | In progress |
+| 15 | Triage: re-issue screen (OFA-F-490) editable fields. Only OFA attributes change: ASF, master status, client and adviser email picked from DART, reference date, payment frequency, signatories (OFA Team only). Client and account details, product type, platform account number and client account name stay read-only; accounts limited to those on the original issue. Then designer, then build | hub, then ps | Muhammed reviews the build on 4200 first |
+| 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
+| 17 | Designer row: Add an Initial OFA by hand window text still names how the client signs and the salutation (O179) | hub | Agreed 16-12; goes out with the item 15 round |
+| 18 | Shell item: move the morning reminder and end of day Production switches to their job switches, drop the parent | shell | Agreed 16-12; after UAT 26; raise at intake |
 
 
 ### Backlog (unscheduled)
