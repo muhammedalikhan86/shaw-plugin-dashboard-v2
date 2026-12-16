@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:29
+Updated: 2026-12-16 11:32
 
 ## Hub
 
@@ -75,6 +75,12 @@ Updated: 2026-12-16 11:29
 93. advisor (hub 16-12): ADVISOR-DASHBOARD-F-234 Every value filter on the shared picker (O184)
 94. advisor (hub 16-12): ADVISOR-DASHBOARD-F-235 No text under any chip in advisor tables (O183)
 95. advisor (hub 16-12): ADVISOR-DASHBOARD-F-236 Every note box labelled Note (O193)
+96. shell (hub 16-12): SHELL-B-317 Morning reminder and end of day switches move to
+97. shell (hub 16-12): SHELL-F-297 One shared multi-pick picker for every value
+98. shell (hub 16-12): SHELL-F-298 No text under any chip in shell tables (O183)
+99. shell (hub 16-12): SHELL-F-299 Every note box labelled Note (O193)
+100. ps (hub 16-12): OFA-B-765 Email-preview windows wide, no scroll (O198)
+101. advisor (hub 16-12): ADVISOR-DASHBOARD-F-237 Email-preview windows wide, no scroll (O198)
 
 ## Designer rows (out with the designer)
 
@@ -127,12 +133,16 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 5: SHELL-B-316 go given (hub 16-12); next: group 4)
+## Shell (pointer: group 5: SHELL-B-316, SHELL-B-317 go given (hub 16-12); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 5 | SHELL-B-316 | UAT 26: Removed feature switches leave no trace | Functional | 5 | shell / go given (hub 16-12); tier: affected |
-| held | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / held (hub 16-12): superseded by the O184 picker until the board is back |
+| >> | 5 | SHELL-B-317 | UAT 26: Morning reminder and end of day switches move to their job switches | Functional | 2 | shell / go given (hub 16-12); tier: affected |
+| ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
+| ready | 6 | SHELL-F-297 | UAT 26: One shared multi-pick picker for every value filter (O184) | Functional | 5 | shell / ready, group 6 (hub 16-12); tier: affected |
+| ready | 6 | SHELL-F-298 | UAT 26: No text under any chip in shell tables (O183) | Functional | 1 | shell / ready, group 6 (hub 16-12); tier: affected |
+| ready | 6 | SHELL-F-299 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | shell / ready, group 6 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -156,6 +166,7 @@ Sync when the designer says done.
 | ready | 7 | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -182,6 +193,7 @@ Sync when the designer says done.
 | ready | 7 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
