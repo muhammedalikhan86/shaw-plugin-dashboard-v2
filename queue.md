@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:30
+Updated: 2026-12-17 07:32
 
 ## Hub
 
@@ -146,11 +146,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 14: OFA-F-519 go given (hub 17-12))
+## Portfolio Services 2 (pointer: group 14: OFA-F-519 building since 07:32)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / building since 07:32; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
