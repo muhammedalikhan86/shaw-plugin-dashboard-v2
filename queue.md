@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 10:29
+Updated: 2026-12-17 10:36
 
 ## Hub
 
@@ -133,11 +133,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 15: OFA-F-512, OFA-F-514, OFA-F-516, OFA-F-518, OFA-F-520 go given (hub 17-12))
+## Portfolio Services 2 (pointer: group 15: OFA-F-512, OFA-F-514, OFA-F-516, OFA-F-518, OFA-F-520 in review since 10:36)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 15 | OFA-F-512 | UAT 26: No Record chip colours and full PS chip sweep (O201) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 15 | OFA-F-512 | UAT 26: No Record chip colours and full PS chip sweep (O201) | Functional | 2 | ps2 / in review since 10:36; tier: affected |
 | >> | 15 | OFA-F-514 | UAT 26: Paperclip tooltip: Attach a file (image, .msg or .eml) (O203) | Functional | 1 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-516 | UAT 26: Outbox with the hold on: switch and buttons in the head, 5-row table (L1) | Functional | 3 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
