@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:24
+Updated: 2026-12-17 07:26
 
 ## Hub
 
@@ -15,7 +15,6 @@ Updated: 2026-12-17 07:24
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after the leftovers sync |
-| 29 | Compliance: raise and build O183 (no text under chips), O184 (shared picker) and O193 (Note) in the Compliance Dashboard | ps (compliance worker closed) | Go 17-12; merge after UAT 26 |
 
 
 ### Backlog (unscheduled)
@@ -66,6 +65,9 @@ Updated: 2026-12-17 07:24
 148. shell (hub 17-12): SHELL-F-303 Value picker optional overrides
 149. advisor (hub 17-12): ADVISOR-DASHBOARD-F-242 Portfolio Adviser picker adopts the picker
 150. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice
+151. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-081 No text under chips in Compliance tables
+152. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-082 Compliance filters use the shared multi-pick
+153. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-083 Compliance review Note field as the board draws
 
 ## Designer rows (out with the designer)
 
@@ -135,6 +137,9 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | 10 | COMPLIANCE-DASHBOARD-F-081 | UAT 26: No text under chips in Compliance tables; who and when in the tooltip (O183) | Functional | 2 | building |
+| | 10 | COMPLIANCE-DASHBOARD-F-082 | UAT 26: Compliance filters use the shared multi-pick picker (O184) | Functional | 3 | building |
+| | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | building |
 
 ### Backlog (unscheduled)
 
