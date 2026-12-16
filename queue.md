@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:36
+Updated: 2026-12-17 08:38
 
 ## Hub
 
@@ -13,7 +13,7 @@ Updated: 2026-12-17 08:36
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
-| 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Running 17-12: leftovers sync + comparison page (compare-2026-12-17) |
+| 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17, local) |
 
 
 ### Backlog (unscheduled)
@@ -76,24 +76,10 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Shell writes it at B-316 Finalization; next round |
-| O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Next round |
-| O200 | Next round: Initial OFAs one Download item and window for every row; no fee basis, tick or attachments; salutation editable | ps2 | Open |
-| O201 | Next round: board chip colours follow the app rule | ps | Open |
-| B230 | Next round: Adviser board dialogs draw the attachment icon alone (ADVISOR-DASHBOARD-F-238) | advisor | Open |
-| O202 | Next round: remove the ASF estimated field from both by-hand boards (OFA-B-753) | ps2 | Open |
-| B231 | Next round: O180 no-email signer drops the asterisk and red (ADVISOR-DASHBOARD-B-269) | advisor | Open |
-| B232 | Next round: Shell Developer Events Filtered fails to draw (vinS used before it is declared; SHELL-B-320) | shell | Open |
-| O203 | Next round: attach control is the paperclip alone beside its field, every PS dialog (OFA-B-771) | ps | Open |
-| O204 | Next round: table toolkit default search box 40px too, card heads 72px (SHELL-F-301) | shell | Open |
-| O194 | Next round: Answer review, each signer offers only their own DART email (OFA-B-743) | ps | Open |
-| B228 | Next round: questionnaire no-email signatory wording, no info icon (ADVISOR-DASHBOARD-B-266) | advisor | Open |
-| B233 | Outbox: renewal notice draws its attachment line under the body (O195(4)); lost in the O160 round | ps2 | Open |
-| B234 | Adviser Renewal tracker: the Status picker drops TERMINATED (O108) | advisor | Open |
-| B235 | Adviser Initial OFAs: FEE NEEDED chip, amber like other Adviser-must-act chips | advisor | Open |
-| B236 | Adviser Initial OFAs: Give the fee menu entry and the fee-only form | advisor | Open |
 | B237 | Developer > Health and logs > Traces: timeline and Slowest steps (SHELL-F-307) | shell | Open |
 | B238 | Adviser Renewal tracker Add a note: the failed notes-read line (ADVISOR-DASHBOARD-F-240) | advisor | Open |
+| O205 | Add by hand: the Note is squashed to a sliver on the board (O202); draw it full width as the app does | ps | Open |
+| B239 | Notification Form: paperclip to the right of the Note, vertically centred (B230) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
