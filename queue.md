@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 20:40
+Updated: 2026-12-16 20:47
 
 ## Hub
 
@@ -153,20 +153,20 @@ Sync when the designer says done.
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: group 7: OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775 building since 17:13; next: group 8)
+## Portfolio Services (pointer: group 7: OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775 Integration since 20:46 (affected); next: group 8)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / building since 17:13; tier: affected |
-| >> | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
-| >> | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / Integration since 20:46 (affected) |
+| >> | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / Integration since 20:46 (affected) |
 | ready | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / ready, group 8 (hub 16-12); tier: affected |
 
