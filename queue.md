@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 01:23
+Updated: 2026-12-17 01:24
 
 ## Hub
 
@@ -161,7 +161,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
 | >> | 12 | OFA-F-510 | UAT 26: Every renewal read follows its live notice (shared function, PS reads repointed) | Functional | 5 | ps2 / in review since 00:52; tier: component |
-| >> | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | ps2 / in review since 01:22 |
+| >> | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | ps2 / building since 01:24 |
 
 ### Backlog (unscheduled)
 
