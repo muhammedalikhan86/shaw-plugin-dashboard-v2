@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 10:45
+Updated: 2026-12-16 11:08
 
 ## Hub
 
@@ -25,6 +25,7 @@ Updated: 2026-12-16 10:45
 | 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
 | 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188, then a row for the other dialogs next round), then each owner | Settled 16-12 |
 | 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell, after Muhammed finishes testing on 4200 | Queued |
+| 27 | PS test 16-12 Outbox (OFA-F-473): (a) bug: Edit the email shows the raw HTML and styles of the email, not the formatted text; (b) layout: no hold sentence, filters in a dialog, card keeps only To, CC, Edit the email and Save, body scrolls alone. Screenshot docs/design/screenshots/2026-12-16-outbox-edit-email.png | (a) ps now; (b) designer O195 then ps | (a) to raise; (b) prompt saved, not yet sent |
 
 
 ### Backlog (unscheduled)
@@ -81,6 +82,7 @@ Sync when the designer says done.
 | O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Open |
 | O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Open |
 | O193 | Note box labelled Note everywhere, every app | ps | Open |
+| O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
