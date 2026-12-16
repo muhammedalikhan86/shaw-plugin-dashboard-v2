@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:40
+Updated: 2026-12-17 00:42
 
 ## Hub
 
@@ -80,6 +80,7 @@ Updated: 2026-12-17 00:40
 142. advisor (hub 17-12): ADVISOR-DASHBOARD-B-276 SM Renewal tracker table fits its card at 1440
 143. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice (after
 144. shell (hub 17-12): SHELL-B-323 Textareas keep their 15px vertical padding at
+145. ps2 (hub 17-12): OFA-B-758 Test seed: S9970032 by-hand Initial OFA left
 
 ## Designer rows (out with the designer)
 
@@ -166,6 +167,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
 | >> | 12 | OFA-F-510 | UAT 26: Every renewal read follows its live notice (shared function, PS reads repointed) | Functional | 5 | ps2 / go given (hub 17-12); tier: component |
+| | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | go given (hub 17-12); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
