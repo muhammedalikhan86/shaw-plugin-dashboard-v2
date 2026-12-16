@@ -289,6 +289,9 @@ mat-button-toggle-group:is(.yn,[classname~="yn"]){border:1px solid var(--mat-sys
 mat-button-toggle-group:is(.yn,[classname~="yn"])[data-err="true"]{border-color:var(--mat-sys-error)}
 mat-button-toggle-group:is(.yn,[classname~="yn"]) mat-button-toggle button{height:26px;padding:0 8px;font:500 11px/16px var(--f);letter-spacing:.04em;background:none;border:none;cursor:pointer;color:var(--mat-sys-on-surface)}
 mat-button-toggle-group:is(.yn,[classname~="yn"]) mat-button-toggle[checked] button{background:var(--mat-sys-on-surface);color:var(--mat-sys-surface)}
+/* Designer comment 17-12-2026: the chosen side is a pill inside the pill, so YES / NO reads as a toggle (was a square block) */
+mat-button-toggle-group:is(.yn,[classname~="yn"]){padding:2px;gap:2px;align-items:center}
+mat-button-toggle-group:is(.yn,[classname~="yn"]) mat-button-toggle button{height:24px;border-radius:9999px}
 a.doc{display:inline-flex;align-items:center;gap:4px;color:var(--mat-sys-on-surface);text-decoration:underline;text-underline-offset:2px;cursor:pointer;white-space:nowrap}
 a.doc:hover{color:var(--mat-sys-primary)}
 a.doc mat-icon{font-size:16px;width:16px;height:16px}
@@ -890,9 +893,10 @@ mat-dialog:is(.hbl,[classname~="hbl"]){display:grid!important;grid-template-colu
 mat-dialog:is(.hbl,[classname~="hbl"])>:is(span,div):not(mat-dialog-content){grid-column:1 / -1}
 mat-dialog:is(.hbl,[classname~="hbl"])>mat-dialog-content{display:contents!important}
 mat-dialog:is(.hbl,[classname~="hbl"])>mat-dialog-content>*{grid-column:1 / -1;min-width:0;box-sizing:border-box;margin:0 24px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-o203]{grid-column:1 / -1!important;min-width:0;box-sizing:border-box;padding:16px 24px 0!important} /* O203 fix 17-12-2026: the Note row spans the by-hand windows, inside their 24px margins */
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="sa"]{grid-row:3;grid-column:2 / -1;margin:16px 104px 16px 8px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="ms0"]{grid-row:3;grid-column:1;margin:16px 8px 16px 24px} /* O105 (3): the master status first */
-mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="soa"]{grid-row:3;grid-column:2 / -1;justify-self:end;margin:16px 24px 16px 8px}
+mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="soa"]{grid-row:3;grid-column:2 / -1;justify-self:end;margin:16px 44px 16px 8px} /* designer comment 17-12-2026: SOA centred in the 80px between the S-Account field and the right margin (was 24px) */
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det1c"]{grid-row:4;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;padding:16px 16px 12px;margin-bottom:16px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det23"]{grid-row:5;grid-column:1 / -1;margin:0 24px 16px;padding:4px 16px 16px;border:1px solid var(--mat-sys-outline-variant);border-top:0;border-radius:0 0 6px 6px}
 mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det0"]{grid-row:4;border:1px solid var(--mat-sys-outline-variant);border-radius:6px;padding:16px;margin-bottom:16px}
@@ -1423,3 +1427,14 @@ html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rg"][data-ton
 html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rb"][data-tone]{border:1px solid var(--shaw-black)!important;color:var(--shaw-black)!important}
 /* Designer comment 16-12-2026 (Portfolio Services, Outbox): the hold switch and bulk buttons share the card head's one line */
 .app-layer .bh:has([data-obhead]){flex-wrap:nowrap}
+/* Designer comment 17-12-2026: in the by-hand windows the Note row and the buttons stay at the foot of the window in every state, so nothing jumps when the account details come in. Rows 1-6 hold the content; the Note's row (7) takes the spare height and the Note sits at its foot; the attached files (9) and the buttons (10) follow */
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]){grid-template-rows:repeat(6,auto) 1fr}
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]) [data-o203]{align-self:end!important}
+/* Designer comment 17-12-2026: with no S-Account yet, the empty details box (det0) takes the spare height down to the Note, so it no longer hangs */
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]):has([data-a="det0"]){grid-template-rows:auto auto auto 1fr}
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]) [data-a="det0"]{align-self:stretch!important}
+/* Designer comment 17-12-2026: when the account is in, its details box also takes the spare height down to the Note (16px above it); the platform-accounts list inside grows into it and still scrolls on its own */
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]){grid-template-rows:auto auto auto 1fr}
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"]{align-self:stretch!important;min-height:0;display:flex!important;flex-direction:column}
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"]>:last-child{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"] [role="list"][aria-label="Platform accounts this arrangement covers"]{flex:1 1 0;height:auto!important;min-height:96px}
