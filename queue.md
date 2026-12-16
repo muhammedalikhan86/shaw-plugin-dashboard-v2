@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:19
+Updated: 2026-12-17 03:28
 
 ## Hub
 
@@ -138,11 +138,11 @@ Sync when the designer says done.
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: group 9: OFA-B-779, OFA-B-781 building since 03:10)
+## Portfolio Services (pointer: group 9: OFA-B-779, OFA-B-781 Integration since 03:30 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ps / building since 03:10 |
+| >> | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ps / Integration since 03:30 (affected) |
 | >> | 9 | OFA-B-781 | UAT 26: Test fixes: Correct an issue dialog name after the info icon, intake by-hand step scoped to the dialog | Functional | 1 | ps / building since 03:05 |
 
 ### Backlog (unscheduled)
