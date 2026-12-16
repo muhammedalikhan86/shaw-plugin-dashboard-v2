@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 17:35
+Updated: 2026-12-16 17:37
 
 ## Hub
 
@@ -202,15 +202,15 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
-## Advisor (pointer: group 7: ADVISOR-DASHBOARD-F-235, ADVISOR-DASHBOARD-F-236, ADVISOR-DASHBOARD-F-237, ADVISOR-DASHBOARD-F-238 Integration since 17:13 (affected); next: group 8)
+## Advisor (pointer: group 7/8: ADVISOR-DASHBOARD-F-235, ADVISOR-DASHBOARD-F-236, ADVISOR-DASHBOARD-F-237, ADVISOR-DASHBOARD-F-238, ADVISOR-DASHBOARD-B-267 built, waiting merge 75f622604; next: group 9)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / Integration since 17:13 (affected) |
-| >> | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / Integration since 17:13 (affected) |
-| >> | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / Integration since 17:13 (affected) |
-| >> | 7 | ADVISOR-DASHBOARD-F-238 | UAT 26: Attachment control is the icon alone on every Adviser screen (O185) | Functional | 1 | advisor / Integration since 17:13 (affected) |
-| ready | 8 | ADVISOR-DASHBOARD-B-267 | UAT 26: Resend Pick another email: ask Back Office and block on an empty list | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
+| >> | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / built, waiting merge 75f622604 |
+| >> | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / built, waiting merge 75f622604 |
+| >> | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / built, waiting merge 75f622604 |
+| >> | 7 | ADVISOR-DASHBOARD-F-238 | UAT 26: Attachment control is the icon alone on every Adviser screen (O185) | Functional | 1 | advisor / built, waiting merge 75f622604 |
+| >> | 8 | ADVISOR-DASHBOARD-B-267 | UAT 26: Resend Pick another email: ask Back Office and block on an empty list | Functional | 2 | advisor / building since 17:36; tier: affected |
 | ready | 8 | ADVISOR-DASHBOARD-B-268 | UAT 26: Questionnaire pre-picks own email; shows server refusal words | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | ADVISOR-DASHBOARD-B-269 | UAT 26: Initial OFA form: signer with no own email no longer blocks sending; goes to OFA inbox (needs a PS item) | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
 | ready | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 9 (hub 16-12); tier: affected |
