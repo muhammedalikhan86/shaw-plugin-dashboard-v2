@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 18:36
+Updated: 2026-12-16 18:47
 
 ## Hub
 
@@ -89,6 +89,7 @@ Updated: 2026-12-16 18:36
 126. shell (hub 16-12): SHELL-B-319 Shell board tests clear the board
 127. advisor (hub 16-12): ADVISOR-DASHBOARD-B-271 Adviser business tests follow the 16-12 boards
 128. advisor (hub 16-12): ADVISOR-DASHBOARD-B-272 Two Adviser pickers drop their 48px pins and take
+129. shell (hub 16-12): SHELL-B-320 Shell board tests follow the 16-12 boards
 
 ## Designer rows (out with the designer)
 
@@ -157,6 +158,7 @@ Sync when the designer says done.
 | ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
 | | 7 | SHELL-F-301 | UAT 26: Every boxed field 40px tall, was 48px, every app | Functional | 3 | shell / Raised 16-12 |
 | | 7 | SHELL-B-319 | UAT 26: Shell board tests clear the board resume-last-page jump | Functional | 1 | shell / Raised 16-12 |
+| | 7 | SHELL-B-320 | UAT 26: Shell board tests follow the 16-12 boards: Home read settles, 5 wording scenarios | Functional | ?? | shell / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
