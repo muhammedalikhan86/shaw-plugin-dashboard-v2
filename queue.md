@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 18:32
+Updated: 2026-12-16 18:36
 
 ## Hub
 
@@ -88,6 +88,7 @@ Updated: 2026-12-16 18:32
 125. advisor (hub 16-12): ADVISOR-DASHBOARD-B-270 Questionnaire Excel export makes the same
 126. shell (hub 16-12): SHELL-B-319 Shell board tests clear the board
 127. advisor (hub 16-12): ADVISOR-DASHBOARD-B-271 Adviser business tests follow the 16-12 boards
+128. advisor (hub 16-12): ADVISOR-DASHBOARD-B-272 Two Adviser pickers drop their 48px pins and take
 
 ## Designer rows (out with the designer)
 
@@ -210,6 +211,7 @@ Sync when the designer says done.
 | ready | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form (after OFA-F-513) | Functional | 2 | advisor / ready, group 10 (hub 16-12); tier: affected |
 | | 8 | ADVISOR-DASHBOARD-B-270 | UAT 26: Questionnaire Excel export makes the same own-email pick as the screen | Functional | 1 | advisor / Raised 16-12 |
 | | 9 | ADVISOR-DASHBOARD-B-271 | UAT 26: Adviser business tests follow the 16-12 boards: shared picker and Note labels | Functional | 3 | advisor / Raised 16-12 |
+| | 9 | ADVISOR-DASHBOARD-B-272 | UAT 26: Two Adviser pickers drop their 48px pins and take the 40px fields (after SHELL-F-301) | Functional | 1 | advisor / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
