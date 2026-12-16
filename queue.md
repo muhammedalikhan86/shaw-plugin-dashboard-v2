@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 18:17
+Updated: 2026-12-16 18:20
 
 ## Hub
 
@@ -90,6 +90,7 @@ Updated: 2026-12-16 18:17
 122. advisor (hub 16-12): ADVISOR-DASHBOARD-F-241 Adviser fee step: Fee needed chip and badge
 123. shell (hub 16-12): SHELL-F-301 Every boxed field 40px tall, was 48px, every app
 124. ps (hub 16-12): OFA-B-777 Outbox remembers who changed an email address and
+125. advisor (hub 16-12): ADVISOR-DASHBOARD-B-270 Questionnaire Excel export makes the same
 
 ## Designer rows (out with the designer)
 
@@ -220,6 +221,7 @@ Sync when the designer says done.
 | ready | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 9 (hub 16-12); tier: affected |
 | ready | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / ready, group 9 (hub 16-12); tier: affected |
 | ready | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form (after OFA-F-513) | Functional | 2 | advisor / ready, group 10 (hub 16-12); tier: affected |
+| | 8 | ADVISOR-DASHBOARD-B-270 | UAT 26: Questionnaire Excel export makes the same own-email pick as the screen | Functional | 1 | advisor / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
