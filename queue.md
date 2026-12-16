@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:30
+Updated: 2026-12-17 00:32
 
 ## Hub
 
@@ -100,6 +100,7 @@ Sync when the designer says done.
 | O194 | Next round: Answer review, each signer offers only their own DART email (OFA-B-743) | ps | Open |
 | B228 | Next round: questionnaire no-email signatory wording, no info icon (ADVISOR-DASHBOARD-B-266) | advisor | Open |
 | B233 | Outbox: renewal notice draws its attachment line under the body (O195(4)); lost in the O160 round | ps2 | Open |
+| B234 | Adviser Renewal tracker: the Status picker drops TERMINATED (O108) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
