@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:24
+Updated: 2026-12-17 00:30
 
 ## Hub
 
@@ -79,6 +79,7 @@ Updated: 2026-12-17 00:24
 141. advisor (hub 17-12): ADVISOR-DASHBOARD-B-275 Renewal tracker withdrawn signing line missing
 142. advisor (hub 17-12): ADVISOR-DASHBOARD-B-276 SM Renewal tracker table fits its card at 1440
 143. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice (after
+144. shell (hub 17-12): SHELL-B-323 Textareas keep their 15px vertical padding at
 
 ## Designer rows (out with the designer)
 
@@ -133,6 +134,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | 10 | SHELL-B-323 | UAT 26: Textareas keep their 15px vertical padding at 40px fields (theme) | Functional | ?? | go given (hub 17-12); PMBook row with the code; tier: affected |
 
 ### Backlog (unscheduled)
 
