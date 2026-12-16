@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 01:09
+Updated: 2026-12-17 01:11
 
 ## Hub
 
@@ -161,13 +161,13 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
-## Portfolio Services 2 (pointer: group 7/12: OFA-F-493, OFA-F-510 Integration since 23:25 (affected))
+## Portfolio Services 2 (pointer: group 7/12: OFA-F-493, OFA-F-510, OFA-B-758 Integration since 23:25 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
 | >> | 12 | OFA-F-510 | UAT 26: Every renewal read follows its live notice (shared function, PS reads repointed) | Functional | 5 | ps2 / in review since 00:52; tier: component |
-| | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | go given (hub 17-12); PMBook row with the code |
+| >> | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | ps2 / building since 01:11 |
 
 ### Backlog (unscheduled)
 
