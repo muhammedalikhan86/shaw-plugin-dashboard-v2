@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:03
+Updated: 2026-12-17 03:04
 
 ## Hub
 
@@ -74,6 +74,8 @@ Updated: 2026-12-17 03:03
 143. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice (after
 145. ps2 (hub 17-12): OFA-B-758 Test seed: S9970032 by-hand Initial OFA left
 146. ps (hub 17-12): OFA-B-779 Correct an issue that removes the lead account
+147. advisor (hub 17-12): ADVISOR-DASHBOARD-B-277 Test fixes: initial-ofas filter flake (shared
+148. ps (hub 17-12): OFA-B-781 Test fixes: Correct an issue dialog name after
 
 ## Designer rows (out with the designer)
 
@@ -144,6 +146,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ready, group 9 (after G8 and OFA-F-510); PMBook row with the code |
+| | 9 | OFA-B-781 | UAT 26: Test fixes: Correct an issue dialog name after the info icon, intake by-hand step scoped to the dialog | Functional | 1 | ready, group 9 (after OFA-F-510); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
@@ -164,11 +167,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: ready: group 11 (ADVISOR-DASHBOARD-F-243))
+## Advisor (pointer: group 11: ADVISOR-DASHBOARD-B-277 building since 03:03)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice (after OFA-F-510) | Functional | 1 | advisor / ready, group 11 (hub 17-12); tier: affected |
+| >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / building since 03:03 |
 
 ### Backlog (unscheduled)
 
