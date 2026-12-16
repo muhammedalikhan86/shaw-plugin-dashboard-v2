@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 20:23
+Updated: 2026-12-16 20:27
 
 ## Hub
 
@@ -118,6 +118,7 @@ Sync when the designer says done.
 | B231 | Next round: O180 no-email signer drops the asterisk and red (ADVISOR-DASHBOARD-B-269) | advisor | Open |
 | B232 | Next round: Shell Developer Events Filtered fails to draw (vinS used before it is declared; SHELL-B-320) | shell | Open |
 | O203 | Next round: attach control is the paperclip alone beside its field, every PS dialog (OFA-B-771) | ps | Open |
+| O204 | Next round: table toolkit default search box 40px too, card heads 72px (SHELL-F-301) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
