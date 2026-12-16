@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:38
+Updated: 2026-12-17 08:40
 
 ## Hub
 
@@ -13,6 +13,7 @@ Updated: 2026-12-17 08:38
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
+| 18 | Leftovers-sync builds routed 17-12, IDs to come from each worker: advisor G12 wave 3 (O201 Initial OFAs chips, L2 inverted chip); ps2 G15 (O201 Exceptions chips, O203 tooltip, L1 Outbox head, B233 line order); ps G12 (O201 Compliance chips); shell G13 (O201 Plugin health chip, with SHELL-B-321) | workers | Routed; rows replace this line when raised |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17, local) |
 
 
@@ -110,19 +111,19 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 12: SHELL-F-305, SHELL-F-306, SHELL-F-307 Integration since 08:36 (affected))
+## Shell (pointer: group 12: SHELL-F-305, SHELL-F-306, SHELL-F-307 Integration since 08:36 (affected); next: group 13)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 12 | SHELL-F-305 | UAT 26: Telemetry: retention and clean-up of the portal span and log rows | Functional | 3 | shell / Integration since 08:36 (affected) |
 | >> | 12 | SHELL-F-306 | UAT 26: Telemetry: production sampling, slow and failed traces always kept | Functional | 3 | shell / go given (hub 17-12); tier: affected |
 | >> | 12 | SHELL-F-307 | UAT 26: Telemetry: Developer page trace timeline and slowest steps | Functional | 5 | shell / go given (hub 17-12); tier: affected |
+| ready | 13 | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / ready, group 13 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
 ## Portfolio Services (pointer: group 10: COMPLIANCE-DASHBOARD-F-081 Integration since 07:53 (affected); next: group 11)
 
@@ -155,7 +156,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / building since 08:30; tier: affected |
-| >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
+| >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / building since 08:40; tier: affected |
 
 ### Backlog (unscheduled)
 
