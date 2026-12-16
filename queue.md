@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:12
+Updated: 2026-12-17 00:15
 
 ## Hub
 
@@ -131,12 +131,12 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 9: SHELL-F-304 building since 00:01)
+## Shell (pointer: group 9: SHELL-F-304, SHELL-B-322 building since 00:01)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 9 | SHELL-F-304 | UAT 26: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / building since 00:01 |
-| | 9 | SHELL-B-322 | UAT 26: Wide-layout date range gets its full-row class (double binding) | Functional | 1 | shell / Raised 17-12 |
+| >> | 9 | SHELL-B-322 | UAT 26: Wide-layout date range gets its full-row class (double binding) | Functional | 1 | shell / building since 00:14 |
 
 ### Backlog (unscheduled)
 
