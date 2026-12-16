@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 22:21
+Updated: 2026-12-16 22:23
 
 ## Hub
 
@@ -157,7 +157,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7/9: OFA-F-493, OFA-F-504, OFA-F-513 Integration since 20:42 (affected))
+## Portfolio Services 2 (pointer: group 7/9: OFA-F-493, OFA-F-504, OFA-F-513 Integration since 20:42 (affected); merge blocked: CONFLICT (6 files vs ps G7; merge main in, resend))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -176,7 +176,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 5 | advisor / in review since 19:58; tier: affected |
-| >> | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / in review since 19:58; tier: affected |
+| >> | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / building since 22:22; tier: affected |
 | >> | 9 | ADVISOR-DASHBOARD-B-271 | UAT 26: Adviser business tests follow the 16-12 boards: shared picker and Note labels | Functional | 3 | advisor / in review since 19:58; tier: affected |
 | >> | 9 | ADVISOR-DASHBOARD-B-272 | UAT 26: Two Adviser pickers drop their 48px pins and take the 40px fields | Functional | 1 | advisor / in review since 19:58; tier: affected |
 | ready | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form (after OFA-F-513) | Functional | 2 | advisor / ready, group 10 (hub 16-12); tier: affected |
