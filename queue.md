@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:40
+Updated: 2026-12-17 07:42
 
 ## Hub
 
@@ -67,6 +67,9 @@ Updated: 2026-12-17 07:40
 154. advisor (hub 17-12): ADVISOR-DASHBOARD-F-240 Renewal tracker Add a note as the board draws it
 155. ps (hub 17-12): OFA-F-519 A platform account removed by a correction is
 156. ps (hub 17-12): OFA-F-521 Mixed-signer greeting
+157. shell (hub 17-12): SHELL-F-305 Telemetry: retention and clean-up of the portal
+158. shell (hub 17-12): SHELL-F-306 Telemetry: production sampling
+159. shell (hub 17-12): SHELL-F-307 Telemetry: Developer page trace timeline and
 
 ## Designer rows (out with the designer)
 
@@ -90,6 +93,7 @@ Sync when the designer says done.
 | B234 | Adviser Renewal tracker: the Status picker drops TERMINATED (O108) | advisor | Open |
 | B235 | Adviser Initial OFAs: FEE NEEDED chip, amber like other Adviser-must-act chips | advisor | Open |
 | B236 | Adviser Initial OFAs: Give the fee menu entry and the fee-only form | advisor | Open |
+| B237 | Developer > Health and logs > Traces: timeline and Slowest steps (SHELL-F-307) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -120,10 +124,13 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 12: SHELL-F-305, SHELL-F-306, SHELL-F-307 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 12 | SHELL-F-305 | UAT 26: Telemetry: retention and clean-up of the portal span and log rows | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 12 | SHELL-F-306 | UAT 26: Telemetry: production sampling, slow and failed traces always kept | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 12 | SHELL-F-307 | UAT 26: Telemetry: Developer page trace timeline and slowest steps | Functional | 5 | shell / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
