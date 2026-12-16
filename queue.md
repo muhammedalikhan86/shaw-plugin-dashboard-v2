@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 01:18
+Updated: 2026-12-17 01:20
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-17 01:18
 |---|---|---|---|
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
-| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
+| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | ps: rebuilding now (go 17-12, after G8); advisor: owed, at G10 finalize |
 | 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | ps | Designer O190 sent 16-12; ps OFA-B-759 (G7) builds after the sync |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | ADVISOR-DASHBOARD-B-266 built (advisor G6); merges right after ps G5 |
@@ -161,7 +161,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
 | >> | 12 | OFA-F-510 | UAT 26: Every renewal read follows its live notice (shared function, PS reads repointed) | Functional | 5 | ps2 / in review since 00:52; tier: component |
-| >> | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | ps2 / building since 01:11 |
+| >> | 12 | OFA-B-758 | UAT 26: Test seed: S9970032 by-hand Initial OFA left without its fee (reads FeeNeeded) | Functional | 1 | ps2 / building since 01:20 |
 
 ### Backlog (unscheduled)
 
