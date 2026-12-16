@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:10
+Updated: 2026-12-17 07:12
 
 ## Hub
 
@@ -14,8 +14,7 @@ Updated: 2026-12-17 07:10
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | ps | Designer O190 sent 16-12; ps OFA-B-759 (G7) builds after the sync |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
-| 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; waits on Lachlan's review of the leftovers, and a clean tree | hub | Held: no release until Lachlan says go |
-| 18 | Uncommitted Landing Page files in the hub tree (icon-defaults.ts, icon-defaults.spec.ts, theme-wiring.spec.ts): owning session commits them (Lachlan 17-12) | shell | Asked 17-12 |
+| 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
 | 19 | Designer round 2026-12-16 (5) resumed after a usage-limit cut-off; leftovers prompt (rows not done plus B233-B236) being written | hub | In progress 17-12 |
 | 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | ADVISOR-DASHBOARD-B-266 built (advisor G6); merges right after ps G5 |
 | 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png At test hand-back, list every screen and table where the picker appears (Muhammed 16-12). | shell, then advisor and ps2 | Designer O184 sent 16-12; SHELL-F-297 (shell G6), then ADVISOR-DASHBOARD-F-234 (advisor G7) and OFA-F-504 (ps2 G9) |
