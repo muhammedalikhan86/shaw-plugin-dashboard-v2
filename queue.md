@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:13
+Updated: 2026-12-16 11:16
 
 ## Hub
 
@@ -87,6 +87,7 @@ Sync when the designer says done.
 | O193 | Note box labelled Note everywhere, every app | ps | Open |
 | O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Open |
 | O196 | Platform-account step asks for the estimated fee, required | ps | Open |
+| O197 | Cycle rules footers line up; third category sentence into the info tip | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
