@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 04:55
+Updated: 2026-12-17 04:57
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-17 04:55
 |---|---|---|---|
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
-| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | ps: rebuilding after G9 (go 17-12) |
+| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | ps | Designer O190 sent 16-12; ps OFA-B-759 (G7) builds after the sync |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | ADVISOR-DASHBOARD-B-266 built (advisor G6); merges right after ps G5 |
@@ -153,7 +153,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 13 | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | ps2 / in review since 04:54; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
-| >> | 13 | OFA-B-760 | Later: Test seed: a corrected and re-issued renewal in X91 book (for ADVISOR-DASHBOARD-F-243) | Functional | 1 | ps2 / building since 04:10 |
+| >> | 13 | OFA-B-760 | Later: Test seed: a corrected and re-issued renewal in X91 book (for ADVISOR-DASHBOARD-F-243) | Functional | 1 | ps2 / in review since 04:57 |
 
 ### Backlog (unscheduled)
 
