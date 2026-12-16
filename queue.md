@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 20:34
+Updated: 2026-12-16 20:38
 
 ## Hub
 
@@ -172,6 +172,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-F-517 | Later: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / held (hub 16-12): Lachlan to decide whether the record follows a correction |
 
 ## Portfolio Services 2 (pointer: group 7/9: OFA-F-493, OFA-F-504, OFA-F-513 Integration since 20:42 (affected))
 
