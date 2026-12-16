@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:47
+Updated: 2026-12-16 14:54
 
 ## Hub
 
@@ -84,6 +84,7 @@ Updated: 2026-12-16 14:47
 112. ps2 (hub 16-12): OFA-F-508 Add an Initial OFA by hand text matches the
 113. advisor (hub 16-12): ADVISOR-DASHBOARD-F-238 Attachment control is the icon alone on every
 114. advisor (hub 16-12): ADVISOR-DASHBOARD-F-239 Notification Form checked on a 4+ holder account
+115. shell (hub 16-12): SHELL-B-318 Tests that find repo files by a fixed folder depth
 
 ## Designer rows (out with the designer)
 
@@ -149,12 +150,12 @@ Sync when the designer says done.
 | >> | 6 | SHELL-F-298 | UAT 26: No text under any chip in shell tables (O183) | Functional | 1 | shell / go given (hub 16-12); tier: affected |
 | >> | 6 | SHELL-F-299 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | shell / go given (hub 16-12); tier: affected |
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
+| ready | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-B-318 | Later: Tests that find repo files by a fixed folder depth | Functional | 2 | PMBook row with the code |
 
 ## Portfolio Services (pointer: group 6: OFA-B-745, OFA-B-747, OFA-B-767 go given (hub 16-12); next: group 7)
 
@@ -183,7 +184,7 @@ Sync when the designer says done.
 | >> | 8 | OFA-F-506 | UAT 26: One Download item and window on every Initial OFA row; salutation editable | Functional | 3 | ps2 / go given (hub 16-12); tier: affected |
 | >> | 8 | OFA-F-496 | UAT 26: Add an OFA by hand order (O191) | Functional | 2 | ps2 / go given (hub 16-12); tier: affected |
 | >> | 8 | OFA-F-498 | UAT 26: Add an Initial OFA by hand: Add a platform account above the list (O192) | Functional | 1 | ps2 / go given (hub 16-12); tier: affected |
-| >> | 8 | OFA-F-500 | UAT 26: No text under chips in PS tables (O183) | Functional | 5 | ps2 / go given (hub 16-12); tier: affected |
+| >> | 8 | OFA-F-500 | UAT 26: No text under chips in PS tables (O183) | Functional | 3 | ps2 / go given (hub 16-12); tier: affected |
 | >> | 8 | OFA-F-502 | UAT 26: Every note box reads Note (O193) | Functional | 5 | ps2 / go given (hub 16-12); tier: affected |
 | >> | 8 | OFA-F-508 | UAT 26: Add an Initial OFA by hand text matches the window (O185) | Functional | 1 | ps2 / go given (hub 16-12); tier: affected |
 | >> | 8 | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps2 / go given (hub 16-12); tier: affected |
@@ -203,16 +204,16 @@ Sync when the designer says done.
 | >> | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / go given (hub 16-12); tier: affected |
 | >> | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / go given (hub 16-12); tier: affected |
 | >> | 7 | ADVISOR-DASHBOARD-F-238 | UAT 26: Attachment control is the icon alone on every Adviser screen (O185) | Functional | 1 | advisor / go given (hub 16-12); tier: affected |
-| ready | 7 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 8 | ADVISOR-DASHBOARD-B-267 | UAT 26: Resend Pick another email: ask Back Office and block on an empty list (after OFA-B-747) | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
+| ready | 8 | ADVISOR-DASHBOARD-B-268 | UAT 26: Questionnaire pre-picks own email after OFA-B-745; shows server refusal words | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
+| ready | 8 | ADVISOR-DASHBOARD-B-269 | UAT 26: Initial OFA form: signer with no own email no longer blocks sending; goes to OFA inbox (needs a PS item) | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
+| ready | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 9 (hub 16-12); tier: affected |
+| ready | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / ready, group 9 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | ADVISOR-DASHBOARD-B-268 | UAT 26: Questionnaire pre-picks own email after OFA-B-745; shows server refusal words | Functional | 2 | advisor / Raised 16-12 |
-| | X | ADVISOR-DASHBOARD-B-269 | UAT 26: Initial OFA form: signer with no own email no longer blocks sending; goes to OFA inbox (needs a PS item) | Functional | 2 | advisor / Raised 16-12 |
-| | X | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / Raised 16-12 |
 
 ## Compliance (pointer: idle)
 
