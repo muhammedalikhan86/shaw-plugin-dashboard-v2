@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 20:29
+Updated: 2026-12-16 20:31
 
 ## Hub
 
@@ -94,23 +94,7 @@ Sync when the designer says done.
 
 | Row | Item | For | Status |
 |---|---|---|---|
-| O182 | Overview foldable cards drawn closed on a first visit (OFA-F-463) | ps | Open |
-| O183 | No text under any table chip, every app; line into the tooltip | ps | Sent 16-12; sync running |
-| O184 | Every table value filter is the Adviser picker, every app | shell | Sent 16-12; sync running |
-| O185 | Add an Initial OFA by hand text matches the window | ps | Sent 16-12; sync running |
-| O186 | Notification form greeting follows the build | advisor | Sent 16-12; sync running |
-| O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Sent 16-12; sync running |
-| O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Sent 16-12; sync running |
-| O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Sent 16-12; sync running |
-| O190 | Correct an issue redrawn, only six things change | ps | Sent 16-12; sync running |
-| O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Sent 16-12; sync running |
-| O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Sent 16-12; sync running |
-| O193 | Note box labelled Note everywhere, every app | ps | Sent 16-12; sync running |
-| O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Sent 16-12; sync running |
-| O196 | Platform-account step asks for the estimated fee, required | ps | Sent 16-12; sync running |
-| O197 | Cycle rules footers line up; third category sentence into the info tip | ps | Sent 16-12; sync running |
 | B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Shell writes it at B-316 Finalization; next round |
-| O198 | Every email-preview window wide, no scroll | ps | Sent 16-12 |
 | O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Next round |
 | O200 | Next round: Initial OFAs one Download item and window for every row; no fee basis, tick or attachments; salutation editable | ps2 | Open |
 | O201 | Next round: board chip colours follow the app rule | ps | Open |
@@ -120,6 +104,8 @@ Sync when the designer says done.
 | B232 | Next round: Shell Developer Events Filtered fails to draw (vinS used before it is declared; SHELL-B-320) | shell | Open |
 | O203 | Next round: attach control is the paperclip alone beside its field, every PS dialog (OFA-B-771) | ps | Open |
 | O204 | Next round: table toolkit default search box 40px too, card heads 72px (SHELL-F-301) | shell | Open |
+| O194 | Next round: Answer review, each signer offers only their own DART email (OFA-B-743) | ps | Open |
+| B228 | Next round: questionnaire no-email signatory wording, no info icon (ADVISOR-DASHBOARD-B-266) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
