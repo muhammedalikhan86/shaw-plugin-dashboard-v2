@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:57
+Updated: 2026-12-16 15:18
 
 ## Hub
 
@@ -88,6 +88,7 @@ Updated: 2026-12-16 14:57
 116. ps (hub 16-12): OFA-B-769 Overview: smaller gap
 117. ps (hub 16-12): OFA-B-771 Attachment icon alone on every PS screen
 118. ps (hub 16-12): OFA-B-773 Test account with 4+ holders for the Notification
+119. shell (hub 16-12): SHELL-F-300 Shell Logs and Events filters pick several values
 
 ## Designer rows (out with the designer)
 
@@ -155,6 +156,7 @@ Sync when the designer says done.
 | >> | 6 | SHELL-F-299 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | shell / go given (hub 16-12); tier: affected |
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
 | ready | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / ready, group 7 (hub 16-12); tier: affected |
+| ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
