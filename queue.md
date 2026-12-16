@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:08
+Updated: 2026-12-17 00:10
 
 ## Hub
 
@@ -79,6 +79,7 @@ Updated: 2026-12-17 00:08
 135. advisor (hub 16-12): ADVISOR-DASHBOARD-B-273 Renewal tracker Status words checked against the
 136. ps (hub 16-12): OFA-B-748 Adviser submit waits on an accept for another
 137. shell (hub 16-12): SHELL-F-304 Multi picker in the table filter dialog takes a
+138. ps2 (hub 17-12): OFA-F-510 Every renewal read follows its live notice
 
 ## Designer rows (out with the designer)
 
@@ -142,13 +143,13 @@ Sync when the designer says done.
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: group 8: OFA-B-748, OFA-B-777, OFA-F-517 in review since 23:23)
+## Portfolio Services (pointer: group 8: OFA-B-748, OFA-B-777, OFA-F-517 Integration since 01:40 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / in review since 23:23; tier: affected |
-| >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / in review since 23:23; tier: affected |
-| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / building since 23:25; tier: affected |
+| >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / Integration since 01:40 (affected) |
+| >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / Integration since 01:40 (affected) |
+| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / Integration since 01:40 (affected) |
 
 ### Backlog (unscheduled)
 
@@ -156,11 +157,12 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
-## Portfolio Services 2 (pointer: group 12: renewal reads follow the live notice, go given 17-12 00:10, ID being raised (component))
+## Portfolio Services 2 (pointer: group 7/12: OFA-F-493, OFA-F-510 Integration since 23:25 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
+| >> | 12 | OFA-F-510 | UAT 26: Every renewal read follows its live notice (shared function, PS reads repointed) | Functional | 5 | ps2 / go given (hub 17-12); tier: component |
 
 ### Backlog (unscheduled)
 
@@ -194,3 +196,4 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice (after OFA-F-510) | Functional | 2 | PMBook row with the code |
