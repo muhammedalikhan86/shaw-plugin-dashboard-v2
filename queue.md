@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 01:42
+Updated: 2026-12-17 02:19
 
 ## Hub
 
@@ -168,11 +168,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 10: ADVISOR-DASHBOARD-F-241, ADVISOR-DASHBOARD-B-273, ADVISOR-DASHBOARD-B-274, ADVISOR-DASHBOARD-B-275, ADVISOR-DASHBOARD-B-276 Integration since 01:08 (affected))
+## Advisor (pointer: group 10: ADVISOR-DASHBOARD-F-241, ADVISOR-DASHBOARD-B-273, ADVISOR-DASHBOARD-B-274, ADVISOR-DASHBOARD-B-275, ADVISOR-DASHBOARD-B-276 gate passed)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form | Functional | 2 | advisor / Integration since 01:08 (affected) |
+| >> | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form | Functional | 2 | advisor / gate passed |
 | >> | 10 | ADVISOR-DASHBOARD-B-273 | UAT 26: Renewal tracker Status words checked against the board and the data | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
 | >> | 10 | ADVISOR-DASHBOARD-B-274 | UAT 26: Questionnaire Note field height follows the 40px board | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
 | >> | 10 | ADVISOR-DASHBOARD-B-275 | UAT 26: Renewal tracker withdrawn signing line missing (trace the data) | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
