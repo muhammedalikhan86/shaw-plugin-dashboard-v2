@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 23:35
+Updated: 2026-12-16 23:39
 
 ## Hub
 
@@ -51,7 +51,6 @@ Updated: 2026-12-16 23:35
 37. ps2 (hub 14-12): (after
 50. ps2 (hub 15-12): (database)
 52. ps (hub 15-12): plus clean-ups
-59. shell (hub 15-12): SHELL-F-292 Table filter dialog: full-row drop-down and
 63. advisor (hub 15-12): dead card
 68. advisor (hub 15-12): Service questions and notes tab still scrolls: tighten the gaps between question, notes and Add attachments (not the questions), raise at the G4 go
 77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
@@ -79,6 +78,7 @@ Updated: 2026-12-16 23:35
 134. ps (hub 16-12): OFA-F-517 Correct an issue: added or removed platform
 135. advisor (hub 16-12): ADVISOR-DASHBOARD-B-273 Renewal tracker Status words checked against the
 136. ps (hub 16-12): OFA-B-748 Adviser submit waits on an accept for another
+137. shell (hub 16-12): SHELL-F-304 Multi picker in the table filter dialog takes a
 
 ## Designer rows (out with the designer)
 
@@ -129,11 +129,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 9: SHELL-F-292 go given (hub 16-12))
+## Shell (pointer: group 9: SHELL-F-304 building since 23:38)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / go given (hub 16-12); tier: affected |
+| >> | 9 | SHELL-F-304 | UAT 26: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / building since 23:38; tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -141,7 +141,6 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
-| | X | SHELL-F-304 | Later: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / Raised 16-12 |
 
 ## Portfolio Services (pointer: group 8: OFA-B-748, OFA-B-777, OFA-F-517 in review since 23:23)
 
@@ -156,7 +155,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7: OFA-F-493 Integration since 23:25 (affected))
+## Portfolio Services 2 (pointer: idle; queue empty, designer fallout next)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
