@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:33
+Updated: 2026-12-17 09:36
 
 ## Hub
 
@@ -126,13 +126,13 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 10: COMPLIANCE-DASHBOARD-F-081, COMPLIANCE-DASHBOARD-F-082 Integration since 07:53 (affected); next: group 11)
+## Portfolio Services (pointer: group 10: COMPLIANCE-DASHBOARD-F-081, COMPLIANCE-DASHBOARD-F-082, COMPLIANCE-DASHBOARD-F-083 go given (hub 17-12); next: group 11)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 10 | COMPLIANCE-DASHBOARD-F-081 | UAT 26: No text under chips in Compliance tables; who and when in the tooltip (O183) | Functional | 2 | ps / Integration since 07:53 (affected) |
-| >> | 10 | COMPLIANCE-DASHBOARD-F-082 | UAT 26: Compliance filters use the shared multi-pick picker (O184) | Functional | 3 | ps / in review since 08:58 |
-| | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | building |
+| >> | 10 | COMPLIANCE-DASHBOARD-F-081 | UAT 26: No text under chips in Compliance tables; who and when in the tooltip (O183) | Functional | 2 | ps / go given (hub 17-12); tier: affected |
+| >> | 10 | COMPLIANCE-DASHBOARD-F-082 | UAT 26: Compliance filters use the shared multi-pick picker (O184) | Functional | 3 | ps / go given (hub 17-12); tier: affected |
+| >> | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | ps / go given (hub 17-12); tier: affected |
 | ready | 11 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | ps / ready, group 11 (hub 17-12); tier: affected |
 | | 12 | COMPLIANCE-DASHBOARD-F-084 | UAT 26: Compliance chip colours follow the rule (O201) | Functional | 2 | ps / Raised 17-12 |
 | | 12 | COMPLIANCE-DASHBOARD-B-215 | UAT 26: Excel export includes rows picked by the blank choice | Functional | 1 | ps / Raised 17-12 |
