@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 13:26
+Updated: 2026-12-16 13:44
 
 ## Hub
 
@@ -78,6 +78,7 @@ Updated: 2026-12-16 13:26
 106. ps2 (hub 16-12): OFA-F-504 Every PS value filter on the shared picker (O184)
 107. advisor (hub 16-12): ADVISOR-DASHBOARD-B-267 Resend Pick another email
 108. ps2 (hub 16-12): OFA-F-506 One Download item and window on every Initial OFA
+109. advisor (hub 16-12): ADVISOR-DASHBOARD-B-268 Questionnaire pre-picks own email after OFA-B-745
 
 ## Designer rows (out with the designer)
 
@@ -200,6 +201,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | ADVISOR-DASHBOARD-B-268 | UAT 26: Questionnaire pre-picks own email after OFA-B-745; shows server refusal words | Functional | 2 | advisor / Raised 16-12 |
 
 ## Compliance (pointer: idle)
 
