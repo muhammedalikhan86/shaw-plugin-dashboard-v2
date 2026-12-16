@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 15:40
+Updated: 2026-12-16 15:42
 
 ## Hub
 
@@ -161,20 +161,20 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: ready: group 7 (OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775))
+## Portfolio Services (pointer: group 7: OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775 go given (hub 16-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
-| ready | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / ready, group 7 (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
