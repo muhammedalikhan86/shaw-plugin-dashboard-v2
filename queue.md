@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:54
+Updated: 2026-12-16 14:55
 
 ## Hub
 
@@ -112,6 +112,7 @@ Sync when the designer says done.
 | O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Next round |
 | O200 | Next round: Initial OFAs one Download item and window for every row; no fee basis, tick or attachments; salutation editable | ps2 | Open |
 | O201 | Next round: board chip colours follow the app rule | ps | Open |
+| B230 | Next round: Adviser board dialogs draw the attachment icon alone (ADVISOR-DASHBOARD-F-238) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
