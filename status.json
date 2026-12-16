@@ -155,10 +155,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1569.5,
-   "pointsRemaining": 70.0,
-   "pointsTotal": 1639.5,
-   "itemsRemaining": 36,
+   "pointsDone": 1579.5,
+   "pointsRemaining": 66.0,
+   "pointsTotal": 1645.5,
+   "itemsRemaining": 34,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -179,7 +179,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 308.54,
+  "pointsPerWorkingDayWholePeriod": 309.31,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -399,8 +399,8 @@
    },
    {
     "date": "2026-12-16",
-    "pointsDone": 4040.5,
-    "pointsDoneThatDay": 36.0
+    "pointsDone": 4050.5,
+    "pointsDoneThatDay": 46.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -438,21 +438,21 @@
    },
    "Maintenance and Fixes": {
     "optimistic": "2026-12-17",
-    "likely": "2026-12-18",
+    "likely": "2026-12-17",
     "pessimistic": "2026-12-22",
     "rateLast10": 21.5,
-    "rateWhole": 112.85
+    "rateWhole": 113.62
    }
   },
   "overall": {
    "optimistic": "2026-12-17",
-   "likely": "2026-12-18",
+   "likely": "2026-12-17",
    "pessimistic": "2026-12-22",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 308.54,
-   "pointsRemaining": 70.0,
-   "itemsRemaining": 36
+   "rateWhole": 309.31,
+   "pointsRemaining": 66.0,
+   "itemsRemaining": 34
   }
  },
  "milestones": [
@@ -543,7 +543,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-16T16:24:12+11:00",
+ "updatedAt": "2026-12-16T16:26:54+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -12164,6 +12164,12 @@
    "at": "2026-12-16T16:24:12+11:00",
    "change": "auto: hub main 03db6e728",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-16T16:26:54+11:00",
+   "change": "auto: hub main 3ae379960",
+   "pointsDone": 10.0,
+   "pointsRaised": 6.0
   }
  ],
  "foundDuringBuild": {
@@ -12179,10 +12185,10 @@
   {
    "id": "Shell & Landing Page",
    "item": "Shell & Landing Page: bug fixes, discoveries and changes raised after the build",
-   "size": 9,
+   "size": 5,
    "phase": "Fixes and changes",
    "owner": "Development team",
-   "status": "Open, 5 items (1 not sized yet)"
+   "status": "Open, 3 items (1 not sized yet)"
   },
   {
    "id": "Portfolio Services",
