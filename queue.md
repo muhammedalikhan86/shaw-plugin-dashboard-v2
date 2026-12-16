@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:20
+Updated: 2026-12-17 00:21
 
 ## Hub
 
@@ -56,7 +56,6 @@ Updated: 2026-12-17 00:20
 77. ps (hub 15-12): OFA-F-493 faster ArrangementEvent writes, p95 under 2 s
 88. ps (hub 16-12): no hint, no top text
 90. ps (hub 16-12): (O190)
-93. advisor (hub 16-12): (O184)
 94. advisor (hub 16-12): (O183)
 95. advisor (hub 16-12): (O193)
 98. shell (hub 16-12): (O183)
@@ -132,12 +131,12 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 9: SHELL-F-304, SHELL-B-322 building since 00:01)
+## Shell (pointer: group 9: SHELL-F-304, SHELL-B-322 Integration since 00:18 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | SHELL-F-304 | UAT 26: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / building since 00:01 |
-| >> | 9 | SHELL-B-322 | UAT 26: Wide-layout date range gets its full-row class (double binding) | Functional | 1 | shell / building since 00:14 |
+| >> | 9 | SHELL-F-304 | UAT 26: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / Integration since 00:18 (affected) |
+| >> | 9 | SHELL-B-322 | UAT 26: Wide-layout date range gets its full-row class (double binding) | Functional | 1 | shell / Integration since 00:18 (affected) |
 
 ### Backlog (unscheduled)
 
