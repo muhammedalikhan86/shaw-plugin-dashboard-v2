@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 18:51
+Updated: 2026-12-16 19:01
 
 ## Hub
 
@@ -119,6 +119,7 @@ Sync when the designer says done.
 | O201 | Next round: board chip colours follow the app rule | ps | Open |
 | B230 | Next round: Adviser board dialogs draw the attachment icon alone (ADVISOR-DASHBOARD-F-238) | advisor | Open |
 | O202 | Next round: remove the ASF estimated field from both by-hand boards (OFA-B-753) | ps2 | Open |
+| B231 | Next round: O180 no-email signer drops the asterisk and red (ADVISOR-DASHBOARD-B-269) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
