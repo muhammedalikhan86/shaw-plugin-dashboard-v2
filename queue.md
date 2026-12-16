@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:16
+Updated: 2026-12-16 11:23
 
 ## Hub
 
@@ -24,7 +24,7 @@ Updated: 2026-12-16 11:16
 | 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
 | 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
 | 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188, then a row for the other dialogs next round), then each owner | Settled 16-12 |
-| 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell, after Muhammed finishes testing on 4200 | Queued |
+| 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell, after Muhammed finishes testing on 4200 | Go given 16-12 (shell G5); ID to come |
 | 27 | PS test 16-12 Outbox (OFA-F-473): (a) bug: Edit the email shows the raw HTML and styles of the email, not the formatted text; (b) layout: no hold sentence, filters in a dialog, card keeps only To, CC, Edit the email and Save, body scrolls alone. Screenshot docs/design/screenshots/2026-12-16-outbox-edit-email.png | (a) ps now; (b) designer O195 then ps | (a) OFA-B-751 in ps G5; (b) prompt saved, not yet sent |
 
 
@@ -118,11 +118,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: held: SHELL-F-292)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / Raised 15-12 |
+| held | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / held (hub 16-12): superseded by the O184 picker until the board is back |
 
 ### Backlog (unscheduled)
 
