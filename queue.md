@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:52
+Updated: 2026-12-17 08:53
 
 ## Hub
 
@@ -142,11 +142,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 14: OFA-F-519 building since 07:32)
+## Portfolio Services 2 (pointer: group 14: OFA-F-519 Integration since 08:53 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / building since 07:32; tier: affected |
+| >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / Integration since 08:53 (affected) |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 | | 15 | OFA-F-512 | UAT 26: No Record chip colours and full PS chip sweep (O201) | Functional | 2 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-514 | UAT 26: Paperclip tooltip: Attach a file (image, .msg or .eml) (O203) | Functional | 1 | ps2 / Raised 17-12 |
