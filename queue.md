@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 22:52
+Updated: 2026-12-16 22:54
 
 ## Hub
 
@@ -159,13 +159,13 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7/10: OFA-F-493, OFA-B-752, OFA-B-754 in review since 22:52)
+## Portfolio Services 2 (pointer: group 7/10: OFA-F-493, OFA-B-752, OFA-B-754 Integration since 22:54 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / in review since 22:52 |
-| >> | 10 | OFA-B-752 | UAT 26: PS board scenarios read filter values through the picker | Functional | 2 | ps2 / in review since 22:52; tier: affected |
-| >> | 10 | OFA-B-754 | UAT 26: PS board scenarios follow board drift (Outbox, import, Correct an issue) | Functional | 3 | ps2 / in review since 22:52; tier: affected |
+| >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 22:54 (affected) |
+| >> | 10 | OFA-B-752 | UAT 26: PS board scenarios read filter values through the picker | Functional | 2 | ps2 / Integration since 22:54 (affected) |
+| >> | 10 | OFA-B-754 | UAT 26: PS board scenarios follow board drift (Outbox, import, Correct an issue) | Functional | 3 | ps2 / Integration since 22:54 (affected) |
 
 ### Backlog (unscheduled)
 
