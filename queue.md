@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:10
+Updated: 2026-12-16 11:13
 
 ## Hub
 
@@ -65,6 +65,7 @@ Updated: 2026-12-16 11:10
 83. ps (hub 16-12): OFA-B-747 Resend offers only the signer own email
 84. ps (hub 16-12): OFA-B-749 Download to print and sign refused when the
 85. ps (hub 16-12): OFA-B-751 Outbox Edit the email shows the raw HTML
+86. ps (hub 16-12): OFA-B-753 Platform-account step by hand requires the
 
 ## Designer rows (out with the designer)
 
@@ -85,6 +86,7 @@ Sync when the designer says done.
 | O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Open |
 | O193 | Note box labelled Note everywhere, every app | ps | Open |
 | O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Open |
+| O196 | Platform-account step asks for the estimated fee, required | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -126,7 +128,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-743, OFA-B-741, OFA-B-751 go given (hub 16-12))
+## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-743, OFA-B-741, OFA-B-751, OFA-B-749 go given (hub 16-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -134,6 +136,7 @@ Sync when the designer says done.
 | >> | 5 | OFA-B-743 | UAT 26: Signer emails: own DART email only, no account fallback (procs and answer review) | Functional | 5 | ps / go given (hub 16-12); tier: affected |
 | >> | 5 | OFA-B-741 | UAT 26: Exceptions chips: who and when in the tooltip, not under the chip | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 | >> | 5 | OFA-B-751 | UAT 26: Outbox Edit the email shows the raw HTML | Functional | 5 | ps / go given (hub 16-12); tier: affected |
+| >> | 5 | OFA-B-749 | UAT 26: Download to print and sign refused when the Initial OFA has no estimated fee; the screen hides why | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -141,7 +144,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
 | held | X | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
-| held | X | OFA-B-749 | UAT 26: Download to print and sign refused when the Initial OFA has no estimated fee; the screen hides why | Functional | 3 | ps / held (hub 16-12): waiting on Muhammed: what Download does with no fee |
+| held | X | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps / held (hub 16-12): waits for design row O196 |
 
 ## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12))
 
