@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 19:29
+Updated: 2026-12-16 19:33
 
 ## Hub
 
@@ -84,6 +84,7 @@ Updated: 2026-12-16 19:29
 127. advisor (hub 16-12): ADVISOR-DASHBOARD-B-271 Adviser business tests follow the 16-12 boards
 128. advisor (hub 16-12): ADVISOR-DASHBOARD-B-272 Two Adviser pickers drop their 48px pins and take
 130. ps2 (hub 16-12): OFA-F-515 The Adviser filter on the Overview and Expired
+131. shell (hub 16-12): SHELL-F-302 Tables can hide their search box (showSearch)
 
 ## Designer rows (out with the designer)
 
@@ -146,18 +147,18 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 4/8 (SHELL-F-292, SHELL-F-300))
+## Shell (pointer: group 8: SHELL-F-300, SHELL-F-302 building since 19:32; next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / building since 19:32; tier: affected |
+| >> | 8 | SHELL-F-302 | UAT 26: Tables can hide their search box (showSearch) | Functional | 1 | shell / go given (hub 16-12); tier: affected |
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
-| ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | SHELL-F-302 | Later: Tables can hide their search box (showSearch) | Functional | 1 | shell / Raised 16-12 |
 
 ## Portfolio Services (pointer: group 7: OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775 building since 17:13)
 
