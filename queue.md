@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:46
+Updated: 2026-12-16 12:06
 
 ## Hub
 
@@ -12,20 +12,18 @@ Updated: 2026-12-16 11:46
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
-| 14 | Triage with Muhammed, item by item: no worker starts until it is over (Muhammed 16-12) | hub | In progress |
-| 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | hub, then ps | Designer O190 (round 2026-12-16 (2), not yet sent), then ps builds |
+| 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | ps | Designer O190 sent 16-12; ps OFA-B-759 (G7) builds after the sync |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
-| 17 | Designer row: Add an Initial OFA by hand window text still names how the client signs and the salutation (O179) | hub | Agreed 16-12; goes out with the item 15 round |
-| 18 | Shell item: move the morning reminder and end of day Production switches to their job switches, drop the parent | shell | Agreed 16-12; after UAT 26; raise at intake |
-| 19 | Designer row: O180 board greeting addresses every signer; redraw it to match the build (the draft chosen signers, else the first three holders) | hub | Agreed 16-12; goes out with the item 15 round |
-| 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | Go given 16-12 (advisor G6); ID to come; merge waits for Muhammed testing |
-| 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png At test hand-back, list every screen and table where the picker appears (Muhammed 16-12). | hub, then shell, then advisor | Settled 16-12; designer row next |
-| 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | Go given 16-12 (ps G5); OFA-B-739 and OFA-B-741 (Exceptions chips); merge waits for Muhammed testing |
-| 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | hub (designer), then each owning worker | Settled 16-12; designer round being written |
-| 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | hub (designer), then ps | Settled 16-12; in the designer round |
-| 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | hub (designer O188, then a row for the other dialogs next round), then each owner | Settled 16-12 |
-| 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell, after Muhammed finishes testing on 4200 | Go given 16-12 (shell G5); ID to come |
-| 27 | PS test 16-12 Outbox (OFA-F-473): (a) bug: Edit the email shows the raw HTML and styles of the email, not the formatted text; (b) layout: no hold sentence, filters in a dialog, card keeps only To, CC, Edit the email and Save, body scrolls alone. Screenshot docs/design/screenshots/2026-12-16-outbox-edit-email.png | (a) ps now; (b) designer O195 then ps | (a) OFA-B-751 in ps G5; (b) prompt saved, not yet sent |
+| 20 | Bug (Adviser test 16-12): notification form signer email drop-down lists every signer emails; show only that signer own DART emails (one email = one option). Check the Portfolio Services signer email pickers for the same fault. Screenshot docs/design/screenshots/2026-12-16-signer-emails.png | advisor | ADVISOR-DASHBOARD-B-266 built (advisor G6); merges right after ps G5 |
+| 21 | One shared multi-pick picker component (Material-built), extracted from the Adviser picker on the Advisor Dashboard Portfolio page (today inline in apps/advisor-dashboard/src/app/controls/dashboard-controls.html) into libs/table-tools; the Adviser picker and every value filter on every table in every app use it; callers only pass values and read the selection. Closed: outlined field such as Status: All 6. Open: search box always (placeholder Search <filter name>), Select all with N of N, tick list, scroll. Optional footer input: the Adviser picker keeps its line, value filters have none. Designer, then build. Screenshot docs/design/screenshots/2026-12-16-value-filter-picker.png At test hand-back, list every screen and table where the picker appears (Muhammed 16-12). | shell, then advisor and ps2 | Designer O184 sent 16-12; SHELL-F-297 (shell G6), then ADVISOR-DASHBOARD-F-234 (advisor G7) and OFA-F-504 (ps2 G9) |
+| 22 | Bug (PS test 16-12): Overview Days to Expiry Date card draws an extra left text link (the count and Expired, fee not yet confirmed off) that squeezes the bands and makes the cards taller than Client closures. Build to the board (screenshot docs/design/screenshots/2026-12-16-overview-cards-board.png): bands full width, no left link; the Expired band press still opens the Expired report | ps | OFA-B-739 in ps G5, Integration since 12:52 |
+| 23 | No text under any chip in any table in any app (it makes rows taller): who and when goes into the chip tooltip (person · date time). Starts with Exceptions, every tab. Designer fixes every board and stops drawing it. Screenshot docs/design/screenshots/2026-12-16-terminated-chips.png | each owning worker | Designer O183 sent 16-12; OFA-B-741 (ps G5), OFA-F-500 (ps2 G8), ADVISOR-DASHBOARD-F-235 (advisor G7), SHELL-F-298 (shell G6); compliance to raise |
+| 24 | PS test 16-12: Add or Update Master dialog order S-Account, Product, Master status, Payment frequency, Reference Date or Termination date, Initial OFA commencement date, Note (master status drives the rest); remove the hints Suggestions follow the platform... and For accounts that came across from the master spreadsheet...; no scrollbar in any master status state (cut padding, not fields; screenshot docs/design/screenshots/2026-12-16-master-dialog-scroll.png) | ps | Designer O187 sent 16-12; OFA-B-755 (ps G7) |
+| 25 | PS test 16-12: every email-preview dialog in every app (first: No OFA Send to the adviser): wider, so the dialog never scrolls; a long email scrolls inside its own box. Screenshot docs/design/screenshots/2026-12-16-send-to-adviser.png | ps, advisor | O188 sent 16-12; O198 (the other five windows) prompt with Muhammed; OFA-B-757 and OFA-B-765 (ps G7), ADVISOR-DASHBOARD-F-237 (advisor G7) |
+| 26 | Shell bug (test 16-12): a removed feature switch must leave no trace. Feature switches page shows No longer declared for 10 removed switches (advisor-dashboard.alwaysoneditors, 8 portfolio-services.emailsender children, shell.actas.testaccounts). Delete their rows from dbo.FeatureSwitches in every environment (a migration), and drop the No longer declared mark; keep the change history. | shell | SHELL-B-316 with SHELL-B-317 (morning reminder and end of day move) in shell G5, building |
+| 27 | PS test 16-12 Outbox (OFA-F-473): (a) bug: Edit the email shows the raw HTML and styles of the email, not the formatted text; (b) layout: no hold sentence, filters in a dialog, card keeps only To, CC, Edit the email and Save, body scrolls alone. Screenshot docs/design/screenshots/2026-12-16-outbox-edit-email.png | ps | (a) OFA-B-751 in ps G5, Integration since 12:52; (b) O195 sent 16-12, OFA-B-761 (ps G7) |
+| 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Sync of round 2026-12-16 running; page next |
+| 29 | Compliance: raise and build O183 (no text under chips), O184 (shared picker, after SHELL-F-297 is on main) and O193 (Note) in the Compliance Dashboard | hub, then compliance | Open the compliance worker after the sync |
 
 
 ### Backlog (unscheduled)
@@ -94,23 +92,23 @@ Sync when the designer says done.
 | Row | Item | For | Status |
 |---|---|---|---|
 | O182 | Overview foldable cards drawn closed on a first visit (OFA-F-463) | ps | Open |
-| O183 | No text under any table chip, every app; line into the tooltip | ps | Open |
-| O184 | Every table value filter is the Adviser picker, every app | shell | Open |
-| O185 | Add an Initial OFA by hand text matches the window | ps | Open |
-| O186 | Notification form greeting follows the build | advisor | Open |
-| O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Open |
-| O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Open |
-| O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Open |
-| O190 | Correct an issue redrawn, only six things change | ps | Open |
-| O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Open |
-| O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Open |
-| O193 | Note box labelled Note everywhere, every app | ps | Open |
-| O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Open |
-| O196 | Platform-account step asks for the estimated fee, required | ps | Open |
-| O197 | Cycle rules footers line up; third category sentence into the info tip | ps | Open |
-| B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Open |
-| O198 | Every email-preview window wide, no scroll | ps | Open |
-| O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Open |
+| O183 | No text under any table chip, every app; line into the tooltip | ps | Sent 16-12; sync running |
+| O184 | Every table value filter is the Adviser picker, every app | shell | Sent 16-12; sync running |
+| O185 | Add an Initial OFA by hand text matches the window | ps | Sent 16-12; sync running |
+| O186 | Notification form greeting follows the build | advisor | Sent 16-12; sync running |
+| O187 | Add or Update Master order, no hint, no top text, never scrolls | ps | Sent 16-12; sync running |
+| O188 | Send to the adviser dialog wider, never scrolls; email scrolls in its box | ps | Sent 16-12; sync running |
+| O189 | Exceptions statuses drawn as words become chips (Form requested, Sent to the Adviser, follow-up steps), who and when in tooltips; next round | ps | Sent 16-12; sync running |
+| O190 | Correct an issue redrawn, only six things change | ps | Sent 16-12; sync running |
+| O191 | Add an OFA by hand: Master status first, then Add a platform account, then the list | ps | Sent 16-12; sync running |
+| O192 | Add an Initial OFA by hand: Add a platform account above the list | ps | Sent 16-12; sync running |
+| O193 | Note box labelled Note everywhere, every app | ps | Sent 16-12; sync running |
+| O195 | Outbox: filters in a dialog, no hold sentence, lean email card, body scrolls | ps | Sent 16-12; sync running |
+| O196 | Platform-account step asks for the estimated fee, required | ps | Sent 16-12; sync running |
+| O197 | Cycle rules footers line up; third category sentence into the info tip | ps | Sent 16-12; sync running |
+| B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Shell writes it at B-316 Finalization; next round |
+| O198 | Every email-preview window wide, no scroll | ps | Prompt with Muhammed, not yet sent |
+| O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Next round |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
