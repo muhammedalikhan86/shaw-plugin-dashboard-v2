@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 22:31
+Updated: 2026-12-16 22:33
 
 ## Hub
 
@@ -171,14 +171,14 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 9: ADVISOR-DASHBOARD-F-234, ADVISOR-DASHBOARD-F-239, ADVISOR-DASHBOARD-B-271, ADVISOR-DASHBOARD-B-272 in review since 19:58; next: group 10)
+## Advisor (pointer: group 9: ADVISOR-DASHBOARD-F-234, ADVISOR-DASHBOARD-F-239, ADVISOR-DASHBOARD-B-271, ADVISOR-DASHBOARD-B-272 Integration since 22:31 (affected); next: group 10)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 5 | advisor / in review since 19:58; tier: affected |
-| >> | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / building since 22:22; tier: affected |
-| >> | 9 | ADVISOR-DASHBOARD-B-271 | UAT 26: Adviser business tests follow the 16-12 boards: shared picker and Note labels | Functional | 3 | advisor / in review since 19:58; tier: affected |
-| >> | 9 | ADVISOR-DASHBOARD-B-272 | UAT 26: Two Adviser pickers drop their 48px pins and take the 40px fields | Functional | 1 | advisor / in review since 19:58; tier: affected |
+| >> | 9 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 5 | advisor / Integration since 22:31 (affected) |
+| >> | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / Integration since 22:31 (affected) |
+| >> | 9 | ADVISOR-DASHBOARD-B-271 | UAT 26: Adviser business tests follow the 16-12 boards: shared picker and Note labels | Functional | 3 | advisor / Integration since 22:31 (affected) |
+| >> | 9 | ADVISOR-DASHBOARD-B-272 | UAT 26: Two Adviser pickers drop their 48px pins and take the 40px fields | Functional | 1 | advisor / Integration since 22:31 (affected) |
 | ready | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form | Functional | 2 | advisor / ready, group 10 (hub 16-12); tier: affected |
 | | 10 | ADVISOR-DASHBOARD-B-273 | UAT 26: Renewal tracker Status words checked against the board and the data | Functional | 1 | advisor / Raised 16-12 |
 
