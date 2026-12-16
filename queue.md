@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:06
+Updated: 2026-12-17 09:08
 
 ## Hub
 
@@ -84,8 +84,6 @@ Sync when the designer says done.
 |---|---|---|---|
 | B237 | Developer > Health and logs > Traces: timeline and Slowest steps (SHELL-F-307) | shell | Open |
 | B238 | Adviser Renewal tracker Add a note: the failed notes-read line (ADVISOR-DASHBOARD-F-240) | advisor | Open |
-| O205 | Add by hand: the Note is squashed to a sliver on the board (O202); draw it full width as the app does | ps | Open |
-| B239 | Notification Form: paperclip to the right of the Note, vertically centred (B230) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
