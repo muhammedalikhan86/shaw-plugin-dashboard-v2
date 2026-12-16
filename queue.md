@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 22:09
+Updated: 2026-12-16 22:10
 
 ## Hub
 
@@ -87,6 +87,7 @@ Updated: 2026-12-16 22:09
 133. shell (hub 16-12): SHELL-B-321 Table search box 40px too
 134. ps (hub 16-12): OFA-F-517 Correct an issue: added or removed platform
 135. advisor (hub 16-12): ADVISOR-DASHBOARD-B-273 Renewal tracker Status words checked against the
+136. ps (hub 16-12): OFA-B-748 Adviser submit waits on an accept for another
 
 ## Designer rows (out with the designer)
 
@@ -164,6 +165,7 @@ Sync when the designer says done.
 | >> | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / Integration since 20:46 (affected) |
 | >> | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / Integration since 20:46 (affected) |
 | >> | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / Integration since 20:46 (affected) |
+| ready | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / ready, group 8 (hub 16-12); tier: affected |
 
@@ -185,7 +187,6 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
 ## Advisor (pointer: group 9: ADVISOR-DASHBOARD-F-234, ADVISOR-DASHBOARD-F-239, ADVISOR-DASHBOARD-B-271, ADVISOR-DASHBOARD-B-272 in review since 19:58; next: group 10)
 
