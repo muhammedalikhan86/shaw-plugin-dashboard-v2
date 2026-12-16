@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:54
+Updated: 2026-12-17 08:57
 
 ## Hub
 
@@ -158,14 +158,14 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 12: ADVISOR-DASHBOARD-F-240, ADVISOR-DASHBOARD-F-242 building since 08:30)
+## Advisor (pointer: group 12: ADVISOR-DASHBOARD-F-240, ADVISOR-DASHBOARD-F-242, ADVISOR-DASHBOARD-F-245 building since 08:30)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / building since 08:30; tier: affected |
 | >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / building since 08:40; tier: affected |
 | | 12 | ADVISOR-DASHBOARD-F-244 | UAT 26: Every Adviser status chip follows the colour rule (O201) | Functional | 3 | advisor / Raised 17-12 |
-| | 12 | ADVISOR-DASHBOARD-F-245 | UAT 26: CHANGE REQUEST RAISED chip shown inverted (L2) | Functional | 1 | advisor / Raised 17-12 |
+| >> | 12 | ADVISOR-DASHBOARD-F-245 | UAT 26: CHANGE REQUEST RAISED chip shown inverted (L2) | Functional | 1 | advisor / building since 08:57 |
 
 ### Backlog (unscheduled)
 
