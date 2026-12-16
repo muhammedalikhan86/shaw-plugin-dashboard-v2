@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:28
+Updated: 2026-12-17 07:29
 
 ## Hub
 
@@ -121,11 +121,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 11: SHELL-F-303 in review since 07:28)
+## Shell (pointer: group 11: SHELL-F-303 Integration since 07:38 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 11 | SHELL-F-303 | UAT 26: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / in review since 07:28; tier: affected |
+| >> | 11 | SHELL-F-303 | UAT 26: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Integration since 07:38 (affected) |
 
 ### Backlog (unscheduled)
 
