@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 19:59
+Updated: 2026-12-16 20:01
 
 ## Hub
 
@@ -161,6 +161,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 
 ## Portfolio Services (pointer: group 7: OFA-B-755, OFA-B-757, OFA-B-759, OFA-B-761, OFA-B-763, OFA-B-765, OFA-B-769, OFA-B-771, OFA-B-773, OFA-B-775 building since 17:13)
 
@@ -213,6 +214,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | held | X | ADVISOR-DASHBOARD-F-240 | Later: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / held (hub 16-12): waiting on Muhammed |
+| | X | ADVISOR-DASHBOARD-F-242 | Later: Portfolio Adviser picker adopts the picker overrides (after SHELL-F-303) | Functional | 1 | advisor / Raised 16-12 |
 
 ## Compliance (pointer: idle)
 
