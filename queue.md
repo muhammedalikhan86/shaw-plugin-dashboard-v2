@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 19:48
+Updated: 2026-12-16 19:57
 
 ## Hub
 
@@ -148,12 +148,12 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 8: SHELL-F-300, SHELL-F-302 building since 19:32; next: group 4)
+## Shell (pointer: group 8: SHELL-F-300, SHELL-F-302 in review since 19:56; next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / building since 19:32; tier: affected |
-| >> | 8 | SHELL-F-302 | UAT 26: Tables can hide their search box (showSearch) | Functional | 1 | shell / building since 19:36; tier: affected |
+| >> | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / in review since 19:56; tier: affected |
+| >> | 8 | SHELL-F-302 | UAT 26: Tables can hide their search box (showSearch) | Functional | 1 | shell / in review since 19:56; tier: affected |
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
 | | 8 | COMPLIANCE-DASHBOARD-B-214 | UAT 26: Compliance board tests follow the 16-12 boards (picker, Note labels) | Functional | 2 | shell / Raised 16-12 |
 
