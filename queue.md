@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 10:56
+Updated: 2026-12-17 10:58
 
 ## Hub
 
@@ -72,6 +72,9 @@ Updated: 2026-12-17 10:56
 169. ps2 (hub 17-12): OFA-F-520 Add by hand windows: details fill to the Note
 170. advisor (hub 17-12): ADVISOR-DASHBOARD-F-246 Paperclip right of the Note in every Adviser note
 171. advisor (hub 17-12): ADVISOR-DASHBOARD-F-247 YES/NO toggle: chosen side is a pill inside the
+
+**UAT 27**
+1. ps2 (hub 17-12): OFA-F-522 Overview Add an OFA by hand takes attachments
 
 ## Designer rows (out with the designer)
 
@@ -145,6 +148,7 @@ Sync when the designer says done.
 | >> | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-520 | UAT 26: Add by hand windows: details fill to the Note, buttons at the foot, SOA centred (L3, L4) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
+| | 16 | OFA-F-522 | UAT 27: Overview Add an OFA by hand takes attachments (L7); the release after UAT 26 (26.1) | Functional | 3 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
