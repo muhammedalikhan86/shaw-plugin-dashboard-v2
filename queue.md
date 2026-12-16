@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:43
+Updated: 2026-12-17 00:49
 
 ## Hub
 
@@ -134,11 +134,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 10: SHELL-B-323 Integration since 00:49 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 10 | SHELL-B-323 | UAT 26: Textareas keep their 15px vertical padding at 40px fields (theme) | Functional | ?? | go given (hub 17-12); PMBook row with the code; tier: affected |
+| >> | 10 | SHELL-B-323 | UAT 26: Textareas keep their 15px vertical padding at 40px fields (theme) | Functional | ?? | shell / Integration since 00:49 (affected) |
 
 ### Backlog (unscheduled)
 
