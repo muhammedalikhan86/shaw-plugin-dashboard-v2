@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:04
+Updated: 2026-12-17 03:05
 
 ## Hub
 
@@ -11,7 +11,6 @@ Updated: 2026-12-17 03:04
 |---|---|---|---|
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
-| 17 | Check job: ps runs PS renewal-tracker :164/:200/:242 on its own stack (main after G8) to tell whether ps2 G12's reds are ps G8's | ps | Go given 17-12 (hub); fix folds into ps G9 if ps's |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 15 | Correct an issue (OFA-F-490), Muhammed 16-12: editable only Salutation, Nominated Reference Date, Payment Frequency, Note (required, named Note), ASF of renewal platforms, add platforms present on the S-Account (empty ASF, editable), signatory emails from DART (names locked). Screenshot docs/design/screenshots/2026-12-16-correct-an-issue.png | ps | Designer O190 sent 16-12; ps OFA-B-759 (G7) builds after the sync |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
@@ -141,12 +140,12 @@ Sync when the designer says done.
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 9: OFA-B-781 building since 03:05)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ready, group 9 (after G8 and OFA-F-510); PMBook row with the code |
-| | 9 | OFA-B-781 | UAT 26: Test fixes: Correct an issue dialog name after the info icon, intake by-hand step scoped to the dialog | Functional | 1 | ready, group 9 (after OFA-F-510); PMBook row with the code |
+| >> | 9 | OFA-B-781 | UAT 26: Test fixes: Correct an issue dialog name after the info icon, intake by-hand step scoped to the dialog | Functional | 1 | ps / building since 03:05 |
 
 ### Backlog (unscheduled)
 
