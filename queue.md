@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:40
+Updated: 2026-12-17 08:41
 
 ## Hub
 
@@ -13,7 +13,6 @@ Updated: 2026-12-17 08:40
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
-| 18 | Leftovers-sync builds routed 17-12, IDs to come from each worker: advisor G12 wave 3 (O201 Initial OFAs chips, L2 inverted chip); ps2 G15 (O201 Exceptions chips, O203 tooltip, L1 Outbox head, B233 line order); ps G12 (O201 Compliance chips); shell G13 (O201 Plugin health chip, with SHELL-B-321) | workers | Routed; rows replace this line when raised |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17, local) |
 
 
@@ -70,6 +69,13 @@ Updated: 2026-12-17 08:40
 157. shell (hub 17-12): SHELL-F-305 Telemetry: retention and clean-up of the portal
 158. shell (hub 17-12): SHELL-F-306 Telemetry: production sampling
 159. shell (hub 17-12): SHELL-F-307 Telemetry: Developer page trace timeline and
+160. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-084 Compliance chip colours follow the rule (O201)
+161. ps2 (hub 17-12): OFA-F-512 No Record chip colours and full PS chip sweep
+162. ps2 (hub 17-12): OFA-F-514 Paperclip tooltip: Attach a file (image
+163. ps2 (hub 17-12): OFA-F-516 Outbox with the hold on
+164. ps2 (hub 17-12): OFA-F-518 Renewal notice: attachment line above Changed by
+165. advisor (hub 17-12): ADVISOR-DASHBOARD-F-244 Every Adviser status chip follows the colour rule
+166. advisor (hub 17-12): ADVISOR-DASHBOARD-F-245 CHANGE REQUEST RAISED chip shown inverted (L2)
 
 ## Designer rows (out with the designer)
 
@@ -133,6 +139,7 @@ Sync when the designer says done.
 | | 10 | COMPLIANCE-DASHBOARD-F-082 | UAT 26: Compliance filters use the shared multi-pick picker (O184) | Functional | 3 | building |
 | | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | building |
 | ready | 11 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | ps / ready, group 11 (hub 17-12); tier: affected |
+| | 12 | COMPLIANCE-DASHBOARD-F-084 | UAT 26: Compliance chip colours follow the rule (O201) | Functional | 2 | ps / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
@@ -145,6 +152,10 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / building since 07:32; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
+| | 15 | OFA-F-512 | UAT 26: No Record chip colours and full PS chip sweep (O201) | Functional | 2 | ps2 / Raised 17-12 |
+| | 15 | OFA-F-514 | UAT 26: Paperclip tooltip: Attach a file (image, .msg or .eml) (O203) | Functional | 1 | ps2 / Raised 17-12 |
+| | 15 | OFA-F-516 | UAT 26: Outbox with the hold on: switch and buttons in the head, 5-row table (L1) | Functional | 3 | ps2 / Raised 17-12 |
+| | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 1 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
@@ -157,6 +168,8 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / building since 08:30; tier: affected |
 | >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / building since 08:40; tier: affected |
+| | 12 | ADVISOR-DASHBOARD-F-244 | UAT 26: Every Adviser status chip follows the colour rule (O201) | Functional | 3 | advisor / Raised 17-12 |
+| | 12 | ADVISOR-DASHBOARD-F-245 | UAT 26: CHANGE REQUEST RAISED chip shown inverted (L2) | Functional | 1 | advisor / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
