@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:12
+Updated: 2026-12-17 03:17
 
 ## Hub
 
@@ -69,7 +69,7 @@ Updated: 2026-12-17 03:12
 121. ps (hub 16-12): PS side
 123. shell (hub 16-12): was 48px, every app
 133. shell (hub 16-12): SHELL-B-321 Table search box 40px too
-143. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice (after
+143. advisor (hub 17-12): (after
 146. ps (hub 17-12): OFA-B-779 Correct an issue that removes the lead account
 147. advisor (hub 17-12): ADVISOR-DASHBOARD-B-277 Test fixes: initial-ofas filter flake (shared
 148. ps (hub 17-12): OFA-B-781 Test fixes: Correct an issue dialog name after
@@ -167,8 +167,8 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice | Functional | 1 | advisor / building since 03:10; tier: affected |
-| >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / building since 03:03 |
+| >> | 11 | ADVISOR-DASHBOARD-F-243 | Later: Book reads the renewal live notice | Functional | 1 | advisor / building since 03:10; tier: affected |
+| >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / Integration since 03:30 (affected) |
 
 ### Backlog (unscheduled)
 
