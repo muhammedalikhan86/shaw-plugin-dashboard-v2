@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 23:07
+Updated: 2026-12-16 23:09
 
 ## Hub
 
@@ -144,13 +144,13 @@ Sync when the designer says done.
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 | | X | SHELL-F-304 | Later: Multi picker in the table filter dialog takes a third of the row, as the board draws | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: group 8: OFA-B-748, OFA-B-777, OFA-F-517 building since 22:49)
+## Portfolio Services (pointer: group 8: OFA-B-748, OFA-B-777, OFA-F-517 in review since 23:09)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / building since 22:49; tier: affected |
-| >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / in review since 22:47; tier: affected |
-| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / in review since 22:47; tier: affected |
+| >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / in review since 23:09; tier: affected |
+| >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / in review since 23:09; tier: affected |
+| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / in review since 23:09; tier: affected |
 
 ### Backlog (unscheduled)
 
