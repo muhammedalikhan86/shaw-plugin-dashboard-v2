@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 23:25
+Updated: 2026-12-16 23:26
 
 ## Hub
 
@@ -150,7 +150,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / in review since 23:23; tier: affected |
 | >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / in review since 23:23; tier: affected |
-| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / in review since 23:23; tier: affected |
+| >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / building since 23:25; tier: affected |
 
 ### Backlog (unscheduled)
 
