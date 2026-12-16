@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 15:18
+Updated: 2026-12-16 15:36
 
 ## Hub
 
@@ -89,6 +89,7 @@ Updated: 2026-12-16 15:18
 117. ps (hub 16-12): OFA-B-771 Attachment icon alone on every PS screen
 118. ps (hub 16-12): OFA-B-773 Test account with 4+ holders for the Notification
 119. shell (hub 16-12): SHELL-F-300 Shell Logs and Events filters pick several values
+120. ps (hub 16-12): OFA-B-775 Re-sync PS business features to the 16-12 boards
 
 ## Designer rows (out with the designer)
 
@@ -179,6 +180,7 @@ Sync when the designer says done.
 | ready | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-775 | UAT 26: Re-sync PS business features to the 16-12 boards | Functional | ?? | ps / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
