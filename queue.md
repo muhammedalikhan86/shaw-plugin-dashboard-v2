@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:45
+Updated: 2026-12-16 14:47
 
 ## Hub
 
@@ -82,6 +82,8 @@ Updated: 2026-12-16 14:45
 110. advisor (hub 16-12): ADVISOR-DASHBOARD-B-269 Initial OFA form: signer with no own email no
 111. ps (hub 16-12): OFA-B-767 Initial OFA: signer with no own email accepted
 112. ps2 (hub 16-12): OFA-F-508 Add an Initial OFA by hand text matches the
+113. advisor (hub 16-12): ADVISOR-DASHBOARD-F-238 Attachment control is the icon alone on every
+114. advisor (hub 16-12): ADVISOR-DASHBOARD-F-239 Notification Form checked on a 4+ holder account
 
 ## Designer rows (out with the designer)
 
@@ -193,13 +195,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
-## Advisor (pointer: group 7: ADVISOR-DASHBOARD-F-235, ADVISOR-DASHBOARD-F-236, ADVISOR-DASHBOARD-F-237 go given (hub 16-12); next: group 8)
+## Advisor (pointer: group 7: ADVISOR-DASHBOARD-F-235, ADVISOR-DASHBOARD-F-236, ADVISOR-DASHBOARD-F-237, ADVISOR-DASHBOARD-F-238 go given (hub 16-12); next: group 8)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / go given (hub 16-12); tier: affected |
 | >> | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / go given (hub 16-12); tier: affected |
 | >> | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / go given (hub 16-12); tier: affected |
+| >> | 7 | ADVISOR-DASHBOARD-F-238 | UAT 26: Attachment control is the icon alone on every Adviser screen (O185) | Functional | 1 | advisor / go given (hub 16-12); tier: affected |
 | ready | 7 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 8 | ADVISOR-DASHBOARD-B-267 | UAT 26: Resend Pick another email: ask Back Office and block on an empty list (after OFA-B-747) | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
 
@@ -209,6 +212,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | ADVISOR-DASHBOARD-B-268 | UAT 26: Questionnaire pre-picks own email after OFA-B-745; shows server refusal words | Functional | 2 | advisor / Raised 16-12 |
 | | X | ADVISOR-DASHBOARD-B-269 | UAT 26: Initial OFA form: signer with no own email no longer blocks sending; goes to OFA inbox (needs a PS item) | Functional | 2 | advisor / Raised 16-12 |
+| | X | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / Raised 16-12 |
 
 ## Compliance (pointer: idle)
 
