@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:29
+Updated: 2026-12-17 07:30
 
 ## Hub
 
@@ -24,9 +24,7 @@ Updated: 2026-12-17 07:29
 | 1 | Speed round 2: the slow reads left from the 03-12 UAT re-run (p95 5.0 s); every query under 1 s at the peak (docs/hub/speed-log.md) | hub | On hold |
 | 2 | Telemetry collector (`docs/stash/telemetry/2026-12-02-telemetry-plan.md`) | Muhammed | On hold; triage first |
 | 3 | Production pilot: deploy to production at function complete (UAT 26), then onboard a few users and accounts (REL-016, REL-017, REL-018, REL-035) | Muhammed | Luke names the advisers |
-| 4 | Parity findings of 03-12, all five components: Findings Intake by each owner | workers | On hold |
 | 5 | Onboarding 1a | hub | On hold |
-| 6 | How to tell `OFACON` from `OFAREN` (Complii into DART group) | Lachlan | Waiting on Lachlan |
 | 7 | Load tests on UAT 25: the preliminary application load test, then the UAT load test (blocks go-live) | hub | Cancelled by Muhammed 14-12 (tokens); waits for his word |
 
 
@@ -68,6 +66,8 @@ Updated: 2026-12-17 07:29
 151. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-081 No text under chips in Compliance tables
 152. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-082 Compliance filters use the shared multi-pick
 153. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-083 Compliance review Note field as the board draws
+154. advisor (hub 17-12): ADVISOR-DASHBOARD-F-240 Renewal tracker Add a note as the board draws it
+155. ps (hub 17-12): OFA-F-519 A platform account removed by a correction is
 
 ## Designer rows (out with the designer)
 
@@ -145,12 +145,12 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group 14: OFA-F-519 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 14 | OFA-F-519 | UAT 26: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps2 / go given (hub 17-12); tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
@@ -164,12 +164,12 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
 | ready | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides (after SHELL-F-303) | Functional | 1 | advisor / ready, group 12 (hub 17-12); tier: affected |
+| ready | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / ready, group 12 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | ADVISOR-DASHBOARD-F-240 | Later: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / held (hub 16-12): waiting on Muhammed |
 
 ## Compliance (pointer: idle)
 
