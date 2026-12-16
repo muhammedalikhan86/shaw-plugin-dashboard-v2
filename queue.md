@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 12:49
+Updated: 2026-12-16 12:56
 
 ## Hub
 
@@ -77,6 +77,7 @@ Updated: 2026-12-16 12:49
 104. ps2 (hub 16-12): OFA-F-500 No text under chips in PS tables (O183)
 105. ps2 (hub 16-12): OFA-F-502 Every note box reads Note (O193)
 106. ps2 (hub 16-12): OFA-F-504 Every PS value filter on the shared picker (O184)
+107. advisor (hub 16-12): ADVISOR-DASHBOARD-B-267 Resend Pick another email
 
 ## Designer rows (out with the designer)
 
@@ -192,6 +193,7 @@ Sync when the designer says done.
 | ready | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | ADVISOR-DASHBOARD-F-237 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | advisor / ready, group 7 (hub 16-12); tier: affected |
+| ready | 8 | ADVISOR-DASHBOARD-B-267 | UAT 26: Resend Pick another email: ask Back Office and block on an empty list (after OFA-B-747) | Functional | 2 | advisor / ready, group 8 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
