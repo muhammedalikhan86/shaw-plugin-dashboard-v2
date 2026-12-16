@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:10
+Updated: 2026-12-17 03:12
 
 ## Hub
 
@@ -151,11 +151,11 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
-## Portfolio Services 2 (pointer: group 13: COMPLIANCE-DASHBOARD-F-080 go given (hub 17-12))
+## Portfolio Services 2 (pointer: group 13: COMPLIANCE-DASHBOARD-F-080 building since 03:12)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 13 | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 13 | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | ps2 / building since 03:12; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
