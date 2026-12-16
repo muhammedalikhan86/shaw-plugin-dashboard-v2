@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:37
+Updated: 2026-12-17 09:44
 
 ## Hub
 
@@ -77,6 +77,7 @@ Updated: 2026-12-17 09:37
 169. ps2 (hub 17-12): OFA-F-520 Add by hand windows: details fill to the Note
 170. advisor (hub 17-12): ADVISOR-DASHBOARD-F-246 Paperclip right of the Note in every Adviser note
 171. advisor (hub 17-12): ADVISOR-DASHBOARD-F-247 YES/NO toggle: chosen side is a pill inside the
+172. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-216 Signing and expiry tabs keep their own filters
 
 ## Designer rows (out with the designer)
 
@@ -136,6 +137,7 @@ Sync when the designer says done.
 | >> | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | ps / go given (hub 17-12); tier: affected |
 | | 12 | COMPLIANCE-DASHBOARD-F-084 | UAT 26: Compliance chip colours follow the rule (O201) | Functional | 2 | ps / Raised 17-12 |
 | | 12 | COMPLIANCE-DASHBOARD-B-215 | UAT 26: Excel export includes rows picked by the blank choice | Functional | 1 | ps / Raised 17-12 |
+| | 10 | COMPLIANCE-DASHBOARD-B-216 | UAT 26: Signing and expiry tabs keep their own filters (persistKey per tab) | Functional | 1 | ps / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
