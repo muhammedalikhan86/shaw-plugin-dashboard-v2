@@ -155,10 +155,10 @@
    ],
    "stage": "deploy",
    "start": "2026-11-23",
-   "pointsDone": 1640.5,
-   "pointsRemaining": 39.0,
-   "pointsTotal": 1679.5,
-   "itemsRemaining": 24,
+   "pointsDone": 1647.5,
+   "pointsRemaining": 42.0,
+   "pointsTotal": 1689.5,
+   "itemsRemaining": 26,
    "itemsRemainingUnsized": [
     "REL-040",
     "REL-024",
@@ -177,7 +177,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 320.84,
+  "pointsPerWorkingDayWholePeriod": 321.38,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -402,8 +402,8 @@
    },
    {
     "date": "2026-12-17",
-    "pointsDone": 4200.5,
-    "pointsDoneThatDay": 61.0
+    "pointsDone": 4207.5,
+    "pointsDoneThatDay": 68.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -444,7 +444,7 @@
     "likely": "2026-12-18",
     "pessimistic": "2026-12-21",
     "rateLast10": 21.5,
-    "rateWhole": 118.32
+    "rateWhole": 118.86
    }
   },
   "overall": {
@@ -453,9 +453,9 @@
    "pessimistic": "2026-12-21",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 320.84,
-   "pointsRemaining": 39.0,
-   "itemsRemaining": 24
+   "rateWhole": 321.38,
+   "pointsRemaining": 42.0,
+   "itemsRemaining": 26
   }
  },
  "milestones": [
@@ -546,7 +546,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-17T10:07:15+11:00",
+ "updatedAt": "2026-12-17T10:09:20+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -13061,6 +13061,12 @@
    "at": "2026-12-17T10:07:15+11:00",
    "change": "auto: hub main ad19069f5",
    "pointsRaised": 10.0
+  },
+  {
+   "at": "2026-12-17T10:09:20+11:00",
+   "change": "auto: hub main cac391395",
+   "pointsDone": 7.0,
+   "pointsRaised": 10.0
   }
  ],
  "foundDuringBuild": {
@@ -13084,6 +13090,14 @@
   {
    "id": "Adviser",
    "item": "Adviser: bug fixes, discoveries and changes raised after the build",
+   "size": 3,
+   "phase": "Fixes and changes",
+   "owner": "Development team",
+   "status": "Open, 2 items"
+  },
+  {
+   "id": "Compliance",
+   "item": "Compliance: bug fixes, discoveries and changes raised after the build",
    "size": 3,
    "phase": "Fixes and changes",
    "owner": "Development team",
