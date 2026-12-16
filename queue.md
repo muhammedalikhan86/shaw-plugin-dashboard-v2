@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 19:11
+Updated: 2026-12-16 19:14
 
 ## Hub
 
@@ -90,6 +90,7 @@ Updated: 2026-12-16 19:11
 127. advisor (hub 16-12): ADVISOR-DASHBOARD-B-271 Adviser business tests follow the 16-12 boards
 128. advisor (hub 16-12): ADVISOR-DASHBOARD-B-272 Two Adviser pickers drop their 48px pins and take
 129. shell (hub 16-12): SHELL-B-320 Shell board tests follow the 16-12 boards
+130. ps2 (hub 16-12): OFA-F-515 The Adviser filter on the Overview and Expired
 
 ## Designer rows (out with the designer)
 
@@ -152,12 +153,12 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 7: SHELL-B-318 building since 18:32; next: group 4)
+## Shell (pointer: group 7: SHELL-B-318 Integration since 19:14 (affected); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
-| >> | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / building since 18:32; tier: affected |
+| >> | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / Integration since 19:14 (affected) |
 | ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
 | | 7 | SHELL-F-301 | UAT 26: Every boxed field 40px tall, was 48px, every app | Functional | 3 | shell / Raised 16-12 |
 | | 7 | SHELL-B-319 | UAT 26: Shell board tests clear the board resume-last-page jump | Functional | 1 | shell / Raised 16-12 |
@@ -197,6 +198,7 @@ Sync when the designer says done.
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 18:08 (affected) |
 | >> | 9 | OFA-F-504 | UAT 26: Every PS value filter on the shared picker (O184) | Functional | 3 | ps2 / building since 18:22; tier: affected |
 | >> | 9 | OFA-F-513 | UAT 26: Adviser fee step, PS side: by-hand Initial OFA writes an AskedByOfaTeam form; fee flows back | Functional | 5 | ps2 / go given (hub 16-12); tier: affected |
+| | 9 | OFA-F-515 | UAT 26: The Adviser filter on the Overview and Expired report is the shared picker too | Functional | 2 | ps2 / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
