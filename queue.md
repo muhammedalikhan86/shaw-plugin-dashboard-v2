@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:53
+Updated: 2026-12-17 08:12
 
 ## Hub
 
@@ -93,6 +93,7 @@ Sync when the designer says done.
 | B235 | Adviser Initial OFAs: FEE NEEDED chip, amber like other Adviser-must-act chips | advisor | Open |
 | B236 | Adviser Initial OFAs: Give the fee menu entry and the fee-only form | advisor | Open |
 | B237 | Developer > Health and logs > Traces: timeline and Slowest steps (SHELL-F-307) | shell | Open |
+| B238 | Adviser Renewal tracker Add a note: the failed notes-read line (ADVISOR-DASHBOARD-F-240) | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -163,11 +164,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 12: ADVISOR-DASHBOARD-F-240, ADVISOR-DASHBOARD-F-242 building since 07:44)
+## Advisor (pointer: group 12: ADVISOR-DASHBOARD-F-240, ADVISOR-DASHBOARD-F-242 in review since 08:11)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / building since 07:44; tier: affected |
+| >> | 12 | ADVISOR-DASHBOARD-F-240 | UAT 26: Renewal tracker Add a note as the board draws it (State Managers, earlier notes, no Who sees it) | Functional | 2 | advisor / in review since 08:11; tier: affected |
 | >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
