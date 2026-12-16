@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 10:00
+Updated: 2026-12-17 10:03
 
 ## Hub
 
@@ -77,6 +77,7 @@ Updated: 2026-12-17 10:00
 170. advisor (hub 17-12): ADVISOR-DASHBOARD-F-246 Paperclip right of the Note in every Adviser note
 171. advisor (hub 17-12): ADVISOR-DASHBOARD-F-247 YES/NO toggle: chosen side is a pill inside the
 172. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-216 Signing and expiry tabs keep their own filters
+173. shell (hub 17-12): SHELL-B-325 Table toolkit: a late saved-choices load never
 
 ## Designer rows (out with the designer)
 
@@ -116,10 +117,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 14: SHELL-B-325 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 14 | SHELL-B-325 | UAT 26: Table toolkit: a late saved-choices load never overrides a filter the user changed | Functional | 2 | shell / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -142,7 +144,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 14: OFA-F-519 Integration since 08:55 (affected))
+## Portfolio Services 2 (pointer: group 14: OFA-F-519 Integration since 08:55 (affected); merge blocked: CONFLICT (PS docs vs OFA-F-521))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -151,7 +153,7 @@ Sync when the designer says done.
 | | 15 | OFA-F-512 | UAT 26: No Record chip colours and full PS chip sweep (O201) | Functional | 2 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-514 | UAT 26: Paperclip tooltip: Attach a file (image, .msg or .eml) (O203) | Functional | 1 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-516 | UAT 26: Outbox with the hold on: switch and buttons in the head, 5-row table (L1) | Functional | 3 | ps2 / Raised 17-12 |
-| | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 1 | ps2 / Raised 17-12 |
+| | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 2 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-520 | UAT 26: Add by hand windows: details fill to the Note, buttons at the foot, SOA centred (L3, L4) | Functional | 2 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
