@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:35
+Updated: 2026-12-17 07:40
 
 ## Hub
 
@@ -12,7 +12,6 @@ Updated: 2026-12-17 07:35
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
-| 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after the leftovers sync |
 
@@ -67,6 +66,7 @@ Updated: 2026-12-17 07:35
 153. ps (hub 17-12): COMPLIANCE-DASHBOARD-F-083 Compliance review Note field as the board draws
 154. advisor (hub 17-12): ADVISOR-DASHBOARD-F-240 Renewal tracker Add a note as the board draws it
 155. ps (hub 17-12): OFA-F-519 A platform account removed by a correction is
+156. ps (hub 17-12): OFA-F-521 Mixed-signer greeting
 
 ## Designer rows (out with the designer)
 
@@ -131,13 +131,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: ready: group 11 (OFA-F-521))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | | 10 | COMPLIANCE-DASHBOARD-F-081 | UAT 26: No text under chips in Compliance tables; who and when in the tooltip (O183) | Functional | 2 | building |
 | | 10 | COMPLIANCE-DASHBOARD-F-082 | UAT 26: Compliance filters use the shared multi-pick picker (O184) | Functional | 3 | building |
 | | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | building |
+| ready | 11 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | ps / ready, group 11 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
