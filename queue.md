@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:52
+Updated: 2026-12-17 00:54
 
 ## Hub
 
@@ -81,6 +81,7 @@ Updated: 2026-12-17 00:52
 143. advisor (hub 17-12): ADVISOR-DASHBOARD-F-243 Book reads the renewal live notice (after
 144. shell (hub 17-12): SHELL-B-323 Textareas keep their 15px vertical padding at
 145. ps2 (hub 17-12): OFA-B-758 Test seed: S9970032 by-hand Initial OFA left
+146. ps (hub 17-12): OFA-B-779 Correct an issue that removes the lead account
 
 ## Designer rows (out with the designer)
 
@@ -154,6 +155,7 @@ Sync when the designer says done.
 | >> | 8 | OFA-B-748 | UAT 26: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps / Integration since 01:40 (affected) |
 | >> | 8 | OFA-B-777 | UAT 26: Outbox remembers who changed an email address and what it was | Functional | 3 | ps / Integration since 01:40 (affected) |
 | >> | 8 | OFA-F-517 | UAT 26: Correct an issue: added or removed platform accounts also change the record (waits for Lachlan) | Functional | 3 | ps / Integration since 01:40 (affected) |
+| | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ready, group 9 (after G8 and OFA-F-510); PMBook row with the code |
 
 ### Backlog (unscheduled)
 
