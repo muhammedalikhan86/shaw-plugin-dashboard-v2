@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:00
+Updated: 2026-12-17 09:01
 
 ## Hub
 
@@ -74,6 +74,7 @@ Updated: 2026-12-17 09:00
 165. advisor (hub 17-12): ADVISOR-DASHBOARD-F-244 Every Adviser status chip follows the colour rule
 166. advisor (hub 17-12): ADVISOR-DASHBOARD-F-245 CHANGE REQUEST RAISED chip shown inverted (L2)
 167. shell (hub 17-12): SHELL-B-324 Shell status chips follow the colour rule (O201)
+168. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-215 Excel export includes rows picked by the blank
 
 ## Designer rows (out with the designer)
 
@@ -136,6 +137,7 @@ Sync when the designer says done.
 | | 10 | COMPLIANCE-DASHBOARD-F-083 | UAT 26: Compliance review Note field as the board draws it (O193) | Functional | 1 | building |
 | ready | 11 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | ps / ready, group 11 (hub 17-12); tier: affected |
 | | 12 | COMPLIANCE-DASHBOARD-F-084 | UAT 26: Compliance chip colours follow the rule (O201) | Functional | 2 | ps / Raised 17-12 |
+| | 12 | COMPLIANCE-DASHBOARD-B-215 | UAT 26: Excel export includes rows picked by the blank choice | Functional | 1 | ps / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
