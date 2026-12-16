@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:26
+Updated: 2026-12-16 11:29
 
 ## Hub
 
@@ -67,6 +67,14 @@ Updated: 2026-12-16 11:26
 85. ps (hub 16-12): OFA-B-751 Outbox Edit the email shows the raw HTML
 86. ps (hub 16-12): OFA-B-753 Platform-account step by hand requires the
 87. shell (hub 16-12): SHELL-B-316 Removed feature switches leave no trace
+88. ps (hub 16-12): OFA-B-755 Add or Update Master order, no hint, no top text
+89. ps (hub 16-12): OFA-B-757 Send to the adviser dialog wider
+90. ps (hub 16-12): OFA-B-759 Correct an issue: only six things change (O190)
+91. ps (hub 16-12): OFA-B-761 Outbox layout: filters in a dialog
+92. ps (hub 16-12): OFA-B-763 Cycle rules footer sentence into the info tip
+93. advisor (hub 16-12): ADVISOR-DASHBOARD-F-234 Every value filter on the shared picker (O184)
+94. advisor (hub 16-12): ADVISOR-DASHBOARD-F-235 No text under any chip in advisor tables (O183)
+95. advisor (hub 16-12): ADVISOR-DASHBOARD-F-236 Every note box labelled Note (O193)
 
 ## Designer rows (out with the designer)
 
@@ -142,12 +150,17 @@ Sync when the designer says done.
 | >> | 5 | OFA-B-749 | UAT 26: Download to print and sign refused when the Initial OFA has no estimated fee; the screen hides why | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 | ready | 6 | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / ready, group 6 (hub 16-12); tier: affected |
 | ready | 6 | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / ready, group 6 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps / held (hub 16-12): waits for design row O196 |
 
 ## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12))
 
@@ -161,11 +174,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-B-748 | Later: Adviser submit waits on an accept for another account (signatories check) | Functional | ?? | ps2 / held (hub 15-12): Muhammed morning triage: locking change in a submit path |
 
-## Advisor (pointer: group 6: ADVISOR-DASHBOARD-B-266 go given (hub 16-12))
+## Advisor (pointer: group 6: ADVISOR-DASHBOARD-B-266 go given (hub 16-12); next: group 7)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 6 | ADVISOR-DASHBOARD-B-266 | UAT 26: Notification form: each signer offered only their own email | Functional | 3 | advisor / go given (hub 16-12); tier: affected |
+| ready | 7 | ADVISOR-DASHBOARD-F-234 | UAT 26: Every value filter on the shared picker (O184) | Functional | 3 | advisor / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | ADVISOR-DASHBOARD-F-235 | UAT 26: No text under any chip in advisor tables (O183) | Functional | 2 | advisor / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | ADVISOR-DASHBOARD-F-236 | UAT 26: Every note box labelled Note (O193) | Functional | 1 | advisor / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
