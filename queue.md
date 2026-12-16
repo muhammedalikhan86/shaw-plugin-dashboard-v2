@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:12
+Updated: 2026-12-17 09:18
 
 ## Hub
 
@@ -114,11 +114,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 13: SHELL-B-321, SHELL-B-324 go given (hub 17-12))
+## Shell (pointer: group 13: SHELL-B-321, SHELL-B-324 Integration since 09:17 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 13 | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / go given (hub 17-12); tier: affected |
+| >> | 13 | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Integration since 09:17 (affected) |
 | >> | 13 | SHELL-B-324 | UAT 26: Shell status chips follow the colour rule (O201) | Functional | 3 | shell / in review since 09:06; tier: affected |
 
 ### Backlog (unscheduled)
