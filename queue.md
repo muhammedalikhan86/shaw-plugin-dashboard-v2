@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:55
+Updated: 2026-12-16 14:57
 
 ## Hub
 
@@ -85,6 +85,9 @@ Updated: 2026-12-16 14:55
 113. advisor (hub 16-12): ADVISOR-DASHBOARD-F-238 Attachment control is the icon alone on every
 114. advisor (hub 16-12): ADVISOR-DASHBOARD-F-239 Notification Form checked on a 4+ holder account
 115. shell (hub 16-12): SHELL-B-318 Tests that find repo files by a fixed folder depth
+116. ps (hub 16-12): OFA-B-769 Overview: smaller gap
+117. ps (hub 16-12): OFA-B-771 Attachment icon alone on every PS screen
+118. ps (hub 16-12): OFA-B-773 Test account with 4+ holders for the Notification
 
 ## Designer rows (out with the designer)
 
@@ -158,19 +161,22 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 6: OFA-B-745, OFA-B-747, OFA-B-767 go given (hub 16-12); next: group 7)
+## Portfolio Services (pointer: group 6: OFA-B-745, OFA-B-747, OFA-B-767 Integration since 14:56 (affected); next: group 7)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 6 | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / go given (hub 16-12); tier: affected |
-| >> | 6 | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / go given (hub 16-12); tier: affected |
-| >> | 6 | OFA-B-767 | UAT 26: Initial OFA: signer with no own email accepted and sent to the OFA inbox (for ADVISOR-DASHBOARD-B-269) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
+| >> | 6 | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / Integration since 14:56 (affected) |
+| >> | 6 | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / Integration since 14:56 (affected) |
+| >> | 6 | OFA-B-767 | UAT 26: Initial OFA: signer with no own email accepted and sent to the OFA inbox (for ADVISOR-DASHBOARD-B-269) | Functional | 3 | ps / Integration since 14:56 (affected) |
 | ready | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-761 | UAT 26: Outbox layout: filters in a dialog, lean card (O195) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-763 | UAT 26: Cycle rules footer sentence into the info tip (O197) | Functional | 1 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-765 | UAT 26: Email-preview windows wide, no scroll (O198) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-769 | UAT 26: Overview: smaller gap, Needs attention links on one line (O182) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-771 | UAT 26: Attachment icon alone on every PS screen; SOA icon centred (O185) | Functional | 3 | ps / ready, group 7 (hub 16-12); tier: affected |
+| ready | 7 | OFA-B-773 | UAT 26: Test account with 4+ holders for the Notification Form (O186) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
