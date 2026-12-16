@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:53
+Updated: 2026-12-17 09:54
 
 ## Hub
 
@@ -117,11 +117,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 14: OFA-F-521 go given (hub 17-12))
+## Shell (pointer: group 14: OFA-F-521 in review since 09:54)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 14 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 14 | OFA-F-521 | UAT 26: Mixed-signer greeting: letter names every signer, email greets its recipients | Functional | 3 | shell / in review since 09:54; tier: affected |
 
 ### Backlog (unscheduled)
 
