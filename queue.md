@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 00:06
+Updated: 2026-12-17 00:08
 
 ## Hub
 
@@ -154,6 +154,7 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
 ## Portfolio Services 2 (pointer: group 12: renewal reads follow the live notice, go given 17-12 00:10, ID being raised (component))
 
