@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 18:30
+Updated: 2026-12-16 18:32
 
 ## Hub
 
@@ -86,6 +86,8 @@ Updated: 2026-12-16 18:30
 123. shell (hub 16-12): SHELL-F-301 Every boxed field 40px tall, was 48px, every app
 124. ps (hub 16-12): OFA-B-777 Outbox remembers who changed an email address and
 125. advisor (hub 16-12): ADVISOR-DASHBOARD-B-270 Questionnaire Excel export makes the same
+126. shell (hub 16-12): SHELL-B-319 Shell board tests clear the board
+127. advisor (hub 16-12): ADVISOR-DASHBOARD-B-271 Adviser business tests follow the 16-12 boards
 
 ## Designer rows (out with the designer)
 
@@ -145,14 +147,15 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: ready: group 4/7/8 (SHELL-F-292, SHELL-B-318, SHELL-F-300))
+## Shell (pointer: group 7: SHELL-B-318 building since 18:32; next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
-| ready | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / ready, group 7 (hub 16-12); tier: affected |
+| >> | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / building since 18:32; tier: affected |
 | ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
 | | 7 | SHELL-F-301 | UAT 26: Every boxed field 40px tall, was 48px, every app | Functional | 3 | shell / Raised 16-12 |
+| | 7 | SHELL-B-319 | UAT 26: Shell board tests clear the board resume-last-page jump | Functional | 1 | shell / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
@@ -206,6 +209,7 @@ Sync when the designer says done.
 | ready | 9 | ADVISOR-DASHBOARD-F-239 | UAT 26: Notification Form checked on a 4+ holder account (O186; needs a PS seed item) | Functional | 1 | advisor / ready, group 9 (hub 16-12); tier: affected |
 | ready | 10 | ADVISOR-DASHBOARD-F-241 | UAT 26: Adviser fee step: Fee needed chip and badge; fee typed in the form (after OFA-F-513) | Functional | 2 | advisor / ready, group 10 (hub 16-12); tier: affected |
 | | 8 | ADVISOR-DASHBOARD-B-270 | UAT 26: Questionnaire Excel export makes the same own-email pick as the screen | Functional | 1 | advisor / Raised 16-12 |
+| | 9 | ADVISOR-DASHBOARD-B-271 | UAT 26: Adviser business tests follow the 16-12 boards: shared picker and Note labels | Functional | 3 | advisor / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
