@@ -1113,7 +1113,7 @@ mat-dialog:is(.side,[classname~="side"]){position:fixed!important;top:0!importan
 /* C150: the OFA Dashboard's table cards take the shell's table card (Shell-Plugin0): head row title, info icon, search, tools; the shell's search box; a progress bar across the card's top while rows load */
 .app-layer mat-card[data-tc="shell"]{position:relative}
 .app-layer mat-card[data-tc="shell"]>.tcbar{position:absolute;left:0;right:0;top:0;z-index:3}
-.app-layer mat-card[data-tc="shell"] .tcs{position:relative;display:flex;align-items:center;gap:12px;width:320px;max-width:100%;height:48px;padding:0 12px 0 16px;margin-right:8px;box-sizing:border-box;border:1px solid var(--mat-sys-outline);border-radius:4px;background:var(--mat-sys-surface)}
+.app-layer mat-card[data-tc="shell"] .tcs{position:relative;display:flex;align-items:center;gap:12px;width:320px;max-width:100%;height:40px;padding:0 12px 0 16px;margin-right:8px;box-sizing:border-box;border:1px solid var(--mat-sys-outline);border-radius:4px;background:var(--mat-sys-surface)}
 .app-layer mat-card[data-tc="shell"] .tcs:hover{border-color:var(--mat-sys-on-surface)}
 .app-layer mat-card[data-tc="shell"] .tcs:focus-within{border-color:var(--mat-sys-primary);box-shadow:inset 0 0 0 1px var(--mat-sys-primary)}
 .app-layer mat-card[data-tc="shell"] .tcs input{flex:1;min-width:0;height:auto;border:none;outline:none;background:none;padding:0;font:400 13px/20px var(--f);color:var(--mat-sys-on-surface)}
@@ -1405,3 +1405,21 @@ mat-dialog:is(.hbl,[classname~="hbl"]):is(.hbo,[classname~="hbo"]) [role="list"]
 mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"]{border-bottom:1px solid var(--mat-sys-outline-variant)!important;border-radius:6px!important;margin-bottom:16px!important}
 /* designer request 16-12-2026: every boxed field (text, date, date range, amount, drop-down and picker) is 40px tall, Material's next density step and the height the search boxes already use. Fields inside table cells (32px), note boxes and the open option lists are unchanged */
 .app-layer :is(.sel,[classname~="sel"]),.app-layer mat-form-field:is(.mof,[classname~="mof"]) :is(.mofi,[classname~="mofi"]),.app-layer mat-form-field:is(.olf,[classname~="olf"])>:is(.sel,[classname~="sel"]),.app-layer mat-form-field:not(:is(.cf,[classname~="cf"]))>.field{height:40px!important;min-height:40px!important}
+
+/* O204 (SHELL-F-301): the table toolkit's default search box is 40px, like every other boxed field; the table card heads shrink from 80px to 72px */
+/* O201 (Muhammed, 16-12-2026): the status chip rule. Green: no action needed. Orange: the action is on the person looking. Black: a final state. Red: waiting. Each in the design system's own colour, white words */
+html body mat-chip[data-tone="rg"][data-tone]{background:var(--shaw-sys-positive)!important;border:1px solid var(--shaw-sys-positive)!important;color:var(--shaw-white)!important}
+html body mat-chip[data-tone="ro"][data-tone]{background:var(--shaw-orange)!important;border:1px solid var(--shaw-orange)!important;color:var(--shaw-white)!important}
+html body mat-chip[data-tone="rb"][data-tone]{background:var(--shaw-black)!important;border:1px solid var(--shaw-black)!important;color:var(--shaw-white)!important}
+html body mat-chip[data-tone="rr"][data-tone]{background:var(--mat-sys-error)!important;border:1px solid var(--mat-sys-error)!important;color:var(--mat-sys-on-error)!important}
+html body mat-chip[data-tone^="r"][data-tone] mat-icon{color:inherit!important}
+/* Designer comment 16-12-2026: no grey box round the clickable chip; a clickable chip is the inverse of its tone: white, with the tone's colour for its words and outline (Adviser Dashboard, T99 chip) */
+:is(.chipbtn,[classname~="chipbtn"]){align-self:flex-start;display:inline-flex;padding:0;margin:0;border:0;background:none;border-radius:6px;cursor:pointer;font:inherit;box-shadow:none;appearance:none}
+:is(.chipbtn,[classname~="chipbtn"]):focus-visible{outline:2px solid var(--mat-sys-primary);outline-offset:2px}
+html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone][data-tone]{cursor:pointer;background:var(--shaw-white)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rr"][data-tone]{border:1px solid var(--mat-sys-error)!important;color:var(--mat-sys-error)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="ro"][data-tone]{border:1px solid var(--shaw-orange)!important;color:var(--shaw-orange)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rg"][data-tone]{border:1px solid var(--shaw-sys-positive)!important;color:var(--shaw-sys-positive)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rb"][data-tone]{border:1px solid var(--shaw-black)!important;color:var(--shaw-black)!important}
+/* Designer comment 16-12-2026 (Portfolio Services, Outbox): the hold switch and bulk buttons share the card head's one line */
+.app-layer .bh:has([data-obhead]){flex-wrap:nowrap}
