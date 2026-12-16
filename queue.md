@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:28
+Updated: 2026-12-17 04:03
 
 ## Hub
 
@@ -169,7 +169,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 11 | ADVISOR-DASHBOARD-F-243 | Later: Book reads the renewal live notice | Functional | 1 | advisor / building since 03:10; tier: affected |
-| >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / Integration since 03:30 (affected) |
+| >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / gate passed |
 
 ### Backlog (unscheduled)
 
