@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 08:33
+Updated: 2026-12-17 08:36
 
 ## Hub
 
@@ -124,11 +124,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 12: SHELL-F-305, SHELL-F-306, SHELL-F-307 go given (hub 17-12))
+## Shell (pointer: group 12: SHELL-F-305, SHELL-F-306, SHELL-F-307 Integration since 08:36 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 12 | SHELL-F-305 | UAT 26: Telemetry: retention and clean-up of the portal span and log rows | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 12 | SHELL-F-305 | UAT 26: Telemetry: retention and clean-up of the portal span and log rows | Functional | 3 | shell / Integration since 08:36 (affected) |
 | >> | 12 | SHELL-F-306 | UAT 26: Telemetry: production sampling, slow and failed traces always kept | Functional | 3 | shell / go given (hub 17-12); tier: affected |
 | >> | 12 | SHELL-F-307 | UAT 26: Telemetry: Developer page trace timeline and slowest steps | Functional | 5 | shell / go given (hub 17-12); tier: affected |
 
