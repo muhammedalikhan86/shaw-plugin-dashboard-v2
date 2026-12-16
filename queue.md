@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 13:00
+Updated: 2026-12-16 13:24
 
 ## Hub
 
@@ -102,6 +102,7 @@ Sync when the designer says done.
 | B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Shell writes it at B-316 Finalization; next round |
 | O198 | Every email-preview window wide, no scroll | ps | Sent 16-12 |
 | O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Next round |
+| O200 | Next round: Initial OFAs one Download item and window for every row; no fee basis, tick or attachments; salutation editable | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
