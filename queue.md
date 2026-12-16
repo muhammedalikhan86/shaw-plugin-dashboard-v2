@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:36
+Updated: 2026-12-16 11:46
 
 ## Hub
 
@@ -110,6 +110,7 @@ Sync when the designer says done.
 | O197 | Cycle rules footers line up; third category sentence into the info tip | ps | Open |
 | B229 | Shell board: remove the No longer declared chip (SHELL-B-316) | shell | Open |
 | O198 | Every email-preview window wide, no scroll | ps | Open |
+| O199 | Outbox Edit the email: board shows the formatted email (OFA-B-751) | ps | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
