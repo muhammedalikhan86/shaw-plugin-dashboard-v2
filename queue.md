@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 14:00
+Updated: 2026-12-16 14:02
 
 ## Hub
 
@@ -80,6 +80,7 @@ Updated: 2026-12-16 14:00
 108. ps2 (hub 16-12): OFA-F-506 One Download item and window on every Initial OFA
 109. advisor (hub 16-12): ADVISOR-DASHBOARD-B-268 Questionnaire pre-picks own email after OFA-B-745
 110. advisor (hub 16-12): ADVISOR-DASHBOARD-B-269 Initial OFA form: signer with no own email no
+111. ps (hub 16-12): OFA-B-767 Initial OFA: signer with no own email accepted
 
 ## Designer rows (out with the designer)
 
@@ -151,12 +152,13 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | SHELL-B-318 | Later: Tests that find repo files by a fixed folder depth | Functional | 2 | PMBook row with the code |
 
-## Portfolio Services (pointer: group 6: OFA-B-745, OFA-B-747 go given (hub 16-12); next: group 7)
+## Portfolio Services (pointer: group 6: OFA-B-745, OFA-B-747, OFA-B-767 go given (hub 16-12); next: group 7)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 6 | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / go given (hub 16-12); tier: affected |
 | >> | 6 | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| >> | 6 | OFA-B-767 | UAT 26: Initial OFA: signer with no own email accepted and sent to the OFA inbox (for ADVISOR-DASHBOARD-B-269) | Functional | 3 | ps / go given (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-755 | UAT 26: Add or Update Master order, no hint, no top text, never scrolls (O187) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-757 | UAT 26: Send to the adviser dialog wider, email scrolls in its box (O188) | Functional | 2 | ps / ready, group 7 (hub 16-12); tier: affected |
 | ready | 7 | OFA-B-759 | UAT 26: Correct an issue: only six things change (O190) | Functional | 5 | ps / ready, group 7 (hub 16-12); tier: affected |
