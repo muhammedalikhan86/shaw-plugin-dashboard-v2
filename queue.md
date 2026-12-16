@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 02:25
+Updated: 2026-12-17 02:26
 
 ## Hub
 
@@ -163,11 +163,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: idle)
+## Advisor (pointer: ready: group 11 (ADVISOR-DASHBOARD-F-243))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 10 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice (after OFA-F-510) | Functional | 1 | advisor / Raised 17-12 |
+| ready | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice (after OFA-F-510) | Functional | 1 | advisor / ready, group 11 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
