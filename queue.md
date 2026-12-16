@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:32
+Updated: 2026-12-16 11:34
 
 ## Hub
 
@@ -81,6 +81,11 @@ Updated: 2026-12-16 11:32
 99. shell (hub 16-12): SHELL-F-299 Every note box labelled Note (O193)
 100. ps (hub 16-12): OFA-B-765 Email-preview windows wide, no scroll (O198)
 101. advisor (hub 16-12): ADVISOR-DASHBOARD-F-237 Email-preview windows wide, no scroll (O198)
+102. ps2 (hub 16-12): OFA-F-496 Add an OFA by hand order (O191)
+103. ps2 (hub 16-12): OFA-F-498 Add an Initial OFA by hand
+104. ps2 (hub 16-12): OFA-F-500 No text under chips in PS tables (O183)
+105. ps2 (hub 16-12): OFA-F-502 Every note box reads Note (O193)
+106. ps2 (hub 16-12): OFA-F-504 Every PS value filter on the shared picker (O184)
 
 ## Designer rows (out with the designer)
 
@@ -173,11 +178,16 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12))
+## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12); next: group 8)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| ready | 8 | OFA-F-496 | UAT 26: Add an OFA by hand order (O191) | Functional | 2 | ps2 / ready, group 8 (hub 16-12); tier: affected |
+| ready | 8 | OFA-F-498 | UAT 26: Add an Initial OFA by hand: Add a platform account above the list (O192) | Functional | 1 | ps2 / ready, group 8 (hub 16-12); tier: affected |
+| ready | 8 | OFA-F-500 | UAT 26: No text under chips in PS tables (O183) | Functional | 3 | ps2 / ready, group 8 (hub 16-12); tier: affected |
+| ready | 8 | OFA-F-502 | UAT 26: Every note box reads Note (O193) | Functional | 2 | ps2 / ready, group 8 (hub 16-12); tier: affected |
+| ready | 9 | OFA-F-504 | UAT 26: Every PS value filter on the shared picker (O184) | Functional | 3 | ps2 / ready, group 9 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
