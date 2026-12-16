@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:09
+Updated: 2026-12-17 03:10
 
 ## Hub
 
@@ -138,11 +138,11 @@ Sync when the designer says done.
 | | X | SHELL-F-303 | Later: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / Raised 16-12 |
 | | X | SHELL-B-321 | UAT 26: Table search box 40px too: drop the 48px pin once O204 is on the boards | Functional | 1 | shell / Raised 16-12 |
 
-## Portfolio Services (pointer: group 9: OFA-B-781 building since 03:05)
+## Portfolio Services (pointer: group 9: OFA-B-779, OFA-B-781 building since 03:10)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ready, group 9 (after G8 and OFA-F-510); PMBook row with the code |
+| >> | 9 | OFA-B-779 | UAT 26: Correct an issue that removes the lead account moves the lead to the live notice | Functional | 1 | ps / building since 03:10 |
 | >> | 9 | OFA-B-781 | UAT 26: Test fixes: Correct an issue dialog name after the info icon, intake by-hand step scoped to the dialog | Functional | 1 | ps / building since 03:05 |
 
 ### Backlog (unscheduled)
@@ -151,22 +151,23 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | held | X | OFA-F-519 | Later: A platform account removed by a correction is owed again in a later month | Functional | 3 | ps / held (hub 17-12): held for Lachlan intake (closed-month guard exception or carry route) |
 
-## Portfolio Services 2 (pointer: group 7: OFA-F-493 Integration since 23:25 (affected))
+## Portfolio Services 2 (pointer: group 13: COMPLIANCE-DASHBOARD-F-080 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 23:25 (affected) |
+| >> | 13 | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
+| | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 11: ADVISOR-DASHBOARD-B-277 building since 03:03)
+## Advisor (pointer: group 11: ADVISOR-DASHBOARD-F-243, ADVISOR-DASHBOARD-B-277 building since 03:10)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice | Functional | 1 | advisor / ready, group 11 (hub 17-12); tier: affected |
+| >> | 11 | ADVISOR-DASHBOARD-F-243 | UAT 26: Book reads the renewal live notice | Functional | 1 | advisor / building since 03:10; tier: affected |
 | >> | 11 | ADVISOR-DASHBOARD-B-277 | UAT 26: Test fixes: initial-ofas filter flake (shared settle wait), s-account Documents board-only guard | Functional | 1 | advisor / building since 03:03 |
 
 ### Backlog (unscheduled)
@@ -185,4 +186,3 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | X | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | PMBook row with the code |
