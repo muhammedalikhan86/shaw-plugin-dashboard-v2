@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 07:26
+Updated: 2026-12-17 07:28
 
 ## Hub
 
@@ -11,7 +11,7 @@ Updated: 2026-12-17 07:26
 |---|---|---|---|
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
-| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | ps2: G13 rebuild (go 17-12) |
+| 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | None owed |
 | 16 | Triage: greeting for mixed paper and electronic signers (sent vs Prepare) | hub | Muhammed needs examples |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after the leftovers sync |
@@ -121,11 +121,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 11: SHELL-F-303 go given (hub 17-12))
+## Shell (pointer: group 11: SHELL-F-303 in review since 07:28)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 11 | SHELL-F-303 | UAT 26: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / go given (hub 17-12); tier: affected |
+| >> | 11 | SHELL-F-303 | UAT 26: Value picker optional overrides: closed text, empty-search text, panel width | Functional | 2 | shell / in review since 07:28; tier: affected |
 
 ### Backlog (unscheduled)
 
