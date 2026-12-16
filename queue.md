@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 23:09
+Updated: 2026-12-16 23:22
 
 ## Hub
 
@@ -157,12 +157,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 11: OFA-B-756 building since 23:05 (affected))
+## Portfolio Services 2 (pointer: group 11: OFA-B-756 review since 23:22 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / Integration since 22:54 (affected) |
-| >> | 11 | OFA-B-756 | UAT 26: Import pilot load dialog follows the 16-12 accordion board | Functional | 3 | ps2 / building since 23:06; tier: affected |
+| >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / in review since 23:22 |
+| >> | 11 | OFA-B-756 | UAT 26: Import pilot load dialog follows the 16-12 accordion board | Functional | 3 | ps2 / in review since 23:22; tier: affected |
 
 ### Backlog (unscheduled)
 
