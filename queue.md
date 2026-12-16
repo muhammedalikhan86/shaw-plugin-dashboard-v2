@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 17:13
+Updated: 2026-12-16 17:15
 
 ## Hub
 
@@ -88,6 +88,7 @@ Updated: 2026-12-16 17:13
 120. ps (hub 16-12): OFA-B-775 Re-sync PS business features to the 16-12 boards
 121. ps (hub 16-12): OFA-F-513 Adviser fee step, PS side
 122. advisor (hub 16-12): ADVISOR-DASHBOARD-F-241 Adviser fee step: Fee needed chip and badge
+123. shell (hub 16-12): SHELL-F-301 Every boxed field 40px tall, was 48px, every app
 
 ## Designer rows (out with the designer)
 
@@ -153,6 +154,7 @@ Sync when the designer says done.
 | ready | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / released from hold (hub 16-12): done 15-12 |
 | ready | 7 | SHELL-B-318 | UAT 26: Tests that find repo files by a fixed folder depth | Functional | 2 | shell / ready, group 7 (hub 16-12); tier: affected |
 | ready | 8 | SHELL-F-300 | UAT 26: Shell Logs and Events filters pick several values (API and client) | Functional | 3 | shell / ready, group 8 (hub 16-12); tier: affected |
+| | 7 | SHELL-F-301 | UAT 26: Every boxed field 40px tall, was 48px, every app | Functional | 3 | shell / Raised 16-12 |
 
 ### Backlog (unscheduled)
 
