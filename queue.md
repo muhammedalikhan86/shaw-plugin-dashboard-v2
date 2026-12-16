@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 03:17
+Updated: 2026-12-17 03:19
 
 ## Hub
 
@@ -157,6 +157,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 13 | COMPLIANCE-DASHBOARD-F-080 | Later: Compliance reads follow the renewal live notice | Functional | 2 | ps2 / building since 03:12; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
+| | 13 | OFA-B-760 | Later: Test seed: a corrected and re-issued renewal in X91 book (for ADVISOR-DASHBOARD-F-243) | Functional | 1 | ready, group 13 after F-080 Developer |
 
 ### Backlog (unscheduled)
 
