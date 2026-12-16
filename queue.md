@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 13:24
+Updated: 2026-12-16 13:26
 
 ## Hub
 
@@ -77,6 +77,7 @@ Updated: 2026-12-16 13:24
 105. ps2 (hub 16-12): OFA-F-502 Every note box reads Note (O193)
 106. ps2 (hub 16-12): OFA-F-504 Every PS value filter on the shared picker (O184)
 107. advisor (hub 16-12): ADVISOR-DASHBOARD-B-267 Resend Pick another email
+108. ps2 (hub 16-12): OFA-F-506 One Download item and window on every Initial OFA
 
 ## Designer rows (out with the designer)
 
@@ -167,11 +168,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12); next: group 8)
+## Portfolio Services 2 (pointer: group 7/8: OFA-F-493, OFA-F-506 go given (hub 15-12); next: group 9)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 7 | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / go given (hub 15-12); tier: affected |
+| >> | 8 | OFA-F-506 | UAT 26: One Download item and window on every Initial OFA row; salutation editable | Functional | 3 | ps2 / go given (hub 16-12); tier: affected |
 | ready | 8 | OFA-F-496 | UAT 26: Add an OFA by hand order (O191) | Functional | 2 | ps2 / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | OFA-F-498 | UAT 26: Add an Initial OFA by hand: Add a platform account above the list (O192) | Functional | 1 | ps2 / ready, group 8 (hub 16-12); tier: affected |
 | ready | 8 | OFA-F-500 | UAT 26: No text under chips in PS tables (O183) | Functional | 3 | ps2 / ready, group 8 (hub 16-12); tier: affected |
