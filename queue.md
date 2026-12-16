@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 09:26
+Updated: 2026-12-17 09:27
 
 ## Hub
 
@@ -75,6 +75,9 @@ Updated: 2026-12-17 09:26
 166. advisor (hub 17-12): ADVISOR-DASHBOARD-F-245 CHANGE REQUEST RAISED chip shown inverted (L2)
 167. shell (hub 17-12): SHELL-B-324 Shell status chips follow the colour rule (O201)
 168. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-215 Excel export includes rows picked by the blank
+169. ps2 (hub 17-12): OFA-F-520 Add by hand windows: details fill to the Note
+170. advisor (hub 17-12): ADVISOR-DASHBOARD-F-246 Paperclip right of the Note in every Adviser note
+171. advisor (hub 17-12): ADVISOR-DASHBOARD-F-247 YES/NO toggle: chosen side is a pill inside the
 
 ## Designer rows (out with the designer)
 
@@ -152,6 +155,7 @@ Sync when the designer says done.
 | | 15 | OFA-F-514 | UAT 26: Paperclip tooltip: Attach a file (image, .msg or .eml) (O203) | Functional | 1 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-516 | UAT 26: Outbox with the hold on: switch and buttons in the head, 5-row table (L1) | Functional | 3 | ps2 / Raised 17-12 |
 | | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 1 | ps2 / Raised 17-12 |
+| | 15 | OFA-F-520 | UAT 26: Add by hand windows: details fill to the Note, buttons at the foot, SOA centred (L3, L4) | Functional | 2 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
@@ -166,6 +170,8 @@ Sync when the designer says done.
 | >> | 12 | ADVISOR-DASHBOARD-F-242 | UAT 26: Portfolio Adviser picker adopts the picker overrides | Functional | 1 | advisor / building since 08:40; tier: affected |
 | | 12 | ADVISOR-DASHBOARD-F-244 | UAT 26: Every Adviser status chip follows the colour rule (O201) | Functional | 3 | advisor / Raised 17-12 |
 | >> | 12 | ADVISOR-DASHBOARD-F-245 | UAT 26: CHANGE REQUEST RAISED chip shown inverted (L2) | Functional | 1 | advisor / building since 08:57 |
+| | 12 | ADVISOR-DASHBOARD-F-246 | UAT 26: Paperclip right of the Note in every Adviser note window (L8) | Functional | 2 | advisor / Raised 17-12 |
+| | 12 | ADVISOR-DASHBOARD-F-247 | UAT 26: YES/NO toggle: chosen side is a pill inside the pill (L6) | Functional | 1 | advisor / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
