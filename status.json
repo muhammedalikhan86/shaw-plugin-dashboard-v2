@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "workingDays": {
   "rule": "Mon-Fri",
   "holidays": [],
@@ -35,7 +35,7 @@
    "name": "Acceptance testing",
    "status": "In progress",
    "start": "2026-11-25",
-   "end": "2026-12-16",
+   "end": "2026-12-17",
    "isForecast": false,
    "note": "Closes 2026-12-15; a fixed window with no points"
   },
@@ -400,6 +400,11 @@
     "date": "2026-12-16",
     "pointsDone": 4139.5,
     "pointsDoneThatDay": 135.0
+   },
+   {
+    "date": "2026-12-17",
+    "pointsDone": 4139.5,
+    "pointsDoneThatDay": 0.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -408,45 +413,45 @@
   "method": "optimistic = the 2026-11-11 to 2026-11-15 rate (points per calendar day, the pace with the new skills); likely = mean of the two rates; pessimistic = whole-period rate (since 2026-10-28). The forecast counts Mon-Fri working days only; weekend points count in the totals.",
   "perComponent": {
    "Shell & Landing Page": {
-    "optimistic": "2026-12-17",
-    "likely": "2026-12-17",
-    "pessimistic": "2026-12-17",
+    "optimistic": "2026-12-18",
+    "likely": "2026-12-18",
+    "pessimistic": "2026-12-18",
     "rateLast10": 35.55,
     "rateWhole": 47.89
    },
    "Portfolio Services": {
-    "optimistic": "2026-12-17",
-    "likely": "2026-12-17",
-    "pessimistic": "2026-12-17",
+    "optimistic": "2026-12-18",
+    "likely": "2026-12-18",
+    "pessimistic": "2026-12-18",
     "rateLast10": 38.95,
     "rateWhole": 108.38
    },
    "Adviser": {
-    "optimistic": "2026-12-17",
-    "likely": "2026-12-17",
-    "pessimistic": "2026-12-17",
+    "optimistic": "2026-12-18",
+    "likely": "2026-12-18",
+    "pessimistic": "2026-12-18",
     "rateLast10": 18.12,
     "rateWhole": 48.47
    },
    "Compliance": {
-    "optimistic": "2026-12-17",
-    "likely": "2026-12-17",
-    "pessimistic": "2026-12-17",
+    "optimistic": "2026-12-18",
+    "likely": "2026-12-18",
+    "pessimistic": "2026-12-18",
     "rateLast10": 20.38,
     "rateWhole": 23.92
    },
    "Maintenance and Fixes": {
-    "optimistic": "2026-12-17",
-    "likely": "2026-12-17",
-    "pessimistic": "2026-12-21",
+    "optimistic": "2026-12-18",
+    "likely": "2026-12-18",
+    "pessimistic": "2026-12-22",
     "rateLast10": 21.5,
     "rateWhole": 115.39
    }
   },
   "overall": {
-   "optimistic": "2026-12-17",
-   "likely": "2026-12-17",
-   "pessimistic": "2026-12-21",
+   "optimistic": "2026-12-18",
+   "likely": "2026-12-18",
+   "pessimistic": "2026-12-22",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
    "rateWhole": 316.14,
@@ -492,13 +497,13 @@
   },
   {
    "name": "Maintenance and Fixes closes",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "kind": "planned",
    "note": "UAT 26 is expected to be the last release"
   },
   {
    "name": "Function complete (UAT 26)",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "kind": "planned",
    "note": "all functionality developed"
   },
@@ -542,7 +547,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-16T23:53:21+11:00",
+ "updatedAt": "2026-12-17T00:04:48+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -12500,6 +12505,11 @@
   {
    "at": "2026-12-16T23:53:21+11:00",
    "change": "auto: hub main 2f5801976",
+   "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-17T00:04:48+11:00",
+   "change": "auto: hub main 3d378bb1d",
    "pointsDone": 0.0
   }
  ],
