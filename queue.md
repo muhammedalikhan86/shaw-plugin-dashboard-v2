@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-16 11:23
+Updated: 2026-12-16 11:26
 
 ## Hub
 
@@ -66,6 +66,7 @@ Updated: 2026-12-16 11:23
 84. ps (hub 16-12): OFA-B-749 Download to print and sign refused when the
 85. ps (hub 16-12): OFA-B-751 Outbox Edit the email shows the raw HTML
 86. ps (hub 16-12): OFA-B-753 Platform-account step by hand requires the
+87. shell (hub 16-12): SHELL-B-316 Removed feature switches leave no trace
 
 ## Designer rows (out with the designer)
 
@@ -118,10 +119,11 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: held: SHELL-F-292)
+## Shell (pointer: group 5: SHELL-B-316 go given (hub 16-12); next: group 4)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 5 | SHELL-B-316 | UAT 26: Removed feature switches leave no trace | Functional | 5 | shell / go given (hub 16-12); tier: affected |
 | held | 4 | SHELL-F-292 | UAT 26: Table filter dialog: full-row drop-down and heading-less date range, opt-in | Functional | ?? | shell / held (hub 16-12): superseded by the O184 picker until the board is back |
 
 ### Backlog (unscheduled)
@@ -129,7 +131,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-743, OFA-B-741, OFA-B-751, OFA-B-749 go given (hub 16-12))
+## Portfolio Services (pointer: group 5: OFA-B-739, OFA-B-743, OFA-B-741, OFA-B-751, OFA-B-749 go given (hub 16-12); next: group 6)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -138,13 +140,13 @@ Sync when the designer says done.
 | >> | 5 | OFA-B-741 | UAT 26: Exceptions chips: who and when in the tooltip, not under the chip | Functional | 2 | ps / go given (hub 16-12); tier: affected |
 | >> | 5 | OFA-B-751 | UAT 26: Outbox Edit the email shows the raw HTML | Functional | 5 | ps / go given (hub 16-12); tier: affected |
 | >> | 5 | OFA-B-749 | UAT 26: Download to print and sign refused when the Initial OFA has no estimated fee; the screen hides why | Functional | 2 | ps / go given (hub 16-12); tier: affected |
+| ready | 6 | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / ready, group 6 (hub 16-12); tier: affected |
+| ready | 6 | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / ready, group 6 (hub 16-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| held | X | OFA-B-745 | UAT 26: Server refuses send and accept when a signer has no own email; writes refuse another person address | Functional | 5 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
-| held | X | OFA-B-747 | UAT 26: Resend offers only the signer own email | Functional | 2 | ps / held (hub 16-12): held for the hub go, after Muhammed testing |
 | held | X | OFA-B-753 | UAT 26: Platform-account step by hand requires the estimated fee | Functional | 3 | ps / held (hub 16-12): waits for design row O196 |
 
 ## Portfolio Services 2 (pointer: group 7: OFA-F-493 go given (hub 15-12))
