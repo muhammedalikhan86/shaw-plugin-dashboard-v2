@@ -3,13 +3,12 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 03:42
+Updated: 2026-12-18 03:44
 
 ## Hub
 
 | # | Item | Owner | Status / depends on |
 |---|---|---|---|
-| 36 | UAT 27 parity intake: advisor, shell, ps, ps2 raising rows from the 17-12 findings (code now, tests after the serial load run) | advisor, shell, ps, ps2 | Go given 18-12 02:55; rows to follow |
 | 37 | Serial Category=Load run on main 9f47d30b1 | hub | Running since 02:48 |
 | 11 | Stack in the hub checkout (main) for Muhammed's own checks | hub | Up 16-12 for his testing |
 | 12 | Tranche closeout of every component deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | Ready: UAT 26 deployed 17-12 |
@@ -56,6 +55,7 @@ Updated: 2026-12-18 03:42
 21. shell (hub 18-12): SHELL-B-336 table value picker search and tick layout
 22. shell (hub 18-12): SHELL-B-337 table value picker words grey
 23. shell (hub 18-12): SHELL-B-338 optional currency prefix on table amount ranges
+24. advisor (hub 18-12): ADVISOR-DASHBOARD-B-283 Questionnaire Forecast ASF range shows the dollar
 
 ## Designer rows (out with the designer)
 
@@ -146,7 +146,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-279, ADVISOR-DASHBOARD-B-280, ADVISOR-DASHBOARD-B-281, ADVISOR-DASHBOARD-B-282 go given (hub 18-12))
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-279, ADVISOR-DASHBOARD-B-280, ADVISOR-DASHBOARD-B-281, ADVISOR-DASHBOARD-B-282 go given (hub 18-12); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -154,6 +154,7 @@ Sync when the designer says done.
 | >> | 1 | ADVISOR-DASHBOARD-B-280 | UAT 27: Back Office Requests adviser picker for SM and National | Functional | 2 | advisor / go given (hub 18-12); tier: affected |
 | >> | 1 | ADVISOR-DASHBOARD-B-281 | UAT 27: Back Office Requests filter order, Status before Raised on | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
 | >> | 1 | ADVISOR-DASHBOARD-B-282 | UAT 27: Back Office Requests empty cards end under their message | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
+| ready | 2 | ADVISOR-DASHBOARD-B-283 | UAT 27: Questionnaire Forecast ASF range shows the dollar prefix (after SHELL-B-338) | Functional | 1 | advisor / ready, group 2 (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
