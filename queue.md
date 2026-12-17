@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 18:48
+Updated: 2026-12-17 19:14
 
 ## Hub
 
@@ -36,6 +36,8 @@ Updated: 2026-12-17 18:48
 
 **UAT 27**
 0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03).
+1. ps (hub 17-12): OFA-B-787 Showing changes only shows a dash, not Salutation
+2. ps (hub 17-12): OFA-B-789 Outbox e-signing-off scenario
 
 ## Designer rows (out with the designer)
 
@@ -91,10 +93,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 1: OFA-B-787, OFA-B-789 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | OFA-B-787 | UAT 27: Showing changes only shows a dash, not Salutation, after the OFA Team change it (OFA-B-731 regression) | Functional | 2 | ps / go given (hub 17-12); tier: affected |
+| >> | 1 | OFA-B-789 | UAT 27: Outbox e-signing-off scenario: Resend step stale after the Email address drop-down | Functional | 1 | ps / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
