@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 03:40
+Updated: 2026-12-18 03:42
 
 ## Hub
 
@@ -39,6 +39,23 @@ Updated: 2026-12-18 03:40
 1. ps (hub 17-12): not Salutation
 2. ps (hub 17-12): (GET
 6. ps2 (hub 17-12): (plan pass on
+7. ps2 (hub 18-12): COMPLIANCE-DASHBOARD-B-219 Arrangement record header and cards sit lower
+8. advisor (hub 18-12): ADVISOR-DASHBOARD-B-279 Back Office Requests as-at line
+9. advisor (hub 18-12): ADVISOR-DASHBOARD-B-280 Back Office Requests adviser picker for SM and
+10. advisor (hub 18-12): ADVISOR-DASHBOARD-B-281 Back Office Requests filter order
+11. advisor (hub 18-12): ADVISOR-DASHBOARD-B-282 Back Office Requests empty cards end under their
+12. ps (hub 18-12): OFA-B-799 Exceptions report breadcrumb and first card 8px
+13. shell (hub 18-12): SHELL-B-328 plugin health chips cut off
+14. shell (hub 18-12): SHELL-B-329 test clock panel layout
+15. shell (hub 18-12): SHELL-B-330 Add member placeholder reads Name
+16. shell (hub 18-12): SHELL-B-331 admin tab strip white bar
+17. shell (hub 18-12): SHELL-B-332 plugin health headings black
+18. shell (hub 18-12): SHELL-B-333 plugin health chip weight and info icon size
+19. shell (hub 18-12): SHELL-B-334 Act As close icon and chip words black
+20. shell (hub 18-12): SHELL-B-335 table filter dialog row gap
+21. shell (hub 18-12): SHELL-B-336 table value picker search and tick layout
+22. shell (hub 18-12): SHELL-B-337 table value picker words grey
+23. shell (hub 18-12): SHELL-B-338 optional currency prefix on table amount ranges
 
 ## Designer rows (out with the designer)
 
@@ -85,30 +102,43 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: idle)
+## Shell (pointer: group 1: SHELL-B-328, SHELL-B-329, SHELL-B-330, SHELL-B-331, SHELL-B-332, SHELL-B-333, SHELL-B-334, SHELL-B-335, SHELL-B-336, SHELL-B-337, SHELL-B-338 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | SHELL-B-328 | UAT 27: plugin health chips cut off | Functional | 2 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-329 | UAT 27: test clock panel layout | Functional | 3 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-330 | UAT 27: Add member placeholder reads Name | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-331 | UAT 27: admin tab strip white bar | Functional | 2 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-332 | UAT 27: plugin health headings black | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-333 | UAT 27: plugin health chip weight and info icon size | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-334 | UAT 27: Act As close icon and chip words black | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-335 | UAT 27: table filter dialog row gap | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-336 | UAT 27: table value picker search and tick layout | Functional | 2 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-337 | UAT 27: table value picker words grey | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-338 | UAT 27: optional currency prefix on table amount ranges (plus the Component Library Buttons gallery fix in the same group) | Functional | 2 | shell / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 1: OFA-B-799 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | OFA-B-799 | UAT 27: Exceptions report breadcrumb and first card 8px low | Functional | 1 | ps / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group 1: COMPLIANCE-DASHBOARD-B-219 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | COMPLIANCE-DASHBOARD-B-219 | UAT 27: Arrangement record header and cards sit lower than drawn | Functional | 2 | ps2 / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -116,10 +146,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-279, ADVISOR-DASHBOARD-B-280, ADVISOR-DASHBOARD-B-281, ADVISOR-DASHBOARD-B-282 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | ADVISOR-DASHBOARD-B-279 | UAT 27: Back Office Requests as-at line | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-B-280 | UAT 27: Back Office Requests adviser picker for SM and National | Functional | 2 | advisor / go given (hub 18-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-B-281 | UAT 27: Back Office Requests filter order, Status before Raised on | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-B-282 | UAT 27: Back Office Requests empty cards end under their message | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
