@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 20:48
+Updated: 2026-12-17 20:49
 
 ## Hub
 
@@ -37,6 +37,7 @@ Updated: 2026-12-17 20:48
 0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb).
 1. ps (hub 17-12): not Salutation
 2. ps (hub 17-12): OFA-B-785 Review the answers is slow at load size (GET
+3. ps (hub 17-12): OFA-B-791 Review the answers whole-response cache and
 
 ## Designer rows (out with the designer)
 
@@ -93,11 +94,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 2: OFA-B-785 go given (hub 17-12))
+## Portfolio Services (pointer: group 2: OFA-B-785 go given (hub 17-12); next: group 3)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-B-785 | UAT 27: Review the answers is slow at load size (GET answers p95 4.96 s) | Functional | 3 | ps / go given (hub 17-12); tier: affected |
+| ready | 3 | OFA-B-791 | UAT 27: Review the answers whole-response cache and payload trim | Functional | 3 | ps / ready, group 3 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
