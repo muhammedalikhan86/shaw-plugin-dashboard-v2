@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 10:57
+Updated: 2026-12-18 10:59
 
 ## Hub
 
@@ -15,6 +15,7 @@ Updated: 2026-12-18 10:57
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 | 39 | Why GET answers stayed at p95 4.86 s on UAT 27 despite OFA-B-785 and OFA-B-791 (and GET cycle 1.99 to 2.49 s): read-only investigation, raise one sized OFA-B item | ps | OFA-B-801 go 09:22 (harness asks for compression, times a warm read too); queue row once its PMBook row lands |
 | 42 | Now (load done 10:22): comparison page for the 18-12 round, then the validate pass that lifts the @skip on O206, O207 and B240 | hub | Running |
+| 43 | ps raises OFA-B-807 (by-hand windows take the board height, developer ruling 18-12); queue its row once the PMBook row lands | ps | Go given |
 
 
 ### Backlog (unscheduled)
