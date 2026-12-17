@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 13:17
+Updated: 2026-12-17 13:24
 
 ## Hub
 
@@ -121,11 +121,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 14: OFA-B-783 go given (hub 17-12))
+## Portfolio Services (pointer: group 14: OFA-B-783 Integration since 13:24 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 14 | OFA-B-783 | UAT 26: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / go given (hub 17-12); tier: affected |
+| >> | 14 | OFA-B-783 | UAT 26: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / Integration since 13:24 (affected) |
 
 ### Backlog (unscheduled)
 
