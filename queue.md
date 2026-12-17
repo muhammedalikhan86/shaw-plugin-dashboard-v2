@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 10:53
+Updated: 2026-12-18 10:57
 
 ## Hub
 
@@ -33,9 +33,7 @@ Updated: 2026-12-18 10:53
 **UAT 27** (released 2026-12-18 08:40; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 **UAT 28**
-0. On main: SHELL-B-342 opt-in tight-foot dialog class for the PS Add by hand (d4eb6f457); OFA-B-801 load test asks for compression and times a warm Review the (e40ca5ac0); OFA-B-803 Add by hand windows, Note to buttons back to the board 9px (e40ca5ac0); OFA-B-805 Edit the platform account drops the As the platform holds (e40ca5ac0).
-2. advisor (hub 18-12): ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load
-3. advisor (hub 18-12): ADVISOR-DASHBOARD-B-285 no-email line becomes the Email field tooltip
+0. On main: SHELL-B-342 opt-in tight-foot dialog class for the PS Add by hand (d4eb6f457); OFA-B-801 load test asks for compression and times a warm Review the (e40ca5ac0); OFA-B-803 Add by hand windows, Note to buttons back to the board 9px (e40ca5ac0); OFA-B-805 Edit the platform account drops the As the platform holds (e40ca5ac0); ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load (89d962909); ADVISOR-DASHBOARD-B-285 no-email line becomes the Email field tooltip (board B242) (89d962909).
 4. ps (hub 18-12): Note to buttons back to the
 
 ## Designer rows (out with the designer)
@@ -125,12 +123,10 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-284, ADVISOR-DASHBOARD-B-285 building since 10:23)
+## Advisor (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | ADVISOR-DASHBOARD-B-284 | UAT 28: questionnaire controls drawn on load, no underlined values (F-201 always-on restored, no switch) | Functional | 5 | advisor / building since 10:23; tier: affected |
-| >> | 3 | ADVISOR-DASHBOARD-B-285 | UAT 28: no-email line becomes the Email field tooltip (board B242) | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
