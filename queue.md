@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 10:59
+Updated: 2026-12-17 11:02
 
 ## Hub
 
@@ -74,6 +74,7 @@ Updated: 2026-12-17 10:59
 171. advisor (hub 17-12): ADVISOR-DASHBOARD-F-247 YES/NO toggle: chosen side is a pill inside the
 
 **UAT 27**
+0. On main: COMPLIANCE-DASHBOARD-B-217 Quarantine-reason store tests fail on their LocalDB seed.
 1. ps2 (hub 17-12): OFA-F-522 Overview Add an OFA by hand takes attachments
 
 ## Designer rows (out with the designer)
