@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 13:10
+Updated: 2026-12-17 13:17
 
 ## Hub
 
@@ -144,12 +144,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: group 13: ADVISOR-DASHBOARD-F-248, COMPLIANCE-DASHBOARD-F-085 go given (hub 17-12))
+## Advisor (pointer: group 13: ADVISOR-DASHBOARD-F-248, COMPLIANCE-DASHBOARD-F-085 Integration since 13:17 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 13 | ADVISOR-DASHBOARD-F-248 | UAT 26: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 1 | advisor / go given (hub 17-12); tier: affected |
-| >> | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 26: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / go given (hub 17-12); tier: affected |
+| >> | 13 | ADVISOR-DASHBOARD-F-248 | UAT 26: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 1 | advisor / Integration since 13:17 (affected) |
+| >> | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 26: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Integration since 13:17 (affected) |
 
 ### Backlog (unscheduled)
 
