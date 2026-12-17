@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 03:44
+Updated: 2026-12-18 03:54
 
 ## Hub
 
@@ -72,6 +72,14 @@ Sync when the designer says done.
 | B242 | Adviser email dropdown: the line under it becomes its tooltip (B231) | advisor | Open |
 | O208 | O164/O165 by-hand windows: draw the shell standard dialog footer gap (48px) between the Note row and the actions | ps2 | Open |
 | B243 | Shell Pilots Edit plugins list: Plugin0 to Component Library (SHELL-B-327) | shell | Open |
+| B244 | Adviser status card folded on a first visit | advisor | Open |
+| O209 | Review the answer: Salutation row | ps | Open |
+| O210 | Remove the separate Expired report page | ps | Open |
+| O211 | Initial OFAs: fields in cells, account number with edit icon | ps | Open |
+| B245 | Plugin health times in the app format | shell | Open |
+| B246 | New pilot and Add member dialog spacing | shell | Open |
+| B247 | Your plugins table striped | shell | Open |
+| B248 | Component Library clickable chip | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
