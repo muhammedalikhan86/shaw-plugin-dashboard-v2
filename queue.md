@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 09:06
+Updated: 2026-12-18 09:08
 
 ## Hub
 
@@ -14,7 +14,7 @@ Updated: 2026-12-18 09:06
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | Owed: ps2 (after G16) |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 | 38 | Local Category=Load run on main 3b90ef926, behind the finished UAT load test; workers run no tests or stack until load done | hub | Running since 09:06, ~10:30 |
-| 39 | Why GET answers stayed at p95 4.86 s on UAT 27 despite OFA-B-785 and OFA-B-791 (and GET cycle 1.99 to 2.49 s): read-only investigation, raise one sized OFA-B item | ps | Investigating since 09:06 |
+| 39 | Why GET answers stayed at p95 4.86 s on UAT 27 despite OFA-B-785 and OFA-B-791 (and GET cycle 1.99 to 2.49 s): read-only investigation, raise one sized OFA-B item | ps | OFA-B-801 go 09:22 (harness asks for compression, times a warm read too); queue row once its PMBook row lands |
 
 
 ### Backlog (unscheduled)
