@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 19:14
+Updated: 2026-12-17 19:20
 
 ## Hub
 
@@ -35,7 +35,7 @@ Updated: 2026-12-17 19:14
 **UAT 26** (released 2026-12-17 17:34; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 **UAT 27**
-0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03).
+0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c).
 1. ps (hub 17-12): OFA-B-787 Showing changes only shows a dash, not Salutation
 2. ps (hub 17-12): OFA-B-789 Outbox e-signing-off scenario
 
@@ -53,6 +53,7 @@ Sync when the designer says done.
 | B241 | Clickable chip inverted, fills on hover and focus | shell | Open |
 | B242 | Adviser email dropdown: the line under it becomes its tooltip (B231) | advisor | Open |
 | O208 | O164/O165 by-hand windows: draw the shell standard dialog footer gap (48px) between the Note row and the actions | ps2 | Open |
+| B243 | Shell Pilots Edit plugins list: Plugin0 to Component Library (SHELL-B-327) | shell | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
