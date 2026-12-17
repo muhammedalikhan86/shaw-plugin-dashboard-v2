@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 14:06
+Updated: 2026-12-17 14:14
 
 ## Hub
 
@@ -132,12 +132,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 17: OFA-B-762, OFA-B-764 go given (hub 17-12))
+## Portfolio Services 2 (pointer: group 17: OFA-B-762, OFA-B-764 built, waiting merge 09f607d0a)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 17 | OFA-B-762 | UAT 27: by-hand windows Note row ~55px high vs board (O164, O165) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
-| >> | 17 | OFA-B-764 | UAT 27: Overview too-many-files words name the OFA added by hand | Functional | 1 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 17 | OFA-B-762 | UAT 27: by-hand windows Note row ~55px high vs board (O164, O165) | Functional | 2 | ps2 / built, waiting merge 09f607d0a; tier: affected |
+| >> | 17 | OFA-B-764 | UAT 27: Overview too-many-files words name the OFA added by hand | Functional | 1 | ps2 / built, waiting merge 09f607d0a; tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
