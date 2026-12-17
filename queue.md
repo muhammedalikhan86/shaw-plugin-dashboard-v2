@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 09:49
+Updated: 2026-12-18 09:56
 
 ## Hub
 
@@ -66,6 +66,7 @@ Sync when the designer says done.
 | B248 | Component Library clickable chip | shell | Open |
 | B249 | Back Office Requests picker in Failed and No requests | advisor | Open |
 | B250 | Back Office Requests Reading card full height | advisor | Open |
+| B251 | Questionnaire cells are real controls on load | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
