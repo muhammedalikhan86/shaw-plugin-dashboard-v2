@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-17T14:14:49+11:00",
+  "published": "2026-12-17T17:37:19+11:00",
   "parts": {},
   "releases": [
     {
@@ -156,6 +156,13 @@
       "commit": "1ef5eb83b",
       "html": "changelogs/2026-12-14-test-site-update-23.html",
       "pdf": "changelogs/2026-12-14-test-site-update-23.pdf"
+    },
+    {
+      "name": "UAT 26 deployment",
+      "from": "2026-12-17T17:21",
+      "commit": "8359c93cc",
+      "html": "changelogs/2026-12-17-test-site-update-24.html",
+      "pdf": "changelogs/2026-12-17-test-site-update-24.pdf"
     }
   ],
   "prodStatus": [
