@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 04:56
+Updated: 2026-12-18 05:07
 
 ## Hub
 
@@ -33,25 +33,11 @@ Updated: 2026-12-18 04:56
 **UAT 26** (released 2026-12-17 17:34; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 **UAT 27**
-0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb); OFA-B-785 Review the answers is slow at load size (GET answers p95 (3b1de1a97); OFA-B-793 PS load tests fail 6 of 37 on the first full local run (cedd9189e); OFA-B-795 People-in-scope counts read 2.7x more after migration 0373 (cedd9189e); OFA-B-791 Review the answers whole-response cache and payload trim (5f63a690c); OFA-B-797 finish the people-in-scope speed-up (plan pass on the third (9f47d30b1); OFA-B-799 Exceptions report breadcrumb and first card 8px low (81a68ca0e); ADVISOR-DASHBOARD-B-279 Back Office Requests as-at line (c250c3277); ADVISOR-DASHBOARD-B-280 Back Office Requests adviser picker for SM and National (c250c3277); ADVISOR-DASHBOARD-B-281 Back Office Requests filter order, Status before Raised on (c250c3277); ADVISOR-DASHBOARD-B-282 Back Office Requests empty cards end under their message (c250c3277); COMPLIANCE-DASHBOARD-B-219 Arrangement record header and cards sit lower than drawn (314cd22e2).
+0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb); OFA-B-785 Review the answers is slow at load size (GET answers p95 (3b1de1a97); OFA-B-793 PS load tests fail 6 of 37 on the first full local run (cedd9189e); OFA-B-795 People-in-scope counts read 2.7x more after migration 0373 (cedd9189e); OFA-B-791 Review the answers whole-response cache and payload trim (5f63a690c); OFA-B-797 finish the people-in-scope speed-up (plan pass on the third (9f47d30b1); OFA-B-799 Exceptions report breadcrumb and first card 8px low (81a68ca0e); ADVISOR-DASHBOARD-B-279 Back Office Requests as-at line (c250c3277); ADVISOR-DASHBOARD-B-280 Back Office Requests adviser picker for SM and National (c250c3277); ADVISOR-DASHBOARD-B-281 Back Office Requests filter order, Status before Raised on (c250c3277); ADVISOR-DASHBOARD-B-282 Back Office Requests empty cards end under their message (c250c3277); COMPLIANCE-DASHBOARD-B-219 Arrangement record header and cards sit lower than drawn (314cd22e2); SHELL-B-328 plugin health chips cut off (f38c4fbd8); SHELL-B-329 test clock panel layout (f38c4fbd8); SHELL-B-330 Add member placeholder reads Name (f38c4fbd8); SHELL-B-331 admin tab strip white bar (f38c4fbd8); SHELL-B-332 plugin health headings black (f38c4fbd8); SHELL-B-333 plugin health chip weight and info icon size (f38c4fbd8); SHELL-B-334 Act As close icon and chip words black (f38c4fbd8); SHELL-B-335 table filter dialog row gap (f38c4fbd8); SHELL-B-336 table value picker search and tick layout (f38c4fbd8); SHELL-B-337 table value picker words grey (f38c4fbd8); SHELL-B-338 optional currency prefix on table amount ranges (plus the (f38c4fbd8); SHELL-B-339 test clock scenario expects no Back to real time on real (f38c4fbd8); SHELL-B-340 plugin health header row 56px (f38c4fbd8); SHELL-B-341 status chip words weight 400 in every plugin (f38c4fbd8).
 1. ps (hub 17-12): not Salutation
 2. ps (hub 17-12): (GET
 6. ps2 (hub 17-12): (plan pass on
-13. shell (hub 18-12): SHELL-B-328 plugin health chips cut off
-14. shell (hub 18-12): SHELL-B-329 test clock panel layout
-15. shell (hub 18-12): SHELL-B-330 Add member placeholder reads Name
-16. shell (hub 18-12): SHELL-B-331 admin tab strip white bar
-17. shell (hub 18-12): SHELL-B-332 plugin health headings black
-18. shell (hub 18-12): SHELL-B-333 plugin health chip weight and info icon size
-19. shell (hub 18-12): SHELL-B-334 Act As close icon and chip words black
-20. shell (hub 18-12): SHELL-B-335 table filter dialog row gap
-21. shell (hub 18-12): SHELL-B-336 table value picker search and tick layout
-22. shell (hub 18-12): SHELL-B-337 table value picker words grey
-23. shell (hub 18-12): SHELL-B-338 optional currency prefix on table amount ranges
 24. advisor (hub 18-12): ADVISOR-DASHBOARD-B-283 Questionnaire Forecast ASF range shows the dollar
-25. shell (hub 18-12): SHELL-B-339 test clock scenario expects no Back to real time
-26. shell (hub 18-12): SHELL-B-340 plugin health header row 56px
-27. shell (hub 18-12): SHELL-B-341 status chip words weight 400 in every plugin
 
 ## Designer rows (out with the designer)
 
@@ -108,24 +94,10 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 1: SHELL-B-328, SHELL-B-329, SHELL-B-330, SHELL-B-331, SHELL-B-332, SHELL-B-333, SHELL-B-334, SHELL-B-335, SHELL-B-336, SHELL-B-337, SHELL-B-338, SHELL-B-339, SHELL-B-340, SHELL-B-341 go given (hub 18-12))
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | SHELL-B-328 | UAT 27: plugin health chips cut off | Functional | 2 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-329 | UAT 27: test clock panel layout | Functional | 3 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-330 | UAT 27: Add member placeholder reads Name | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-331 | UAT 27: admin tab strip white bar | Functional | 2 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-332 | UAT 27: plugin health headings black | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-333 | UAT 27: plugin health chip weight and info icon size | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-334 | UAT 27: Act As close icon and chip words black | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-335 | UAT 27: table filter dialog row gap | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-336 | UAT 27: table value picker search and tick layout | Functional | 2 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-337 | UAT 27: table value picker words grey | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-338 | UAT 27: optional currency prefix on table amount ranges (plus the Component Library Buttons gallery fix in the same group) | Functional | 2 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-339 | UAT 27: test clock scenario expects no Back to real time on real time | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-340 | UAT 27: plugin health header row 56px | Functional | 1 | shell / go given (hub 18-12); tier: affected |
-| >> | 1 | SHELL-B-341 | UAT 27: status chip words weight 400 in every plugin | Functional | 1 | shell / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -153,11 +125,11 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: ready: group 2 (ADVISOR-DASHBOARD-B-283))
+## Advisor (pointer: group 2: ADVISOR-DASHBOARD-B-283 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| ready | 2 | ADVISOR-DASHBOARD-B-283 | UAT 27: Questionnaire Forecast ASF range shows the dollar prefix (after SHELL-B-338) | Functional | 1 | advisor / ready, group 2 (hub 18-12); tier: affected |
+| >> | 2 | ADVISOR-DASHBOARD-B-283 | UAT 27: Questionnaire Forecast ASF range shows the dollar prefix | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
