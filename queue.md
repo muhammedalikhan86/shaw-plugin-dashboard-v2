@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 04:23
+Updated: 2026-12-18 04:25
 
 ## Hub
 
@@ -78,6 +78,8 @@ Sync when the designer says done.
 | B246 | New pilot and Add member dialog spacing | shell | Open |
 | B247 | Your plugins table striped | shell | Open |
 | B248 | Component Library clickable chip | shell | Open |
+| B249 | Back Office Requests picker in Failed and No requests | advisor | Open |
+| B250 | Back Office Requests Reading card full height | advisor | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
@@ -151,14 +153,14 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-279, ADVISOR-DASHBOARD-B-280, ADVISOR-DASHBOARD-B-281, ADVISOR-DASHBOARD-B-282 go given (hub 18-12); next: group 2)
+## Advisor (pointer: group 1: ADVISOR-DASHBOARD-B-279, ADVISOR-DASHBOARD-B-280, ADVISOR-DASHBOARD-B-281, ADVISOR-DASHBOARD-B-282 Integration since 04:26 (affected); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | ADVISOR-DASHBOARD-B-279 | UAT 27: Back Office Requests as-at line | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-B-280 | UAT 27: Back Office Requests adviser picker for SM and National | Functional | 2 | advisor / go given (hub 18-12); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-B-281 | UAT 27: Back Office Requests filter order, Status before Raised on | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
-| >> | 1 | ADVISOR-DASHBOARD-B-282 | UAT 27: Back Office Requests empty cards end under their message | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
+| >> | 1 | ADVISOR-DASHBOARD-B-279 | UAT 27: Back Office Requests as-at line | Functional | 1 | advisor / Integration since 04:26 (affected) |
+| >> | 1 | ADVISOR-DASHBOARD-B-280 | UAT 27: Back Office Requests adviser picker for SM and National | Functional | 2 | advisor / Integration since 04:26 (affected) |
+| >> | 1 | ADVISOR-DASHBOARD-B-281 | UAT 27: Back Office Requests filter order, Status before Raised on | Functional | 1 | advisor / Integration since 04:26 (affected) |
+| >> | 1 | ADVISOR-DASHBOARD-B-282 | UAT 27: Back Office Requests empty cards end under their message | Functional | 1 | advisor / Integration since 04:26 (affected) |
 | ready | 2 | ADVISOR-DASHBOARD-B-283 | UAT 27: Questionnaire Forecast ASF range shows the dollar prefix (after SHELL-B-338) | Functional | 1 | advisor / ready, group 2 (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
