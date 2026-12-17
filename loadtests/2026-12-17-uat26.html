@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaw Portal - UAT 26 load test</title>
+<link rel="stylesheet" href="../assets/ds/roboto.css">
+<style>
+/* Same look as status.html. The figures come from the run's report.md on the hub PC. */
+:root{--bg:#F4F4F4;--card:#FFFFFF;--ink:#1A1A1A;--muted:#5C5C5C;--faint:#898781;--line:#E0E0E0;--accent:#E8501E;--added:#d0342c;--ok:#0ca30c;--warn:#fab219}
+@media (prefers-color-scheme: dark){:root{--bg:#121212;--card:#1E1E1E;--ink:#F2F2F2;--muted:#B0B0B0;--line:#333333;--accent:#FF6A33;--added:#f0605a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/22px Roboto,"Helvetica Neue",Arial,sans-serif}
+header{background:#000;padding:16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{width:150px;height:auto;display:block}
+.btn{font:500 14px/20px Roboto,"Helvetica Neue",Arial,sans-serif;color:#fff;background:var(--accent);border:0;border-radius:20px;padding:8px 20px;text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+main{max-width:1080px;margin:0 auto;padding:32px 16px 48px}
+h1{font-weight:400;font-size:26px;line-height:34px;margin:0 0 8px}
+h2{font-weight:400;font-size:20px;line-height:28px;margin:32px 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:14px;line-height:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:2px 10px;border-radius:999px;border:1px solid var(--line);margin-bottom:12px}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--warn)}
+.card p{margin:0 0 10px}
+.card p:last-child{margin-bottom:0}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+th{text-align:left;font-weight:500;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right}
+td.miss{color:var(--added);font-weight:500}
+td.miss::after{content:" ✕";font-size:11px}
+ol{margin:0;padding-left:20px}
+li{margin:0 0 6px}
+.where{color:var(--faint);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<header><a href="../index.html"><img src="../assets/logo-primary-reversed-3x.png" alt="Shaw and Partners - back to the start page"></a><a class="btn" href="../status.html#loadTests">Project status</a></header>
+<main>
+<h1>UAT 26 load test</h1>
+<p class="sub">Run on the test site on 17-12-2026 from 18:54 (Sydney time), with 20 Advisers working at once on a full month of 3,400 accounts.</p>
+
+<div class="card">
+<span class="chip"><i></i>Did not pass</span>
+<p>The typical response time now meets its target: 1.66 s against 2 s, down from 2.15 s. It still did not pass, because four requests were over 2 s on their own, the slowest the OFA Team's Review the answers list at 4.96 s. The slowest screen was Review the answers at 4.98 s, just inside its 5 s limit. Every bulk step stayed well under 30 s and there were no errors.</p>
+</div>
+
+<h2>Against the targets</h2>
+<p class="sub">Seconds. "Typical" is the time 95 in 100 requests were this fast or faster. Red misses its target.</p>
+<div class="card tablewrap"><table>
+<thead><tr><th>Measure</th><th>Target</th><th class="num">UAT 24</th><th class="num">UAT 26</th></tr></thead>
+<tbody>
+<tr><td>Typical response time, every request</td><td>under 2 s</td><td class="num miss">2.15 s</td><td class="num">1.66 s</td></tr>
+<tr><td>Each request on its own</td><td>under 2 s</td><td class="num miss">7 over</td><td class="num miss">4 over</td></tr>
+<tr><td>Slowest screen</td><td>5 s or less</td><td class="num">4.42 s</td><td class="num">4.98 s</td></tr>
+<tr><td>Slowest bulk step</td><td>under 30 s</td><td class="num">5.71 s</td><td class="num">4.99 s</td></tr>
+<tr><td>Errors</td><td>0</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody></table></div>
+
+<h2>Bulk steps</h2>
+<p class="sub">The OFA Team's steps on the whole month, each against a 30 s limit.</p>
+<div class="card tablewrap"><table>
+<thead><tr><th>Step</th><th class="num">Accounts</th><th class="num">UAT 24</th><th class="num">UAT 26</th></tr></thead>
+<tbody>
+<tr><td>Build the month</td><td class="num">—</td><td class="num">1.05 s</td><td class="num">0.98 s</td></tr>
+<tr><td>Publish to Advisers</td><td class="num">—</td><td class="num">0.63 s</td><td class="num">0.55 s</td></tr>
+<tr><td>Accept the answers</td><td class="num">2,900</td><td class="num">5.52 s</td><td class="num">4.46 s</td></tr>
+<tr><td>Bring back from quarantine</td><td class="num">100</td><td class="num">0.34 s</td><td class="num">0.40 s</td></tr>
+<tr><td>Issue</td><td class="num">3,000</td><td class="num">5.71 s</td><td class="num">4.99 s</td></tr>
+</tbody></table></div>
+
+<h2>Slowest requests</h2>
+<div class="card tablewrap"><table>
+<thead><tr><th>Request</th><th class="num">UAT 24</th><th class="num">UAT 26</th></tr></thead>
+<tbody>
+<tr><td>The OFA Team's Review the answers list</td><td class="num miss">3.24 s</td><td class="num miss">4.96 s</td></tr>
+<tr><td>The Adviser screen's small reads</td><td class="num miss">2.17 s</td><td class="num miss">2.76 s</td></tr>
+<tr><td>An Adviser's questionnaire</td><td class="num miss">2.72 s</td><td class="num miss">2.71 s</td></tr>
+<tr><td>The Issuance list</td><td class="num miss">2.35 s</td><td class="num miss">2.02 s</td></tr>
+<tr><td>An Adviser saves every held account at once</td><td class="num miss">3.46 s</td><td class="num">0.83 s</td></tr>
+</tbody></table></div>
+
+<h2>Sending</h2>
+<div class="card">
+<p>About 74 notices a minute in batches of 100 and 73 in batches of 250, held back by the document maker. That is nearly twice UAT 24's best of 41. No run took notices in batches of 20.</p>
+</div>
+
+<p class="where">From dist/load-test/ofa-f-274/2026-12-17-uat26/report.md and the UAT 24 report beside it, on the hub PC.</p>
+</main>
+</body>
+</html>
