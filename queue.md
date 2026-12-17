@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 11:25
+Updated: 2026-12-17 11:26
 
 ## Hub
 
@@ -66,18 +66,14 @@ Updated: 2026-12-17 11:25
 166. advisor (hub 17-12): (L2)
 167. shell (hub 17-12): (O201)
 169. ps2 (hub 17-12): OFA-F-520 Add by hand windows: details fill to the Note
-170. shell (hub 17-12): SHELL-F-308 Clickable chip theme class, fills on hover (26.1)
-171. shell (hub 17-12): SHELL-F-309 Paperclip right of its field theme class (26.1)
+170. shell (hub 17-12): SHELL-F-308 Clickable chip theme class, fills on hover
+171. shell (hub 17-12): SHELL-F-309 Paperclip right of its field theme class
 172. shell (hub 17-12): OFA-F-523 PS paperclips and clickable chips on the new
 173. advisor (hub 17-12): ADVISOR-DASHBOARD-F-248 Adviser paperclips and clickable chips on the new
 174. advisor (hub 17-12): COMPLIANCE-DASHBOARD-F-085 Compliance paperclips and clickable chips on the
 175. ps2 (hub 17-12): OFA-F-522 Overview Add an OFA by hand takes attachments
 176. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-218 Quarantine-reason store tests fail on their
 177. ps (hub 17-12): OFA-B-783 Hand-added and owed-again cycle entries keep the
-
-**UAT 27**
-4. shell (hub 17-12): fills on hover (26.1)
-5. shell (hub 17-12): (26.1)
 
 ## Designer rows (out with the designer)
 
@@ -135,12 +131,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 13: COMPLIANCE-DASHBOARD-B-218 go given (hub 17-12))
+## Portfolio Services (pointer: group 13/14: COMPLIANCE-DASHBOARD-B-218, OFA-B-783 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 13 | COMPLIANCE-DASHBOARD-B-218 | UAT 26: Quarantine-reason store tests fail on their LocalDB seed (ships as 26.1) | Functional | 2 | ps / go given (hub 17-12); tier: affected |
-| | 14 | OFA-B-783 | UAT 26: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / Raised 17-12 |
+| >> | 14 | OFA-B-783 | UAT 26: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
