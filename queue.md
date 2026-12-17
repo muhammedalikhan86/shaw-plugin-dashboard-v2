@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 00:33
+Updated: 2026-12-18 01:15
 
 ## Hub
 
@@ -33,10 +33,9 @@ Updated: 2026-12-18 00:33
 **UAT 26** (released 2026-12-17 17:34; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 **UAT 27**
-0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb); OFA-B-785 Review the answers is slow at load size (GET answers p95 (3b1de1a97); OFA-B-793 PS load tests fail 6 of 37 on the first full local run (cedd9189e); OFA-B-795 People-in-scope counts read 2.7x more after migration 0373 (cedd9189e).
+0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb); OFA-B-785 Review the answers is slow at load size (GET answers p95 (3b1de1a97); OFA-B-793 PS load tests fail 6 of 37 on the first full local run (cedd9189e); OFA-B-795 People-in-scope counts read 2.7x more after migration 0373 (cedd9189e); OFA-B-791 Review the answers whole-response cache and payload trim (5f63a690c).
 1. ps (hub 17-12): not Salutation
 2. ps (hub 17-12): (GET
-3. ps (hub 17-12): OFA-B-791 Review the answers whole-response cache and
 6. ps2 (hub 17-12): OFA-B-797 finish the people-in-scope speed-up (plan pass on
 
 ## Designer rows (out with the designer)
@@ -94,11 +93,10 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 3: OFA-B-791 Integration since 00:38 (affected))
+## Portfolio Services (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 3 | OFA-B-791 | UAT 27: Review the answers whole-response cache and payload trim | Functional | 3 | ps / Integration since 00:38 (affected) |
 
 ### Backlog (unscheduled)
 
