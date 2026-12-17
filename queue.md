@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 04:32
+Updated: 2026-12-18 04:41
 
 ## Hub
 
@@ -50,6 +50,9 @@ Updated: 2026-12-18 04:32
 22. shell (hub 18-12): SHELL-B-337 table value picker words grey
 23. shell (hub 18-12): SHELL-B-338 optional currency prefix on table amount ranges
 24. advisor (hub 18-12): ADVISOR-DASHBOARD-B-283 Questionnaire Forecast ASF range shows the dollar
+25. shell (hub 18-12): SHELL-B-339 test clock scenario expects no Back to real time
+26. shell (hub 18-12): SHELL-B-340 plugin health header row 56px
+27. shell (hub 18-12): SHELL-B-341 status chip words weight 400 in every plugin
 
 ## Designer rows (out with the designer)
 
@@ -106,7 +109,7 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 1: SHELL-B-328, SHELL-B-329, SHELL-B-330, SHELL-B-331, SHELL-B-332, SHELL-B-333, SHELL-B-334, SHELL-B-335, SHELL-B-336, SHELL-B-337, SHELL-B-338 go given (hub 18-12))
+## Shell (pointer: group 1: SHELL-B-328, SHELL-B-329, SHELL-B-330, SHELL-B-331, SHELL-B-332, SHELL-B-333, SHELL-B-334, SHELL-B-335, SHELL-B-336, SHELL-B-337, SHELL-B-338, SHELL-B-339, SHELL-B-340, SHELL-B-341 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -121,6 +124,9 @@ Sync when the designer says done.
 | >> | 1 | SHELL-B-336 | UAT 27: table value picker search and tick layout | Functional | 2 | shell / go given (hub 18-12); tier: affected |
 | >> | 1 | SHELL-B-337 | UAT 27: table value picker words grey | Functional | 1 | shell / go given (hub 18-12); tier: affected |
 | >> | 1 | SHELL-B-338 | UAT 27: optional currency prefix on table amount ranges (plus the Component Library Buttons gallery fix in the same group) | Functional | 2 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-339 | UAT 27: test clock scenario expects no Back to real time on real time | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-340 | UAT 27: plugin health header row 56px | Functional | 1 | shell / go given (hub 18-12); tier: affected |
+| >> | 1 | SHELL-B-341 | UAT 27: status chip words weight 400 in every plugin | Functional | 1 | shell / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
