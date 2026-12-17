@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 21:31
+Updated: 2026-12-17 21:32
 
 ## Hub
 
@@ -13,7 +13,6 @@ Updated: 2026-12-17 21:31
 | 12 | Tranche closeout of every component deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | Ready: UAT 26 deployed 17-12 |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | Owed: ps2 (after G16) |
 | 31 | UAT 26 full test run (make test + business tests) in the advisor checkout on 8359c93cc, alongside the release (Lachlan 17-12); a new red becomes a UAT 27 (26.1) item | advisor | Running since 17:23, ~18:40 |
-| 35 | ps2: triage the 6 local load-test reds (UAT 27; PS bug row being raised) | ps2 | Go given 17-12 21:31 |
 | 32 | UAT 26 parity sweep (disparity-checker, 17-12 boards, Lachlan 17-12): PS by ps, Compliance by ps2, Adviser by advisor after its full run, Shell and Landing Page by shell when a stack slot frees; findings come to the hub, nothing raised until reviewed | ps, ps2, advisor, shell | All 4 done: Compliance 5, Shell 11, PS 6 (2 test fixes merged), Adviser 10 (1 test fix merged); the rest waits on Lachlan's review |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 
@@ -38,6 +37,7 @@ Updated: 2026-12-17 21:31
 1. ps (hub 17-12): not Salutation
 2. ps (hub 17-12): OFA-B-785 Review the answers is slow at load size (GET
 3. ps (hub 17-12): OFA-B-791 Review the answers whole-response cache and
+4. ps2 (hub 17-12): OFA-B-793 PS load tests fail 6 of 37 on the first full
 
 ## Designer rows (out with the designer)
 
@@ -106,10 +106,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group 1: OFA-B-793 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | OFA-B-793 | UAT 27: PS load tests fail 6 of 37 on the first full local run | Functional | 5 | ps2 / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
