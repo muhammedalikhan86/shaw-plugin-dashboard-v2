@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 09:36
+Updated: 2026-12-18 09:41
 
 ## Hub
 
@@ -34,6 +34,7 @@ Updated: 2026-12-18 09:36
 
 **UAT 28**
 1. ps (hub 18-12): OFA-B-801 load test asks for compression and times a warm
+2. advisor (hub 18-12): ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load
 
 ## Designer rows (out with the designer)
 
@@ -122,10 +123,11 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-284 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 3 | ADVISOR-DASHBOARD-B-284 | UAT 28: questionnaire controls drawn on load, no underlined values (F-201 always-on restored, no switch) | Functional | 5 | advisor / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
