@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 08:41
+Updated: 2026-12-18 08:45
 
 ## Hub
 
@@ -30,13 +30,7 @@ Updated: 2026-12-18 08:41
 
 ## Release plan
 
-**UAT 26** (released 2026-12-17 17:34; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
-
-**UAT 27**
-0. On main: OFA-B-762 by-hand windows Note row ~55px high vs board (O164, O165) (f11441d03); OFA-B-764 Overview too-many-files words name the OFA added by hand (f11441d03); SHELL-B-327 Pilots Edit plugins scenario reads Component Library (5c27d828c); OFA-B-787 Showing changes only shows a dash, not Salutation (bc6d3ef70); OFA-B-789 Outbox e-signing-off scenario (bc6d3ef70); ADVISOR-DASHBOARD-B-278 Initial OFAs count scenario reads the board count of 3 (4bac4b5bb); OFA-B-785 Review the answers is slow at load size (GET answers p95 (3b1de1a97); OFA-B-793 PS load tests fail 6 of 37 on the first full local run (cedd9189e); OFA-B-795 People-in-scope counts read 2.7x more after migration 0373 (cedd9189e); OFA-B-791 Review the answers whole-response cache and payload trim (5f63a690c); OFA-B-797 finish the people-in-scope speed-up (plan pass on the third (9f47d30b1); OFA-B-799 Exceptions report breadcrumb and first card 8px low (81a68ca0e); ADVISOR-DASHBOARD-B-279 Back Office Requests as-at line (c250c3277); ADVISOR-DASHBOARD-B-280 Back Office Requests adviser picker for SM and National (c250c3277); ADVISOR-DASHBOARD-B-281 Back Office Requests filter order, Status before Raised on (c250c3277); ADVISOR-DASHBOARD-B-282 Back Office Requests empty cards end under their message (c250c3277); COMPLIANCE-DASHBOARD-B-219 Arrangement record header and cards sit lower than drawn (314cd22e2); SHELL-B-328 plugin health chips cut off (f38c4fbd8); SHELL-B-329 test clock panel layout (f38c4fbd8); SHELL-B-330 Add member placeholder reads Name (f38c4fbd8); SHELL-B-331 admin tab strip white bar (f38c4fbd8); SHELL-B-332 plugin health headings black (f38c4fbd8); SHELL-B-333 plugin health chip weight and info icon size (f38c4fbd8); SHELL-B-334 Act As close icon and chip words black (f38c4fbd8); SHELL-B-335 table filter dialog row gap (f38c4fbd8); SHELL-B-336 table value picker search and tick layout (f38c4fbd8); SHELL-B-337 table value picker words grey (f38c4fbd8); SHELL-B-338 optional currency prefix on table amount ranges (plus the (f38c4fbd8); SHELL-B-339 test clock scenario expects no Back to real time on real (f38c4fbd8); SHELL-B-340 plugin health header row 56px (f38c4fbd8); SHELL-B-341 status chip words weight 400 in every plugin (f38c4fbd8); ADVISOR-DASHBOARD-B-283 Questionnaire Forecast ASF range shows the dollar prefix (de6b6ed42).
-1. ps (hub 17-12): not Salutation
-2. ps (hub 17-12): (GET
-6. ps2 (hub 17-12): (plan pass on
+**UAT 27** (released 2026-12-18 08:40; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 ## Designer rows (out with the designer)
 
