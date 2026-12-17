@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 10:23
+Updated: 2026-12-18 10:26
 
 ## Hub
 
@@ -33,12 +33,12 @@ Updated: 2026-12-18 10:23
 **UAT 27** (released 2026-12-18 08:40; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
 
 **UAT 28**
+0. On main: SHELL-B-342 opt-in tight-foot dialog class for the PS Add by hand (d4eb6f457).
 1. ps (hub 18-12): OFA-B-801 load test asks for compression and times a warm
 2. advisor (hub 18-12): ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load
 3. advisor (hub 18-12): ADVISOR-DASHBOARD-B-285 no-email line becomes the Email field tooltip
 4. ps (hub 18-12): OFA-B-803 Add by hand windows, Note to buttons back to the
 5. ps (hub 18-12): OFA-B-805 Edit the platform account drops the As the
-6. shell (hub 18-12): SHELL-B-342 opt-in tight-foot dialog class for the PS Add by
 
 ## Designer rows (out with the designer)
 
@@ -96,24 +96,23 @@ Sync when the designer says done.
 | | X | REL-051 | Later: Remaining risks accepted and signed off | Functional | 0 | Raised 14-12 |
 | | X | REL-053 | Later: HK: Run the full code review | Functional | ?? | Raised 14-12 |
 
-## Shell (pointer: group 2: SHELL-B-342 building since 10:23)
+## Shell (pointer: idle)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 2 | SHELL-B-342 | UAT 28: opt-in tight-foot dialog class for the PS Add by hand windows | Functional | 2 | shell / building since 10:23; tier: affected |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: group 2: OFA-B-801, OFA-B-805 building since 10:23)
+## Portfolio Services (pointer: group 2: OFA-B-801, OFA-B-805, OFA-B-803 building since 10:23)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-B-801 | UAT 28: load test asks for compression and times a warm Review the answers read | Functional | 2 | ps / building since 10:23; tier: affected |
-| held | 2 | OFA-B-803 | UAT 28: Add by hand windows, Note to buttons back to the board 9px | Functional | 2 | ps / held (hub 18-12): waits on SHELL-B-342 |
 | >> | 2 | OFA-B-805 | UAT 28: Edit the platform account drops the As the platform holds it note | Functional | 1 | ps / go given (hub 18-12); tier: affected |
+| >> | 2 | OFA-B-803 | UAT 28: Add by hand windows, Note to buttons back to the board 9px | Functional | 2 | ps / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
