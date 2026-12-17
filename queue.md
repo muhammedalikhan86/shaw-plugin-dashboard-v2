@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 11:22
+Updated: 2026-12-17 11:25
 
 ## Hub
 
@@ -66,16 +66,18 @@ Updated: 2026-12-17 11:22
 166. advisor (hub 17-12): (L2)
 167. shell (hub 17-12): (O201)
 169. ps2 (hub 17-12): OFA-F-520 Add by hand windows: details fill to the Note
+170. shell (hub 17-12): SHELL-F-308 Clickable chip theme class, fills on hover (26.1)
+171. shell (hub 17-12): SHELL-F-309 Paperclip right of its field theme class (26.1)
+172. shell (hub 17-12): OFA-F-523 PS paperclips and clickable chips on the new
+173. advisor (hub 17-12): ADVISOR-DASHBOARD-F-248 Adviser paperclips and clickable chips on the new
+174. advisor (hub 17-12): COMPLIANCE-DASHBOARD-F-085 Compliance paperclips and clickable chips on the
+175. ps2 (hub 17-12): OFA-F-522 Overview Add an OFA by hand takes attachments
+176. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-218 Quarantine-reason store tests fail on their
+177. ps (hub 17-12): OFA-B-783 Hand-added and owed-again cycle entries keep the
 
 **UAT 27**
-1. ps (hub 17-12): COMPLIANCE-DASHBOARD-B-218 Quarantine-reason store tests fail on their LocalDB seed
-2. ps2 (hub 17-12): OFA-F-522 Overview Add an OFA by hand takes attachments
-3. ps (hub 17-12): OFA-B-783 Hand-added and owed-again cycle entries keep the
-4. shell (hub 17-12): SHELL-F-308 Clickable chip theme class, fills on hover (26.1)
-5. shell (hub 17-12): SHELL-F-309 Paperclip right of its field theme class (26.1)
-6. shell (hub 17-12): OFA-F-523 PS paperclips and clickable chips on the new
-7. advisor (hub 17-12): ADVISOR-DASHBOARD-F-248 Adviser paperclips and clickable chips on the new
-8. advisor (hub 17-12): COMPLIANCE-DASHBOARD-F-085 Compliance paperclips and clickable chips on the
+4. shell (hub 17-12): fills on hover (26.1)
+5. shell (hub 17-12): (26.1)
 
 ## Designer rows (out with the designer)
 
@@ -124,9 +126,9 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 15 | SHELL-F-308 | UAT 27: Clickable chip theme class, fills on hover (26.1) | Functional | 3 | shell / go given (hub 17-12); tier: affected |
-| >> | 15 | SHELL-F-309 | UAT 27: Paperclip right of its field theme class (26.1) | Functional | 2 | shell / go given (hub 17-12); tier: affected |
-| >> | 15 | OFA-F-523 | UAT 27: PS paperclips and clickable chips on the new classes (26.1) | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 15 | SHELL-F-308 | UAT 26: Clickable chip theme class, fills on hover (26.1) | Functional | 3 | shell / go given (hub 17-12); tier: affected |
+| >> | 15 | SHELL-F-309 | UAT 26: Paperclip right of its field theme class (26.1) | Functional | 2 | shell / go given (hub 17-12); tier: affected |
+| >> | 15 | OFA-F-523 | UAT 26: PS paperclips and clickable chips on the new classes (26.1) | Functional | 3 | shell / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
@@ -137,8 +139,8 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 13 | COMPLIANCE-DASHBOARD-B-218 | UAT 27: Quarantine-reason store tests fail on their LocalDB seed (ships as 26.1) | Functional | 2 | ps / go given (hub 17-12); tier: affected |
-| | 14 | OFA-B-783 | UAT 27: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / Raised 17-12 |
+| >> | 13 | COMPLIANCE-DASHBOARD-B-218 | UAT 26: Quarantine-reason store tests fail on their LocalDB seed (ships as 26.1) | Functional | 2 | ps / go given (hub 17-12); tier: affected |
+| | 14 | OFA-B-783 | UAT 26: Hand-added and owed-again cycle entries keep the adviser (26.1) | Functional | 3 | ps / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
@@ -155,7 +157,7 @@ Sync when the designer says done.
 | >> | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-520 | UAT 26: Add by hand windows: details fill to the Note, buttons at the foot, SOA centred (L3, L4) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
-| | 16 | OFA-F-522 | UAT 27: Overview Add an OFA by hand takes attachments (L7); the release after UAT 26 (26.1) | Functional | 3 | ps2 / Raised 17-12 |
+| | 16 | OFA-F-522 | UAT 26: Overview Add an OFA by hand takes attachments (L7); the release | Functional | 3 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
@@ -166,8 +168,8 @@ Sync when the designer says done.
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 13 | ADVISOR-DASHBOARD-F-248 | UAT 27: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
-| | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 27: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
+| | 13 | ADVISOR-DASHBOARD-F-248 | UAT 26: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
+| | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 26: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
