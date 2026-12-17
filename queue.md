@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 13:54
+Updated: 2026-12-17 13:55
 
 ## Hub
 
@@ -13,7 +13,6 @@ Updated: 2026-12-17 13:54
 | 12 | Tranche closeout of every component, after the UAT 26 deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | After UAT 26 is deployed |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | Owed: ps2 (after G16) |
 | 17 | UAT 26 release (every part changed since UAT 25): main pushed 17-12; tree clean (Landing Page files were line endings only); waits on Lachlan's review of the leftovers | hub | Held: no release until Lachlan says go |
-| 30 | ps2 G17 (UAT 27, the 26.1 fix-up): by-hand Note row ~55px high vs board; Overview too-many-files words say "Initial OFA"; ps2 graph rebuild. Rows raised by ps2, IDs to come | ps2 | Go given 17-12, tier: affected |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 
 
@@ -65,6 +64,10 @@ Updated: 2026-12-17 13:54
 167. shell (hub 17-12): (O201)
 170. shell (hub 17-12): fills on hover
 177. ps (hub 17-12): OFA-B-783 Hand-added and owed-again cycle entries keep the
+
+**UAT 27**
+1. ps2 (hub 17-12): OFA-B-762 by-hand windows Note row ~55px high vs board
+2. ps2 (hub 17-12): OFA-B-764 Overview too-many-files words name the OFA added
 
 ## Designer rows (out with the designer)
 
@@ -130,10 +133,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: idle)
+## Portfolio Services 2 (pointer: group 17: OFA-B-762, OFA-B-764 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 17 | OFA-B-762 | UAT 27: by-hand windows Note row ~55px high vs board (O164, O165) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 17 | OFA-B-764 | UAT 27: Overview too-many-files words name the OFA added by hand | Functional | 1 | ps2 / go given (hub 17-12); tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
 ### Backlog (unscheduled)
