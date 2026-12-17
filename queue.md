@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 18:25
+Updated: 2026-12-17 18:43
 
 ## Hub
 
@@ -15,7 +15,7 @@ Updated: 2026-12-17 18:25
 | 31 | UAT 26 full test run (make test + business tests) in the advisor checkout on 8359c93cc, alongside the release (Lachlan 17-12); a new red becomes a UAT 27 (26.1) item | advisor | Running since 17:23, ~18:40 |
 | 32 | UAT 26 parity sweep (disparity-checker, 17-12 boards, Lachlan 17-12): PS by ps, Compliance by ps2, Adviser by advisor after its full run, Shell and Landing Page by shell when a stack slot frees; findings come to the hub, nothing raised until reviewed | ps, ps2, advisor, shell | Go given 17-12 18:09 |
 | 33 | Load test on the local machine (OFA-F-062 load window): alone on the machine, after the parity sweep and the business tests | hub | Waits on row 32 |
-| 34 | Load test on UAT (OFA-F-274 runbook), Lachlan 17-12: run now. Harness, reset and settings-script dry runs passed; the settings edit and API restart wait on Muhammed's OK (DEP-1) | hub | Waiting on Muhammed |
+| 34 | Load test on UAT (OFA-F-274 runbook), Lachlan 17-12: run now. Harness, reset and settings-script dry runs passed; Muhammed OK'd the settings edit, restart and switches (via Lachlan); UAT reset, 3,400 accounts loaded; harness running since 18:41; afterwards cleanup, refresh, settings and switches back | hub | Running since 18:41 |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 
 
