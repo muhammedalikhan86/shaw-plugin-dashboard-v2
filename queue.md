@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 23:56
+Updated: 2026-12-17 23:57
 
 ## Hub
 
@@ -39,6 +39,7 @@ Updated: 2026-12-17 23:56
 3. ps (hub 17-12): OFA-B-791 Review the answers whole-response cache and
 4. ps2 (hub 17-12): OFA-B-793 PS load tests fail 6 of 37 on the first full
 5. ps2 (hub 17-12): OFA-B-795 People-in-scope counts read 2.7x more after
+6. ps2 (hub 17-12): OFA-B-797 finish the people-in-scope speed-up (plan pass on
 
 ## Designer rows (out with the designer)
 
@@ -106,12 +107,13 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 1: OFA-B-793, OFA-B-795 Integration since 23:56 (affected))
+## Portfolio Services 2 (pointer: group 1: OFA-B-793, OFA-B-795 Integration since 23:56 (affected); next: group 2)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 1 | OFA-B-793 | UAT 27: PS load tests fail 6 of 37 on the first full local run | Functional | 5 | ps2 / Integration since 23:56 (affected) |
 | >> | 1 | OFA-B-795 | UAT 27: People-in-scope counts read 2.7x more after migration 0373 | Functional | 5 | ps2 / Integration since 23:56 (affected) |
+| ready | 2 | OFA-B-797 | UAT 27: finish the people-in-scope speed-up (plan pass on the third branch) | Functional | 3 | ps2 / ready, group 2 (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
