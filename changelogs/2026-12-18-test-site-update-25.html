@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>:root{color-scheme:light}@page{margin:16mm}</style>
+<title>Shaw Portal Test Site Update 27</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b2430; --muted: #5a6677; --line: #dde2e9;
+  --accent: #1f4e79; --accent-soft: #e6eef6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161d; --surface: #18202a; --fg: #e5e9ef; --muted: #9aa6b6; --line: #2a3441;
+  --accent: #8cb8e3; --accent-soft: #1d2d3e; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 6px; margin-bottom: 28px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 30px/1.2 var(--display); margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 62ch; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 32px; }
+nav a { font-size: 13px; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+nav a:focus-visible, nav a:hover { border-color: var(--accent); }
+section.part { margin-top: 36px; }
+.part-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+h2 { font: 600 22px/1.3 var(--display); margin: 0; }
+.tag { font-size: 12px; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+h3 { font: 600 16px/1.4 var(--display); margin: 24px 0 8px; }
+ol { margin: 0; padding-left: 1.4em; display: grid; gap: 14px; }
+li { max-width: 68ch; }
+li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
+.pill { font-size: 12px; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.seen { font-weight: 500; }
+.why { margin: 0; color: var(--fg); }
+.off { margin-top: 36px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; }
+.off h2 { font-size: 17px; }
+.off p { margin: 8px 0 0; color: var(--muted); }
+.off ul { margin: 8px 0 0; padding-left: 1.2em; }
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Shaw Portal · Test site · 18-12-2026 08:27</span>
+  <h1>What changed on the test site</h1>
+  <p class="lede">A new test release is on the Shaw Portal test site. Every tool is updated: the portal, Home, Portfolio Services, the Adviser Dashboard and the Compliance Dashboard. The main change is speed: Review the answers now opens much faster.</p>
+</header>
+<nav>
+  <a href="#portal">The portal</a>
+  <a href="#home">Home</a>
+  <a href="#ps">Portfolio Services</a>
+  <a href="#adviser">Adviser Dashboard</a>
+  <a href="#compliance">Compliance Dashboard</a>
+</nav>
+<section class="part" id="portal">
+  <div class="part-head"><h2>The portal</h2><span class="tag">All tools</span></div>
+  <ol>
+    <li>Status chips use the same plain words and lighter lettering in every tool, and the close buttons on the Act As and test clock panels are easier to see.</li>
+    <li>Table filter windows are better spaced, and the value picker is easier to read.</li>
+    <li>Money ranges read as a From and To amount with a dash between them.</li>
+    <li>The test clock panel, used to try out dates on the test site, is laid out more clearly.</li>
+    <li>The Developer page, for the development team, has tidier tabs, health chips and headings, and a clearer prompt when adding a pilot member.</li>
+  </ol>
+</section>
+<section class="part" id="home">
+  <div class="part-head"><h2>Home</h2><span class="tag">Everyone</span></div>
+  <ol>
+    <li>The development team's health cards on Home have tidier headings and chips.</li>
+  </ol>
+</section>
+<section class="part" id="ps">
+  <div class="part-head"><h2>Portfolio Services (OFA tool)</h2><span class="tag">OFA Team</span></div>
+  <h3>Faster</h3>
+  <ol>
+    <li>Review the answers opens much faster. It no longer works everything out again each time, only what has changed since it last looked.</li>
+    <li>The list of OFAs each person may see is worked out more quickly, so the screens that depend on it load sooner.</li>
+  </ol>
+  <h3>Fixed</h3>
+  <ol>
+    <li>The Exceptions report no longer sits slightly lower than the other pages.</li>
+    <li>The windows for adding an OFA by hand are better spaced, and the Overview uses fewer words.</li>
+  </ol>
+</section>
+<section class="part" id="adviser">
+  <div class="part-head"><h2>Adviser Dashboard</h2><span class="tag">Advisers</span></div>
+  <ol>
+    <li>Back Office Requests matches the agreed design.</li>
+    <li>The Forecast ASF range shows dollar amounts, from and to.</li>
+  </ol>
+</section>
+<section class="part" id="compliance">
+  <div class="part-head"><h2>Compliance Dashboard</h2><span class="tag">Compliance</span></div>
+  <ol>
+    <li>The heading of each record sits where the agreed design places it.</li>
+  </ol>
+</section>
+</div>
