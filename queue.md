@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 22:22
+Updated: 2026-12-17 23:56
 
 ## Hub
 
@@ -106,12 +106,12 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 1: OFA-B-793, OFA-B-795 go given (hub 17-12))
+## Portfolio Services 2 (pointer: group 1: OFA-B-793, OFA-B-795 Integration since 23:56 (affected))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| >> | 1 | OFA-B-793 | UAT 27: PS load tests fail 6 of 37 on the first full local run | Functional | 5 | ps2 / go given (hub 17-12); tier: affected |
-| >> | 1 | OFA-B-795 | UAT 27: People-in-scope counts read 2.7x more after migration 0373 | Functional | 5 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 1 | OFA-B-793 | UAT 27: PS load tests fail 6 of 37 on the first full local run | Functional | 5 | ps2 / Integration since 23:56 (affected) |
+| >> | 1 | OFA-B-795 | UAT 27: People-in-scope counts read 2.7x more after migration 0373 | Functional | 5 | ps2 / Integration since 23:56 (affected) |
 
 ### Backlog (unscheduled)
 
