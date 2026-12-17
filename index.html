@@ -226,7 +226,9 @@ h3.sub{font-weight:500;font-size:16px;line-height:24px;margin:24px 0 8px}
     lg.appendChild(tr);
   }
   var shown={};
-  REL.forEach(function(r){if(!d.deploys.some(function(x){return releaseFor(x.at)===r;})){releaseRow(r,false);shown[r.name]=1;}});
+  var newestDeploy=d.deploys.reduce(function(m,x){return x.at>m?x.at:m;},"");
+  // Only a release newer than every deploy shows on top as "not deployed yet"; an older one with no deploys of its own is a data slip, never floated above the latest.
+  REL.forEach(function(r){if(r.from>newestDeploy&&!d.deploys.some(function(x){return releaseFor(x.at)===r;})){releaseRow(r,false);shown[r.name]=1;}});
   if(!d.deploys.length&&!REL.length){var tr0=el("tr");var td0=cell(tr0,"No deploys yet.","muted");td0.colSpan=4;lg.appendChild(tr0);}
   d.deploys.forEach(function(x){
     var r=releaseFor(x.at);

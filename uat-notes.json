@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-17T17:45:45+11:00",
+  "published": "2026-12-17T17:57:30+11:00",
   "parts": {},
   "releases": [
     {
@@ -124,14 +124,14 @@
     },
     {
       "name": "UAT 21 deployment",
-      "from": "2026-12-08T19:56",
+      "from": "2026-12-08T19:45",
       "commit": "7b0efa900",
       "html": "changelogs/2026-12-08-test-site-update-19.html",
       "pdf": "changelogs/2026-12-08-test-site-update-19.pdf"
     },
     {
       "name": "UAT 22 deployment",
-      "from": "2026-12-09T11:57",
+      "from": "2026-12-09T11:41",
       "commit": "80aada34f",
       "html": "changelogs/2026-12-09-test-site-update-20.html",
       "pdf": "changelogs/2026-12-09-test-site-update-20.pdf"
