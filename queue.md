@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 13:58
+Updated: 2026-12-17 14:05
 
 ## Hub
 
@@ -82,6 +82,7 @@ Sync when the designer says done.
 | B240 | Paperclip right of its field, vertically centred, every board | shell | Open |
 | B241 | Clickable chip inverted, fills on hover and focus | shell | Open |
 | B242 | Adviser email dropdown: the line under it becomes its tooltip (B231) | advisor | Open |
+| O208 | O164/O165 by-hand windows: draw the shell standard dialog footer gap (48px) between the Note row and the actions | ps2 | Open |
 
 ## Go-live (Maintenance and Fixes, hub-owned)
 
