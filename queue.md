@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 09:08
+Updated: 2026-12-18 09:09
 
 ## Hub
 
@@ -31,6 +31,9 @@ Updated: 2026-12-18 09:08
 ## Release plan
 
 **UAT 27** (released 2026-12-18 08:40; shell, landing-page, portfolio-services, advisor-dashboard, compliance-dashboard): see docs/releases.md.
+
+**UAT 28**
+1. ps (hub 18-12): OFA-B-801 load test asks for compression and times a warm
 
 ## Designer rows (out with the designer)
 
@@ -97,10 +100,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 2: OFA-B-801 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 2 | OFA-B-801 | UAT 28: load test asks for compression and times a warm Review the answers read | Functional | 2 | ps / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
