@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 20:46
+Updated: 2026-12-17 20:47
 
 ## Hub
 
@@ -13,8 +13,8 @@ Updated: 2026-12-17 20:46
 | 12 | Tranche closeout of every component deploy: archive, compact and rewrite superseded sections (plugin-idea-triage Closeout, steps 3-8a); Muhammed reviews the architecture rewrites | each worker | Ready: UAT 26 deployed 17-12 |
 | 13 | Graph rebuild owed list: run once a day or when a worker's queue empties | hub | Owed: ps2 (after G16) |
 | 31 | UAT 26 full test run (make test + business tests) in the advisor checkout on 8359c93cc, alongside the release (Lachlan 17-12); a new red becomes a UAT 27 (26.1) item | advisor | Running since 17:23, ~18:40 |
-| 32 | UAT 26 parity sweep (disparity-checker, 17-12 boards, Lachlan 17-12): PS by ps, Compliance by ps2, Adviser by advisor after its full run, Shell and Landing Page by shell when a stack slot frees; findings come to the hub, nothing raised until reviewed | ps, ps2, advisor, shell | Compliance 5, Shell 11, PS 6 findings (2 reds fixed: OFA-B-787, OFA-B-789); Adviser after its prototype run |
-| 33 | Load test on the local machine (OFA-F-062 load window): alone on the machine, after the parity sweep and the business tests | hub | Waits on row 32 |
+| 32 | UAT 26 parity sweep (disparity-checker, 17-12 boards, Lachlan 17-12): PS by ps, Compliance by ps2, Adviser by advisor after its full run, Shell and Landing Page by shell when a stack slot frees; findings come to the hub, nothing raised until reviewed | ps, ps2, advisor, shell | All 4 done: Compliance 5, Shell 11, PS 6 (2 test fixes merged), Adviser 10 (1 test fix merged); the rest waits on Lachlan's review |
+| 33 | Load test on the local machine (OFA-F-062 load window): alone on the machine, after the parity sweep and the business tests | hub | Waits on ps's OFA-B-785 timing runs (~21:00) |
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 
 
