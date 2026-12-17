@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-17 11:28
+Updated: 2026-12-17 11:29
 
 ## Hub
 
@@ -141,7 +141,7 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services 2 (pointer: group 15: OFA-F-512, OFA-F-514, OFA-F-516, OFA-F-518, OFA-F-520 in review since 10:36)
+## Portfolio Services 2 (pointer: group 15/16: OFA-F-512, OFA-F-514, OFA-F-516, OFA-F-518, OFA-F-520, OFA-F-522 in review since 10:36)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
@@ -150,20 +150,20 @@ Sync when the designer says done.
 | >> | 15 | OFA-F-516 | UAT 26: Outbox with the hold on: switch and buttons in the head, 5-row table (L1) | Functional | 3 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-518 | UAT 26: Renewal notice: attachment line above Changed by (B233) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
 | >> | 15 | OFA-F-520 | UAT 26: Add by hand windows: details fill to the Note, buttons at the foot, SOA centred (L3, L4) | Functional | 2 | ps2 / go given (hub 17-12); tier: affected |
+| >> | 16 | OFA-F-522 | UAT 26: Overview Add an OFA by hand takes attachments (L7); the release | Functional | 3 | ps2 / go given (hub 17-12); tier: affected |
 | | X | OFA-F-493 | UAT 26: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
-| | 16 | OFA-F-522 | UAT 26: Overview Add an OFA by hand takes attachments (L7); the release | Functional | 3 | ps2 / Raised 17-12 |
 
 ### Backlog (unscheduled)
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Advisor (pointer: idle)
+## Advisor (pointer: group 13: ADVISOR-DASHBOARD-F-248, COMPLIANCE-DASHBOARD-F-085 go given (hub 17-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
-| | 13 | ADVISOR-DASHBOARD-F-248 | UAT 26: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
-| | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 26: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / Raised 17-12 |
+| >> | 13 | ADVISOR-DASHBOARD-F-248 | UAT 26: Adviser paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / go given (hub 17-12); tier: affected |
+| >> | 13 | COMPLIANCE-DASHBOARD-F-085 | UAT 26: Compliance paperclips and clickable chips on the new classes (26.1) | Functional | 2 | advisor / go given (hub 17-12); tier: affected |
 
 ### Backlog (unscheduled)
 
