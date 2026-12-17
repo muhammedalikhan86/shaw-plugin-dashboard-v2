@@ -96,9 +96,9 @@
    "counted": [
     "portfolio-services"
    ],
-   "pointsDone": 1400.0,
+   "pointsDone": 1401.0,
    "pointsRemaining": 0.0,
-   "pointsTotal": 1400.0,
+   "pointsTotal": 1401.0,
    "itemsRemaining": 0,
    "itemsRemainingUnsized": [],
    "foundDuringBuild": {
@@ -177,7 +177,7 @@
  "velocity": {
   "pointsPerWorkingDay": 113.0,
   "window": "2026-11-11 to 2026-11-15 (5 days, weekends included), the pace with the new skills",
-  "pointsPerWorkingDayWholePeriod": 326.76,
+  "pointsPerWorkingDayWholePeriod": 326.84,
   "wholePeriodWorkingDays": 13,
   "series": [
    {
@@ -407,8 +407,8 @@
    },
    {
     "date": "2026-12-18",
-    "pointsDone": 4277.5,
-    "pointsDoneThatDay": 16.0
+    "pointsDone": 4278.5,
+    "pointsDoneThatDay": 17.0
    }
   ],
   "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 53 points: 46 finished before that date and 7 marked Done in the PMBooks with no date."
@@ -428,7 +428,7 @@
     "likely": "2026-12-21",
     "pessimistic": "2026-12-21",
     "rateLast10": 38.95,
-    "rateWhole": 113.38
+    "rateWhole": 113.46
    },
    "Adviser": {
     "optimistic": "2026-12-21",
@@ -458,7 +458,7 @@
    "pessimistic": "2026-12-22",
    "basis": "critical path: the latest date of the work still open (Maintenance and Fixes). Component lines end at their build (buildDoneOn); every item raised after 2026-11-23 counts in Maintenance and Fixes, whatever its component. OFA work only: Plugin0 (the component library) is left out, finished and remaining.",
    "rateLast10": 113.0,
-   "rateWhole": 326.76,
+   "rateWhole": 326.84,
    "pointsRemaining": 43.0,
    "itemsRemaining": 28
   }
@@ -551,7 +551,7 @@
   }
  ],
  "seriesNote": "The daily record starts on 2026-10-28, so it leaves out 38 points finished before that date. Plugin0 (the component library) is not OFA work and is left out of every figure.",
- "updatedAt": "2026-12-18T04:10:20+11:00",
+ "updatedAt": "2026-12-18T04:23:22+11:00",
  "log": [
   {
    "at": "2026-11-14T16:21:15+11:00",
@@ -13474,6 +13474,12 @@
    "at": "2026-12-18T04:10:20+11:00",
    "change": "auto: hub main b5d307938",
    "pointsDone": 0.0
+  },
+  {
+   "at": "2026-12-18T04:23:22+11:00",
+   "change": "auto: hub main 73fd081a5",
+   "pointsDone": 1.0,
+   "pointsRaised": 1.0
   }
  ],
  "foundDuringBuild": {
