@@ -1438,3 +1438,13 @@ html body :is(.chipbtn,[classname~="chipbtn"]) mat-chip[data-tone="rb"][data-ton
 .app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"]{align-self:stretch!important;min-height:0;display:flex!important;flex-direction:column}
 .app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"]>:last-child{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
 .app-layer mat-dialog:is(.hbl,[classname~="hbl"]):not(:has([data-a="det2"],[data-a="det3"],[data-a="det23"],[data-a="det4"])) [data-a="det1"] [role="list"][aria-label="Platform accounts this arrangement covers"]{flex:1 1 0;height:auto!important;min-height:96px}
+/* O208 (OFA-B-762) undone 18-12-2026 at Lachlan's ask: the by-hand windows keep their 17-12-2026 footer spacing */
+
+/* B241 (SHELL-F-308): a chip the user can click is inverted at rest (above) and fills, as the plain chip, on hover and keyboard focus */
+html body :is(.chipbtn,[classname~="chipbtn"]):is(:hover,:focus-visible) mat-chip[data-tone="rr"][data-tone]{background:var(--mat-sys-error)!important;color:var(--mat-sys-on-error)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]):is(:hover,:focus-visible) mat-chip[data-tone="ro"][data-tone]{background:var(--shaw-orange)!important;color:var(--shaw-white)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]):is(:hover,:focus-visible) mat-chip[data-tone="rg"][data-tone]{background:var(--shaw-sys-positive)!important;color:var(--shaw-white)!important}
+html body :is(.chipbtn,[classname~="chipbtn"]):is(:hover,:focus-visible) mat-chip[data-tone="rb"][data-tone]{background:var(--shaw-black)!important;color:var(--shaw-white)!important}
+/* B242: a tooltip that would fall outside a scrolling box shows above its field */
+[data-tip-pos="above"][data-tip]{position:relative;overflow:visible}
+[data-tip-pos="above"][data-tip]:is(:hover,:focus-visible)::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 4px);z-index:20;white-space:nowrap;padding:4px 8px;border-radius:var(--mat-sys-corner-extra-small);background:var(--mat-sys-inverse-surface);color:var(--mat-sys-inverse-on-surface);font:var(--mat-sys-body-small);letter-spacing:0;text-transform:none;pointer-events:none} /* the chip tip's look (B95), above the field */
