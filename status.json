@@ -13765,7 +13765,7 @@
    "what": "The same month with 20 Advisers and the OFA Team working at once.",
    "ref": "OFA-F-062",
    "result": "Failed",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "sections": [
     {
      "heading": "Data",
@@ -13780,9 +13780,9 @@
      ]
     },
     {
-     "heading": "Latest run (UAT 26)",
+     "heading": "Latest run (UAT 27)",
      "items": [
-      "Typical response time 1.66 s, now under the 2 s target. Slowest screen 4.98 s, bulk steps under 5 s, no errors. Still fails: four requests are over 2 s, the slowest the Review the answers list at 4.96 s."
+      "Typical response time 1.32 s, under the 2 s target. Slowest screen 4.87 s, bulk steps under 6 s, no errors. Still fails: five requests are over 2 s, the slowest the Review the answers list at 4.86 s. Sending was not timed."
      ]
     }
    ]
@@ -13843,6 +13843,13 @@
     "month": "2026-12",
     "report": "dist/load-test/ofa-f-274/2026-12-17-uat26/report.md",
     "page": "loadtests/2026-12-17-uat26.html"
+   },
+   {
+    "release": "UAT 27",
+    "run": "18-12 08:47",
+    "month": "2026-12",
+    "report": "dist/load-test/ofa-f-274/2026-12-18-uat27/report.md",
+    "page": "loadtests/2026-12-18-uat27.html"
    }
   ],
   "rows": [
@@ -13859,7 +13866,8 @@
      7.0,
      12.13,
      5.02,
-     4.99
+     4.99,
+     5.04
     ],
     "calls": [
      "GET /cycles/{month}/answers",
@@ -13869,6 +13877,7 @@
      "POST /cycles/{month}/issue",
      "GET /ofa/questionnaire",
      "POST /ofa/questionnaire/answers",
+     "POST /cycles/{month}/issue",
      "POST /cycles/{month}/issue"
     ],
     "group": "Overall"
@@ -13887,7 +13896,8 @@
      3.54,
      3.09,
      2.72,
-     2.71
+     2.71,
+     2.4
     ],
     "group": "Requests"
    },
@@ -13905,10 +13915,12 @@
      1.8,
      1.19,
      1.76,
-     1.14
+     1.14,
+     1.03
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -13933,10 +13945,12 @@
      4.25,
      1.89,
      3.46,
-     0.83
+     0.83,
+     1.35
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -13961,10 +13975,12 @@
      1.84,
      1.67,
      2.07,
-     1.51
+     1.51,
+     1.2
     ],
     "notes": [
      "a",
+     null,
      null,
      null,
      null,
@@ -13989,6 +14005,7 @@
      2.6,
      10.23,
      null,
+     null,
      null
     ],
     "group": "Requests",
@@ -13999,6 +14016,7 @@
      null,
      null,
      null,
+     "i",
      "i",
      "i"
     ]
@@ -14017,6 +14035,7 @@
      2.65,
      10.02,
      null,
+     null,
      null
     ],
     "group": "Requests",
@@ -14027,6 +14046,7 @@
      null,
      null,
      null,
+     "i",
      "i",
      "i"
     ]
@@ -14045,6 +14065,7 @@
      2.47,
      10.02,
      null,
+     null,
      null
     ],
     "group": "Requests",
@@ -14055,6 +14076,7 @@
      null,
      null,
      null,
+     "i",
      "i",
      "i"
     ]
@@ -14073,6 +14095,7 @@
      2.3,
      10.02,
      null,
+     null,
      null
     ],
     "group": "Requests",
@@ -14083,6 +14106,7 @@
      null,
      null,
      null,
+     "i",
      "i",
      "i"
     ]
@@ -14101,7 +14125,8 @@
      null,
      null,
      2.17,
-     2.76
+     2.76,
+     2.24
     ],
     "notes": [
      "j",
@@ -14110,6 +14135,7 @@
      "j",
      "j",
      "j",
+     null,
      null,
      null
     ],
@@ -14129,7 +14155,8 @@
      3.52,
      2.5,
      2.21,
-     1.99
+     1.99,
+     2.49
     ],
     "group": "Requests"
    },
@@ -14147,7 +14174,8 @@
      4.89,
      5.1,
      3.24,
-     4.96
+     4.96,
+     4.86
     ],
     "group": "Requests"
    },
@@ -14165,7 +14193,8 @@
      3.36,
      2.61,
      2.35,
-     2.02
+     2.02,
+     2.19
     ],
     "group": "Requests"
    },
@@ -14183,7 +14212,8 @@
      0.15,
      0.2,
      0.2,
-     0.18
+     0.18,
+     0.22
     ],
     "group": "Requests"
    },
@@ -14201,7 +14231,8 @@
      0.34,
      0.43,
      0.28,
-     0.58
+     0.58,
+     0.81
     ],
     "group": "Requests"
    },
@@ -14219,7 +14250,8 @@
      5.41,
      12.13,
      4.42,
-     4.98
+     4.98,
+     4.87
     ],
     "group": "Screens"
    },
@@ -14237,7 +14269,8 @@
      4.1,
      11.11,
      3.68,
-     3.82
+     3.82,
+     3.36
     ],
     "group": "Screens"
    },
@@ -14255,10 +14288,12 @@
      1.08,
      0.86,
      1.05,
-     0.98
+     0.98,
+     1.05
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -14283,10 +14318,12 @@
      1.03,
      0.51,
      0.63,
-     0.55
+     0.55,
+     0.6
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -14311,10 +14348,12 @@
      4.88,
      4.85,
      5.52,
-     4.46
+     4.46,
+     4.31
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -14339,12 +14378,14 @@
      0.4,
      1.93,
      0.34,
-     0.4
+     0.4,
+     0.37
     ],
     "notes": [
      "b",
      null,
      "c",
+     null,
      null,
      null,
      null,
@@ -14367,10 +14408,12 @@
      7.0,
      5.12,
      5.71,
-     4.99
+     4.99,
+     5.04
     ],
     "notes": [
      "b",
+     null,
      null,
      null,
      null,
@@ -14395,6 +14438,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "notes": [
@@ -14405,7 +14449,8 @@
      "f",
      "g",
      "k",
-     "l"
+     "l",
+     "m"
     ],
     "group": "Bulk steps"
    },
@@ -14420,6 +14465,7 @@
      323,
      242,
      167,
+     0,
      0,
      0,
      0,
@@ -14439,7 +14485,8 @@
    "i": "From UAT 24 this read is one of four joined into GET /ofa/screen-reads.",
    "j": "Not a request before UAT 24: the Adviser screen's four small reads were joined into this one at UAT 24.",
    "k": "Timed: 20 notices a minute at a batch of 20, 41 at 100, 32 at 250, held back by the document maker (Chromium). 500 not run: batches above 250 are no longer tried.",
-   "l": "Timed: about 74 notices a minute at a batch of 100 and 73 at 250, held back by the document maker (Chromium). No run took notices at a batch of 20."
+   "l": "Timed: about 74 notices a minute at a batch of 100 and 73 at 250, held back by the document maker (Chromium). No run took notices at a batch of 20.",
+   "m": "Not timed: the notice sender's first run after the issue took no notice, because the issued notices were still waiting out the Outbox's release time, and the test stops timing the sends when that happens."
   }
  },
  "goLive": {
