@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 10:26
+Updated: 2026-12-18 10:30
 
 ## Hub
 
@@ -112,7 +112,7 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | >> | 2 | OFA-B-801 | UAT 28: load test asks for compression and times a warm Review the answers read | Functional | 2 | ps / building since 10:23; tier: affected |
 | >> | 2 | OFA-B-805 | UAT 28: Edit the platform account drops the As the platform holds it note | Functional | 1 | ps / go given (hub 18-12); tier: affected |
-| >> | 2 | OFA-B-803 | UAT 28: Add by hand windows, Note to buttons back to the board 9px | Functional | 2 | ps / go given (hub 18-12); tier: affected |
+| >> | 2 | OFA-B-803 | UAT 28: Add by hand windows, Note to buttons back to the board 9px | Functional | 2 | ps / building since 10:30; tier: affected |
 
 ### Backlog (unscheduled)
 
