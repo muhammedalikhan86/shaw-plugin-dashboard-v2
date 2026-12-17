@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 09:41
+Updated: 2026-12-18 09:43
 
 ## Hub
 
@@ -15,6 +15,8 @@ Updated: 2026-12-18 09:41
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 | 38 | Local Category=Load run on main 3b90ef926, behind the finished UAT load test; workers run no tests or stack until load done | hub | Running since 09:06, ~10:30 |
 | 39 | Why GET answers stayed at p95 4.86 s on UAT 27 despite OFA-B-785 and OFA-B-791 (and GET cycle 1.99 to 2.49 s): read-only investigation, raise one sized OFA-B item | ps | OFA-B-801 go 09:22 (harness asks for compression, times a warm read too); queue row once its PMBook row lands |
+| 41 | Designer round 18-12 (e6c18140c) app changes: ps raises two OFA-B items (Add by hand 9px gap per L9, Edit platform account note removed per L10), advisor raises one B item (B242 Email tooltip); queue rows once their PMBook rows land | ps, advisor | Go given |
+| 42 | After load done: comparison page for the 18-12 round, then the validate pass that lifts the @skip on O206, O207 and B240 | hub | After load done |
 
 
 ### Backlog (unscheduled)
@@ -35,6 +37,7 @@ Updated: 2026-12-18 09:41
 **UAT 28**
 1. ps (hub 18-12): OFA-B-801 load test asks for compression and times a warm
 2. advisor (hub 18-12): ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load
+3. advisor (hub 18-12): ADVISOR-DASHBOARD-B-285 no-email line becomes the Email field tooltip
 
 ## Designer rows (out with the designer)
 
@@ -123,11 +126,12 @@ Sync when the designer says done.
 |---|---|---|---|---|---|---|
 | | X | OFA-F-493 | Later: PERF: faster ArrangementEvent writes, p95 under 2 s | Functional | 5 | ps2 / owed to the next load test with OFA-B-748 (nothing to build; PMBook done-when 1 and 4) |
 
-## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-284 go given (hub 18-12))
+## Advisor (pointer: group 3: ADVISOR-DASHBOARD-B-284, ADVISOR-DASHBOARD-B-285 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 | >> | 3 | ADVISOR-DASHBOARD-B-284 | UAT 28: questionnaire controls drawn on load, no underlined values (F-201 always-on restored, no switch) | Functional | 5 | advisor / go given (hub 18-12); tier: affected |
+| >> | 3 | ADVISOR-DASHBOARD-B-285 | UAT 28: no-email line becomes the Email field tooltip (board B242) | Functional | 1 | advisor / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
