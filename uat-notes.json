@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-18T11:16:41+11:00",
+  "published": "2026-12-18T11:27:10+11:00",
   "parts": {},
   "releases": [
     {
@@ -177,6 +177,13 @@
       "commit": "414ffc238",
       "html": "changelogs/2026-12-18-test-site-update-26.html",
       "pdf": "changelogs/2026-12-18-test-site-update-26.pdf"
+    },
+    {
+      "name": "UAT 28.1 deployment",
+      "from": "2026-12-18T11:21",
+      "commit": "300458ddf",
+      "html": "changelogs/2026-12-18-test-site-update-27.html",
+      "pdf": "changelogs/2026-12-18-test-site-update-27.pdf"
     }
   ],
   "prodStatus": [
