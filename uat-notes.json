@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-18T11:00:35+11:00",
+  "published": "2026-12-18T11:16:13+11:00",
   "parts": {},
   "releases": [
     {
@@ -170,6 +170,13 @@
       "commit": "bcf91033e",
       "html": "changelogs/2026-12-18-test-site-update-25.html",
       "pdf": "changelogs/2026-12-18-test-site-update-25.pdf"
+    },
+    {
+      "name": "UAT 28 deployment",
+      "from": "2026-12-18T11:01",
+      "commit": "414ffc238",
+      "html": "changelogs/2026-12-18-test-site-update-26.html",
+      "pdf": "changelogs/2026-12-18-test-site-update-26.pdf"
     }
   ],
   "prodStatus": [
