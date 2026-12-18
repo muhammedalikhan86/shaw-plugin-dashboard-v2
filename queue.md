@@ -3,7 +3,7 @@
 What is left, in order. Forward view only: anything finished or settled leaves this file (done work lives in its PMBook, rulings in `docs/hub/rulings.md`).
 **>>** = being worked on now; **ready** (grey) = grouped and ready, starts when Muhammed says go. Grp = group, lowest runs first; X = waiting, grouped once it is free.
 
-Updated: 2026-12-18 10:59
+Updated: 2026-12-18 11:00
 
 ## Hub
 
@@ -15,7 +15,6 @@ Updated: 2026-12-18 10:59
 | 28 | After every designer sync: a comparison page, board and app screenshots side by side per changed screen (1440 x 900), each pair marked Build this or Design needs correction with a comment; only Build this pairs go to the workers, corrections go into the next designer prompt (Muhammed 16-12) | hub | Standing: after each sync (last: compare-2026-12-17 + Delta, local) |
 | 39 | Why GET answers stayed at p95 4.86 s on UAT 27 despite OFA-B-785 and OFA-B-791 (and GET cycle 1.99 to 2.49 s): read-only investigation, raise one sized OFA-B item | ps | OFA-B-801 go 09:22 (harness asks for compression, times a warm read too); queue row once its PMBook row lands |
 | 42 | Now (load done 10:22): comparison page for the 18-12 round, then the validate pass that lifts the @skip on O206, O207 and B240 | hub | Running |
-| 43 | ps raises OFA-B-807 (by-hand windows take the board height, developer ruling 18-12); queue its row once the PMBook row lands | ps | Go given |
 
 
 ### Backlog (unscheduled)
@@ -36,6 +35,9 @@ Updated: 2026-12-18 10:59
 **UAT 28**
 0. On main: SHELL-B-342 opt-in tight-foot dialog class for the PS Add by hand (d4eb6f457); OFA-B-801 load test asks for compression and times a warm Review the (e40ca5ac0); OFA-B-803 Add by hand windows, Note to buttons back to the board 9px (e40ca5ac0); OFA-B-805 Edit the platform account drops the As the platform holds (e40ca5ac0); ADVISOR-DASHBOARD-B-284 questionnaire controls drawn on load (89d962909); ADVISOR-DASHBOARD-B-285 no-email line becomes the Email field tooltip (board B242) (89d962909).
 4. ps (hub 18-12): Note to buttons back to the
+
+**UAT 29**
+1. ps (hub 18-12): OFA-B-807 Add by hand windows take the board height
 
 ## Designer rows (out with the designer)
 
@@ -103,10 +105,11 @@ Sync when the designer says done.
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
 
-## Portfolio Services (pointer: idle)
+## Portfolio Services (pointer: group 1: OFA-B-807 go given (hub 18-12))
 
 | # | Grp | ID | Item | Category | Size | Status |
 |---|---|---|---|---|---|---|
+| >> | 1 | OFA-B-807 | UAT 29: Add by hand windows take the board height | Functional | 2 | ps / go given (hub 18-12); tier: affected |
 
 ### Backlog (unscheduled)
 
